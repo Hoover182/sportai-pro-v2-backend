@@ -168,3 +168,21 @@ confirmación de marzo (mismos criterios), se oculta y se charla.
 - Faltas, tarjetas y pases por jugador (las columnas nuevas recién empiezan).
 - Asistencias, "marca primero" y "marca 2 o más".
 - Modelo en vivo.
+
+## Enmienda 1 (28/11/2026, detalle de implementación, antes de mirar resultados)
+
+- **Qué grilla de goles se usa.** Para "el jugador marca" se usa la grilla de
+  goles del partido sin reescalar (la que usan los mercados de goles en
+  producción). Para la combinada de C6 ("gana el equipo y pasa el evento") se
+  usa la reescalada por Elo (`grid_handicap`), la misma con la que producción
+  calcula el 1X2, para que "gana el equipo" coincida con la app.
+- **Tiros.** La media y el *k* de tiros de cada equipo se toman tal como
+  entran al muestreo de producción, con la corrección del local y los topes.
+  Los tiros del jugador se reparten del total del equipo: si el total es
+  Gamma-Poisson con media μ y *k*, la parte del jugador con probabilidad p es
+  Gamma-Poisson con media p·μ y el mismo *k*. Es exacto, sin simulación. Lo
+  mismo para los goles: Binomial sobre cada casilla de la grilla.
+- **Verificación hecha (`harness_jugadores.py`).** 40 de 40 partidos
+  próximos iguales a `main` sin parches (85816b8). En 5 partidos jugados, la
+  grilla suma 1 y la grilla reescalada reproduce exactamente el 1X2 de
+  producción.
