@@ -223,3 +223,20 @@ confirmación de marzo (mismos criterios), se oculta y se charla.
   no `goles_*`).
 - **Filtro de partidos:** sin error del harness, 5 o más previos por equipo y
   `datos_ok` de los dos equipos (el filtro de producción).
+
+## Enmienda 4 (28/11/2026, nulos de la API, antes de mirar resultados)
+
+La prueba de humo, con 4 partidos de la elección, mostrando solo
+probabilidades y sin resultados, dio casi todo vacío. Causa: api-football
+manda `null` y no 0 cuando el jugador no hizo goles o no tiró. Regla:
+- **Goles:** null = 0.
+- **Tiros totales y al arco:** null = 0 si en ese partido algún jugador tiene
+  el dato registrado. Si ninguno lo tiene, el partido no tiene ese dato: no
+  cuenta ni para la historia ni como resultado de la serie.
+
+## Enmienda 5 (28/11/2026, control de coherencia, antes de mirar resultados)
+
+En la prueba de humo, la suma de las partes de goles de los titulares de un
+equipo dio 1,07 (el control del pre-registro pide 1 o menos). Arreglo: por
+partido, equipo y serie, si la suma de las partes de los titulares evaluables
+pasa de 1, se multiplican todas por 1 / suma.
