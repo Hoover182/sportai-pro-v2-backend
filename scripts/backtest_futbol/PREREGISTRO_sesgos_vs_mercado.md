@@ -135,3 +135,23 @@ corrección.
   sentido claro.
 - Modelo en vivo.
 - Cualquier corrección por liga o por equipo.
+
+## Enmienda 1 (28/11/2026, implementación, antes de correr)
+
+- **Parte A, datos:** las predicciones del 1X2 de `main` en eea826c ya
+  corridas (`pred_ti_2025h2.csv`, `pred_ti_2026a/b.csv`; mismo harness
+  point-in-time, mismo CSV congelado `datos_tiros_eea826c.csv`). El 1X2 no
+  cambió desde entonces (#126 solo oculta salidas; con el #130 se verificó
+  1X2 idéntico en 600 partidos). Son los partidos con stats y 5 o más previos
+  por equipo (el filtro de `analizar_tiros.preparar`). Resultado a los 90
+  minutos (`goles_90_*` si están, si no `goles_*`).
+- **Parte A, C4 del favorito:** sobre los partidos con favorito de 60% o más
+  (según cada versión), d = media de (gana el favorito − probabilidad del
+  favorito). Pasa si |d| ≤ 3 pt, si el IC90 de d corta el intervalo
+  [−3; +3] pt y si |d| no crece contra el modelo actual (γ = 1).
+- **Parte C, datos:** las mismas filas de `analizar_jugadores.py` (cache de
+  filas, *k* = 5, con la escala de coherencia de la enmienda 5). Se estira la
+  probabilidad final de cada serie.
+- **Parte B:** necesita la media y el *k* de tarjetas de cada partido, así
+  que va con un harness propio; se anota en una enmienda aparte antes de
+  correrla.
