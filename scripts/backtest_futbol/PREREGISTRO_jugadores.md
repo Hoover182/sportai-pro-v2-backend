@@ -200,3 +200,26 @@ confirmación de marzo (mismos criterios), se oculta y se charla.
   resultado de modelo):** Brasileirao, Bundesliga, Division Profesional - Clausura, Eredivisie, La Liga, Liga Colombia, Liga MX, Liga Pro Ecuador, Liga Profesional Argentina, Ligue 1, MLS, Premier League, Premier League Egipto, Primeira Liga, Primera Division Chile, Primera Division Peru, Pro League Arabia, Pro League Belgica, Serie A, Serie B Italia, Super Lig Turquia.
   Son 21 ligas: 4.023 partidos con jugadores en la elección y 4.237 en la
   evaluación.
+
+## Enmienda 3 (28/11/2026, cómo se calcula la parte del jugador, antes de mirar resultados)
+
+- **Exposición.** Cada partido del historial (365 días, cualquier competencia
+  de `jugadores_partidos.csv`, titular o no, con minutos > 0) aporta una
+  exposición e = total del equipo en ese partido × minutos / 90. Hay una
+  exposición para goles, otra para tiros totales y otra para tiros al arco.
+- **Participación cruda:** Σ evento del jugador / Σ e.
+- **Encogimiento en "partidos equivalentes":**
+  s = (Σ evento + k · s_pos · T̄) / (Σ e + k · T̄), donde T̄ es el total medio
+  del equipo por partido en ese historial y s_pos es la participación de la
+  posición: la misma cuenta con todos los jugadores de esa posición, en los
+  365 días anteriores al primer día del mes del partido.
+- **Tasas de referencia R1:** sobre las titularidades del historial,
+  (casos + k · r_pos) / (n_titular + k), con r_pos la tasa de la posición por
+  titularidad (misma ventana mensual) y el mismo *k* elegido.
+- **Probabilidad del jugador:** p = min(s · f, 0,95). Goles: Binomial sobre
+  cada cantidad de goles del equipo según la grilla. Tiros: Gamma-Poisson con
+  media p·μ y el *k* del equipo (Poisson si el equipo no tiene *k*).
+- **Gana el equipo (C6):** goles en los 90 minutos (`goles_90_*` si están, si
+  no `goles_*`).
+- **Filtro de partidos:** sin error del harness, 5 o más previos por equipo y
+  `datos_ok` de los dos equipos (el filtro de producción).
