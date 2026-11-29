@@ -155,3 +155,13 @@ corrección.
 - **Parte B:** necesita la media y el *k* de tarjetas de cada partido, así
   que va con un harness propio; se anota en una enmienda aparte antes de
   correrla.
+
+## Decisión del usuario (28/11/2026, después de ver los resultados)
+
+La parte A no entró: log loss +0,0013, IC90 [−0,0013; +0,0038], aunque
+calibra bien al favorito (de +7,6 pt a −1,4 pt). **El usuario decidió
+aplicarla igual en producción (γ = 1,3)**, con una condición para los
+guiones: todo pick de favorito lleva tres revisiones (modelo, casa y
+contexto), y si falla alguna se cambia de mercado. Queda marcado como **no
+validado**: si la confirmación de marzo no lo respalda (mismos criterios),
+se apaga (`GAMMA_1X2 = 1.0`).
