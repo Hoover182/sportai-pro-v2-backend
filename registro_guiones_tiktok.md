@@ -29,10 +29,25 @@ los mercados), con lo que dio el modelo:
 | Brighton–Craiova: Brighton o empate | 77% | ✅ |
 | León–Cruz Azul: ambos marcan | 76% | ❌ (0-4) |
 
-**Según el usuario:** el video publicó **9 picks (3 por partido, en 3
-partidos) y salieron 6**. El usuario **ganó su apuesta**: ambos marcan en
-Olympiakos–Milan + más de 2,5 goles en Plzen–Benfica. Falta la lista exacta
-de los 9 picks del video, para anotarlos uno por uno.
+**Picks publicados en el video** (lista del usuario, 3 partidos × 3 picks),
+contra el resultado real:
+
+| Partido | Pick | Modelo | ¿Salió? |
+|---|---|---|---|
+| Olympiakos vs Milan (2-4) | Más de 1,5 goles | 78% | ✅ |
+| | Milan o empate | 65% | ✅ |
+| | Ambos marcan | 56% | ✅ |
+| Plzen vs Benfica (4-0) | Benfica o empate | 73% | ❌ |
+| | Más de 2,5 goles | 66% | ✅ |
+| | Ambos marcan | 64% | ❌ |
+| Brighton vs Craiova (4-0) | Brighton o empate | 77% | ✅ |
+| | Más de 2,5 goles | 56% | ✅ |
+| | Ambos marcan | 55% | ❌ |
+
+**Total: 6 de 9 (67%).** El modelo prometía, en promedio, 66%. Por mercado:
+goles (más de) 3 de 3, resultado 2 de 3, ambos marcan 1 de 3.
+**Apuesta del usuario, ganada:** ambos marcan en Olympiakos–Milan + más de
+2,5 goles en Plzen–Benfica.
 
 ---
 
