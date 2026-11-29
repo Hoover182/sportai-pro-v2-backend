@@ -1,0 +1,94 @@
+{
+ "n_eleccion": 2834,
+ "n_evaluacion": 3065,
+ "b": {
+  "real_menos_proj": -0.3014,
+  "ic90": [
+   -0.3733,
+   -0.2257
+  ],
+  "b": -0.3,
+  "proj_media": 4.9676,
+  "real_medio": 4.6662
+ },
+ "c": 0.0,
+ "entra": false,
+ "nota": "IC90 de b incluye 0 (o b <= 0): sin correccion",
+ "2_C5_vs_liga": {
+  "ref": 0.2326,
+  "modelo": 0.2384,
+  "mejora": -0.0058,
+  "ic90": [
+   -0.00965,
+   -0.00174
+  ],
+  "pasa": false
+ },
+ "2_C4": {
+  "n": 2358,
+  "prob_media": 0.7651,
+  "tasa_real": 0.7583,
+  "diferencia": -0.0068,
+  "ic90": [
+   -0.02962,
+   0.01664
+  ],
+  "pasa": true
+ },
+ "vuelve_a_la_app": false,
+ "informativo": {
+  "proj_media_eval_actual": 4.8086,
+  "proj_media_eval_corregida": 4.8086,
+  "real_medio_eval": 4.1494,
+  "calibracion_o4.5": [
+   {
+    "banda": "0-10",
+    "n": 2,
+    "prob_media": 0.091,
+    "tasa_real": 0.5
+   },
+   {
+    "banda": "10-20",
+    "n": 42,
+    "prob_media": 0.1714,
+    "tasa_real": 0.2143
+   },
+   {
+    "banda": "20-30",
+    "n": 190,
+    "prob_media": 0.2613,
+    "tasa_real": 0.2684
+   },
+   {
+    "banda": "30-40",
+    "n": 549,
+    "prob_media": 0.3519,
+    "tasa_real": 0.3042
+   },
+   {
+    "banda": "40-50",
+    "n": 856,
+    "prob_media": 0.4517,
+    "tasa_real": 0.3481
+   },
+   {
+    "banda": "50-60",
+    "n": 809,
+    "prob_media": 0.5488,
+    "tasa_real": 0.445
+   },
+   {
+    "banda": "60-70",
+    "n": 560,
+    "prob_media": 0.6494,
+    "tasa_real": 0.5714
+   },
+   {
+    "banda": "70-80",
+    "n": 57,
+    "prob_media": 0.7109,
+    "tasa_real": 0.614
+   }
+  ]
+ }
+}
