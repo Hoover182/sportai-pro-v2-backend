@@ -165,3 +165,23 @@ guiones: todo pick de favorito lleva tres revisiones (modelo, casa y
 contexto), y si falla alguna se cambia de mercado. Queda marcado como **no
 validado**: si la confirmación de marzo no lo respalda (mismos criterios),
 se apaga (`GAMMA_1X2 = 1.0`).
+
+
+## Enmienda 2 (29/11/2026, implementación de la parte B, antes de correrla)
+
+- **Harness:** `harness_tarjetas.py`, con la maquinaria de `harness_tiros.py`
+  (reloj en inicio − 1 h). Guarda por partido la media final de tarjetas del
+  total (`tarjetas_totales_proj`, ya con el multiplicador f = 0,5) y el *k*
+  de tarjetas, que es exactamente lo que usa producción para muestrear el O/U.
+  Mismos partidos que `pred_ti_*` (CSV `datos_tiros_eea826c.csv`, código de
+  `main` 85816b8; las tarjetas no cambiaron desde eea826c).
+- **Probabilidades:** el O/U sale exacto de la Gamma-Poisson (binomial
+  negativa) con esa media y ese *k*, para el modelo actual (c = 0) y para cada
+  c, en lugar de las 10.000 muestras de producción. Así la comparación entre
+  versiones no tiene ruido de simulación.
+- **Resultado:** tarjetas del partido = `tarjetas_local + tarjetas_visitante`
+  (nulo = 0), y R1 es la tasa de más de 4,5 de la liga, como en
+  `analizar_tarjetas.py`.
+- **Verificación antes de correr:** en 30 partidos próximos, la media y el *k*
+  capturados reproducen el O/U de producción (diferencia ≤ 2 pt, por el
+  muestreo de 10.000) y el harness da lo mismo que `main` sin parches.
