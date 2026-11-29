@@ -185,3 +185,12 @@ se apaga (`GAMMA_1X2 = 1.0`).
 - **Verificación antes de correr:** en 30 partidos próximos, la media y el *k*
   capturados reproducen el O/U de producción (diferencia ≤ 2 pt, por el
   muestreo de 10.000) y el harness da lo mismo que `main` sin parches.
+
+
+## Enmienda 3 (29/11/2026, parte B, antes de correr el análisis)
+
+Se usan los mismos filtros de `analizar_tarjetas.py` (el pre-registro de
+tarjetas anterior): partidos con stats, 5 o más previos por equipo, y **sin
+los meses con datos de tarjetas defectuosos ya excluidos allí**
+(2026-03, 2026-04, 2026-05 y 2026-09). R1 es la misma `TasaLiga` (más de 4,5,
+liga, 365 días, mínimo 50).
