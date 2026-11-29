@@ -101,8 +101,18 @@ def resumen():
 
 
 def correr(fid):
+    """Partidos de ligas que produccion no considera validas (no estan en
+    `validas`) se anotan y no se corren: el modelo de equipo no los cubre.
+    Se guarda tambien el filtro de produccion (datos_ok_*, 3+ partidos con
+    stats en 12 meses) que calcula la captura de harness_tiros."""
+    v = H._G["validas"]
+    if not (v["fixture_id"] == fid).any():
+        return {"fixture_id": fid, "error": "liga fuera de validas"}
     _CAP.clear()
+    HT._CAP.clear()
     out = H.correr_partido(fid)
+    out.update({k: HT._CAP.get(k) for k in ("datos_ok_local", "datos_ok_visitante",
+                                              "n_stats12_local", "n_stats12_visitante")})
     out.update(resumen())
     return out
 
