@@ -290,6 +290,9 @@ def probabilidad_handicap_asiatico(dif_grid, grid, linea):
     return cubre, push, no_cubre
 
 
+GAMMA_1X2 = 1.3   # estiramiento de favoritos, ver simular_partido_futbol()
+
+
 def simular_partido_futbol(
     media_goles_a,
     media_goles_b,
@@ -494,6 +497,19 @@ def simular_partido_futbol(
         prob_local = prob_local * (1 - peso_elo) + prob_local_elo * peso_elo
         prob_visitante = prob_visitante * (1 - peso_elo) + prob_visitante_elo * peso_elo
 
+    # Estiramiento de favoritos (PREREGISTRO_sesgos_vs_mercado.md, parte A,
+    # 28/11/2026): con el favorito en 60% o mas, el 1X2 prometia 65% y el
+    # favorito ganaba 72,6% (2026, 6.157 partidos). p_i' = p_i^g / suma con
+    # g = 1,3 (elegido en jul-dic 2025) deja 67,5% prometido y 66,1% real.
+    # NO paso el criterio principal (log loss +0,0013, IC90 [-0,0013; +0,0038])
+    # y se aplica por DECISION DEL USUARIO (28/11/2026). Revisar en la
+    # confirmacion de marzo 2027; si falla, GAMMA_1X2 = 1.0 lo apaga.
+    prob_local_elo, prob_empate_elo, prob_visitante_elo = prob_local, prob_empate, prob_visitante
+    if GAMMA_1X2 != 1.0:
+        _q = [max(x, 1e-12) ** GAMMA_1X2 for x in (prob_local, prob_empate, prob_visitante)]
+        _z = sum(_q)
+        prob_local, prob_empate, prob_visitante = _q[0] / _z, _q[1] / _z, _q[2] / _z
+
     # DOBLE OPORTUNIDAD (se calculan DESPUES del ajuste de Elo -- son una
     # suma directa de los 3 valores de arriba, no un mercado independiente)
     prob_1x = prob_local + prob_empate
@@ -514,8 +530,18 @@ def simular_partido_futbol(
     grid_handicap = grid_goles
     if elo_local is not None and elo_visitante is not None and peso_elo:
         grid_handicap = _reescalar_grid_por_elo(
-            grid_goles, dif_grid, prob_local_pre_elo, prob_visitante_pre_elo, prob_local, prob_visitante
+            grid_goles, dif_grid, prob_local_pre_elo, prob_visitante_pre_elo, prob_local_elo, prob_visitante_elo
         )
+    if GAMMA_1X2 != 1.0:
+        # Misma redistribucion para los handicaps: cada clase de la grilla
+        # (gana local / empate / gana visitante) se escala a la del 1X2
+        # estirado, asi grid_handicap sigue sumando exactamente el 1X2.
+        _gh = grid_handicap.copy()
+        for _m, _p in ((dif_grid > 0, prob_local), (dif_grid == 0, prob_empate), (dif_grid < 0, prob_visitante)):
+            _s = _gh[_m].sum()
+            if _s > 0:
+                _gh[_m] = _gh[_m] * (_p / _s)
+        grid_handicap = _gh
 
     # HANDICAP 3-WAY
     prob_hcp_local_m1    = float(grid_handicap[dif_grid > 1].sum())
