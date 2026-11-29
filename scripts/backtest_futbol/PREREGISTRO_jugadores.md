@@ -186,3 +186,17 @@ confirmación de marzo (mismos criterios), se oculta y se charla.
   próximos iguales a `main` sin parches (85816b8). En 5 partidos jugados, la
   grilla suma 1 y la grilla reescalada reproduce exactamente el 1X2 de
   producción.
+
+
+## Enmienda 2 (28/11/2026, datos congelados, antes de correr)
+
+- **CSV de partidos:** `futbol_partidos.csv` de `main` en 85816b8, copiado como
+  `datos_jug_partidos_85816b8.csv` (SHA-256 empieza con 4a0158259f94e45b).
+- **CSV de jugadores:** `jugadores_partidos.csv` de analista-futbol en 795b9b6
+  (PR #19, backfill del 28/11: 10.511 partidos), copiado como
+  `datos_jug_jugadores_795b9b6.csv` (SHA-256 empieza con 656af72cb958e570).
+- **Ligas (80% o más de cobertura de jugadores en elección y en evaluación,
+  con al menos 30 partidos terminados en cada período; contadas sin ningún
+  resultado de modelo):** Brasileirao, Bundesliga, Division Profesional - Clausura, Eredivisie, La Liga, Liga Colombia, Liga MX, Liga Pro Ecuador, Liga Profesional Argentina, Ligue 1, MLS, Premier League, Premier League Egipto, Primeira Liga, Primera Division Chile, Primera Division Peru, Pro League Arabia, Pro League Belgica, Serie A, Serie B Italia, Super Lig Turquia.
+  Son 21 ligas: 4.023 partidos con jugadores en la elección y 4.237 en la
+  evaluación.
