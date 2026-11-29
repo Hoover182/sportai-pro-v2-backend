@@ -240,3 +240,6 @@ En la prueba de humo, la suma de las partes de goles de los titulares de un
 equipo dio 1,07 (el control del pre-registro pide 1 o menos). Arreglo: por
 partido, equipo y serie, si la suma de las partes de los titulares evaluables
 pasa de 1, se multiplican todas por 1 / suma.
+- (Agregado a la enmienda 5, después de un corte del script y sin haber visto
+  ningún resultado.) Si el equipo no tuvo goles o tiros en todo el historial
+  del jugador (denominador 0), la participación es la de su posición.

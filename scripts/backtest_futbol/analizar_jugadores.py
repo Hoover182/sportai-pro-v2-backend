@@ -168,7 +168,9 @@ def parte(fila, s, k):
     tbar = fila[s + "_tbar"]
     if not np.isfinite(tbar) or fila[s + "_ntit"] < MIN_TIT:
         return np.nan
-    share = (fila[s + "_x"] + k * fila[s + "_spos"] * tbar) / (fila[s + "_e"] + k * tbar)
+    den = fila[s + "_e"] + k * tbar
+    # Equipo sin goles/tiros en todo el historial (den = 0): la de la posicion.
+    share = (fila[s + "_x"] + k * fila[s + "_spos"] * tbar) / den if den > 0 else fila[s + "_spos"]
     return min(share * fila["f"], P_MAX)
 
 
@@ -236,9 +238,15 @@ def main():
     for x in ("--pred", "--partidos", "--jugadores", "--ligas", "--salida"):
         ap.add_argument(x, required=True)
     a = ap.parse_args()
-    p, j, preds, ligas = cargar(a)
-    tpos = tasas_posicion(j)
-    filas = armar_filas(p, j, preds, ligas, tpos)
+    import pickle
+    cache = a.salida + ".filas.pkl"
+    if os.path.exists(cache):
+        filas = pickle.load(open(cache, "rb"))
+    else:
+        p, j, preds, ligas = cargar(a)
+        tpos = tasas_posicion(j)
+        filas = armar_filas(p, j, preds, ligas, tpos)
+        pickle.dump(filas, open(cache, "wb"))
     elec = [f for f in filas if INI_ELEC <= f["t"] < INI_EVAL]
     eva = [f for f in filas if INI_EVAL <= f["t"] < FIN_EVAL]
     res = {"n_filas": {"eleccion": len(elec), "evaluacion": len(eva)},
