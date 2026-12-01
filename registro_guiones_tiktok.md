@@ -55,13 +55,25 @@ goles (más de) 3 de 3, resultado 2 de 3, ambos marcan 1 de 3.
 
 | Pick | Modelo | Cuota Betano | ¿Salió? |
 |---|---|---|---|
-| Feyenoord–Ajax: Ajax o empate (error de cuota) | 70% | 1,70 | |
-| Feyenoord–Ajax: más de 4,5 corners de Feyenoord | 80% | 1,44 | |
-| Feyenoord–Ajax: Nacho Ferri 1+ tiro al arco | 65% | 1,26 | |
-| Dortmund–Leverkusen: Dortmund o empate | 76% | 1,40 | |
-| Dortmund–Leverkusen: más de 8,5 corners | 69% | 1,52 | |
-| Dortmund–Leverkusen: Schick 1+ tiro al arco | 64% | 1,35 | |
-| Porto–Sporting: Sporting o empate (error de cuota) | 63% | 1,90 | |
-| Porto–Sporting: más de 7,5 corners | 70% | 1,47 | |
-| Porto–Sporting: Luis Suárez 1+ tiro al arco | 53% | 1,29 | |
-| **La mía:** Ajax o empate + Dortmund o empate | 53% | 2,38 | |
+| Feyenoord–Ajax: Ajax o empate (error de cuota) | 70% | 1,70 | ✅ (1-1) |
+| Feyenoord–Ajax: más de 4,5 corners de Feyenoord | 80% | 1,44 | ✅ (8) |
+| Feyenoord–Ajax: Nacho Ferri 1+ tiro al arco | 65% | 1,26 | ✅ (1) |
+| Dortmund–Leverkusen: Dortmund o empate | 76% | 1,40 | ❌ (1-2) |
+| Dortmund–Leverkusen: más de 8,5 corners | 69% | 1,52 | ❌ (7) |
+| Dortmund–Leverkusen: Schick 1+ tiro al arco | 64% | 1,35 | ✅ (2) |
+| Porto–Sporting: Sporting o empate (error de cuota) | 63% | 1,90 | ❌ (2-0) |
+| Porto–Sporting: más de 7,5 corners | 70% | 1,47 | ❌ (6) |
+| Porto–Sporting: Luis Suárez 1+ tiro al arco | 53% | 1,29 | ❌ (0) |
+| **La mía:** Ajax o empate + Dortmund o empate | 53% | 2,38 | ❌ (falló Dortmund) |
+
+Resultados reales (api-football, verificados el 01/12):
+Feyenoord 1-1 Ajax (corners 8-2), Dortmund 1-2 Leverkusen (2-5),
+Porto 2-0 Sporting (2-4).
+
+**Total: 4 de 9 (44%).** El modelo prometía, en promedio, 68% (6,1 de 9).
+Por mercado: jugador 2 de 3, resultado 1 de 3, corners 1 de 3.
+Con 1 unidad por pick a las cuotas anotadas: -3,25 u (-36%). **La mía: perdida.**
+EV del modelo por pick (prob × cuota - 1): los 3 de jugador eran negativos
+(Ferri -18%, Schick -14%, Suárez -32%); el promedio de los 9 era +0,5%.
+
+**Acumulado videos 1 y 2: 10 de 18 (56%)**, contra 67% prometido (12 de 18).

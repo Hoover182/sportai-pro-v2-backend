@@ -1,0 +1,19 @@
+video,fecha,partido,pick,grupo,prob,cuota,hit
+1,2026-11-26,Olympiakos-Milan,Mas de 1.5 goles,goles_ou|total|over,0.78,,1
+1,2026-11-26,Olympiakos-Milan,Milan o empate,doble_oportunidad_x2|total|,0.65,,1
+1,2026-11-26,Olympiakos-Milan,Ambos marcan,ambos_marcan|total|,0.56,,1
+1,2026-11-26,Plzen-Benfica,Benfica o empate,doble_oportunidad_x2|total|,0.73,,0
+1,2026-11-26,Plzen-Benfica,Mas de 2.5 goles,goles_ou|total|over,0.66,,1
+1,2026-11-26,Plzen-Benfica,Ambos marcan,ambos_marcan|total|,0.64,,0
+1,2026-11-26,Brighton-Craiova,Brighton o empate,doble_oportunidad_1x|total|,0.77,,1
+1,2026-11-26,Brighton-Craiova,Mas de 2.5 goles,goles_ou|total|over,0.56,,1
+1,2026-11-26,Brighton-Craiova,Ambos marcan,ambos_marcan|total|,0.55,,0
+2,2026-11-29,Feyenoord-Ajax,Ajax o empate,doble_oportunidad_x2|total|,0.70,1.70,1
+2,2026-11-29,Feyenoord-Ajax,Mas de 4.5 corners Feyenoord,corners_ou|equipo|over,0.80,1.44,1
+2,2026-11-29,Feyenoord-Ajax,Nacho Ferri 1+ tiro al arco,jugador_tiro_arco,0.65,1.26,1
+2,2026-11-29,Dortmund-Leverkusen,Dortmund o empate,doble_oportunidad_1x|total|,0.76,1.40,0
+2,2026-11-29,Dortmund-Leverkusen,Mas de 8.5 corners,corners_ou|total|over,0.69,1.52,0
+2,2026-11-29,Dortmund-Leverkusen,Schick 1+ tiro al arco,jugador_tiro_arco,0.64,1.35,1
+2,2026-11-29,Porto-Sporting,Sporting o empate,doble_oportunidad_x2|total|,0.63,1.90,0
+2,2026-11-29,Porto-Sporting,Mas de 7.5 corners,corners_ou|total|over,0.70,1.47,0
+2,2026-11-29,Porto-Sporting,Luis Suarez 1+ tiro al arco,jugador_tiro_arco,0.53,1.29,0
