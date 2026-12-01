@@ -290,7 +290,9 @@ def probabilidad_handicap_asiatico(dif_grid, grid, linea):
     return cubre, push, no_cubre
 
 
-GAMMA_1X2 = 1.3   # estiramiento de favoritos, ver simular_partido_futbol()
+# APAGADO el 01/12/2026 (era 1.3 desde el 28/11): no paso su criterio y solo se
+# publica lo validado. Re-probar en la confirmacion de marzo 2027.
+GAMMA_1X2 = 1.0   # estiramiento de favoritos, ver simular_partido_futbol()
 
 
 def simular_partido_futbol(
@@ -503,7 +505,7 @@ def simular_partido_futbol(
     # g = 1,3 (elegido en jul-dic 2025) deja 67,5% prometido y 66,1% real.
     # NO paso el criterio principal (log loss +0,0013, IC90 [-0,0013; +0,0038])
     # y se aplica por DECISION DEL USUARIO (28/11/2026). Revisar en la
-    # confirmacion de marzo 2027; si falla, GAMMA_1X2 = 1.0 lo apaga.
+    # confirmacion de marzo 2027. REVERTIDO el 01/12/2026 (GAMMA_1X2 = 1.0).
     prob_local_elo, prob_empate_elo, prob_visitante_elo = prob_local, prob_empate, prob_visitante
     if GAMMA_1X2 != 1.0:
         _q = [max(x, 1e-12) ** GAMMA_1X2 for x in (prob_local, prob_empate, prob_visitante)]

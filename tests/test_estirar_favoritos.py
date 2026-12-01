@@ -1,5 +1,5 @@
 """Estiramiento de favoritos del 1X2 (PREREGISTRO_sesgos_vs_mercado.md, parte A;
-aplicado por decision del usuario el 28/11/2026)."""
+aplicado por decision del usuario el 28/11/2026 y revertido el 01/12/2026)."""
 import os
 import sys
 import unittest
@@ -23,8 +23,8 @@ def sim(gamma, elo=True):
 
 
 class EstirarFavoritos(unittest.TestCase):
-    def test_valor_del_preregistro(self):
-        self.assertEqual(S.GAMMA_1X2, 1.3)
+    def test_apagado(self):
+        self.assertEqual(S.GAMMA_1X2, 1.0)
 
     def test_formula_y_suma(self):
         for elo in (True, False):
