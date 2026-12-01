@@ -194,3 +194,12 @@ tarjetas anterior): partidos con stats, 5 o más previos por equipo, y **sin
 los meses con datos de tarjetas defectuosos ya excluidos allí**
 (2026-03, 2026-04, 2026-05 y 2026-09). R1 es la misma `TasaLiga` (más de 4,5,
 liga, 365 días, mínimo 50).
+
+## Decisión del 01/12/2026: gamma revertida
+
+La parte A no pasó (log loss +0,0013, IC90 [−0,0013; +0,0038]) y se había
+aplicado el 28/11 por decisión del usuario. Se revierte (GAMMA_1X2 = 1.0)
+porque solo se publica lo que pasó su criterio y porque el tracking Top3
+mezclaba dos modelos (gamma 1,3 en los commits aea1202, 0bdc8b1 y cf63c52).
+Se re-prueba γ = 1,3, sin volver a elegirlo, en la confirmación de marzo de
+2027, con el mismo criterio de la parte A.
