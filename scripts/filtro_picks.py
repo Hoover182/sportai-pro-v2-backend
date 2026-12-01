@@ -22,6 +22,9 @@ import numpy as np
 import pandas as pd
 
 K = 150
+# Registrados con GAMMA_1X2 = 1,3 (28/11 al 01/12/2026, revertida en #149): otro
+# modelo. Quedan afuera de ajustes y validacion; --tabla los informa aparte.
+COMMITS_GAMMA = ("aea1202", "0bdc8b1", "cf63c52")
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -49,6 +52,7 @@ def cargar_top3(ruta):
     m["f"] = pd.to_datetime(m["fecha_partido_utc"], utc=True)
     m["rz"] = pd.to_datetime(m["resuelto_en_utc"], utc=True)
     m["cuota"] = pd.to_numeric(m["cuota"], errors="coerce")
+    m["gamma"] = m["commit_backend"].str[:7].isin(COMMITS_GAMMA)
     return m
 
 
@@ -123,12 +127,20 @@ def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     m = cargar_top3(a.top3)
+    con_gamma, m = m[m["gamma"]], m[~m["gamma"]]
+    reg = pd.read_csv(os.path.join(a.top3, "datos", "top3_registro.csv"), dtype=str)
+    n_gamma = int(reg["commit_backend"].str[:7].isin(COMMITS_GAMMA).sum())
+    print(f"Con gamma 1,3 (aparte): {n_gamma} registrados, {len(con_gamma)} con resultado. Sin gamma: {len(m)} con resultado.")
     todo = pd.concat([m[["grupo", "prob", "hit"]], cargar_tiktok()[["grupo", "prob", "hit"]]])
     aj = ajustes(todo)
     if a.tabla:
         for g, x in sorted(todo.groupby("grupo"), key=lambda z: -len(z[1])):
             p = x["prob"].mean()
             print(f"{g:34s} n={len(x):5d} modelo {p:.1%} real {x['hit'].mean():.1%} -> corregido {corregir(p, g, aj):.1%}")
+        if len(con_gamma):
+            print("CON GAMMA 1,3 (informativo, no entra al ajuste):")
+            for g, x in sorted(con_gamma.groupby("grupo"), key=lambda z: -len(z[1])):
+                print(f"{g:34s} n={len(x):5d} modelo {x['prob'].mean():.1%} real {x['hit'].mean():.1%}")
     if a.validar:
         v = validar(m)
         c = v[v["cuota"].notna()]
