@@ -1,0 +1,437 @@
+{
+ "n_filas": {
+  "eleccion": 49753,
+  "evaluacion": 87816
+ },
+ "n_partidos": {
+  "eleccion": 3144,
+  "evaluacion": 4139
+ },
+ "eleccion": {
+  "brier_promedio_por_k": {
+   "2.0": 0.1172,
+   "5.0": 0.1162,
+   "15.0": 0.1164
+  },
+  "k_elegido": 5.0
+ },
+ "series": {
+  "J-gol": {
+   "n": 87816,
+   "tasa_real": 0.0912,
+   "prob_media": 0.0906,
+   "C5": {
+    "ref": 0.0764,
+    "modelo": 0.0756,
+    "mejora": 0.0008,
+    "ic90": [
+     0.00059,
+     0.00107
+    ],
+    "n": 87816,
+    "pasa": true
+   },
+   "C4": {
+    "umbral_p": 0.2297,
+    "n": 8782,
+    "prob_media": 0.3126,
+    "tasa_real": 0.2914,
+    "diferencia": -0.0213,
+    "ic90": [
+     -0.02952,
+     -0.01339
+    ],
+    "pasa": true
+   },
+   "pasa": true,
+   "C6": {
+    "ref": 0.0505,
+    "modelo": 0.0498,
+    "mejora": 0.0007,
+    "ic90": [
+     0.00049,
+     0.00084
+    ],
+    "pasa_mejora": true,
+    "C4_conjunta": {
+     "umbral_p": 0.1476,
+     "n": 8782,
+     "prob_media": 0.2119,
+     "tasa_real": 0.2005,
+     "diferencia": -0.0114,
+     "ic90": [
+      -0.02049,
+      -0.00245
+     ],
+     "pasa": true
+    },
+    "pasa": true
+   }
+  },
+  "J-arco": {
+   "n": 87734,
+   "tasa_real": 0.2489,
+   "prob_media": 0.2527,
+   "C5": {
+    "ref": 0.1576,
+    "modelo": 0.1548,
+    "mejora": 0.0029,
+    "ic90": [
+     0.00248,
+     0.00326
+    ],
+    "n": 87734,
+    "pasa": true
+   },
+   "C4": {
+    "umbral_p": 0.5328,
+    "n": 8774,
+    "prob_media": 0.6198,
+    "tasa_real": 0.6118,
+    "diferencia": -0.008,
+    "ic90": [
+     -0.01596,
+     -0.00014
+    ],
+    "pasa": true
+   },
+   "pasa": true,
+   "C6": {
+    "ref": 0.0907,
+    "modelo": 0.0907,
+    "mejora": 0.0,
+    "ic90": [
+     0.0,
+     0.0
+    ],
+    "pasa_mejora": false,
+    "C4_conjunta": {
+     "umbral_p": 0.2173,
+     "n": 8774,
+     "prob_media": 0.291,
+     "tasa_real": 0.349,
+     "diferencia": 0.0579,
+     "ic90": [
+      0.04437,
+      0.07194
+     ],
+     "pasa": true
+    },
+    "pasa": false,
+    "nota": "en produccion los tiros se muestrean independientes de los goles: conjunta == producto"
+   }
+  },
+  "J-tiros2": {
+   "n": 87808,
+   "tasa_real": 0.2058,
+   "prob_media": 0.1945,
+   "C5": {
+    "ref": 0.1328,
+    "modelo": 0.1295,
+    "mejora": 0.0033,
+    "ic90": [
+     0.00296,
+     0.0036
+    ],
+    "n": 87808,
+    "pasa": true
+   },
+   "C4": {
+    "umbral_p": 0.4729,
+    "n": 8781,
+    "prob_media": 0.5767,
+    "tasa_real": 0.6053,
+    "diferencia": 0.0285,
+    "ic90": [
+     0.01818,
+     0.03838
+    ],
+    "pasa": true
+   },
+   "pasa": true,
+   "C6": {
+    "ref": 0.0719,
+    "modelo": 0.0719,
+    "mejora": 0.0,
+    "ic90": [
+     0.0,
+     0.0
+    ],
+    "pasa_mejora": false,
+    "C4_conjunta": {
+     "umbral_p": 0.1882,
+     "n": 8781,
+     "prob_media": 0.2633,
+     "tasa_real": 0.3241,
+     "diferencia": 0.0608,
+     "ic90": [
+      0.0474,
+      0.07427
+     ],
+     "pasa": true
+    },
+    "pasa": false,
+    "nota": "en produccion los tiros se muestrean independientes de los goles: conjunta == producto"
+   }
+  }
+ },
+ "informativo": {
+  "J-gol": {
+   "calibracion": [
+    {
+     "banda": "0-10",
+     "n": 58199,
+     "prob_media": 0.0347,
+     "tasa_real": 0.0416
+    },
+    {
+     "banda": "10-20",
+     "n": 17787,
+     "prob_media": 0.143,
+     "tasa_real": 0.1348
+    },
+    {
+     "banda": "20-30",
+     "n": 7736,
+     "prob_media": 0.2422,
+     "tasa_real": 0.2288
+    },
+    {
+     "banda": "30-40",
+     "n": 2971,
+     "prob_media": 0.3409,
+     "tasa_real": 0.3134
+    },
+    {
+     "banda": "40-50",
+     "n": 942,
+     "prob_media": 0.4393,
+     "tasa_real": 0.4151
+    },
+    {
+     "banda": "50-60",
+     "n": 163,
+     "prob_media": 0.5365,
+     "tasa_real": 0.4908
+    },
+    {
+     "banda": "60-70",
+     "n": 18,
+     "prob_media": 0.6215,
+     "tasa_real": 0.7222
+    }
+   ],
+   "brier_R0_posicion": 0.0779,
+   "brier_R1": 0.0764,
+   "brier_modelo": 0.0756,
+   "por_posicion": {
+    "?": {
+     "n": 301,
+     "prob_media": 0.0796,
+     "tasa_real": 0.0731
+    },
+    "D": {
+     "n": 30359,
+     "prob_media": 0.0392,
+     "tasa_real": 0.0365
+    },
+    "F": {
+     "n": 14796,
+     "prob_media": 0.2255,
+     "tasa_real": 0.2293
+    },
+    "G": {
+     "n": 7418,
+     "prob_media": 0.001,
+     "tasa_real": 0.0016
+    },
+    "M": {
+     "n": 34942,
+     "prob_media": 0.0974,
+     "tasa_real": 0.0993
+    }
+   }
+  },
+  "J-arco": {
+   "calibracion": [
+    {
+     "banda": "0-10",
+     "n": 20211,
+     "prob_media": 0.0415,
+     "tasa_real": 0.0607
+    },
+    {
+     "banda": "10-20",
+     "n": 21665,
+     "prob_media": 0.1489,
+     "tasa_real": 0.1409
+    },
+    {
+     "banda": "20-30",
+     "n": 15048,
+     "prob_media": 0.2462,
+     "tasa_real": 0.225
+    },
+    {
+     "banda": "30-40",
+     "n": 10808,
+     "prob_media": 0.3481,
+     "tasa_real": 0.3393
+    },
+    {
+     "banda": "40-50",
+     "n": 8767,
+     "prob_media": 0.4479,
+     "tasa_real": 0.4425
+    },
+    {
+     "banda": "50-60",
+     "n": 6583,
+     "prob_media": 0.5467,
+     "tasa_real": 0.5387
+    },
+    {
+     "banda": "60-70",
+     "n": 3478,
+     "prob_media": 0.6421,
+     "tasa_real": 0.6357
+    },
+    {
+     "banda": "70-80",
+     "n": 1065,
+     "prob_media": 0.7385,
+     "tasa_real": 0.7408
+    },
+    {
+     "banda": "80-90",
+     "n": 109,
+     "prob_media": 0.8281,
+     "tasa_real": 0.7706
+    }
+   ],
+   "brier_R0_posicion": 0.1657,
+   "brier_R1": 0.1576,
+   "brier_modelo": 0.1548,
+   "por_posicion": {
+    "?": {
+     "n": 301,
+     "prob_media": 0.2341,
+     "tasa_real": 0.2193
+    },
+    "D": {
+     "n": 30334,
+     "prob_media": 0.1363,
+     "tasa_real": 0.1315
+    },
+    "F": {
+     "n": 14786,
+     "prob_media": 0.506,
+     "tasa_real": 0.4965
+    },
+    "G": {
+     "n": 7411,
+     "prob_media": 0.0013,
+     "tasa_real": 0.0019
+    },
+    "M": {
+     "n": 34902,
+     "prob_media": 0.3001,
+     "tasa_real": 0.2988
+    }
+   }
+  },
+  "J-tiros2": {
+   "calibracion": [
+    {
+     "banda": "0-10",
+     "n": 35738,
+     "prob_media": 0.0424,
+     "tasa_real": 0.0506
+    },
+    {
+     "banda": "10-20",
+     "n": 19032,
+     "prob_media": 0.1445,
+     "tasa_real": 0.1442
+    },
+    {
+     "banda": "20-30",
+     "n": 11058,
+     "prob_media": 0.2471,
+     "tasa_real": 0.2691
+    },
+    {
+     "banda": "30-40",
+     "n": 8340,
+     "prob_media": 0.3483,
+     "tasa_real": 0.3682
+    },
+    {
+     "banda": "40-50",
+     "n": 6409,
+     "prob_media": 0.4474,
+     "tasa_real": 0.4639
+    },
+    {
+     "banda": "50-60",
+     "n": 4357,
+     "prob_media": 0.546,
+     "tasa_real": 0.5713
+    },
+    {
+     "banda": "60-70",
+     "n": 2089,
+     "prob_media": 0.6428,
+     "tasa_real": 0.6587
+    },
+    {
+     "banda": "70-80",
+     "n": 690,
+     "prob_media": 0.7394,
+     "tasa_real": 0.7957
+    },
+    {
+     "banda": "80-90",
+     "n": 95,
+     "prob_media": 0.8298,
+     "tasa_real": 0.8737
+    }
+   ],
+   "brier_R0_posicion": 0.1446,
+   "brier_R1": 0.1328,
+   "brier_modelo": 0.1295,
+   "por_posicion": {
+    "?": {
+     "n": 301,
+     "prob_media": 0.2106,
+     "tasa_real": 0.2392
+    },
+    "D": {
+     "n": 30356,
+     "prob_media": 0.0814,
+     "tasa_real": 0.0883
+    },
+    "F": {
+     "n": 14795,
+     "prob_media": 0.4471,
+     "tasa_real": 0.4541
+    },
+    "G": {
+     "n": 7418,
+     "prob_media": 0.0001,
+     "tasa_real": 0.0001
+    },
+    "M": {
+     "n": 34938,
+     "prob_media": 0.227,
+     "tasa_real": 0.2462
+    }
+   }
+  }
+ },
+ "resumen": {
+  "J-gol": "PASA (C5 si, C4 si), C6 si",
+  "J-arco": "PASA (C5 si, C4 si), C6 no",
+  "J-tiros2": "PASA (C5 si, C4 si), C6 no"
+ }
+}

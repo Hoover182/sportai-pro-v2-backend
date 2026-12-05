@@ -1,0 +1,187 @@
+{
+ "A_1x2_favoritos": {
+  "n_eleccion": 2809,
+  "n_evaluacion": 6157,
+  "logloss_eleccion": {
+   "1.0": 1.018,
+   "1.15": 1.0151,
+   "1.3": 1.0145,
+   "1.5": 1.017
+  },
+  "gamma": 1.3,
+  "C4_favorito_actual": {
+   "n": 507,
+   "prob_media": 0.6495,
+   "tasa_real": 0.7258,
+   "d": 0.0764,
+   "ic90": [
+    0.04018,
+    0.11321
+   ]
+  },
+  "1_logloss": {
+   "ref": 1.0238,
+   "modelo": 1.0225,
+   "mejora": 0.0013,
+   "ic90": [
+    -0.00132,
+    0.0038
+   ],
+   "pasa": false
+  },
+  "2_C4_favorito": {
+   "n": 1175,
+   "prob_media": 0.675,
+   "tasa_real": 0.6613,
+   "d": -0.0137,
+   "ic90": [
+    -0.04264,
+    0.01362
+   ],
+   "pasa": true
+  },
+  "3_brier_empate": {
+   "ref": 0.1904,
+   "modelo": 0.1903,
+   "mejora": 0.0001,
+   "ic90": [
+    -0.00028,
+    0.00049
+   ],
+   "pasa": true
+  },
+  "entra": false,
+  "informativo": {
+   "calibracion_favorito_actual": [
+    {
+     "banda": "30-40",
+     "n": 1742,
+     "prob_media": 0.3755,
+     "tasa_real": 0.372
+    },
+    {
+     "banda": "40-50",
+     "n": 2592,
+     "prob_media": 0.4459,
+     "tasa_real": 0.4745
+    },
+    {
+     "banda": "50-60",
+     "n": 1316,
+     "prob_media": 0.5429,
+     "tasa_real": 0.5828
+    },
+    {
+     "banda": "60-70",
+     "n": 446,
+     "prob_media": 0.6377,
+     "tasa_real": 0.7108
+    },
+    {
+     "banda": "70-80",
+     "n": 61,
+     "prob_media": 0.7357,
+     "tasa_real": 0.8361
+    }
+   ],
+   "calibracion_favorito_nuevo": [
+    {
+     "banda": "30-40",
+     "n": 1170,
+     "prob_media": 0.3775,
+     "tasa_real": 0.3573
+    },
+    {
+     "banda": "40-50",
+     "n": 2297,
+     "prob_media": 0.4465,
+     "tasa_real": 0.4454
+    },
+    {
+     "banda": "50-60",
+     "n": 1515,
+     "prob_media": 0.5461,
+     "tasa_real": 0.5248
+    },
+    {
+     "banda": "60-70",
+     "n": 838,
+     "prob_media": 0.6447,
+     "tasa_real": 0.6277
+    },
+    {
+     "banda": "70-80",
+     "n": 296,
+     "prob_media": 0.739,
+     "tasa_real": 0.7331
+    },
+    {
+     "banda": "80-90",
+     "n": 41,
+     "prob_media": 0.833,
+     "tasa_real": 0.8293
+    }
+   ]
+  }
+ },
+ "C_rematadores": {
+  "J-arco": {
+   "brier_eleccion": {
+    "1.0": 0.154,
+    "1.1": 0.154,
+    "1.2": 0.1545,
+    "1.35": 0.1557
+   },
+   "a": 1.0,
+   "C4_actual": {
+    "umbral_p": 0.5328,
+    "n": 8774,
+    "prob_media": 0.6198,
+    "tasa_real": 0.6118,
+    "diferencia": -0.008,
+    "ic90": [
+     -0.01596,
+     -0.00014
+    ],
+    "pasa": true
+   },
+   "entra": false,
+   "nota": "la eleccion deja a = 1",
+   "informativo_5pct_mayor": {
+    "n": 4387,
+    "prob_actual": 0.6725,
+    "prob_nueva": 0.6725,
+    "tasa_real": 0.6679
+   }
+  },
+  "J-tiros2": {
+   "brier_eleccion": {
+    "1.0": 0.1192,
+    "1.1": 0.1192,
+    "1.2": 0.1196,
+    "1.35": 0.1206
+   },
+   "a": 1.0,
+   "C4_actual": {
+    "umbral_p": 0.4729,
+    "n": 8781,
+    "prob_media": 0.5767,
+    "tasa_real": 0.6053,
+    "diferencia": 0.0285,
+    "ic90": [
+     0.01818,
+     0.03838
+    ],
+    "pasa": true
+   },
+   "entra": false,
+   "nota": "la eleccion deja a = 1",
+   "informativo_5pct_mayor": {
+    "n": 4391,
+    "prob_actual": 0.6398,
+    "prob_nueva": 0.6398,
+    "tasa_real": 0.67
+   }
+  }
+ }
+}
