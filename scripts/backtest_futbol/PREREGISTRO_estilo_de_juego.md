@@ -76,4 +76,16 @@ Si no, **NO PASA** y ese mercado sigue sin estilo.
 
 ## Resultado
 
-(se completa después de la corrida, sin tocar lo de arriba)
+Corrida única del 05/12/2026 sobre el commit f11a766 (pre-registro
+congelado) con el CSV de analista cb8ae60. Entrenamiento 10.978 filas.
+
+| Mercado | Filas prueba | Brier SIN | Brier CON | Mejora | IC95 dif. por partido | Veredicto |
+|---|---|---|---|---|---|---|
+| Corners del equipo | 6.082 | 0,2260 | 0,2241 | +0,85% | [-0,0065; -0,0011] | **PASA** |
+| Goles del equipo | 6.380 | 0,2082 | 0,2059 | +1,11% | [-0,0064; -0,0028] | **PASA** |
+
+Acierto por línea (SIN → CON): corners 3,5 65,4 → 65,6%; 4,5 58,7 → 60,3%;
+5,5 64,9 → 65,5%. Goles 0,5 74,8 → 75,0%; 1,5 60,8 → 62,1%.
+
+Siguiente paso según lo de arriba: sumarlo al modelo real y chequear que la
+mejora se mantiene contra él antes de usarlo en picks.
