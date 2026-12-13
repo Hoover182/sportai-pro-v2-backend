@@ -35,8 +35,8 @@ concurrency:
 
 env:
   # Que corre un push a la rama (ver arriba).
-  PUSH_MODO: backfill
-  PUSH_TEMPORADAS: "2022-23"   # validacion limpia (PREREGISTRO_ventana.md); 2021-22 ya esta (a998384)
+  PUSH_MODO: diario
+  PUSH_TEMPORADAS: ""   # 13/12: diario trae la temporada 2026-27 entera (el CSV llegaba a jun-26)
 
 jobs:
   sync:
