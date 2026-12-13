@@ -51,3 +51,10 @@ def test_ultimos_jugados_no_ve_el_futuro():
     df = pd.DataFrame({"fecha": pd.to_datetime(["2025-01-01", "2025-01-03", "2025-01-05"]), "pts": [1, 2, 3]})
     u = J.ultimos_jugados(df, "2025-01-05")
     assert list(u["pts"]) == [2, 1]
+
+
+def test_cal_usa_desvio_calibrado():
+    u = _u10([20] * 10)
+    media, std = J.proyectar(u, "PRA", "CAL")
+    assert abs(media - 28) < 1e-9
+    assert abs(std - J.CALIBRACION_A["PRA"] * 28 ** 0.5) < 1e-9

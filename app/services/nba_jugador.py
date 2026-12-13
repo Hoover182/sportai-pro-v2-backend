@@ -41,6 +41,12 @@ MERCADOS = {
 }
 
 
+# Calibracion v2 (PREREGISTRO_calibracion_v2.md, ajustada en 2024-25): desvio = a * sqrt(media de M2).
+# Evaluada en 2023-24: pasan PRA, P+A y R+A; el resto queda como informativo (no pasa).
+CALIBRACION_A = {"PTS": 4.5, "REB": 2.4, "AST": 2.0, "PRA": 3.3, "P+R": 3.9, "P+A": 3.6, "R+A": 2.5}
+MERCADOS_VALIDADOS = {"PRA", "P+A", "R+A"}
+
+
 @lru_cache(maxsize=1)
 def cargar_jugadores() -> pd.DataFrame:
     partes = [pd.read_csv(f) for f in sorted(glob.glob(os.path.join(DIR_JUGADORES, "*.csv")))]
@@ -99,6 +105,7 @@ def proyectar(u10: pd.DataFrame, mercado: str, variante: str = "M2") -> tuple[fl
     M0: media y desvio de los ultimos 10.
     M1: original (estadistico + RF, tendencia, promedio con la media historica).
     M2: original sin RF.
+    CAL: media de M2 con desvio calibrado a * sqrt(media) (CALIBRACION_A).
     """
     stat = estadistica(u10, mercado).to_numpy(dtype=float)
     media10 = float(stat.mean())
@@ -114,7 +121,10 @@ def proyectar(u10: pd.DataFrame, mercado: str, variante: str = "M2") -> tuple[fl
     else:
         pred = estadistico
     pred *= detectar_tendencia(stat)
-    return (pred + media10) / 2, std10
+    media = (pred + media10) / 2
+    if variante == "CAL":
+        return media, CALIBRACION_A[mercado] * math.sqrt(max(media, 0.0))
+    return media, std10
 
 
 def ultimos_jugados(df_jugador: pd.DataFrame, antes_de, n: int = 10) -> pd.DataFrame:
@@ -123,7 +133,7 @@ def ultimos_jugados(df_jugador: pd.DataFrame, antes_de, n: int = 10) -> pd.DataF
     return previos.iloc[::-1].head(n)
 
 
-def analizar_jugador(id_jugador: int, mercado: str, linea: float, fecha=None, variante: str = "M2") -> dict | None:
+def analizar_jugador(id_jugador: int, mercado: str, linea: float, fecha=None, variante: str = "CAL") -> dict | None:
     df = cargar_jugadores()
     dj = df[df["id_jugador"] == id_jugador]
     fecha = fecha or (dj["fecha"].max() + pd.Timedelta(days=1))
@@ -132,5 +142,6 @@ def analizar_jugador(id_jugador: int, mercado: str, linea: float, fecha=None, va
         return None
     media, std = proyectar(u10, mercado, variante)
     p = prob_over(media, std, linea)
-    return {"mercado": mercado, "linea": linea, "media": round(media, 2), "desvio": round(std, 2),
-            "prob_over": round(p, 4), "prob_under": round(1 - p, 4), "variante": variante}
+    return {"mercado": mercado, "linea": linea, "media": round(float(media), 2), "desvio": round(float(std), 2),
+            "prob_over": round(p, 4), "prob_under": round(1 - p, 4), "variante": variante,
+            "validado": variante == "CAL" and mercado in MERCADOS_VALIDADOS}
