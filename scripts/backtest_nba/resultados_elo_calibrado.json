@@ -1,0 +1,15 @@
+{
+  "ajuste": {
+    "s_ganador": 0.74,
+    "s_handicap": 1.2,
+    "sigma": 22.0,
+    "en_borde": {
+      "s_ganador": false,
+      "s_handicap": true,
+      "sigma": false
+    }
+  },
+  "partidos_evaluables": 0,
+  "formal": false,
+  "mercados": {}
+}
