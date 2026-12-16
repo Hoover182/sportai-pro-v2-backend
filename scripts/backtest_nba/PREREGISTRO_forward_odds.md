@@ -32,3 +32,19 @@ mercado para ese lado. Una unidad por pick a la cuota mediana.
   - ROI con IC 90 % con límite inferior > 0.
 
   Si no se cumple ninguna, el modelo no le gana al mercado y no se publica como pick (se puede usar como dato).
+
+## Anexo 16/12/2026: línea principal y mínimo de fechas
+
+Escrito con UN solo día con resultados (13/12), cuyo avance era: todas las líneas 502, 110 picks, 56,4 %, ROI +5 %
+(1 día: no significa nada). Motivo, que no depende de ese número: Bovada publica 3-5 líneas alternativas por jugador y
+mercado (las otras 5 casas, una sola). Esas líneas dependen del mismo resultado, así que 110 "picks" de 5 partidos no
+son 110 observaciones, y la regla de 300 picks se cumpliría en ~3 días. Además, en las alternativas la "mediana entre
+casas" es una sola casa.
+
+- **Unidad principal desde ahora:** una línea por (partido, jugador, mercado): la que ofrecen más casas; si empatan,
+  la de probabilidad de mercado más cercana a 0,5. Brier, picks, acierto, ROI e IC se calculan sobre esa línea.
+- **Secundario (solo informativo):** el análisis original con todas las líneas.
+- **Evaluación formal:** 300 picks de línea principal Y al menos 20 fechas con resultados, o el 15/03/2027, lo que pase
+  primero. Criterios de "sirve para publicar" sin cambios, aplicados a la línea principal.
+- También se corrigió un bug de `forward_odds.py` (`ids.pop()` vaciaba el índice de nombres: solo se evaluaba la primera
+  línea de cada jugador). No cambia ningún criterio.

@@ -76,3 +76,40 @@ def test_sin_clave(monkeypatch):
         assert False
     except O.SinClave:
         pass
+
+
+EQUIPO = [{"id": "e1", "commence_time": "2026-12-14T00:10:00Z", "home_team": "Denver Nuggets", "away_team": "Utah Jazz",
+           "bookmakers": [{"key": "fanduel", "markets": [
+               {"key": "h2h", "last_update": "x", "outcomes": [{"name": "Denver Nuggets", "price": 1.3},
+                                                               {"name": "Utah Jazz", "price": 3.6}]},
+               {"key": "spreads", "outcomes": [{"name": "Denver Nuggets", "price": 1.91, "point": -9.5},
+                                               {"name": "Utah Jazz", "price": 1.91, "point": 9.5}]},
+               {"key": "totals", "outcomes": [{"name": "Over", "price": 1.9, "point": 231.5},
+                                              {"name": "Under", "price": 1.92, "point": 231.5}]}]}]}]
+
+
+class HttpEquipo:
+    def __init__(self):
+        self.llamadas = []
+
+    def get(self, url, params, timeout):
+        assert params["apiKey"] == "CLAVE-DE-PRUEBA"
+        self.llamadas.append((url, params))
+        return Resp(EQUIPO, 467, 3)
+
+
+def test_snapshot_equipo_una_llamada_y_no_repite(tmp_path, monkeypatch):
+    monkeypatch.setattr(O, "DIR_SALIDA", str(tmp_path))
+    monkeypatch.setattr(O, "DIR_EQUIPO", str(tmp_path / "equipo"))
+    monkeypatch.setattr(O, "ESTADO", str(tmp_path / "_uso.json"))
+    http = HttpEquipo()
+    ahora = datetime(2026, 12, 13, 18, tzinfo=timezone.utc)
+    ruta = O.snapshot_equipo("CLAVE-DE-PRUEBA", ahora=ahora, http=http, log=lambda *a: None)
+    filas = list(csv.DictReader(open(ruta, encoding="utf-8")))
+    assert len(filas) == 6
+    assert {f["mercado"] for f in filas} == {"ganador", "handicap", "total"}
+    assert len(http.llamadas) == 1 and http.llamadas[0][0].endswith("/sports/basketball_nba/odds")
+    assert http.llamadas[0][1]["commenceTimeFrom"] == "2026-12-13T18:00:00Z"
+    assert O.snapshot_equipo("CLAVE-DE-PRUEBA", ahora=ahora, http=http, log=lambda *a: None) is None
+    assert len(http.llamadas) == 1
+    assert O.leer_estado()["creditos_restantes"] == 467

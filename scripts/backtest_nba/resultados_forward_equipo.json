@@ -1,0 +1,16 @@
+{
+  "ganador": {
+    "partidos": 0
+  },
+  "handicap": {
+    "partidos": 0
+  },
+  "total": {
+    "partidos": 0
+  },
+  "descartados": {
+    "pendiente": 13,
+    "sin_partido": 0,
+    "pocos_previos": 0
+  }
+}

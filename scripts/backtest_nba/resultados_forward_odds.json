@@ -1,0 +1,36 @@
+{
+  "principal": {
+    "lineas": 137,
+    "dias": 1,
+    "brier_modelo": 0.24911,
+    "brier_mercado": 0.24989,
+    "picks": 50,
+    "acierto": 0.54,
+    "roi": 0.0142,
+    "roi_ic90": [
+      0.0142,
+      0.0142
+    ],
+    "evaluacion_formal": false
+  },
+  "todas_las_lineas_secundario": {
+    "lineas": 502,
+    "dias": 1,
+    "brier_modelo": 0.24066,
+    "brier_mercado": 0.23767,
+    "picks": 110,
+    "acierto": 0.5636,
+    "roi": 0.0504,
+    "roi_ic90": [
+      0.0504,
+      0.0504
+    ],
+    "evaluacion_formal": false
+  },
+  "descartadas": {
+    "sin_nombre": 0,
+    "ambiguo": 0,
+    "no_jugo_o_sin_dato": 600,
+    "mercado_no_validado": 0
+  }
+}

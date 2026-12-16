@@ -9,7 +9,10 @@ Uso (desde backend/):
 
 Costo (doc oficial v4): /events = 0 creditos; /events/{id}/odds = mercados
 devueltos x regiones. Plan gratis = 500 creditos/mes. Presupuesto por defecto:
-3 mercados validados x 1 region x 5 partidos = 15 creditos/dia (~465/mes).
+3 mercados validados x 1 region x 5 partidos = 15 creditos/dia, mas 3 creditos/dia de
+ganador/handicap/total de TODOS los partidos (nba_odds/equipo/) = 18/dia (~540/mes: el
+freno por reserva corta antes; si falta, se sacan partidos de jugador, no los de equipo).
+  python scripts/odds_nba.py --solo-equipo   # solo el snapshot de equipo
 
 Guarda app/services/nba_odds/AAAA-MM-DD.csv: una fila por casa, mercado y jugador,
 con la linea y las cuotas decimales del over y del under.
@@ -154,16 +157,79 @@ def snapshot(clave: str, ahora: datetime | None = None, http=requests, dry_run=F
     return salida
 
 
+MERCADOS_EQUIPO = {"h2h": "ganador", "spreads": "handicap", "totals": "total"}
+DIR_EQUIPO = os.path.join(DIR_SALIDA, "equipo")
+COLUMNAS_EQUIPO = ["fecha_snapshot", "event_id", "commence_time", "local", "visitante", "casa", "mercado",
+                   "lado", "linea", "cuota", "last_update"]
+
+
+def filas_equipo(eventos: list, fecha_snapshot: str) -> list[dict]:
+    filas = []
+    for ev in eventos:
+        for casa in ev.get("bookmakers", []):
+            for mk in casa.get("markets", []):
+                if mk["key"] not in MERCADOS_EQUIPO:
+                    continue
+                for o in mk.get("outcomes", []):
+                    filas.append(dict(fecha_snapshot=fecha_snapshot, event_id=ev["id"], commence_time=ev["commence_time"],
+                                      local=ev["home_team"], visitante=ev["away_team"], casa=casa["key"],
+                                      mercado=MERCADOS_EQUIPO[mk["key"]], lado=o.get("name"), linea=o.get("point"),
+                                      cuota=o.get("price"), last_update=mk.get("last_update")))
+    return filas
+
+
+def snapshot_equipo(clave: str, ahora: datetime | None = None, http=requests, log=print, horas: int = 30) -> str | None:
+    """Ganador, handicap y total de TODOS los partidos de las proximas `horas` en una sola llamada.
+
+    /sports/{sport}/odds cobra mercados x regiones (3 creditos), sin importar cuantos partidos devuelva.
+    """
+    ahora = ahora or datetime.now(timezone.utc)
+    hoy = ahora.date().isoformat()
+    estado = leer_estado()
+    if estado.get("ultimo_snapshot_equipo") == hoy:
+        log(f"Ya hay snapshot de equipo de {hoy}: no se gasta de nuevo.")
+        return None
+    costo = len(MERCADOS_EQUIPO) * len(REGIONES.split(","))
+    restantes = estado.get("creditos_restantes")
+    if restantes is not None and restantes - costo < RESERVA:
+        log(f"Freno equipo: quedan {restantes} creditos (reserva {RESERVA}).")
+        return None
+    fmt = "%Y-%m-%dT%H:%M:%SZ"
+    eventos, uso = pedir(f"/sports/{SPORT}/odds",
+                         {"regions": REGIONES, "markets": ",".join(MERCADOS_EQUIPO), "oddsFormat": "decimal",
+                          "dateFormat": "iso", "commenceTimeFrom": ahora.strftime(fmt),
+                          "commenceTimeTo": (ahora + timedelta(hours=horas)).strftime(fmt)}, clave, http)
+    filas = filas_equipo(eventos, ahora.isoformat(timespec="seconds"))
+    os.makedirs(DIR_EQUIPO, exist_ok=True)
+    salida = os.path.join(DIR_EQUIPO, f"{hoy}.csv")
+    with open(salida, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=COLUMNAS_EQUIPO)
+        w.writeheader()
+        w.writerows(filas)
+    estado = leer_estado()
+    if uso.get("x-requests-remaining"):
+        estado["creditos_restantes"] = int(uso["x-requests-remaining"])
+    estado.update(ultimo_snapshot_equipo=hoy, filas_equipo=len(filas))
+    guardar_estado(estado)
+    log(f"Equipo: {len(eventos)} partidos, costo {uso.get('x-requests-last')}, quedan "
+        f"{estado.get('creditos_restantes')}. Guardado {salida} ({len(filas)} lineas).")
+    return salida
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--solo-equipo", action="store_true", help="solo ganador/handicap/total (3 creditos)")
     args = ap.parse_args()
     try:
         clave = leer_clave()
     except SinClave as e:
         print(f"{e}. Crea la cuenta gratis en the-odds-api.com y guarda la clave en esa variable.")
         sys.exit(1)
-    snapshot(clave, dry_run=args.dry_run)
+    if not args.solo_equipo:
+        snapshot(clave, dry_run=args.dry_run)
+    if not args.dry_run:
+        snapshot_equipo(clave)
 
 
 if __name__ == "__main__":

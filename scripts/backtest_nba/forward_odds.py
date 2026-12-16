@@ -62,7 +62,7 @@ def evaluar(odds: pd.DataFrame, df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
         if len(ids) > 1:
             desc["ambiguo"] += 1
             continue
-        pid = ids.pop()
+        pid = next(iter(ids))  # no pop(): vaciaria el indice y el resto de lineas del jugador quedaria "sin_nombre"
         fecha = pd.Timestamp(r.commence_time).tz_convert(ET).date()
         dj = df[(df.id_jugador == pid) & (df.fecha.dt.date == fecha)]
         if dj.empty:
@@ -88,7 +88,15 @@ def evaluar(odds: pd.DataFrame, df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     return pd.DataFrame(filas), desc
 
 
-def resumen(d: pd.DataFrame) -> dict:
+def linea_principal(d: pd.DataFrame) -> pd.DataFrame:
+    """Una linea por (partido, jugador, mercado): la de mas casas; empate -> p_mkt mas cerca de 0,5 (anexo 16/12)."""
+    if d.empty:
+        return d
+    d = d.assign(_dist=(d.p_mkt - 0.5).abs()).sort_values(["casas", "_dist"], ascending=[False, True])
+    return d.drop_duplicates(["fecha", "jugador", "mercado"]).drop(columns="_dist")
+
+
+def resumen(d: pd.DataFrame, minimo_fechas: int = 20) -> dict:
     if d.empty:
         return {"lineas": 0}
     b_mod = float(((d.p_mod - d.over) ** 2).mean())
@@ -105,7 +113,8 @@ def resumen(d: pd.DataFrame) -> dict:
             s = pd.concat([pk[pk.fecha == x] for x in rng.choice(dias, len(dias))])
             rois.append(s.ganancia.mean())
         out["roi_ic90"] = [round(float(np.percentile(rois, 5)), 4), round(float(np.percentile(rois, 95)), 4)]
-    out["evaluacion_formal"] = len(pk) >= 300 or pd.Timestamp.today() >= pd.Timestamp("2027-03-15")
+    out["evaluacion_formal"] = ((len(pk) >= 300 and d.fecha.nunique() >= minimo_fechas)
+                                or pd.Timestamp.today() >= pd.Timestamp("2027-03-15"))
     return out
 
 
@@ -116,7 +125,8 @@ def main():
         return
     odds = pd.concat([pd.read_csv(f) for f in archivos], ignore_index=True)
     d, desc = evaluar(odds, J.cargar_jugadores())
-    res = resumen(d) | {"descartadas": desc}
+    res = {"principal": resumen(linea_principal(d)), "todas_las_lineas_secundario": resumen(d),
+           "descartadas": desc}
     print(json.dumps(res, ensure_ascii=False, indent=2))
     with open(os.path.join(AQUI, "resultados_forward_odds.json"), "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=2)
