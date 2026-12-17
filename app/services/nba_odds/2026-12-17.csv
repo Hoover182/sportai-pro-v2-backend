@@ -1,0 +1,711 @@
+fecha_snapshot,event_id,commence_time,local,visitante,casa,mercado,jugador,linea,over,under,last_update
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,P+A,Tyrese Maxey,28.5,1.93,1.82,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,P+A,Joel Embiid,24.5,1.89,1.85,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,P+A,LeBron James,22.5,1.91,1.83,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,P+A,Jaylen Brown,19.5,1.96,1.78,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,P+A,Caleb Martin,11.5,1.94,1.8,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,P+A,VJ Edgecombe,16.5,1.88,1.88,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,P+A,Cooper Flagg,35.5,1.88,1.88,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,P+A,Naji Marshall,15.5,1.89,1.85,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Caleb Martin,15.5,1.83,1.91,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Daniel Gafford,22.5,1.85,1.89,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,VJ Edgecombe,21.5,1.8,1.96,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Kentavious Caldwell-Pope,9.5,2.0,1.76,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Jaylen Brown,24.5,1.89,1.85,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Cooper Flagg,42.5,1.88,1.88,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Joel Embiid,33.5,1.89,1.85,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Morez Johnson Jr.,18.5,1.85,1.89,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Zaccharie Risacher,17.5,1.96,1.78,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Tyrese Maxey,31.5,1.85,1.89,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,LeBron James,28.5,1.78,1.96,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,PRA,Naji Marshall,18.5,1.82,1.93,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,R+A,VJ Edgecombe,9.5,1.89,1.85,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,R+A,Naji Marshall,6.5,1.91,1.83,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,R+A,LeBron James,12.5,1.93,1.82,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,R+A,Tyrese Maxey,8.5,2.06,1.71,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,R+A,Caleb Martin,7.5,1.94,1.8,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,R+A,Joel Embiid,12.5,1.77,1.98,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,R+A,Jaylen Brown,7.5,1.71,2.06,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,fanduel,R+A,Cooper Flagg,14.5,1.8,1.94,2026-12-17T15:52:00Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,VJ Edgecombe,16.5,1.91,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,LeBron James,22.5,1.88,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,Morez Johnson Jr.,12.5,2.0,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,Tyrese Maxey,28.5,1.92,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,Naji Marshall,15.5,1.92,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,Joel Embiid,24.5,1.83,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,Kentavious Caldwell-Pope,7.5,2.0,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,Cooper Flagg,35.5,1.88,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,Caleb Martin,11.5,2.0,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,Daniel Gafford,15.5,2.0,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,P+A,Jaylen Brown,19.5,1.85,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,Jaylen Brown,25.5,1.96,1.77,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,Joel Embiid,32.5,1.73,2.02,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,Cooper Flagg,42.5,1.87,1.85,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,Tyrese Maxey,31.5,1.89,1.83,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,Naji Marshall,18.5,1.88,1.85,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,Kentavious Caldwell-Pope,9.5,1.93,1.8,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,Caleb Martin,15.5,1.89,1.83,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,Daniel Gafford,22.5,1.85,1.88,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,VJ Edgecombe,21.5,1.88,1.85,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,LeBron James,29.5,1.96,1.77,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,PRA,Morez Johnson Jr.,18.5,1.93,1.79,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,VJ Edgecombe,9.5,2.02,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,Jaylen Brown,8.5,2.1,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,Morez Johnson Jr.,7.5,1.8,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,Cooper Flagg,15.5,2.0,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,Caleb Martin,7.5,1.94,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,LeBron James,12.5,1.95,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,Daniel Gafford,9.5,1.88,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,Naji Marshall,6.5,1.91,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,Kentavious Caldwell-Pope,3.5,1.75,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,Joel Embiid,12.5,1.83,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betrivers,R+A,Tyrese Maxey,8.5,2.06,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Cooper Flagg,35.5,1.81,1.94,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Tyrese Maxey,27.5,1.79,1.96,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Joel Embiid,24.5,1.85,1.88,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,LeBron James,22.5,1.92,1.83,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Jaylen Brown,18.5,1.79,1.96,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,VJ Edgecombe,16.5,1.87,1.88,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Naji Marshall,15.5,1.94,1.81,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Daniel Gafford,14.5,1.91,1.83,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Morez Johnson Jr.,12.5,1.87,1.87,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Zaccharie Risacher,11.5,1.77,1.99,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Caleb Martin,11.5,1.97,1.78,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,P+A,Kentavious Caldwell-Pope,7.5,1.95,1.8,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Cooper Flagg,42.5,1.85,1.9,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Joel Embiid,33.5,1.95,1.8,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Tyrese Maxey,31.5,1.93,1.81,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,LeBron James,28.5,1.88,1.86,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Jaylen Brown,23.5,1.79,1.95,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Daniel Gafford,22.5,1.94,1.81,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,VJ Edgecombe,21.5,1.79,1.96,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Morez Johnson Jr.,18.5,1.78,1.98,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Naji Marshall,18.5,1.88,1.86,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Zaccharie Risacher,16.5,1.83,1.92,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Caleb Martin,15.5,1.9,1.84,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,PRA,Kentavious Caldwell-Pope,9.5,1.89,1.85,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Cooper Flagg,14.5,1.88,1.87,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Joel Embiid,12.5,1.91,1.84,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,LeBron James,12.5,2.0,1.76,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Daniel Gafford,9.5,1.83,1.92,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,VJ Edgecombe,9.5,1.94,1.81,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Morez Johnson Jr.,8.5,2.0,1.76,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Tyrese Maxey,8.5,2.12,1.68,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Jaylen Brown,7.5,1.73,2.04,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Caleb Martin,7.5,1.97,1.78,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Naji Marshall,6.5,2.0,1.76,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Zaccharie Risacher,5.5,1.72,2.05,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,draftkings,R+A,Kentavious Caldwell-Pope,3.5,1.73,2.04,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,P+A,VJ Edgecombe,16.5,1.91,1.83,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,P+A,LeBron James,22.5,1.83,1.91,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,P+A,Tyrese Maxey,28.5,1.95,1.8,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,P+A,Joel Embiid,24.5,1.91,1.83,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,P+A,Jaylen Brown,19.5,1.95,1.8,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,P+A,Cooper Flagg,35.5,1.83,1.9,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,P+A,Caleb Martin,10.5,1.69,2.05,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,PRA,Tyrese Maxey,31.5,1.91,1.83,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,PRA,LeBron James,28.5,1.8,1.95,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,PRA,Cooper Flagg,42.5,1.85,1.9,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,PRA,VJ Edgecombe,21.5,1.83,1.91,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,PRA,Joel Embiid,32.5,1.83,1.91,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,PRA,Caleb Martin,15.5,1.9,1.83,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,PRA,Jaylen Brown,24.5,1.95,1.8,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,R+A,LeBron James,12.5,1.95,1.8,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,R+A,Cooper Flagg,14.5,1.74,2.0,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,R+A,VJ Edgecombe,9.5,1.95,1.8,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,R+A,Tyrese Maxey,8.5,2.0,1.74,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,R+A,Caleb Martin,7.5,1.87,1.87,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,R+A,Jaylen Brown,7.5,1.77,1.95,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betmgm,R+A,Joel Embiid,12.5,1.83,1.91,2026-12-17T15:51:36Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Caleb Martin,9.5,1.5,2.5,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Caleb Martin,10.5,1.69,2.1,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Caleb Martin,11.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Cooper Flagg,34.5,1.67,2.15,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Cooper Flagg,35.5,1.8,1.95,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Cooper Flagg,36.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Daniel Gafford,12.5,1.53,2.45,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Daniel Gafford,13.5,1.69,2.1,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Daniel Gafford,14.5,1.91,1.83,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Jaylen Brown,17.5,1.62,2.2,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Jaylen Brown,18.5,1.8,1.95,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Jaylen Brown,19.5,2.0,1.77,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Joel Embiid,23.5,1.69,2.1,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Joel Embiid,24.5,1.87,1.87,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Joel Embiid,25.5,2.05,1.74,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Kentavious Caldwell-Pope,5.5,1.43,2.7,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Kentavious Caldwell-Pope,6.5,1.69,2.1,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Kentavious Caldwell-Pope,7.5,2.0,1.77,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,LeBron James,20.5,1.59,2.3,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,LeBron James,21.5,1.74,2.05,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,LeBron James,22.5,1.91,1.83,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Morez Johnson Jr.,11.5,1.67,2.15,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Morez Johnson Jr.,12.5,1.87,1.87,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Morez Johnson Jr.,13.5,2.15,1.67,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Naji Marshall,13.5,1.56,2.35,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Naji Marshall,14.5,1.74,2.05,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Naji Marshall,15.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Tyrese Maxey,26.5,1.67,2.15,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Tyrese Maxey,27.5,1.8,1.95,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Tyrese Maxey,28.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,VJ Edgecombe,15.5,1.67,2.15,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,VJ Edgecombe,16.5,1.87,1.87,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,VJ Edgecombe,17.5,2.1,1.69,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Zaccharie Risacher,10.5,1.62,2.2,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Zaccharie Risacher,11.5,1.87,1.87,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,P+A,Zaccharie Risacher,12.5,2.15,1.67,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Caleb Martin,12.5,1.41,2.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Caleb Martin,13.5,1.54,2.4,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Caleb Martin,14.5,1.69,2.1,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Caleb Martin,15.5,1.91,1.83,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Caleb Martin,16.5,2.15,1.67,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Cooper Flagg,40.5,1.61,2.25,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Cooper Flagg,41.5,1.74,2.05,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Cooper Flagg,42.5,1.83,1.91,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Cooper Flagg,43.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Cooper Flagg,44.5,2.1,1.69,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Daniel Gafford,19.5,1.5,2.5,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Daniel Gafford,20.5,1.62,2.2,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Daniel Gafford,21.5,1.77,2.0,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Daniel Gafford,22.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Daniel Gafford,23.5,2.15,1.67,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Jaylen Brown,21.5,1.53,2.45,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Jaylen Brown,22.5,1.67,2.15,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Jaylen Brown,23.5,1.8,1.95,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Jaylen Brown,24.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Jaylen Brown,25.5,2.2,1.62,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Joel Embiid,30.5,1.56,2.35,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Joel Embiid,31.5,1.67,2.15,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Joel Embiid,32.5,1.8,1.95,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Joel Embiid,33.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Joel Embiid,34.5,2.15,1.67,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Kentavious Caldwell-Pope,7.5,1.45,2.65,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Kentavious Caldwell-Pope,8.5,1.67,2.15,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Kentavious Caldwell-Pope,9.5,1.91,1.83,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Kentavious Caldwell-Pope,10.5,2.2,1.62,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Kentavious Caldwell-Pope,11.5,2.65,1.45,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,LeBron James,26.5,1.59,2.3,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,LeBron James,27.5,1.74,2.05,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,LeBron James,28.5,1.87,1.87,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,LeBron James,29.5,2.05,1.74,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,LeBron James,30.5,2.25,1.61,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,16.5,1.47,2.6,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,17.5,1.61,2.25,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,18.5,1.77,2.0,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,19.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,20.5,2.2,1.62,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Naji Marshall,16.5,1.54,2.4,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Naji Marshall,17.5,1.69,2.1,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Naji Marshall,18.5,1.87,1.87,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Naji Marshall,19.5,2.1,1.69,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Naji Marshall,20.5,2.35,1.56,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Tyrese Maxey,28.5,1.54,2.4,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Tyrese Maxey,29.5,1.67,2.15,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Tyrese Maxey,30.5,1.8,1.95,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Tyrese Maxey,31.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Tyrese Maxey,32.5,2.1,1.69,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,VJ Edgecombe,19.5,1.53,2.45,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,VJ Edgecombe,20.5,1.62,2.2,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,VJ Edgecombe,21.5,1.8,1.95,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,VJ Edgecombe,22.5,2.0,1.77,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,VJ Edgecombe,23.5,2.2,1.62,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Zaccharie Risacher,13.5,1.42,2.75,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Zaccharie Risacher,14.5,1.56,2.35,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Zaccharie Risacher,15.5,1.74,2.05,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Zaccharie Risacher,16.5,1.91,1.83,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,PRA,Zaccharie Risacher,17.5,2.15,1.67,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Caleb Martin,6.5,1.56,2.35,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Caleb Martin,7.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Caleb Martin,8.5,2.55,1.48,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Cooper Flagg,13.5,1.61,2.25,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Cooper Flagg,14.5,1.87,1.87,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Cooper Flagg,15.5,2.25,1.61,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Daniel Gafford,8.5,1.53,2.45,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Daniel Gafford,9.5,1.83,1.91,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Daniel Gafford,10.5,2.3,1.59,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Jaylen Brown,6.5,1.42,2.75,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Jaylen Brown,7.5,1.74,2.05,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Jaylen Brown,8.5,2.2,1.62,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Joel Embiid,10.5,1.38,2.9,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Joel Embiid,11.5,1.61,2.25,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Joel Embiid,12.5,1.91,1.83,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Kentavious Caldwell-Pope,3.5,1.74,2.05,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Kentavious Caldwell-Pope,4.5,2.45,1.53,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,LeBron James,10.5,1.43,2.7,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,LeBron James,11.5,1.67,2.15,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,LeBron James,12.5,2.0,1.77,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Morez Johnson Jr.,6.5,1.36,3.05,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Morez Johnson Jr.,7.5,1.61,2.25,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Morez Johnson Jr.,8.5,2.0,1.77,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Naji Marshall,5.5,1.56,2.35,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Naji Marshall,6.5,2.0,1.77,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Naji Marshall,7.5,2.65,1.45,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Tyrese Maxey,6.5,1.42,2.75,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Tyrese Maxey,7.5,1.69,2.1,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Tyrese Maxey,8.5,2.15,1.67,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,VJ Edgecombe,7.5,1.36,3.0,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,VJ Edgecombe,8.5,1.61,2.25,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,VJ Edgecombe,9.5,1.95,1.8,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Zaccharie Risacher,4.5,1.38,2.9,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Zaccharie Risacher,5.5,1.74,2.05,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,bovada,R+A,Zaccharie Risacher,6.5,2.3,1.59,2026-12-17T15:51:47Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Naji Marshall,18.5,1.9,1.86,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Daniel Gafford,22.5,1.92,1.84,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Zaccharie Risacher,16.5,1.92,1.84,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,VJ Edgecombe,21.5,1.83,1.93,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Caleb Martin,15.5,1.92,1.84,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Jaylen Brown,24.5,1.95,1.81,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Kentavious Caldwell-Pope,9.5,1.98,1.79,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Tyrese Maxey,31.5,1.9,1.86,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,LeBron James,28.5,1.85,1.91,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Cooper Flagg,41.5,1.88,1.88,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Morez Johnson Jr.,19.5,1.95,1.81,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,Philadelphia 76ers,Dallas Mavericks,betonlineag,PRA,Joel Embiid,33.5,1.94,1.82,2026-12-17T15:51:49Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,P+A,Donovan Clingan,14.5,1.89,1.85,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,P+A,Pascal Siakam,25.5,1.89,1.85,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,P+A,Scoot Henderson,16.5,1.89,1.85,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,P+A,Ja Morant,26.5,1.78,1.96,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,P+A,Deni Avdija,32.5,1.82,1.93,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,P+A,Ivica Zubac,16.5,1.93,1.82,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,P+A,Andrew Nembhard,21.5,1.78,1.96,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,P+A,Aaron Nesmith,16.5,1.88,1.88,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Obi Toppin,16.5,1.8,1.94,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Donovan Clingan,26.5,1.93,1.82,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Ivica Zubac,27.5,1.89,1.85,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Kelly Oubre Jr.,18.5,1.83,1.91,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Aaron Nesmith,20.5,1.85,1.89,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Toumani Camara,20.5,1.83,1.91,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Scoot Henderson,19.5,1.93,1.82,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Andrew Nembhard,24.5,1.88,1.88,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Deni Avdija,40.5,1.93,1.82,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Pascal Siakam,30.5,1.83,1.91,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,PRA,Ja Morant,30.5,1.85,1.89,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,R+A,Donovan Clingan,13.5,1.72,2.04,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,R+A,Deni Avdija,14.5,2.0,1.76,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,R+A,Ja Morant,9.5,1.72,2.04,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,R+A,Ivica Zubac,13.5,1.98,1.77,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,R+A,Scoot Henderson,5.5,2.02,1.74,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,R+A,Andrew Nembhard,9.5,1.76,2.0,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,R+A,Pascal Siakam,8.5,1.82,1.93,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,fanduel,R+A,Aaron Nesmith,6.5,1.91,1.82,2026-12-17T15:52:02Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Deni Avdija,32.5,1.88,1.86,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Ja Morant,26.5,1.81,1.93,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Pascal Siakam,25.5,1.88,1.86,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Andrew Nembhard,22.5,1.96,1.79,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Ivica Zubac,16.5,1.87,1.88,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Scoot Henderson,16.5,1.91,1.83,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Toumani Camara,16.5,1.91,1.83,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Aaron Nesmith,15.5,1.81,1.93,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Kelly Oubre Jr.,14.5,1.79,1.96,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Donovan Clingan,14.5,1.95,1.8,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,P+A,Obi Toppin,12.5,1.93,1.83,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Deni Avdija,39.5,1.85,1.89,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Pascal Siakam,31.5,1.95,1.8,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Ja Morant,30.5,1.87,1.87,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Ivica Zubac,27.5,1.85,1.88,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Donovan Clingan,25.5,1.8,1.95,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Andrew Nembhard,24.5,1.83,1.92,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Toumani Camara,21.5,1.93,1.81,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Aaron Nesmith,19.5,1.79,1.96,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Kelly Oubre Jr.,19.5,1.91,1.84,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Scoot Henderson,19.5,1.96,1.79,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,PRA,Obi Toppin,16.5,1.88,1.87,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Deni Avdija,14.5,2.04,1.72,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Donovan Clingan,13.5,1.77,1.99,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Ivica Zubac,13.5,2.05,1.72,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Ja Morant,9.5,1.72,2.05,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Andrew Nembhard,9.5,1.78,1.97,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Pascal Siakam,8.5,1.91,1.83,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Toumani Camara,6.5,1.81,1.94,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Aaron Nesmith,6.5,1.94,1.81,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Obi Toppin,5.5,1.69,2.09,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Kelly Oubre Jr.,5.5,1.84,1.91,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,draftkings,R+A,Scoot Henderson,5.5,2.08,1.7,2026-12-17T15:49:51Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Andrew Nembhard,22.5,1.87,1.87,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Pascal Siakam,25.5,1.87,1.87,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Obi Toppin,12.5,1.87,1.87,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Kelly Oubre Jr.,14.5,1.8,1.95,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Ivica Zubac,16.5,1.95,1.8,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Scoot Henderson,16.5,1.83,1.9,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Donovan Clingan,14.5,2.0,1.74,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Toumani Camara,15.5,1.9,1.83,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Ja Morant,27.5,1.83,1.9,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Deni Avdija,31.5,1.83,1.91,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,P+A,Aaron Nesmith,16.5,1.87,1.87,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Andrew Nembhard,25.5,1.95,1.8,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Pascal Siakam,30.5,1.8,1.95,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Ivica Zubac,27.5,1.91,1.83,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Kelly Oubre Jr.,19.5,1.87,1.87,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Deni Avdija,39.5,1.9,1.83,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Ja Morant,31.5,1.91,1.83,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Donovan Clingan,26.5,1.91,1.83,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Toumani Camara,20.5,1.87,1.87,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Scoot Henderson,19.5,1.83,1.91,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Aaron Nesmith,20.5,1.8,1.95,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betmgm,PRA,Obi Toppin,16.5,1.83,1.91,2026-12-17T15:51:38Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Scoot Henderson,19.5,1.93,1.83,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Ja Morant,30.5,1.88,1.88,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Deni Avdija,39.5,1.89,1.87,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Donovan Clingan,26.5,1.95,1.81,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Toumani Camara,21.5,1.95,1.81,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Ivica Zubac,27.5,1.91,1.85,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Pascal Siakam,30.5,1.84,1.92,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Andrew Nembhard,24.5,1.87,1.89,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Aaron Nesmith,20.5,1.86,1.9,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Kelly Oubre Jr.,19.5,1.91,1.85,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betonlineag,PRA,Obi Toppin,16.5,1.88,1.88,2026-12-17T15:51:48Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Pascal Siakam,26.5,1.97,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Aaron Nesmith,16.5,1.92,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Andrew Nembhard,21.5,1.87,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Toumani Camara,16.5,2.0,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Ja Morant,26.5,1.82,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Obi Toppin,13.5,2.2,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Deni Avdija,32.5,1.89,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Donovan Clingan,14.5,1.92,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Ivica Zubac,16.5,1.89,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,P+A,Scoot Henderson,16.5,1.92,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Obi Toppin,17.5,2.15,1.64,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Andrew Nembhard,24.5,1.92,1.81,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Toumani Camara,21.5,2.0,1.75,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Deni Avdija,39.5,1.85,1.87,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Ivica Zubac,28.5,1.95,1.78,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Ja Morant,30.5,1.85,1.87,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Pascal Siakam,31.5,1.88,1.83,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Aaron Nesmith,20.5,1.88,1.83,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Scoot Henderson,19.5,1.95,1.78,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,PRA,Donovan Clingan,26.5,1.92,1.81,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Obi Toppin,5.5,1.88,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Toumani Camara,6.5,1.8,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Ja Morant,10.5,2.04,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Pascal Siakam,8.5,1.79,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Deni Avdija,14.5,2.05,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Andrew Nembhard,9.5,1.85,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Aaron Nesmith,6.5,1.89,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Ivica Zubac,13.5,1.83,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Scoot Henderson,5.5,2.18,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,betrivers,R+A,Donovan Clingan,14.5,2.0,,2026-12-17T15:51:43Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Aaron Nesmith,14.5,1.61,2.25,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Aaron Nesmith,15.5,1.8,1.95,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Aaron Nesmith,16.5,2.05,1.74,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Andrew Nembhard,20.5,1.61,2.25,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Andrew Nembhard,21.5,1.77,2.0,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Andrew Nembhard,22.5,1.95,1.8,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Deni Avdija,31.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Deni Avdija,32.5,1.87,1.87,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Deni Avdija,33.5,2.05,1.74,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Donovan Clingan,12.5,1.54,2.4,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Donovan Clingan,13.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Donovan Clingan,14.5,1.95,1.8,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Ivica Zubac,15.5,1.67,2.15,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Ivica Zubac,16.5,1.87,1.87,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Ivica Zubac,17.5,2.1,1.69,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Ja Morant,25.5,1.67,2.15,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Ja Morant,26.5,1.8,1.95,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Ja Morant,27.5,1.95,1.8,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Kelly Oubre Jr.,13.5,1.61,2.25,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Kelly Oubre Jr.,14.5,1.8,1.95,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Kelly Oubre Jr.,15.5,2.05,1.74,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Obi Toppin,10.5,1.5,2.5,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Obi Toppin,11.5,1.69,2.1,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Obi Toppin,12.5,1.91,1.83,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Pascal Siakam,24.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Pascal Siakam,25.5,1.87,1.87,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Pascal Siakam,26.5,2.05,1.74,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Scoot Henderson,14.5,1.54,2.4,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Scoot Henderson,15.5,1.69,2.1,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Scoot Henderson,16.5,1.91,1.83,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Toumani Camara,14.5,1.54,2.4,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Toumani Camara,15.5,1.69,2.1,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,P+A,Toumani Camara,16.5,1.91,1.83,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Aaron Nesmith,17.5,1.5,2.5,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Aaron Nesmith,18.5,1.62,2.2,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Aaron Nesmith,19.5,1.8,1.95,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Aaron Nesmith,20.5,2.0,1.77,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Aaron Nesmith,21.5,2.2,1.62,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Andrew Nembhard,22.5,1.56,2.35,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Andrew Nembhard,23.5,1.69,2.1,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Andrew Nembhard,24.5,1.83,1.91,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Andrew Nembhard,25.5,2.0,1.77,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Andrew Nembhard,26.5,2.2,1.62,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Deni Avdija,37.5,1.61,2.25,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Deni Avdija,38.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Deni Avdija,39.5,1.83,1.91,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Deni Avdija,40.5,1.95,1.8,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Deni Avdija,41.5,2.15,1.67,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Donovan Clingan,23.5,1.54,2.4,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Donovan Clingan,24.5,1.67,2.15,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Donovan Clingan,25.5,1.8,1.95,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Donovan Clingan,26.5,1.95,1.8,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Donovan Clingan,27.5,2.15,1.67,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ivica Zubac,25.5,1.59,2.3,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ivica Zubac,26.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ivica Zubac,27.5,1.87,1.87,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ivica Zubac,28.5,2.05,1.74,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ivica Zubac,29.5,2.25,1.61,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ja Morant,28.5,1.61,2.25,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ja Morant,29.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ja Morant,30.5,1.87,1.87,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ja Morant,31.5,2.05,1.74,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Ja Morant,32.5,2.2,1.62,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Kelly Oubre Jr.,16.5,1.45,2.65,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Kelly Oubre Jr.,17.5,1.59,2.3,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Kelly Oubre Jr.,18.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Kelly Oubre Jr.,19.5,1.91,1.83,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Kelly Oubre Jr.,20.5,2.15,1.67,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Obi Toppin,14.5,1.53,2.45,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Obi Toppin,15.5,1.67,2.15,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Obi Toppin,16.5,1.87,1.87,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Obi Toppin,17.5,2.1,1.69,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Obi Toppin,18.5,2.35,1.56,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Pascal Siakam,28.5,1.54,2.4,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Pascal Siakam,29.5,1.67,2.15,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Pascal Siakam,30.5,1.8,1.95,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Pascal Siakam,31.5,1.95,1.8,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Pascal Siakam,32.5,2.1,1.69,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Scoot Henderson,16.5,1.47,2.6,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Scoot Henderson,17.5,1.61,2.25,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Scoot Henderson,18.5,1.77,2.0,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Scoot Henderson,19.5,1.95,1.8,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Scoot Henderson,20.5,2.2,1.62,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Toumani Camara,18.5,1.48,2.55,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Toumani Camara,19.5,1.61,2.25,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Toumani Camara,20.5,1.77,2.0,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Toumani Camara,21.5,1.95,1.8,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,PRA,Toumani Camara,22.5,2.15,1.67,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Aaron Nesmith,5.5,1.53,2.45,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Aaron Nesmith,6.5,1.95,1.8,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Aaron Nesmith,7.5,2.5,1.5,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Andrew Nembhard,8.5,1.5,2.5,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Andrew Nembhard,9.5,1.8,1.95,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Andrew Nembhard,10.5,2.2,1.62,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Deni Avdija,12.5,1.48,2.55,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Deni Avdija,13.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Deni Avdija,14.5,2.05,1.74,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Donovan Clingan,12.5,1.53,2.45,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Donovan Clingan,13.5,1.77,2.0,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Donovan Clingan,14.5,2.1,1.69,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Ivica Zubac,11.5,1.48,2.55,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Ivica Zubac,12.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Ivica Zubac,13.5,2.05,1.74,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Ja Morant,8.5,1.45,2.65,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Ja Morant,9.5,1.74,2.05,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Ja Morant,10.5,2.15,1.67,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Kelly Oubre Jr.,4.5,1.45,2.65,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Kelly Oubre Jr.,5.5,1.83,1.91,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Kelly Oubre Jr.,6.5,2.45,1.53,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Obi Toppin,4.5,1.36,3.0,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Obi Toppin,5.5,1.69,2.1,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Obi Toppin,6.5,2.2,1.62,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Pascal Siakam,7.5,1.56,2.35,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Pascal Siakam,8.5,1.91,1.83,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Pascal Siakam,9.5,2.45,1.53,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Scoot Henderson,4.5,1.61,2.25,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Scoot Henderson,5.5,2.1,1.69,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Scoot Henderson,6.5,2.9,1.38,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Toumani Camara,5.5,1.45,2.65,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Toumani Camara,6.5,1.8,1.95,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,e70266663a38061d0040939fdb73dfbf,2026-12-18T00:10:00Z,Indiana Pacers,Portland Trail Blazers,bovada,R+A,Toumani Camara,7.5,2.3,1.59,2026-12-17T15:52:23Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,P+A,Christian Braun,15.5,1.89,1.85,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,P+A,Cameron Johnson,15.5,2.0,1.76,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,P+A,Dyson Daniels,18.5,1.93,1.82,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,P+A,Nickeil Alexander-Walker,25.5,1.82,1.93,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,P+A,Kingston Flemings,19.5,1.77,1.98,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,P+A,Nikola Jokic,34.5,1.93,1.82,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,P+A,Jamal Murray,29.5,1.89,1.85,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,P+A,Onyeka Okongwu,17.5,1.82,1.93,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,P+A,Aaron Wiggins,18.5,1.88,1.88,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,PRA,Aaron Wiggins,22.5,1.82,1.93,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,PRA,Jamal Murray,33.5,1.78,1.96,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,PRA,Nikola Jokic,46.5,1.89,1.85,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,PRA,Christian Braun,20.5,1.88,1.88,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,PRA,Onyeka Okongwu,26.5,1.94,1.8,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,PRA,Dyson Daniels,26.5,1.82,1.94,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,PRA,Kingston Flemings,24.5,1.96,1.78,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,PRA,Nickeil Alexander-Walker,29.5,1.91,1.83,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,PRA,Cameron Johnson,18.5,1.88,1.88,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,R+A,Onyeka Okongwu,10.5,1.71,2.06,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,R+A,Christian Braun,7.5,1.93,1.82,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,R+A,Nikola Jokic,20.5,1.78,1.96,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,R+A,Nickeil Alexander-Walker,6.5,1.94,1.8,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,R+A,Cameron Johnson,5.5,1.77,1.98,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,R+A,Jamal Murray,9.5,1.72,2.04,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,R+A,Kingston Flemings,11.5,2.0,1.76,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,R+A,Aaron Wiggins,6.5,2.02,1.74,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,fanduel,R+A,Dyson Daniels,15.5,1.8,1.94,2026-12-17T15:52:05Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betonlineag,PRA,Cameron Johnson,18.5,1.89,1.87,2026-12-17T15:52:17Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betonlineag,PRA,Kingston Flemings,23.5,1.9,1.86,2026-12-17T15:52:17Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betonlineag,PRA,Aaron Wiggins,22.5,1.88,1.88,2026-12-17T15:52:17Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betonlineag,PRA,Christian Braun,20.5,1.88,1.88,2026-12-17T15:52:17Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betonlineag,PRA,Nickeil Alexander-Walker,29.5,1.94,1.82,2026-12-17T15:52:17Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betonlineag,PRA,Jamal Murray,34.5,1.89,1.87,2026-12-17T15:52:17Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betonlineag,PRA,Nikola Jokic,47.5,1.91,1.85,2026-12-17T15:52:17Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betonlineag,PRA,Onyeka Okongwu,26.5,1.94,1.82,2026-12-17T15:52:17Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betonlineag,PRA,Dyson Daniels,26.5,1.84,1.92,2026-12-17T15:52:17Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,P+A,Nikola Jokic,34.5,1.83,1.91,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,P+A,Jamal Murray,29.5,1.83,1.92,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,P+A,Nickeil Alexander-Walker,25.5,1.85,1.9,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,P+A,Kingston Flemings,19.5,1.79,1.96,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,P+A,Aaron Wiggins,18.5,1.88,1.86,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,P+A,Dyson Daniels,18.5,1.97,1.78,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,P+A,Onyeka Okongwu,17.5,1.79,1.96,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,P+A,Christian Braun,15.5,1.86,1.88,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,P+A,Cameron Johnson,14.5,1.79,1.97,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,PRA,Nikola Jokic,47.5,1.87,1.87,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,PRA,Jamal Murray,34.5,1.88,1.86,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,PRA,Nickeil Alexander-Walker,29.5,1.94,1.81,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,PRA,Dyson Daniels,26.5,1.87,1.88,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,PRA,Onyeka Okongwu,26.5,1.93,1.81,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,PRA,Kingston Flemings,24.5,1.93,1.81,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,PRA,Aaron Wiggins,22.5,1.86,1.88,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,PRA,Christian Braun,20.5,1.81,1.93,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,PRA,Cameron Johnson,18.5,1.85,1.89,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,R+A,Nikola Jokic,21.5,1.84,1.91,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,R+A,Dyson Daniels,15.5,1.89,1.85,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,R+A,Kingston Flemings,11.5,1.94,1.8,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,R+A,Onyeka Okongwu,10.5,1.72,2.06,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,R+A,Jamal Murray,10.5,2.09,1.7,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,R+A,Christian Braun,7.5,1.81,1.93,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,R+A,Nickeil Alexander-Walker,6.5,1.98,1.78,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,R+A,Aaron Wiggins,6.5,2.03,1.74,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,draftkings,R+A,Cameron Johnson,6.5,2.17,1.65,2026-12-17T15:52:13Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,P+A,Kingston Flemings,19.5,1.88,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,P+A,Jamal Murray,30.5,1.91,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,P+A,Nikola Jokic,35.5,1.91,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,P+A,Onyeka Okongwu,17.5,1.85,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,P+A,Dyson Daniels,18.5,1.92,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,P+A,Christian Braun,15.5,1.95,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,P+A,Nickeil Alexander-Walker,25.5,1.83,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,P+A,Cameron Johnson,15.5,2.02,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,P+A,Aaron Wiggins,19.5,1.94,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,PRA,Dyson Daniels,26.5,1.82,1.91,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,PRA,Onyeka Okongwu,26.5,1.97,1.76,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,PRA,Nickeil Alexander-Walker,29.5,1.91,1.82,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,PRA,Nikola Jokic,47.5,1.83,1.89,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,PRA,Kingston Flemings,23.5,1.85,1.85,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,PRA,Christian Braun,20.5,1.93,1.8,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,PRA,Cameron Johnson,18.5,1.89,1.83,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,PRA,Aaron Wiggins,23.5,1.92,1.81,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,PRA,Jamal Murray,34.5,1.83,1.89,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,R+A,Christian Braun,7.5,1.94,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,R+A,Dyson Daniels,15.5,1.85,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,R+A,Aaron Wiggins,6.5,2.0,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,R+A,Onyeka Okongwu,10.5,1.75,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,R+A,Nikola Jokic,21.5,1.76,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,R+A,Nickeil Alexander-Walker,6.5,1.91,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,R+A,Kingston Flemings,11.5,2.05,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,R+A,Jamal Murray,9.5,1.73,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betrivers,R+A,Cameron Johnson,5.5,1.71,,2026-12-17T15:52:15Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Aaron Wiggins,17.5,1.69,2.1,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Aaron Wiggins,18.5,1.87,1.87,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Aaron Wiggins,19.5,2.1,1.69,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Cameron Johnson,13.5,1.61,2.25,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Cameron Johnson,14.5,1.8,1.95,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Cameron Johnson,15.5,2.05,1.74,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Christian Braun,14.5,1.67,2.15,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Christian Braun,15.5,1.87,1.87,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Christian Braun,16.5,2.1,1.69,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Dyson Daniels,16.5,1.59,2.3,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Dyson Daniels,17.5,1.77,2.0,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Dyson Daniels,18.5,1.95,1.8,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Jamal Murray,28.5,1.69,2.1,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Jamal Murray,29.5,1.83,1.91,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Jamal Murray,30.5,2.0,1.77,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Kingston Flemings,18.5,1.62,2.2,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Kingston Flemings,19.5,1.8,1.95,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Kingston Flemings,20.5,2.0,1.77,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Nickeil Alexander-Walker,24.5,1.69,2.1,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Nickeil Alexander-Walker,25.5,1.83,1.91,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Nickeil Alexander-Walker,26.5,2.0,1.77,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Nikola Jokic,33.5,1.69,2.1,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Nikola Jokic,34.5,1.83,1.91,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Nikola Jokic,35.5,2.0,1.77,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Onyeka Okongwu,16.5,1.61,2.25,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Onyeka Okongwu,17.5,1.8,1.95,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,P+A,Onyeka Okongwu,18.5,2.0,1.77,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Aaron Wiggins,20.5,1.56,2.35,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Aaron Wiggins,21.5,1.69,2.1,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Aaron Wiggins,22.5,1.87,1.87,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Aaron Wiggins,23.5,2.05,1.74,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Aaron Wiggins,24.5,2.3,1.59,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Cameron Johnson,16.5,1.53,2.45,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Cameron Johnson,17.5,1.67,2.15,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Cameron Johnson,18.5,1.83,1.91,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Cameron Johnson,19.5,2.05,1.74,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Cameron Johnson,20.5,2.3,1.59,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Christian Braun,18.5,1.5,2.5,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Christian Braun,19.5,1.62,2.2,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Christian Braun,20.5,1.8,1.95,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Christian Braun,21.5,2.0,1.77,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Christian Braun,22.5,2.2,1.62,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Dyson Daniels,24.5,1.59,2.3,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Dyson Daniels,25.5,1.69,2.1,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Dyson Daniels,26.5,1.87,1.87,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Dyson Daniels,27.5,2.05,1.74,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Dyson Daniels,28.5,2.25,1.61,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Jamal Murray,32.5,1.61,2.25,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Jamal Murray,33.5,1.74,2.05,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Jamal Murray,34.5,1.87,1.87,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Jamal Murray,35.5,2.0,1.77,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Jamal Murray,36.5,2.2,1.62,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Kingston Flemings,21.5,1.53,2.45,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Kingston Flemings,22.5,1.62,2.2,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Kingston Flemings,23.5,1.77,2.0,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Kingston Flemings,24.5,1.95,1.8,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Kingston Flemings,25.5,2.15,1.67,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nickeil Alexander-Walker,26.5,1.54,2.4,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nickeil Alexander-Walker,27.5,1.67,2.15,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nickeil Alexander-Walker,28.5,1.8,1.95,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nickeil Alexander-Walker,29.5,1.95,1.8,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nickeil Alexander-Walker,30.5,2.15,1.67,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nikola Jokic,45.5,1.67,2.15,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nikola Jokic,46.5,1.77,2.0,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nikola Jokic,47.5,1.87,1.87,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nikola Jokic,48.5,2.0,1.77,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Nikola Jokic,49.5,2.15,1.67,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Onyeka Okongwu,23.5,1.53,2.45,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Onyeka Okongwu,24.5,1.62,2.2,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Onyeka Okongwu,25.5,1.8,1.95,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Onyeka Okongwu,26.5,1.95,1.8,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,PRA,Onyeka Okongwu,27.5,2.15,1.67,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Aaron Wiggins,5.5,1.61,2.25,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Aaron Wiggins,6.5,2.05,1.74,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Aaron Wiggins,7.5,2.75,1.42,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Cameron Johnson,4.5,1.36,3.0,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Cameron Johnson,5.5,1.69,2.1,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Cameron Johnson,6.5,2.2,1.62,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Christian Braun,6.5,1.48,2.55,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Christian Braun,7.5,1.83,1.91,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Christian Braun,8.5,2.3,1.59,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Dyson Daniels,13.5,1.43,2.7,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Dyson Daniels,14.5,1.62,2.2,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Dyson Daniels,15.5,1.91,1.83,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Jamal Murray,8.5,1.45,2.65,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Jamal Murray,9.5,1.74,2.05,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Jamal Murray,10.5,2.1,1.69,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Kingston Flemings,9.5,1.38,2.9,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Kingston Flemings,10.5,1.61,2.25,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Kingston Flemings,11.5,1.95,1.8,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Nickeil Alexander-Walker,5.5,1.56,2.35,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Nickeil Alexander-Walker,6.5,2.0,1.77,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Nickeil Alexander-Walker,7.5,2.65,1.45,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Nikola Jokic,20.5,1.61,2.25,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Nikola Jokic,21.5,1.83,1.91,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Nikola Jokic,22.5,2.1,1.69,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Onyeka Okongwu,9.5,1.47,2.6,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Onyeka Okongwu,10.5,1.74,2.05,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,bovada,R+A,Onyeka Okongwu,11.5,2.1,1.69,2026-12-17T15:50:14Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,P+A,Jamal Murray,30.5,1.83,1.9,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,P+A,Dyson Daniels,18.5,1.91,1.83,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,P+A,Cameron Johnson,14.5,1.87,1.87,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,P+A,Onyeka Okongwu,18.5,1.95,1.8,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,P+A,Kingston Flemings,19.5,1.74,2.0,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,P+A,Nickeil Alexander-Walker,25.5,1.95,1.8,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,P+A,Christian Braun,15.5,1.95,1.8,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,P+A,Nikola Jokic,35.5,1.95,1.8,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,PRA,Jamal Murray,35.5,1.91,1.83,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,PRA,Cameron Johnson,18.5,2.0,1.74,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,PRA,Dyson Daniels,27.5,1.95,1.8,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,PRA,Kingston Flemings,23.5,1.87,1.87,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,PRA,Onyeka Okongwu,26.5,1.9,1.85,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,PRA,Nikola Jokic,47.5,1.95,1.8,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,PRA,Christian Braun,19.5,1.77,1.95,2026-12-17T15:51:37Z
+2026-12-17T15:52:31+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,Denver Nuggets,Atlanta Hawks,betmgm,PRA,Nickeil Alexander-Walker,28.5,1.83,1.9,2026-12-17T15:51:37Z
