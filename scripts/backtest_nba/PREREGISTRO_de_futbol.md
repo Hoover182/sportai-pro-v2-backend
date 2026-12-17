@@ -71,3 +71,13 @@ peso 0,5^(i/H) (i = 0 el más reciente); desvío como CAL, a · √media, con `C
 
 No se re-ajustan c ni H mirando evaluación; no se agregan variantes sobre estos mismos partidos. Nada a `main` ni al
 vivo sin el sí de Hoover.
+
+## Enmienda 1 (17/12/2026, detalles de implementación, antes de escribir el código y de correr)
+
+- **Referencia de liga al arranque de temporada:** si en los 60 días anteriores hay menos de 100 partidos (pretemporada),
+  se usan los últimos 300 partidos anteriores.
+- **"El modelo" en B1 (2021-22):** el modelo de equipo actual con los k ya congelados en `resultados_equipo.json` y
+  `parametros_puntos_equipo.json`: total k = 1,3, ganador k = 0,7, puntos por equipo k = 1,15. (El Elo no sirve en
+  2021-22: esa temporada solo lo calienta.)
+- **Líneas sustitutas:** las de `bt_equipo.casos` (total) y `bt_puntos_equipo.casos` (puntos por equipo).
+- **IC de B1:** 2.000 remuestreos de partidos con reposición, semilla 2026; en cada uno se recalculan los dos aciertos.
