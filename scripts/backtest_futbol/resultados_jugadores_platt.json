@@ -1,0 +1,279 @@
+{
+ "k": 5.0,
+ "series": {
+  "J-gol": {
+   "alfa": -0.45338,
+   "beta": 0.77319,
+   "n_eleccion": 49753,
+   "n_evaluacion": 87816,
+   "mejora_vs_HJ": {
+    "ref": 0.0756,
+    "modelo": 0.0757,
+    "mejora": -0.0001,
+    "ic90": [
+     -0.00021,
+     6e-05
+    ]
+   },
+   "C5_vs_R1": {
+    "ref": 0.0764,
+    "modelo": 0.0757,
+    "mejora": 0.0008,
+    "ic90": [
+     0.00051,
+     0.00102
+    ]
+   },
+   "C4_top10": {
+    "umbral_p": 0.1996,
+    "n": 8782,
+    "prob_media": 0.257,
+    "tasa_real": 0.2914,
+    "diferencia": 0.0343,
+    "ic90": [
+     0.02586,
+     0.04219
+    ],
+    "pasa": true
+   },
+   "mejora": false,
+   "C5": true,
+   "C4": true,
+   "entra": false,
+   "calibracion_HJ": [
+    {
+     "banda": "0-10",
+     "n": 58199,
+     "prob_media": 0.0347,
+     "tasa_real": 0.0416
+    },
+    {
+     "banda": "10-20",
+     "n": 17787,
+     "prob_media": 0.143,
+     "tasa_real": 0.1348
+    },
+    {
+     "banda": "20-30",
+     "n": 7736,
+     "prob_media": 0.2422,
+     "tasa_real": 0.2288
+    },
+    {
+     "banda": "30-40",
+     "n": 2971,
+     "prob_media": 0.3409,
+     "tasa_real": 0.3134
+    },
+    {
+     "banda": "40-50",
+     "n": 942,
+     "prob_media": 0.4393,
+     "tasa_real": 0.4151
+    },
+    {
+     "banda": "50-60",
+     "n": 163,
+     "prob_media": 0.5365,
+     "tasa_real": 0.4908
+    },
+    {
+     "banda": "60-70",
+     "n": 18,
+     "prob_media": 0.6215,
+     "tasa_real": 0.7222
+    }
+   ],
+   "calibracion_platt": [
+    {
+     "banda": "0-10",
+     "n": 56782,
+     "prob_media": 0.0425,
+     "tasa_real": 0.0402
+    },
+    {
+     "banda": "10-20",
+     "n": 22305,
+     "prob_media": 0.1419,
+     "tasa_real": 0.1424
+    },
+    {
+     "banda": "20-30",
+     "n": 7160,
+     "prob_media": 0.2385,
+     "tasa_real": 0.2665
+    },
+    {
+     "banda": "30-40",
+     "n": 1435,
+     "prob_media": 0.3353,
+     "tasa_real": 0.3937
+    },
+    {
+     "banda": "40-50",
+     "n": 132,
+     "prob_media": 0.4311,
+     "tasa_real": 0.5379
+    },
+    {
+     "banda": "50-60",
+     "n": 2,
+     "prob_media": 0.5152,
+     "tasa_real": 0.5
+    }
+   ]
+  },
+  "J-arco": {
+   "alfa": -0.11305,
+   "beta": 0.93371,
+   "n_eleccion": 49689,
+   "n_evaluacion": 87734,
+   "mejora_vs_HJ": {
+    "ref": 0.1548,
+    "modelo": 0.1548,
+    "mejora": -0.0,
+    "ic90": [
+     -0.00016,
+     7e-05
+    ]
+   },
+   "C5_vs_R1": {
+    "ref": 0.1576,
+    "modelo": 0.1548,
+    "mejora": 0.0028,
+    "ic90": [
+     0.00244,
+     0.00324
+    ]
+   },
+   "C4_top10": {
+    "umbral_p": 0.5024,
+    "n": 8774,
+    "prob_media": 0.5858,
+    "tasa_real": 0.6118,
+    "diferencia": 0.026,
+    "ic90": [
+     0.01804,
+     0.0339
+    ],
+    "pasa": true
+   },
+   "mejora": false,
+   "C5": true,
+   "C4": true,
+   "entra": false,
+   "calibracion_HJ": [
+    {
+     "banda": "0-10",
+     "n": 20211,
+     "prob_media": 0.0415,
+     "tasa_real": 0.0607
+    },
+    {
+     "banda": "10-20",
+     "n": 21665,
+     "prob_media": 0.1489,
+     "tasa_real": 0.1409
+    },
+    {
+     "banda": "20-30",
+     "n": 15048,
+     "prob_media": 0.2462,
+     "tasa_real": 0.225
+    },
+    {
+     "banda": "30-40",
+     "n": 10808,
+     "prob_media": 0.3481,
+     "tasa_real": 0.3393
+    },
+    {
+     "banda": "40-50",
+     "n": 8767,
+     "prob_media": 0.4479,
+     "tasa_real": 0.4425
+    },
+    {
+     "banda": "50-60",
+     "n": 6583,
+     "prob_media": 0.5467,
+     "tasa_real": 0.5387
+    },
+    {
+     "banda": "60-70",
+     "n": 3478,
+     "prob_media": 0.6421,
+     "tasa_real": 0.6357
+    },
+    {
+     "banda": "70-80",
+     "n": 1065,
+     "prob_media": 0.7385,
+     "tasa_real": 0.7408
+    },
+    {
+     "banda": "80-90",
+     "n": 109,
+     "prob_media": 0.8281,
+     "tasa_real": 0.7706
+    }
+   ],
+   "calibracion_platt": [
+    {
+     "banda": "0-10",
+     "n": 19506,
+     "prob_media": 0.044,
+     "tasa_real": 0.0585
+    },
+    {
+     "banda": "10-20",
+     "n": 23067,
+     "prob_media": 0.1491,
+     "tasa_real": 0.1416
+    },
+    {
+     "banda": "20-30",
+     "n": 15967,
+     "prob_media": 0.2464,
+     "tasa_real": 0.2342
+    },
+    {
+     "banda": "30-40",
+     "n": 11324,
+     "prob_media": 0.3484,
+     "tasa_real": 0.354
+    },
+    {
+     "banda": "40-50",
+     "n": 8902,
+     "prob_media": 0.4476,
+     "tasa_real": 0.4735
+    },
+    {
+     "banda": "50-60",
+     "n": 5944,
+     "prob_media": 0.5451,
+     "tasa_real": 0.5675
+    },
+    {
+     "banda": "60-70",
+     "n": 2419,
+     "prob_media": 0.6406,
+     "tasa_real": 0.6751
+    },
+    {
+     "banda": "70-80",
+     "n": 562,
+     "prob_media": 0.7329,
+     "tasa_real": 0.7598
+    },
+    {
+     "banda": "80-90",
+     "n": 43,
+     "prob_media": 0.817,
+     "tasa_real": 0.8372
+    }
+   ]
+  }
+ }
+}
