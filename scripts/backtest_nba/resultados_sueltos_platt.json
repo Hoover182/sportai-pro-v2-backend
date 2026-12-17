@@ -1,0 +1,26 @@
+{
+  "desde": "2026-12-17",
+  "regla_formal": ">= 20 fechas y >= 3000 casos por mercado, o 2027-03-15",
+  "mercados": {
+    "PTS": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    },
+    "REB": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    },
+    "AST": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    },
+    "P+R": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    }
+  }
+}
