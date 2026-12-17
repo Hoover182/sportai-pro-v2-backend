@@ -29,7 +29,7 @@ Todavía no tiene pagos ni códigos premium (son las partes 2 y 3 del plan).
 
 ## 2. Correrlo en tu computadora
 
-En PowerShell, desde la carpeta de esta rama (C:\\Users\\hoove\\sportai-pro-v2\\wt-telegram-bot):
+En PowerShell, desde la carpeta de esta rama (`C:\Users\hoove\sportai-pro-v2\wt-telegram-bot`):
 
 ```powershell
 pip install -r bot_telegram/requirements.txt
