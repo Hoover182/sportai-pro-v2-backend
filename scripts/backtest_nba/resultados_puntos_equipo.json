@@ -3,8 +3,48 @@
   "desde": "2026-12-17",
   "regla_formal": ">= 20 fechas y >= 600 casos, o 2027-03-15",
   "hacia_adelante": {
-    "casos": 0,
-    "estado": "sin partidos todavia"
+    "casos": 6,
+    "partidos": 3,
+    "fechas": 1,
+    "modelo": {
+      "n": 6,
+      "brier": 0.17363,
+      "logloss": 0.53816,
+      "calibracion": [
+        {
+          "tramo": "0.4-0.5",
+          "n": 4,
+          "pred": 0.4371,
+          "obs": 0.0,
+          "gap": 0.4371
+        },
+        {
+          "tramo": "0.6-0.7",
+          "n": 2,
+          "pred": 0.6296,
+          "obs": 1.0,
+          "gap": 0.3704
+        }
+      ],
+      "picks": {
+        "n": 2,
+        "acierto": 1.0,
+        "prob_media_lado": 0.6296
+      }
+    },
+    "brier_k1": 0.16397,
+    "brier_fija": 0.24901,
+    "ic90_mejora_vs_fija": [
+      0.05374,
+      0.09702
+    ],
+    "mejora_vs_fija": 0.07538,
+    "C0": true,
+    "C1": false,
+    "C2": false,
+    "C3": true,
+    "pasa": false,
+    "estado": "avance (no se decide nada)"
   },
   "informativo_2026_27_hasta_16_12": {
     "casos": 792,
