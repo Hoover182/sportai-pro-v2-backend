@@ -3,39 +3,431 @@
   "H": 3,
   "mercados": {
     "PTS": {
-      "n": 0,
-      "fechas": 0,
-      "estado": "sin partidos todavia"
+      "n": 154,
+      "fechas": 1,
+      "dec": {
+        "n": 154,
+        "brier": 0.25055,
+        "logloss": 0.69426,
+        "calibracion": [
+          {
+            "tramo": "0.3-0.4",
+            "n": 3,
+            "pred": 0.381,
+            "obs": 0.3333,
+            "gap": 0.0476
+          },
+          {
+            "tramo": "0.4-0.5",
+            "n": 75,
+            "pred": 0.462,
+            "obs": 0.44,
+            "gap": 0.022
+          },
+          {
+            "tramo": "0.5-0.6",
+            "n": 76,
+            "pred": 0.5343,
+            "obs": 0.4605,
+            "gap": 0.0738
+          }
+        ],
+        "picks": {
+          "n": 3,
+          "acierto": 0.6667,
+          "prob_media_lado": 0.619
+        }
+      },
+      "brier_CAL": 0.25105,
+      "brier_fija": 0.24765,
+      "ic90_mejora_vs_fija": [
+        -0.0087,
+        0.00366
+      ],
+      "ic90_mejora_vs_CAL": [
+        -0.00185,
+        0.00263
+      ],
+      "C0": false,
+      "C2": false,
+      "C3": true,
+      "C4p": true,
+      "pasa": false,
+      "estado": "avance (no se decide nada)"
     },
     "REB": {
-      "n": 0,
-      "fechas": 0,
-      "estado": "sin partidos todavia"
+      "n": 154,
+      "fechas": 1,
+      "dec": {
+        "n": 154,
+        "brier": 0.24961,
+        "logloss": 0.69245,
+        "calibracion": [
+          {
+            "tramo": "0.3-0.4",
+            "n": 8,
+            "pred": 0.373,
+            "obs": 0.5,
+            "gap": 0.127
+          },
+          {
+            "tramo": "0.4-0.5",
+            "n": 83,
+            "pred": 0.4633,
+            "obs": 0.3735,
+            "gap": 0.0898
+          },
+          {
+            "tramo": "0.5-0.6",
+            "n": 58,
+            "pred": 0.5386,
+            "obs": 0.4138,
+            "gap": 0.1248
+          },
+          {
+            "tramo": "0.6-0.7",
+            "n": 5,
+            "pred": 0.6295,
+            "obs": 0.4,
+            "gap": 0.2295
+          }
+        ],
+        "picks": {
+          "n": 13,
+          "acierto": 0.4615,
+          "prob_media_lado": 0.628
+        }
+      },
+      "brier_CAL": 0.25154,
+      "brier_fija": 0.24237,
+      "ic90_mejora_vs_fija": [
+        -0.01681,
+        0.00425
+      ],
+      "ic90_mejora_vs_CAL": [
+        -0.00042,
+        0.00439
+      ],
+      "C0": false,
+      "C2": false,
+      "C3": false,
+      "C4p": true,
+      "pasa": false,
+      "estado": "avance (no se decide nada)"
     },
     "AST": {
-      "n": 0,
-      "fechas": 0,
-      "estado": "sin partidos todavia"
+      "n": 154,
+      "fechas": 1,
+      "dec": {
+        "n": 154,
+        "brier": 0.24807,
+        "logloss": 0.68896,
+        "calibracion": [
+          {
+            "tramo": "0.2-0.3",
+            "n": 1,
+            "pred": 0.2917,
+            "obs": 0.0,
+            "gap": 0.2917
+          },
+          {
+            "tramo": "0.3-0.4",
+            "n": 12,
+            "pred": 0.3671,
+            "obs": 0.5,
+            "gap": 0.1329
+          },
+          {
+            "tramo": "0.4-0.5",
+            "n": 66,
+            "pred": 0.461,
+            "obs": 0.5152,
+            "gap": 0.0541
+          },
+          {
+            "tramo": "0.5-0.6",
+            "n": 68,
+            "pred": 0.5432,
+            "obs": 0.4853,
+            "gap": 0.0579
+          },
+          {
+            "tramo": "0.6-0.7",
+            "n": 7,
+            "pred": 0.6279,
+            "obs": 0.8571,
+            "gap": 0.2292
+          }
+        ],
+        "picks": {
+          "n": 20,
+          "acierto": 0.65,
+          "prob_media_lado": 0.635
+        }
+      },
+      "brier_CAL": 0.24633,
+      "brier_fija": 0.25433,
+      "ic90_mejora_vs_fija": [
+        -0.00632,
+        0.01867
+      ],
+      "ic90_mejora_vs_CAL": [
+        -0.006,
+        0.00243
+      ],
+      "C0": false,
+      "C2": false,
+      "C3": true,
+      "C4p": false,
+      "pasa": false,
+      "estado": "avance (no se decide nada)"
     },
     "PRA": {
-      "n": 0,
-      "fechas": 0,
-      "estado": "sin partidos todavia"
+      "n": 154,
+      "fechas": 1,
+      "dec": {
+        "n": 154,
+        "brier": 0.25226,
+        "logloss": 0.69779,
+        "calibracion": [
+          {
+            "tramo": "0.2-0.3",
+            "n": 1,
+            "pred": 0.2977,
+            "obs": 0.0,
+            "gap": 0.2977
+          },
+          {
+            "tramo": "0.3-0.4",
+            "n": 7,
+            "pred": 0.3666,
+            "obs": 0.2857,
+            "gap": 0.0809
+          },
+          {
+            "tramo": "0.4-0.5",
+            "n": 70,
+            "pred": 0.4553,
+            "obs": 0.4429,
+            "gap": 0.0124
+          },
+          {
+            "tramo": "0.5-0.6",
+            "n": 68,
+            "pred": 0.5387,
+            "obs": 0.5147,
+            "gap": 0.024
+          },
+          {
+            "tramo": "0.6-0.7",
+            "n": 8,
+            "pred": 0.6287,
+            "obs": 0.125,
+            "gap": 0.5037
+          }
+        ],
+        "picks": {
+          "n": 16,
+          "acierto": 0.4375,
+          "prob_media_lado": 0.6354
+        }
+      },
+      "brier_CAL": 0.25212,
+      "brier_fija": 0.24809,
+      "ic90_mejora_vs_fija": [
+        -0.01375,
+        0.00663
+      ],
+      "ic90_mejora_vs_CAL": [
+        -0.00265,
+        0.00221
+      ],
+      "C0": false,
+      "C2": false,
+      "C3": false,
+      "C4p": false,
+      "pasa": false,
+      "estado": "avance (no se decide nada)"
     },
     "P+R": {
-      "n": 0,
-      "fechas": 0,
-      "estado": "sin partidos todavia"
+      "n": 154,
+      "fechas": 1,
+      "dec": {
+        "n": 154,
+        "brier": 0.25299,
+        "logloss": 0.6992,
+        "calibracion": [
+          {
+            "tramo": "0.3-0.4",
+            "n": 5,
+            "pred": 0.3776,
+            "obs": 0.2,
+            "gap": 0.1776
+          },
+          {
+            "tramo": "0.4-0.5",
+            "n": 73,
+            "pred": 0.4596,
+            "obs": 0.4521,
+            "gap": 0.0075
+          },
+          {
+            "tramo": "0.5-0.6",
+            "n": 72,
+            "pred": 0.5343,
+            "obs": 0.4583,
+            "gap": 0.0759
+          },
+          {
+            "tramo": "0.6-0.7",
+            "n": 4,
+            "pred": 0.6169,
+            "obs": 0.25,
+            "gap": 0.3669
+          }
+        ],
+        "picks": {
+          "n": 9,
+          "acierto": 0.5556,
+          "prob_media_lado": 0.6199
+        }
+      },
+      "brier_CAL": 0.25389,
+      "brier_fija": 0.24768,
+      "ic90_mejora_vs_fija": [
+        -0.01428,
+        0.0045
+      ],
+      "ic90_mejora_vs_CAL": [
+        -0.00197,
+        0.00363
+      ],
+      "C0": false,
+      "C2": false,
+      "C3": false,
+      "C4p": true,
+      "pasa": false,
+      "estado": "avance (no se decide nada)"
     },
     "P+A": {
-      "n": 0,
-      "fechas": 0,
-      "estado": "sin partidos todavia"
+      "n": 154,
+      "fechas": 1,
+      "dec": {
+        "n": 154,
+        "brier": 0.25137,
+        "logloss": 0.69588,
+        "calibracion": [
+          {
+            "tramo": "0.3-0.4",
+            "n": 9,
+            "pred": 0.3716,
+            "obs": 0.5556,
+            "gap": 0.184
+          },
+          {
+            "tramo": "0.4-0.5",
+            "n": 68,
+            "pred": 0.4581,
+            "obs": 0.5147,
+            "gap": 0.0566
+          },
+          {
+            "tramo": "0.5-0.6",
+            "n": 72,
+            "pred": 0.538,
+            "obs": 0.4861,
+            "gap": 0.0519
+          },
+          {
+            "tramo": "0.6-0.7",
+            "n": 5,
+            "pred": 0.6119,
+            "obs": 0.2,
+            "gap": 0.4119
+          }
+        ],
+        "picks": {
+          "n": 14,
+          "acierto": 0.3571,
+          "prob_media_lado": 0.6225
+        }
+      },
+      "brier_CAL": 0.25077,
+      "brier_fija": 0.25049,
+      "ic90_mejora_vs_fija": [
+        -0.0083,
+        0.00705
+      ],
+      "ic90_mejora_vs_CAL": [
+        -0.0026,
+        0.00138
+      ],
+      "C0": false,
+      "C2": false,
+      "C3": false,
+      "C4p": false,
+      "pasa": false,
+      "estado": "avance (no se decide nada)"
     },
     "R+A": {
-      "n": 0,
-      "fechas": 0,
-      "estado": "sin partidos todavia"
+      "n": 154,
+      "fechas": 1,
+      "dec": {
+        "n": 154,
+        "brier": 0.2525,
+        "logloss": 0.69825,
+        "calibracion": [
+          {
+            "tramo": "0.3-0.4",
+            "n": 8,
+            "pred": 0.3791,
+            "obs": 0.5,
+            "gap": 0.1209
+          },
+          {
+            "tramo": "0.4-0.5",
+            "n": 81,
+            "pred": 0.4651,
+            "obs": 0.4198,
+            "gap": 0.0453
+          },
+          {
+            "tramo": "0.5-0.6",
+            "n": 58,
+            "pred": 0.5352,
+            "obs": 0.4483,
+            "gap": 0.0869
+          },
+          {
+            "tramo": "0.6-0.7",
+            "n": 7,
+            "pred": 0.6336,
+            "obs": 0.7143,
+            "gap": 0.0806
+          }
+        ],
+        "picks": {
+          "n": 15,
+          "acierto": 0.6,
+          "prob_media_lado": 0.6268
+        }
+      },
+      "brier_CAL": 0.25055,
+      "brier_fija": 0.24748,
+      "ic90_mejora_vs_fija": [
+        -0.0172,
+        0.00705
+      ],
+      "ic90_mejora_vs_CAL": [
+        -0.00495,
+        0.00093
+      ],
+      "C0": false,
+      "C2": false,
+      "C3": true,
+      "C4p": false,
+      "pasa": false,
+      "estado": "avance (no se decide nada)"
     }
   },
   "regla_formal": ">= 20 fechas y >= 3000 casos por mercado, o 2027-03-15"

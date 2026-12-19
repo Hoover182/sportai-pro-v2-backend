@@ -1,236 +1,8 @@
 {
   "temporada": "2026-27",
-  "desde": "2026-12-18",
-  "hasta": "2026-12-20",
+  "desde": "2026-12-19",
+  "hasta": "2026-12-21",
   "partidos": [
-    {
-      "game_id": "0022600384",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T00:00:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612766,
-        "nombre": "Charlotte Hornets",
-        "sigla": "CHA"
-      },
-      "visitante": {
-        "id": 1610612760,
-        "nombre": "Oklahoma City Thunder",
-        "sigla": "OKC"
-      }
-    },
-    {
-      "game_id": "0022600386",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T00:00:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612764,
-        "nombre": "Washington Wizards",
-        "sigla": "WAS"
-      },
-      "visitante": {
-        "id": 1610612752,
-        "nombre": "New York Knicks",
-        "sigla": "NYK"
-      }
-    },
-    {
-      "game_id": "0022600390",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T00:00:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612761,
-        "nombre": "Toronto Raptors",
-        "sigla": "TOR"
-      },
-      "visitante": {
-        "id": 1610612744,
-        "nombre": "Golden State Warriors",
-        "sigla": "GSW"
-      }
-    },
-    {
-      "game_id": "0022600387",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T00:30:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612738,
-        "nombre": "Boston Celtics",
-        "sigla": "BOS"
-      },
-      "visitante": {
-        "id": 1610612762,
-        "nombre": "Utah Jazz",
-        "sigla": "UTA"
-      }
-    },
-    {
-      "game_id": "0022600388",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T00:30:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612751,
-        "nombre": "Brooklyn Nets",
-        "sigla": "BKN"
-      },
-      "visitante": {
-        "id": 1610612753,
-        "nombre": "Orlando Magic",
-        "sigla": "ORL"
-      }
-    },
-    {
-      "game_id": "0022600389",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T00:30:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612765,
-        "nombre": "Detroit Pistons",
-        "sigla": "DET"
-      },
-      "visitante": {
-        "id": 1610612739,
-        "nombre": "Cleveland Cavaliers",
-        "sigla": "CLE"
-      }
-    },
-    {
-      "game_id": "0022600385",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T01:00:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612748,
-        "nombre": "Miami Heat",
-        "sigla": "MIA"
-      },
-      "visitante": {
-        "id": 1610612746,
-        "nombre": "LA Clippers",
-        "sigla": "LAC"
-      }
-    },
-    {
-      "game_id": "0022600391",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T01:00:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612763,
-        "nombre": "Memphis Grizzlies",
-        "sigla": "MEM"
-      },
-      "visitante": {
-        "id": 1610612745,
-        "nombre": "Houston Rockets",
-        "sigla": "HOU"
-      }
-    },
-    {
-      "game_id": "0022600392",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T01:00:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612749,
-        "nombre": "Milwaukee Bucks",
-        "sigla": "MIL"
-      },
-      "visitante": {
-        "id": 1610612756,
-        "nombre": "Phoenix Suns",
-        "sigla": "PHX"
-      }
-    },
-    {
-      "game_id": "0022600393",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T01:00:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612750,
-        "nombre": "Minnesota Timberwolves",
-        "sigla": "MIN"
-      },
-      "visitante": {
-        "id": 1610612747,
-        "nombre": "Los Angeles Lakers",
-        "sigla": "LAL"
-      }
-    },
-    {
-      "game_id": "0022600394",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T01:00:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612740,
-        "nombre": "New Orleans Pelicans",
-        "sigla": "NOP"
-      },
-      "visitante": {
-        "id": 1610612758,
-        "nombre": "Sacramento Kings",
-        "sigla": "SAC"
-      }
-    },
-    {
-      "game_id": "0022600395",
-      "fecha": "2026-12-18",
-      "hora_utc": "2026-12-19T01:00:00Z",
-      "tipo": "regular",
-      "estado": 1,
-      "neutral": false,
-      "postergado": false,
-      "local": {
-        "id": 1610612759,
-        "nombre": "San Antonio Spurs",
-        "sigla": "SAS"
-      },
-      "visitante": {
-        "id": 1610612741,
-        "nombre": "Chicago Bulls",
-        "sigla": "CHI"
-      }
-    },
     {
       "game_id": "0022600396",
       "fecha": "2026-12-19",
@@ -495,6 +267,196 @@
         "id": 1610612754,
         "nombre": "Indiana Pacers",
         "sigla": "IND"
+      }
+    },
+    {
+      "game_id": "0022600410",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T00:00:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612766,
+        "nombre": "Charlotte Hornets",
+        "sigla": "CHA"
+      },
+      "visitante": {
+        "id": 1610612755,
+        "nombre": "Philadelphia 76ers",
+        "sigla": "PHI"
+      }
+    },
+    {
+      "game_id": "0022600411",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T00:00:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612739,
+        "nombre": "Cleveland Cavaliers",
+        "sigla": "CLE"
+      },
+      "visitante": {
+        "id": 1610612752,
+        "nombre": "New York Knicks",
+        "sigla": "NYK"
+      }
+    },
+    {
+      "game_id": "0022600412",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T00:00:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612753,
+        "nombre": "Orlando Magic",
+        "sigla": "ORL"
+      },
+      "visitante": {
+        "id": 1610612758,
+        "nombre": "Sacramento Kings",
+        "sigla": "SAC"
+      }
+    },
+    {
+      "game_id": "0022600413",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T00:30:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612751,
+        "nombre": "Brooklyn Nets",
+        "sigla": "BKN"
+      },
+      "visitante": {
+        "id": 1610612757,
+        "nombre": "Portland Trail Blazers",
+        "sigla": "POR"
+      }
+    },
+    {
+      "game_id": "0022600414",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T00:30:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612748,
+        "nombre": "Miami Heat",
+        "sigla": "MIA"
+      },
+      "visitante": {
+        "id": 1610612741,
+        "nombre": "Chicago Bulls",
+        "sigla": "CHI"
+      }
+    },
+    {
+      "game_id": "0022600415",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T01:00:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612750,
+        "nombre": "Minnesota Timberwolves",
+        "sigla": "MIN"
+      },
+      "visitante": {
+        "id": 1610612756,
+        "nombre": "Phoenix Suns",
+        "sigla": "PHX"
+      }
+    },
+    {
+      "game_id": "0022600416",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T01:00:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612740,
+        "nombre": "New Orleans Pelicans",
+        "sigla": "NOP"
+      },
+      "visitante": {
+        "id": 1610612763,
+        "nombre": "Memphis Grizzlies",
+        "sigla": "MEM"
+      }
+    },
+    {
+      "game_id": "0022600417",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T01:00:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612759,
+        "nombre": "San Antonio Spurs",
+        "sigla": "SAS"
+      },
+      "visitante": {
+        "id": 1610612749,
+        "nombre": "Milwaukee Bucks",
+        "sigla": "MIL"
+      }
+    },
+    {
+      "game_id": "0022600418",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T03:00:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612747,
+        "nombre": "Los Angeles Lakers",
+        "sigla": "LAL"
+      },
+      "visitante": {
+        "id": 1610612754,
+        "nombre": "Indiana Pacers",
+        "sigla": "IND"
+      }
+    },
+    {
+      "game_id": "0022600419",
+      "fecha": "2026-12-21",
+      "hora_utc": "2026-12-22T03:30:00Z",
+      "tipo": "regular",
+      "estado": 1,
+      "neutral": false,
+      "postergado": false,
+      "local": {
+        "id": 1610612746,
+        "nombre": "LA Clippers",
+        "sigla": "LAC"
+      },
+      "visitante": {
+        "id": 1610612743,
+        "nombre": "Denver Nuggets",
+        "sigla": "DEN"
       }
     }
   ]

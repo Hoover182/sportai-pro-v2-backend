@@ -1,36 +1,36 @@
 {
   "principal": {
-    "lineas": 387,
-    "dias": 3,
-    "brier_modelo": 0.25097,
-    "brier_mercado": 0.25007,
-    "picks": 132,
-    "acierto": 0.5303,
-    "roi": -0.0056,
+    "lineas": 559,
+    "dias": 4,
+    "brier_modelo": 0.25167,
+    "brier_mercado": 0.24934,
+    "picks": 208,
+    "acierto": 0.5096,
+    "roi": -0.0452,
     "roi_ic90": [
-      -0.1691,
-      0.1484
+      -0.1726,
+      0.1002
     ],
     "evaluacion_formal": false
   },
   "todas_las_lineas_secundario": {
-    "lineas": 1398,
-    "dias": 3,
-    "brier_modelo": 0.24557,
-    "brier_mercado": 0.24374,
-    "picks": 304,
-    "acierto": 0.5493,
-    "roi": 0.033,
+    "lineas": 2013,
+    "dias": 4,
+    "brier_modelo": 0.24605,
+    "brier_mercado": 0.24311,
+    "picks": 477,
+    "acierto": 0.5262,
+    "roi": -0.0139,
     "roi_ic90": [
-      -0.1907,
-      0.2882
+      -0.1797,
+      0.2218
     ],
     "evaluacion_formal": false
   },
   "descartadas": {
     "sin_nombre": 0,
     "ambiguo": 0,
-    "no_jugo_o_sin_dato": 729,
+    "no_jugo_o_sin_dato": 457,
     "mercado_no_validado": 0
   }
 }
