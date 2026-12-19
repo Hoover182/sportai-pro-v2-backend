@@ -1,0 +1,19 @@
+{
+ "R1_cansancio": {
+  "n_eleccion": 328,
+  "n_evaluacion": 1520,
+  "beta": -0.0125,
+  "estado": "cerrada sin evaluar (beta con signo contrario o chico)"
+ },
+ "R2_goleador_fuera": {
+  "n_eleccion": 325,
+  "n_evaluacion": 3929,
+  "beta": 0.0948,
+  "estado": "cerrada sin evaluar (beta con signo contrario o chico)"
+ },
+ "R3_copa_favorito": {
+  "n_eleccion": 13,
+  "n_evaluacion": 116,
+  "estado": "sin datos suficientes en la eleccion"
+ }
+}
