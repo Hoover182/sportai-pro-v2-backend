@@ -91,6 +91,12 @@ def claves(r):
     if m in ("Home Corners Over/Under", "Away Corners Over/Under"):
         return (None, f"corners_ou|equipo|{'over' if over else 'under'}",
                 "corners_equipo_mas" if over else "corners_equipo_menos")
+    if m == "Total Shots":
+        return (None, f"tiros_total_ou|total|{'over' if over else 'under'}", "remates_total_mas" if over else "remates_total_menos")
+    if m == "Away Player Shots Total":
+        return (None, f"tiros_total_ou|equipo|{'over' if over else 'under'}", "remates_equipo_mas" if over else "remates_equipo_menos")
+    if m == "Total ShotOnGoal":
+        return (None, f"tiros_arco_ou|total|{'over' if over else 'under'}", "arco_total_mas" if over else "arco_total_menos")
     if c == "hcp":
         return (None, None, "handicap")
     if c == "tarjetas":
