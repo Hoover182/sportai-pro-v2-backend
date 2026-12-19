@@ -159,5 +159,53 @@ def main():
         print(casi[cols[:10] + ["falla"]].head(15).to_string(index=False))
 
 
+# ------------------------------------------------ modo SOÑADORA (Hoover 19/12: "los mismos filtros, pero menos exigentes")
+# Mismos 7 filtros con umbrales suaves. Razones:
+#  S1 cuota 1,50-2,50: con 7-9 patas da 200-300; debajo de 1,50 la pata suma poca cuota y casi el mismo riesgo
+#  S2 sin copa / S3 sin tarjetas: iguales (no son de exigencia, son de datos que no sirven)
+#  S4 acuerdo: >=3 herramientas, todas >=50 % y a menos de 15 pts (barrido: 55 % y 12 pts)
+#  S5 prob conservadora >=50 % (barrido 55 %): cada pata al menos "moneda" para el lado elegido
+#  S6 valor p_cons x cuota >=0,93 (barrido 0,97): acepta pagar el margen de Bet365 (~5-7 %), no mas
+#  S7 historial en ALERTA no excluye: baja la prioridad (va al final de la lista)
+SONADORA = dict(cuota=(1.50, 2.50), prob_min=0.50, rango=0.15, valor=0.93, cuota_objetivo=200, max_patas=9)
+
+
+def filtros_sonadora(b):
+    s = SONADORA
+    herr = b[["TRK", "MCF", "MCX", "MKT"]]
+    n = herr.notna().sum(axis=1)
+    b = b.assign(S1_cuota=b.cuota_b365.between(*s["cuota"]), S2_sin_copa=b.F2_sin_copa, S3_mercado_usable=b.F3_mercado_usable,
+                 S4_acuerdo=(n >= 3) & (herr.min(axis=1) >= s["prob_min"]) & ((herr.max(axis=1) - herr.min(axis=1)) <= s["rango"]),
+                 S5_prob=b.p_cons >= s["prob_min"], S6_valor=b.p_cons * b.cuota_b365 >= s["valor"],
+                 S7_alerta=b.HIS_lectura.astype(str).str.startswith("ALERTA"))
+    b["pasa_sonadora"] = b[["S1_cuota", "S2_sin_copa", "S3_mercado_usable", "S4_acuerdo", "S5_prob", "S6_valor"]].all(axis=1)
+    return b
+
+
+def armar_sonadora(b):
+    """Una pata por partido. Orden: sin alerta primero; despues la pata que "cuesta" menos probabilidad por cada
+    unidad de cuota (-log p / log cuota), porque la meta es llegar a ~200 con la mayor chance posible.
+    Se agregan patas hasta cuota >= objetivo (maximo 9)."""
+    c = filtros_sonadora(b)
+    c = c[c.pasa_sonadora].copy()
+    c["costo"] = -np.log(c.p_cons) / np.log(c.cuota_b365)
+    c = c.sort_values(["S7_alerta", "costo"]).drop_duplicates("partido")
+    patas, cuota = [], 1.0
+    for r in c.itertuples():
+        if cuota >= SONADORA["cuota_objetivo"] or len(patas) >= SONADORA["max_patas"]:
+            break
+        patas.append(r.Index)
+        cuota *= r.cuota_b365
+    return c.loc[patas], len(c)
+
 if __name__ == "__main__":
-    main()
+    if os.environ.get("SONADORA"):
+        b = pd.read_csv(os.path.join(DIA, "barrido.csv"))
+        so, n = armar_sonadora(b)
+        so.to_csv(os.path.join(DIA, "sonadora.csv"), index=False)
+        print(f"{n} candidatas pasan los filtros de sonadora; {len(so)} patas, cuota {so.cuota_b365.prod():.1f}, "
+              f"chance aprox 1 en {1 / so.p_cons.prod():.0f}")
+        with pd.option_context("display.width", 250):
+            print(so[["hora", "partido", "apuesta", "cuota_b365", "p_cons", "TRK", "MCF", "MCX", "MKT", "S7_alerta"]].to_string(index=False))
+    else:
+        main()
