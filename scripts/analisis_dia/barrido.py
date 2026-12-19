@@ -1,0 +1,157 @@
+"""Barrido completo del dia: TODAS las cuotas (dom_mercados_rank.csv) por TODAS las herramientas y filtros.
+
+Pedido de Hoover (19/12/2026): comparar todas las cuotas contra el historico de miles de partidos,
+pasando cada una por cada filtro y herramienta, y que de ahi salgan los mejores picks; usando tambien
+el historial de ganadas y perdidas.
+
+Herramientas (columnas):
+  MOD  modelo SportAI (futbol_service, historial largo + Elo)           -> dom_mercados_rank.prob_modelo
+  MCF  Monte Carlo con forma de los ultimos 8                          -> dossier_tabla.mcf
+  MCX  Monte Carlo con xG de los ultimos 8                             -> dossier_tabla.mcx
+  MKT  mercado sin margen (Pinnacle / consenso)                        -> prob_mercado_justa
+  TRK  correccion del tracking Top3 + TikTok (miles de picks resueltos, filtro_picks.py --tabla):
+       baja MOD si en ese mercado el modelo prometio de mas (nunca sube)
+  HIS  historial de ganadas y perdidas (historial_picks.csv): alerta por mercado
+  BT   confiabilidad del backtest de cada mercado (analisis_completo_casa.py)
+Filtros (todos deben pasar):
+  F1 cuota 1,30-3,00 (Hoover 19/12: "puede ser 1.30 el minimo") | F2 sin copa ni partido decisivo | F3 mercado no "NO USAR" (tarjetas)
+  F4 >=3 herramientas con dato, todas >= 55 % y a menos de 12 pts entre si
+  F5 probabilidad conservadora (minimo de MOD corregido, MCF, MCX, MKT) >= 55 %
+  F6 valor conservador: p_cons x cuota >= 0,97 (Bet365 cobra margen; Betano suele pagar algo mas)
+  F7 historial: el mercado no esta en ALERTA (si lo esta, queda marcado y baja de lista)
+Despues, a mano y solo para los finalistas: bajas, cruces, arbitro, instancia del partido.
+
+Uso: python barrido.py <carpeta del dia> <clon sportai-top3-registro> [<backend-futbol-bt>]
+Sale: <dia>/barrido.csv (todas las filas con cada herramienta y filtro) y la lista de finalistas.
+"""
+import os
+import re
+import subprocess
+import sys
+
+import numpy as np
+import pandas as pd
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, AQUI)
+import historial as H  # noqa: E402
+
+DIA, TOP3 = sys.argv[1:3]
+BT = sys.argv[3] if len(sys.argv) > 3 else os.path.join(AQUI, "..", "backend-futbol-bt")
+
+
+def tabla_tracking():
+    out = subprocess.run([sys.executable, os.path.join(BT, "scripts", "filtro_picks.py"), "--top3", TOP3, "--tabla"],
+                         capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
+    t = {}
+    for ln in out.splitlines():
+        if ln.startswith("CON GAMMA"):
+            break
+        m = re.match(r"(\S+)\s+n=\s*(\d+) modelo ([\d.]+)% real ([\d.]+)% -> corregido ([\d.]+)%", ln)
+        if m:
+            g, n, mo, re_, co = m.groups()
+            t[g] = dict(n=int(n), modelo=float(mo) / 100, real=float(re_) / 100, corr=float(co) / 100)
+    return t
+
+
+def logit(p):
+    p = min(max(p, 1e-4), 1 - 1e-4)
+    return np.log(p / (1 - p))
+
+
+def expit(x):
+    return 1 / (1 + np.exp(-x))
+
+
+def claves(r):
+    """(clave del dossier, grupo del tracking, mercado del historial)"""
+    c, m, s = r.clase, r.mercado_api, str(r.seleccion)
+    ln = re.search(r"([\d.]+)$", s)
+    ln = ln.group(1) if ln else ""
+    over = s.startswith("Over")
+    if m == "Match Winner":
+        return ({"Home": "1", "Draw": "X", "Away": "2"}[s],
+                {"Home": "resultado_local|total|", "Away": "resultado_visitante|total|"}.get(s), "ganador_1x2")
+    if m == "Double Chance":
+        return ({"Home/Draw": "1X", "Draw/Away": "X2"}.get(s),
+                {"Home/Draw": "doble_oportunidad_1x|total|", "Draw/Away": "doble_oportunidad_x2|total|"}.get(s),
+                "doble_oportunidad")
+    if m == "Goals Over/Under":
+        return (("+" if over else "-") + ln, f"goles_ou|total|{'over' if over else 'under'}",
+                "goles_mas" if over else "goles_menos")
+    if m == "Both Teams Score":
+        return ("BTTS" if s == "Yes" else None, "ambos_marcan|total|" if s == "Yes" else None, "ambos_marcan")
+    if m in ("Total - Home", "Total - Away"):
+        k = ("L" if m.endswith("Home") else "V") + "+" + ln if over else None
+        return (k, f"goles_ou|equipo|{'over' if over else 'under'}",
+                "equipo_marca" if over and ln == "0.5" else ("goles_equipo_mas" if over else "goles_equipo_menos"))
+    if m == "Corners Over Under":
+        return ("C+" + ln if over else None, f"corners_ou|total|{'over' if over else 'under'}",
+                "corners_total_mas" if over else "corners_total_menos")
+    if m in ("Home Corners Over/Under", "Away Corners Over/Under"):
+        return (None, f"corners_ou|equipo|{'over' if over else 'under'}",
+                "corners_equipo_mas" if over else "corners_equipo_menos")
+    if c == "hcp":
+        return (None, None, "handicap")
+    if c == "tarjetas":
+        return (None, None, "tarjetas_mas" if over else "tarjetas_menos")
+    return (None, None, c)
+
+
+def main():
+    t = pd.read_csv(os.path.join(DIA, "dom_mercados_rank.csv"))
+    dos = pd.read_csv(os.path.join(DIA, "dossier_tabla.csv"))
+    dos = dos.set_index(["fixture_id", "mercado"])
+    trk = tabla_tracking()
+    his = H.resumen(H.cargar())
+    filas = []
+    for r in t.itertuples():
+        kd, gt, mh = claves(r)
+        mod, mkt, cuota = r.prob_modelo, r.prob_mercado_justa, r.cuota_betano
+        mcf = mcx = np.nan
+        if kd is not None and (r.fixture_id, kd) in dos.index:
+            d = dos.loc[(r.fixture_id, kd)]
+            mcf, mcx = d.mcf, d.mcx
+        # TRK: corrimiento en logit del grupo (solo baja)
+        tr = trk.get(gt)
+        mod_c = mod
+        if tr and not np.isnan(mod):
+            dl = logit(tr["corr"]) - logit(tr["modelo"])
+            mod_c = min(mod, expit(logit(mod) + min(dl, 0)))
+        herr = [x for x in (mod_c, mcf, mcx, mkt) if not pd.isna(x)]
+        p_cons = min(herr) if herr else np.nan
+        hm = his.get(mh)
+        lect = H.lectura(hm) if hm else "sin historial"
+        f = {
+            "F1_cuota": 1.30 <= cuota <= 3.00 if not pd.isna(cuota) else False,
+            "F2_sin_copa": pd.isna(r.contexto) and not re.search(r"final|play.?off|semi|quarter", str(r.ronda), re.I),
+            "F3_mercado_usable": r.confiabilidad != "NO USAR",
+            "F4_acuerdo": len(herr) >= 3 and min(herr) >= 0.55 and (max(herr) - min(herr)) <= 0.12,
+            "F5_prob": not pd.isna(p_cons) and p_cons >= 0.55,
+            "F6_valor": not pd.isna(p_cons) and p_cons * cuota >= 0.97,
+            "F7_historial": not lect.startswith("ALERTA"),
+        }
+        filas.append(dict(partido=r.partido, liga=r.liga, hora=r.hora, apuesta=r.apuesta, clase=r.clase,
+                          BT=r.confiabilidad, MOD=mod, TRK=mod_c, MCF=mcf, MCX=mcx, MKT=mkt, cuota_b365=cuota,
+                          trk_grupo=gt, trk_n=tr["n"] if tr else 0, trk_real=tr["real"] if tr else np.nan,
+                          HIS=mh, HIS_lectura=lect, n_herr=len(herr), p_cons=p_cons,
+                          ev_cons=p_cons * cuota - 1 if not pd.isna(p_cons) else np.nan,
+                          pasa=all(f.values()), n_filtros=sum(f.values()), **f, fixture_id=r.fixture_id))
+    b = pd.DataFrame(filas)
+    b.to_csv(os.path.join(DIA, "barrido.csv"), index=False)
+    print(f"{len(b)} cuotas en {b.fixture_id.nunique()} partidos")
+    for k in [c for c in b.columns if c.startswith("F")]:
+        print(f"  {k:18s} pasan {int(b[k].sum()):5d}")
+    ok = b[b.pasa].sort_values(["ev_cons", "p_cons"], ascending=False)
+    print(f"PASAN TODOS LOS FILTROS: {len(ok)}")
+    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "cuota_b365", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura"]
+    with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
+        print(ok[cols].head(25).to_string(index=False))
+        casi = b[(~b.pasa) & (b.n_filtros == 6)].sort_values("ev_cons", ascending=False)
+        print(f"\nA UN FILTRO (top 15 de {len(casi)}):")
+        casi = casi.assign(falla=casi[[c for c in b.columns if c.startswith("F")]].apply(lambda s: ",".join(s.index[~s.astype(bool)]), axis=1))
+        print(casi[cols[:10] + ["falla"]].head(15).to_string(index=False))
+
+
+if __name__ == "__main__":
+    main()
