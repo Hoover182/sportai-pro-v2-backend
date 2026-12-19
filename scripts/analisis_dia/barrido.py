@@ -187,6 +187,34 @@ def filtros_sonadora(b):
     return b
 
 
+MINI = dict(cuota=(1.30, 2.50), patas=(4, 5, 6), total=(10, 50), max_por_clase=2, top=28)
+
+
+def armar_mini(b):
+    """Mini sonadora estilo grupos de Telegram: 4-6 patas de 1,30-2,50, cuota total 10-50, una por partido, mercados
+    variados (max 2 patas por clase). Mismos filtros suaves (S2-S6); la de mayor chance conjunta, con menos patas a igual
+    chance redondeada."""
+    import itertools
+    c = filtros_sonadora(b)
+    c = c[c.pasa_sonadora & c.cuota_b365.between(*MINI["cuota"])].copy()
+    c["p_util"] = c.p_cons - np.where(c.S7_alerta, SONADORA["castigo_alerta"], 0)
+    c = c.sort_values("p_util", ascending=False).drop_duplicates("partido").head(MINI["top"])
+    rows = list(c.itertuples())
+    mejor = None
+    for k in MINI["patas"]:
+        for comb in itertools.combinations(rows, k):
+            cu = np.prod([r.cuota_b365 for r in comb])
+            if not (MINI["total"][0] <= cu <= MINI["total"][1]):
+                continue
+            clases = pd.Series([r.clase for r in comb]).value_counts()
+            if clases.max() > MINI["max_por_clase"]:
+                continue
+            p = np.prod([r.p_util for r in comb])
+            if mejor is None or p > mejor[0] * 1.0001:
+                mejor = (p, [r.Index for r in comb])
+    return (c.loc[mejor[1]].sort_values("hora") if mejor else c.iloc[0:0]), len(c)
+
+
 def armar_sonadora(b, k):
     """Combinacion de k patas (una por partido) con cuota >= objetivo y maxima chance conjunta (p con castigo de alerta)."""
     c = filtros_sonadora(b)
@@ -213,6 +241,18 @@ def armar_sonadora(b, k):
 if __name__ == "__main__":
     if os.environ.get("SONADORA"):
         b = pd.read_csv(os.path.join(DIA, "barrido.csv"))
+        desde = os.environ.get("SONADORA_DESDE")   # UTC ISO: solo partidos que empiezan despues
+        if desde:
+            pp = pd.read_csv(os.path.join(DIA, "dom_partidos.csv"))
+            pp["partido"] = pp.equipo_local + " - " + pp.equipo_visitante
+            b = b.merge(pp[["partido", "fecha"]].drop_duplicates("partido"), on="partido", how="left")
+            b = b[b.fecha.astype(str) > desde]
+        mi, n = armar_mini(b)
+        if not mi.empty:
+            mi.to_csv(os.path.join(DIA, "sonadora_mini.csv"), index=False)
+            print(f"\nMINI {len(mi)} PATAS ({n} candidatas): cuota {mi.cuota_b365.prod():.1f}, chance aprox 1 en {1 / mi.p_cons.prod():.0f}")
+            with pd.option_context("display.width", 250):
+                print(mi[["hora", "partido", "apuesta", "clase", "cuota_b365", "p_cons", "TRK", "MCF", "MCX", "MKT", "S7_alerta"]].to_string(index=False))
         for k in SONADORA["patas"]:
             so, n = armar_sonadora(b, k)
             if so.empty:
