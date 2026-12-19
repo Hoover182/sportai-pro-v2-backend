@@ -1,0 +1,14 @@
+{
+ "n_partidos_eleccion": 2781,
+ "n_filas_lineas": 8343,
+ "filtros": {
+  "filas": 2851,
+  "con_filtros_comunes": 2809,
+  "con_n_stats12_5": 2785
+ },
+ "a": 0.9129,
+ "b": 0.0036,
+ "logloss_media_sin": 0.65863,
+ "logloss_media_con": 0.65834,
+ "cierre_si_a_mayor_igual_1": false
+}

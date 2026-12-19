@@ -29,3 +29,16 @@ p_nueva(línea) = expit(a · logit(p_modelo(línea)) + b)
 ## Qué pasa con el resultado
 - **Pasa C5 y C4:** vuelve el O/U de tiros al arco total en la app (con la contracción, en un PR aparte con el visto bueno de Hoover) y entra al barrido de picks.
 - **Falla:** sigue oculto, con el bloque gris del promedio de la liga. No se prueban variantes sobre estos mismos datos.
+
+## Enmienda 1 (19/12/2026, antes de mirar cualquier dato de evaluación)
+
+**Filtros, precisados.** El texto de arriba decía "datos_ok de ambos, n_stats12 ≥ 5 de ambos, sin error". Se aplican esos tres **más** los filtros comunes de `analizar_tiros.preparar` (n_prev de ambos ≥ A.MIN_PREVIOS, estado terminado, corners > 0), que son los que el harness usa en todos los mercados de tiros. Los mismos filtros, sin cambios, en la evaluación.
+
+**Transparencia.** La primera corrida del ajuste usó solo los filtros del harness (sin n_stats12): a = 0,9187, b = 0,0082, 2.805 partidos. Al ver que el texto congelado pedía también n_stats12 ≥ 5, se agregó ese filtro y se volvió a correr. Ninguna de las dos corridas toca datos posteriores a dic-2025.
+
+**Valores congelados** (script `ajustar_contraccion_tarco.py`, salida `contraccion_tarco.json`):
+
+- a = **0,9129**, b = **0,0036**
+- 2.781 partidos de la elección, 8.343 filas (líneas 7.5/8.5/9.5)
+- log-loss media en la elección: 0,65863 sin contracción → 0,65834 con contracción (mejora chica, esperable porque se ajustó ahí mismo)
+- a < 1, así que la hipótesis sigue en pie y se evalúa en la fecha fijada (1.500 partidos FT desde el 07/11/2026 o el 08/03/2027).
