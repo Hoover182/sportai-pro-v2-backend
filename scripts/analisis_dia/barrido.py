@@ -246,6 +246,39 @@ def armar_sonadora(b, k):
     mejor = dp.get((k, meta))
     return (c.loc[list(mejor[1])].sort_values("hora") if mejor else c.iloc[0:0]), len(c)
 
+# ------------------------------------------------ coherencia de combinadas (Hoover 19/12; sin prueba: es logica)
+def _sel(ap):
+    """(mercado, sentido, linea) desde el texto de la apuesta: 'Goles del partido: mas de 2.5' -> ('Goles del partido','mas',2.5)"""
+    m = re.match(r"(.+?): (mas|menos) de ([\d.]+)", str(ap))
+    return (m.group(1), m.group(2), float(m.group(3))) if m else (str(ap).split(":")[0], str(ap).split(": ")[-1], None)
+
+
+def coherencia(patas):
+    """Devuelve (contradicciones, avisos) entre patas del MISMO partido."""
+    contra, aviso = [], []
+    for part, g in patas.groupby("partido"):
+        ss = [(_sel(a), a) for a in g.apuesta]
+        for i in range(len(ss)):
+            for j in range(i + 1, len(ss)):
+                (m1, s1, l1), a1 = ss[i]
+                (m2, s2, l2), a2 = ss[j]
+                if m1 == m2 and l1 is not None and l2 is not None and s1 != s2:
+                    mas, menos = (l1, l2) if s1 == "mas" else (l2, l1)
+                    if menos <= mas + 0.5:   # mas de X y menos de Y con Y <= X+0,5: imposibles juntas
+                        contra.append(f"{part}: '{a1}' contradice '{a2}'")
+                textos = a1 + " | " + a2
+                if "Ambos marcan: si" in textos and re.search(r"Goles de .+: menos de 0.5", textos):
+                    contra.append(f"{part}: '{a1}' contradice '{a2}'")
+                if "Ambos marcan: no" in textos and len(re.findall(r"Goles de .+: mas de 0.5", textos)) >= 1 \
+                        and "Goles de" in a1 and "Goles de" in a2:
+                    contra.append(f"{part}: '{a1}' contradice '{a2}'")
+            # dependen del mismo hecho
+        if len(ss) > 1:
+            aviso.append(f"{part}: {len(ss)} selecciones del mismo partido (dependen del mismo juego, la chance real es mayor "
+                         f"o menor que el producto)")
+    return contra, aviso
+
+
 if __name__ == "__main__":
     if os.environ.get("SONADORA"):
         b = pd.read_csv(os.path.join(DIA, "barrido.csv"))
