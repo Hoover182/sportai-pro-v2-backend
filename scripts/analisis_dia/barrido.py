@@ -199,19 +199,27 @@ def armar_mini(b):
     c = c[c.pasa_sonadora & c.cuota_b365.between(*MINI["cuota"])].copy()
     c["p_util"] = c.p_cons - np.where(c.S7_alerta, SONADORA["castigo_alerta"], 0)
     c = c.sort_values("p_util", ascending=False).drop_duplicates("partido").head(MINI["top"])
-    rows = list(c.itertuples())
+    idx, cu, pu, cl = list(c.index), [float(x) for x in c.cuota_b365], [float(x) for x in c.p_util], list(c.clase)
+    lo, hi, mx = MINI["total"][0], MINI["total"][1], MINI["max_por_clase"]
     mejor = None
     for k in MINI["patas"]:
-        for comb in itertools.combinations(rows, k):
-            cu = np.prod([r.cuota_b365 for r in comb])
-            if not (MINI["total"][0] <= cu <= MINI["total"][1]):
+        for comb in itertools.combinations(range(len(idx)), k):
+            q = 1.0
+            for i in comb:
+                q *= cu[i]
+            if q < lo or q > hi:
                 continue
-            clases = pd.Series([r.clase for r in comb]).value_counts()
-            if clases.max() > MINI["max_por_clase"]:
+            p = 1.0
+            for i in comb:
+                p *= pu[i]
+            if mejor is not None and p <= mejor[0] * 1.0001:
                 continue
-            p = np.prod([r.p_util for r in comb])
-            if mejor is None or p > mejor[0] * 1.0001:
-                mejor = (p, [r.Index for r in comb])
+            cnt = {}
+            for i in comb:
+                cnt[cl[i]] = cnt.get(cl[i], 0) + 1
+            if max(cnt.values()) > mx:
+                continue
+            mejor = (p, [idx[i] for i in comb])
     return (c.loc[mejor[1]].sort_values("hora") if mejor else c.iloc[0:0]), len(c)
 
 
