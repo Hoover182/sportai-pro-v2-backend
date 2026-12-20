@@ -236,8 +236,9 @@ def chequeo_estilo(b):
         if part not in cache:
             if " - " in str(part):
                 l, v = str(part).split(" - ", 1)
-                cache[part] = ESTILO.texto_perfil(l, "local", ESTILO.perfil(c, l, True, ahora)) + " || " + \
-                    ESTILO.texto_perfil(v, "visitante", ESTILO.perfil(c, v, False, ahora))
+                pl, pv = ESTILO.perfil(c, l, True, ahora), ESTILO.perfil(c, v, False, ahora)
+                cache[part] = ESTILO.texto_choque(l, v, pl, pv) + " || " + ESTILO.texto_perfil(l, "local", pl) + \
+                    " || " + ESTILO.texto_perfil(v, "visitante", pv)
             else:
                 cache[part] = ""
         perf.append(cache[part])

@@ -110,3 +110,22 @@ def texto_perfil(nombre, cond, p):
     return (f"{nombre} ({cond}, {p['n']}p): pos {f(p['posesion'], '%')} | pases {f(p['pases'])} ({f(p['precision'], '%')}) | "
             f"remates {f(p['remates'])}/{f(p['remates_concedidos'])} | arco {f(p['arco'])}/{f(p['arco_concedidos'])} | "
             f"corners {f(p['corners'])}/{f(p['corners_concedidos'])}")
+
+
+def texto_choque(local, visitante, pl, pv):
+    """Lectura del cruce (descriptiva, no cambia probabilidades): promedio de lo que uno hace y el otro concede.
+    El cruce como variable (xo*xr) NO entro (PREREGISTRO_estilo_cruce.md, 20/12)."""
+    if not pl or not pv:
+        return "choque: sin datos de uno de los dos"
+    ok = lambda *v: all(isinstance(x, (int, float)) and not np.isnan(x) for x in v)  # noqa: E731
+    partes = []
+    if ok(pl["posesion"], pv["posesion"]):
+        e = (pl["posesion"] + 100 - pv["posesion"]) / 2
+        tipo = ("los dos quieren la pelota" if pl["posesion"] > 52 and pv["posesion"] > 52 else
+                "los dos la ceden" if pl["posesion"] < 48 and pv["posesion"] < 48 else
+                f"{local if e >= 50 else visitante} manda")
+        partes.append(f"pelota {local} ~{e:.0f}% ({tipo})")
+    for k, nom in (("remates", "remates"), ("arco", "al arco"), ("corners", "corners")):
+        if ok(pl[k], pv[f"{k}_concedidos"], pv[k], pl[f"{k}_concedidos"]):
+            partes.append(f"{nom} ~{(pl[k] + pv[k + '_concedidos']) / 2:.1f}-{(pv[k] + pl[k + '_concedidos']) / 2:.1f}")
+    return "choque: " + " | ".join(partes) if partes else "choque: sin datos"

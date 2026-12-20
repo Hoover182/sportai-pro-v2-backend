@@ -1,0 +1,35 @@
+{
+ "C1_cruce_remates": {
+  "partidos_eleccion": 677,
+  "partidos_evaluacion": 5337,
+  "parametro": -0.0633,
+  "mejora": -0.00483,
+  "ic90": [
+   -0.00718,
+   -0.00236
+  ],
+  "estado": "NO ENTRA"
+ },
+ "C2_cruce_goles": {
+  "partidos_eleccion": 700,
+  "partidos_evaluacion": 5555,
+  "parametro": -0.1095,
+  "mejora": -0.00078,
+  "ic90": [
+   -0.00196,
+   0.00038
+  ],
+  "estado": "NO ENTRA"
+ },
+ "C3_cruce_corners": {
+  "partidos_eleccion": 673,
+  "partidos_evaluacion": 5294,
+  "parametro": -0.0458,
+  "mejora": -0.00127,
+  "ic90": [
+   -0.00226,
+   -0.00022
+  ],
+  "estado": "NO ENTRA"
+ }
+}
