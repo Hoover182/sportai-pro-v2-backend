@@ -1,0 +1,34 @@
+{
+ "tiros": {
+  "partidos_eleccion": 1110,
+  "partidos_evaluacion": 5955,
+  "gamma": -0.0511,
+  "mejora_en_eleccion": 0.00689,
+  "mejora": 0.00685,
+  "ic90": [
+   0.00386,
+   0.00985
+  ],
+  "informativo_rival_extremo": {
+   "n": 1236,
+   "mejora": 0.01036
+  },
+  "estado": "ENTRA"
+ },
+ "arco": {
+  "partidos_eleccion": 1110,
+  "partidos_evaluacion": 5955,
+  "gamma": -0.0469,
+  "mejora_en_eleccion": 0.00152,
+  "mejora": 0.00225,
+  "ic90": [
+   0.00115,
+   0.00336
+  ],
+  "informativo_rival_extremo": {
+   "n": 1236,
+   "mejora": 0.00252
+  },
+  "estado": "ENTRA"
+ }
+}

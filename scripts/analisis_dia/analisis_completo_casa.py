@@ -12,6 +12,8 @@ import sys
 import unicodedata
 
 import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import estilo as ESTILO  # noqa: E402
 import pandas as pd
 
 SP, SERV, AN = sys.argv[1:4]
@@ -326,6 +328,7 @@ def main():
         except Exception as e:
             print("sin modelo:", partido, e)
             continue
+        sim, _, _ = ESTILO.ajustar_sim(sim, p_all, fila.equipo_local, fila.equipo_visitante, inicio)   # estilo (entro 19/12)
         n_min = min(sa.get("n_partidos", 0), sb.get("n_partidos", 0))
         stats_ok = min(sa.get("n_partidos_stats_12m", 0) or 0, sb.get("n_partidos_stats_12m", 0) or 0) >= 3
         if n_min < 10:

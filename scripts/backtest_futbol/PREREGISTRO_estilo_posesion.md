@@ -40,3 +40,10 @@ Rama feat/tiros-prereg. Congelado ANTES de calcular nada de esta hipótesis.
 
 Córners por equipo con la misma variable: las predicciones guardadas de córners no tienen las líneas por equipo; se
 arma aparte. Posesión real (no pases) cuando haya un año completo (ago-2027).
+
+## Enmienda 1 (19/12/2026, antes de ver ningún resultado de γ)
+
+La foto de datos del harness (`datos_tiros_eea826c.csv`) tiene pases en solo 79 partidos: es anterior al backfill de
+pases. La variable D_B se calcula con los pases de `futbol_partidos.csv` del analista (worktree analista-finde,
+origin/main 2bc4996), que los tiene en ~70 % desde ago-2025. Resultados, filtros y predicciones siguen saliendo del harness
+como estaba escrito. La primera corrida (con la foto vieja) dio 0 partidos con D_B y no estimó nada.

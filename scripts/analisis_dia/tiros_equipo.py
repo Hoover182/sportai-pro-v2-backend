@@ -28,6 +28,7 @@ import futbol_service as FS  # noqa: E402
 sys.argv = [sys.argv[0], DIA, TOP3, BT]
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from barrido import tabla_tracking, logit, expit  # noqa: E402
+import estilo as ESTILO  # noqa: E402
 
 COPA = re.compile(r"cup|copa|pokal|beker|ta[cç]a|coupe|coppa|trophy", re.I)
 
@@ -36,12 +37,16 @@ def main():
     partidos = pd.read_csv(os.path.join(DIA, "dom_partidos.csv"))
     trk = tabla_tracking()
     df = FS.cargar_df()
+    p_all = pd.read_csv(DL.CSV_FUTBOL, low_memory=False)
     filas = []
     for _, f in partidos.iterrows():
         try:
             sim, sa, sb = FS.simular(df, f.equipo_local, f.equipo_visitante)
         except Exception:
             continue
+        inicio0 = pd.Timestamp(f.fecha)
+        inicio0 = inicio0.tz_localize("UTC") if inicio0.tzinfo is None else inicio0
+        sim, _, _ = ESTILO.ajustar_sim(sim, p_all, f.equipo_local, f.equipo_visitante, inicio0)   # estilo (entro 19/12)
         n_min = min(sa.get("n_partidos", 0), sb.get("n_partidos", 0))
         stats = min(sa.get("n_partidos_stats_12m", 0) or 0, sb.get("n_partidos_stats_12m", 0) or 0)
         if n_min < 10 or stats < 5:   # equipos sin historia o sin stats: el modelo cae al promedio
