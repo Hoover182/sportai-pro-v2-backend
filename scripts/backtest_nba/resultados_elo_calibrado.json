@@ -9,14 +9,14 @@
       "sigma": false
     }
   },
-  "partidos_evaluables": 41,
+  "partidos_evaluables": 45,
   "formal": false,
   "mercados": {
     "ganador": {
       "calibrado": {
-        "n": 41,
-        "brier": 0.22965,
-        "logloss": 0.65137,
+        "n": 45,
+        "brier": 0.22641,
+        "logloss": 0.64465,
         "calibracion": [
           {
             "tramo": "0.2-0.3",
@@ -34,24 +34,24 @@
           },
           {
             "tramo": "0.4-0.5",
-            "n": 6,
-            "pred": 0.4515,
-            "obs": 0.3333,
-            "gap": 0.1182
+            "n": 7,
+            "pred": 0.4577,
+            "obs": 0.2857,
+            "gap": 0.172
           },
           {
             "tramo": "0.5-0.6",
-            "n": 6,
-            "pred": 0.5425,
-            "obs": 0.5,
-            "gap": 0.0425
+            "n": 7,
+            "pred": 0.5407,
+            "obs": 0.4286,
+            "gap": 0.1121
           },
           {
             "tramo": "0.6-0.7",
-            "n": 12,
-            "pred": 0.6362,
-            "obs": 0.5833,
-            "gap": 0.0529
+            "n": 14,
+            "pred": 0.638,
+            "obs": 0.6429,
+            "gap": 0.0049
           },
           {
             "tramo": "0.7-0.8",
@@ -69,24 +69,24 @@
           }
         ],
         "picks": {
-          "n": 29,
-          "acierto": 0.6552,
-          "prob_media_lado": 0.7142
+          "n": 31,
+          "acierto": 0.6774,
+          "prob_media_lado": 0.7099
         }
       },
-      "brier_fija": 0.25093,
+      "brier_fija": 0.25103,
       "ic90_mejora_vs_fija": [
-        -0.02034,
-        0.06084
+        -0.01242,
+        0.05975
       ],
-      "acierto": 0.6341,
-      "acierto_mejor_record_2026_27": 0.6302
+      "acierto": 0.6444,
+      "acierto_mejor_record_2026_27": 0.6337
     },
     "handicap": {
       "calibrado": {
-        "n": 41,
-        "brier": 0.24277,
-        "logloss": 0.67962,
+        "n": 45,
+        "brier": 0.23975,
+        "logloss": 0.67333,
         "calibracion": [
           {
             "tramo": "0.3-0.4",
@@ -97,24 +97,24 @@
           },
           {
             "tramo": "0.4-0.5",
-            "n": 6,
-            "pred": 0.463,
-            "obs": 0.3333,
-            "gap": 0.1297
+            "n": 7,
+            "pred": 0.4624,
+            "obs": 0.2857,
+            "gap": 0.1766
           },
           {
             "tramo": "0.5-0.6",
-            "n": 19,
-            "pred": 0.5447,
-            "obs": 0.5263,
-            "gap": 0.0184
+            "n": 21,
+            "pred": 0.5486,
+            "obs": 0.5238,
+            "gap": 0.0248
           },
           {
             "tramo": "0.6-0.7",
-            "n": 6,
-            "pred": 0.6207,
-            "obs": 0.6667,
-            "gap": 0.046
+            "n": 7,
+            "pred": 0.6239,
+            "obs": 0.7143,
+            "gap": 0.0903
           },
           {
             "tramo": "0.7-0.8",
@@ -125,15 +125,15 @@
           }
         ],
         "picks": {
-          "n": 16,
-          "acierto": 0.625,
-          "prob_media_lado": 0.6702
+          "n": 17,
+          "acierto": 0.6471,
+          "prob_media_lado": 0.6687
         }
       },
-      "brier_fija": 0.24879,
+      "brier_fija": 0.24911,
       "ic90_mejora_vs_fija": [
-        -0.01906,
-        0.02971
+        -0.01543,
+        0.03139
       ]
     }
   }

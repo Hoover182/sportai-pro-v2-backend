@@ -3,13 +3,13 @@
   "desde": "2026-12-17",
   "regla_formal": ">= 20 fechas y >= 600 casos, o 2027-03-15",
   "hacia_adelante": {
-    "casos": 30,
-    "partidos": 15,
-    "fechas": 2,
+    "casos": 38,
+    "partidos": 19,
+    "fechas": 3,
     "modelo": {
-      "n": 30,
-      "brier": 0.21128,
-      "logloss": 0.61169,
+      "n": 38,
+      "brier": 0.22795,
+      "logloss": 0.64603,
       "calibracion": [
         {
           "tramo": "0.2-0.3",
@@ -27,17 +27,17 @@
         },
         {
           "tramo": "0.4-0.5",
-          "n": 9,
-          "pred": 0.4419,
-          "obs": 0.2222,
-          "gap": 0.2197
+          "n": 13,
+          "pred": 0.4429,
+          "obs": 0.3077,
+          "gap": 0.1352
         },
         {
           "tramo": "0.5-0.6",
-          "n": 8,
-          "pred": 0.5477,
-          "obs": 0.5,
-          "gap": 0.0477
+          "n": 12,
+          "pred": 0.5508,
+          "obs": 0.3333,
+          "gap": 0.2175
         },
         {
           "tramo": "0.6-0.7",
@@ -67,14 +67,14 @@
         "prob_media_lado": 0.6936
       }
     },
-    "brier_k1": 0.20912,
-    "brier_fija": 0.25021,
+    "brier_k1": 0.22763,
+    "brier_fija": 0.24985,
     "ic90_mejora_vs_fija": [
-      0.00207,
-      0.0742
+      -0.0097,
+      0.05408
     ],
-    "mejora_vs_fija": 0.03893,
-    "C0": true,
+    "mejora_vs_fija": 0.02191,
+    "C0": false,
     "C1": false,
     "C2": false,
     "C3": true,

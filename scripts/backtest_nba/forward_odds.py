@@ -125,6 +125,7 @@ def main():
         return
     odds = pd.concat([pd.read_csv(f) for f in archivos], ignore_index=True)
     d, desc = evaluar(odds, J.cargar_jugadores())
+    d.to_csv(os.path.join(AQUI, "filas_forward_odds.csv"), index=False)  # lo usa bt_mezcla_mercado_jugador.py
     res = {"principal": resumen(linea_principal(d)), "todas_las_lineas_secundario": resumen(d),
            "descartadas": desc}
     print(json.dumps(res, ensure_ascii=False, indent=2))
