@@ -1,0 +1,53 @@
+{
+ "F1_favorito_remates": {
+  "partidos_eleccion": 971,
+  "partidos_evaluacion": 5920,
+  "parametro": 0.2959,
+  "mejora": 0.01214,
+  "ic90": [
+   0.00584,
+   0.01815
+  ],
+  "estado": "ENTRA"
+ },
+ "F2_favorito_arco": {
+  "partidos_eleccion": 971,
+  "partidos_evaluacion": 5920,
+  "parametro": 0.2432,
+  "mejora": 0.00572,
+  "ic90": [
+   0.00245,
+   0.00906
+  ],
+  "estado": "ENTRA"
+ },
+ "F3_favorito_corners": {
+  "partidos_eleccion": 962,
+  "partidos_evaluacion": 6140,
+  "parametro": 0.1712,
+  "mejora": 0.00786,
+  "ic90": [
+   0.00554,
+   0.01027
+  ],
+  "estado": "ENTRA"
+ },
+ "F4_reciente_remates": {
+  "partidos_eleccion": 970,
+  "partidos_evaluacion": 5667,
+  "parametro": 0.1284,
+  "mejora": 0.00265,
+  "ic90": [
+   -0.00012,
+   0.00535
+  ],
+  "estado": "NO ENTRA",
+  "base_con_F1": true
+ },
+ "informativo_visitante_favorito_over205": {
+  "n": 125,
+  "real_over205": 0.248,
+  "modelo_estilo": 0.177,
+  "modelo_estilo_F1": 0.271
+ }
+}

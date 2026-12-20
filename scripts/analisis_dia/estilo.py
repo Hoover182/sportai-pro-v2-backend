@@ -15,8 +15,11 @@ import numpy as np
 import pandas as pd
 from scipy.stats import poisson
 
-G = {"tiros_total": {"rival": -0.0511, "propio": 0.0207}, "tiros_arco": {"rival": -0.0469},
-     "corners": {"rival": -0.1148}, "goles": {"rival": -0.1185}}
+G = {"tiros_total": {"rival": -0.0511, "propio": 0.0207, "fav": 0.2959}, "tiros_arco": {"rival": -0.0469, "fav": 0.2432},
+     "corners": {"rival": -0.1148, "fav": 0.1712}, "goles": {"rival": -0.1185}}
+# "fav" (PREREGISTRO_favorito_reciente.md, 20/12): f = p_gana_equipo - p_gana_rival del 1X2 del modelo.
+#   remates +0,2959 (+0,0121, IC90 [0,0058; 0,0182]), arco +0,2432 (+0,0057), corners +0,1712 (+0,0079). Solo se probo
+#   junto con el estilo: si al equipo le falta el dominio del rival, tampoco se aplica. F4 (peso a lo reciente) NO entro.
 
 
 def _hist(p_all, equipo, local, antes, n=10):
@@ -65,7 +68,12 @@ def ajustar_sim(sim, p_all, local, visitante, inicio):
     xl_own, xv_own = _x(dominio(p_all, local, True, inicio)), _x(dominio(p_all, visitante, False, inicio))
     # el rival del local es el visitante (jugando de visitante) y viceversa
     info = dict(x_local=xl_own, x_visitante=xv_own)
-    for lado, x_rival, x_prop, mu_key in (("local", xv_own, xl_own, "goles_local_proj"), ("visitante", xl_own, xv_own, "goles_visitante_proj")):
+    pl, pv = sim.get("prob_local"), sim.get("prob_visitante")
+    if pl is not None and pv is not None and (pl > 1 or pv > 1):
+        pl, pv = pl / 100, pv / 100
+    f_dif = (pl - pv) if pl is not None and pv is not None else np.nan
+    for lado, x_rival, x_prop, mu_key, f_eq in (("local", xv_own, xl_own, "goles_local_proj", f_dif),
+                                                ("visitante", xl_own, xv_own, "goles_visitante_proj", -f_dif)):
         def a_de(clave):
             g = G[clave]
             a = 0.0
@@ -75,6 +83,8 @@ def ajustar_sim(sim, p_all, local, visitante, inicio):
                 a += g["rival"] * x_rival
             if "propio" in g and not np.isnan(x_prop):
                 a += g["propio"] * x_prop
+            if "fav" in g and not np.isnan(f_eq):
+                a += g["fav"] * f_eq
             return a
         for clave in ("tiros_total", "tiros_arco", "corners"):
             k = f"{clave}_ou_{lado}"

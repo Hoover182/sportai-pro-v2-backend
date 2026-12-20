@@ -29,6 +29,7 @@ import futbol_service as FS  # noqa: E402
 sys.argv = [sys.argv[0], DIA, TOP3, BT]
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from barrido import tabla_tracking, logit, expit  # noqa: E402
+import estilo as ESTILO  # noqa: E402
 
 MERCADOS = {"Total Shots": ("tiros_total_ou", "total", "remates del partido", "PASA"),
             "Away Player Shots Total": ("tiros_total_ou_visitante", "equipo", "remates del visitante", "PASA"),
@@ -40,6 +41,8 @@ def main():
     odds = json.load(open(os.path.join(DIA, "dom_odds.json"), encoding="utf-8"))["odds"]
     trk = tabla_tracking()
     df = FS.cargar_df()
+    p_all = pd.read_csv(DL.CSV_FUTBOL, low_memory=False)
+    p_all = p_all[p_all.estado.isin(["FT", "AET", "PEN"])]
     filas = []
     for _, f in partidos.iterrows():
         if pd.isna(f.fixture_id):
@@ -52,6 +55,10 @@ def main():
             sim, sa, sb = FS.simular(df, f.equipo_local, f.equipo_visitante)
         except Exception:
             continue
+        inicio0 = pd.Timestamp(f.fecha)
+        inicio0 = inicio0.tz_localize("UTC") if inicio0.tzinfo is None else inicio0
+        if not hasattr(FS, "ESTILO"):
+            sim, _ = ESTILO.ajustar_sim(sim, p_all, f.equipo_local, f.equipo_visitante, inicio0)   # estilo + favorito (19-20/12)
         stats = min(sa.get("n_partidos_stats_12m", 0) or 0, sb.get("n_partidos_stats_12m", 0) or 0)
         for nombre_b, vals in bets.items():
             clave, ambito, nombre, bt = MERCADOS[nombre_b]
