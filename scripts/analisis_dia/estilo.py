@@ -1,48 +1,112 @@
-"""Correccion por estilo del rival (PREREGISTRO_estilo_posesion.md, ENTRO el 19/12/2026, feat/tiros-prereg).
+"""Estilo de juego en el analisis del dia (rama feat/tiros-prereg; NO en produccion sin el si de Hoover).
 
-Dominio del rival D = proporcion de pases media del rival en sus ultimos 10 partidos en la misma condicion (min 5).
-x = (D - 0,5) * 10. Proyeccion del equipo x e^(gamma*x); prob en la linea L = la del modelo en L*e^(-gamma*x).
-gamma congelado (ajustado en jul-dic 2025, evaluado ene-oct 2026):
-  remates por equipo   gamma = -0,0511  (mejora Brier +0,0069, IC90 [0,0039; 0,0099], 5.955 partidos)
-  tiros al arco equipo gamma = -0,0469  (mejora Brier +0,0023, IC90 [0,0012; 0,0034])
+Correcciones que PASARON su prueba (ajuste jul-dic 2025, evaluacion ene-oct 2026, IC90 de la mejora de Brier > 0):
+  v1 (PREREGISTRO_estilo_posesion.md, 19/12)
+    remates por equipo        rival   gamma = -0,0511   (+0,0069, IC90 [0,0039; 0,0099], 5.955 partidos)
+    tiros al arco por equipo  rival   gamma = -0,0469   (+0,0023, IC90 [0,0012; 0,0034])
+  v2 (PREREGISTRO_estilo_v2.md, 20/12)
+    E2 remates por equipo     propio  gamma = +0,0207   (+0,0047, IC90 [0,0034; 0,0061], 5.337 partidos)
+    E4 goles por equipo       rival   gamma = -0,1185   (+0,0044, IC90 [0,0027; 0,0060], 6.641 partidos)
+    E5 corners por equipo     rival   gamma = -0,1148   (+0,0093, IC90 [0,0051; 0,0133], 6.140 partidos)
+  NO entraron: E3 (split local/visitante en remates, signo contrario), E6 (pases propios en corners, ~0).
+x = (proporcion de pases media en los ultimos 10 partidos en la condicion de hoy - 0,5) * 10, minimo 5 partidos.
 """
 import numpy as np
 import pandas as pd
+from scipy.stats import poisson
 
-GAMMA = {"tiros_total": -0.0511, "tiros_arco": -0.0469}
+G = {"tiros_total": {"rival": -0.0511, "propio": 0.0207}, "tiros_arco": {"rival": -0.0469},
+     "corners": {"rival": -0.1148}, "goles": {"rival": -0.1185}}
+
+
+def _hist(p_all, equipo, local, antes, n=10):
+    c = p_all[p_all["equipo_local" if local else "equipo_visitante"] == equipo]
+    c = c[pd.to_datetime(c.fecha, utc=True, errors="coerce") < antes]
+    return c.tail(n) if n else c
 
 
 def dominio(p_all, equipo, local, antes):
-    """Proporcion de pases media del equipo en sus 10 partidos previos jugando de local (local=True) o de visitante."""
-    c = p_all[(p_all["equipo_local" if local else "equipo_visitante"] == equipo)
-              & p_all.pases_total_local.notna() & p_all.pases_total_visitante.notna()]
-    c = c[pd.to_datetime(c.fecha, utc=True, errors="coerce") < antes]
+    c = _hist(p_all, equipo, local, antes, n=0)
+    c = c[c.pases_total_local.notna() & c.pases_total_visitante.notna()]
     tot = c.pases_total_local + c.pases_total_visitante
     c, tot = c[tot > 0], tot[tot > 0]
-    p = (c.pases_total_local / tot) if local else (c.pases_total_visitante / tot)
-    p = p.tail(10)
+    p = ((c.pases_total_local / tot) if local else (c.pases_total_visitante / tot)).tail(10)
     return float(p.mean()) if len(p) >= 5 else np.nan
 
 
-def _ajustar_ou(ou, x, gamma):
-    if not ou or np.isnan(x):
+def _x(d):
+    return (d - 0.5) * 10 if not np.isnan(d) else np.nan
+
+
+def _escalar_ou(ou, a):
+    """Linea L -> prob del modelo en L*e^(-a) (proyeccion x e^a)."""
+    if not ou or np.isnan(a) or a == 0:
         return ou
     lineas = np.array(sorted(ou))
     over = np.array([ou[ln]["over"] for ln in lineas])
-    nuevo = {}
-    for ln in lineas:
-        p = float(np.interp(ln * np.exp(-gamma * x), lineas, over))
-        nuevo[ln] = {"over": round(p, 4), "under": round(1 - p, 4)}
-    return nuevo
+    return {ln: {"over": round(float(np.interp(ln * np.exp(-a), lineas, over)), 4),
+                 "under": round(1 - float(np.interp(ln * np.exp(-a), lineas, over)), 4)} for ln in lineas}
+
+
+def _goles_ou(ou, mu, a):
+    """Goles: mismo corrimiento que en la prueba (Poisson con mu x e^a), sumado a la prob del modelo."""
+    if not ou or np.isnan(a) or a == 0 or not mu:
+        return ou
+    out = {}
+    for ln, d in ou.items():
+        delta = (1 - poisson.cdf(np.floor(ln), mu * np.exp(a))) - (1 - poisson.cdf(np.floor(ln), mu))
+        p = float(np.clip(d["over"] + delta, 0.001, 0.999))
+        out[ln] = {"over": round(p, 4), "under": round(1 - p, 4)}
+    return out
 
 
 def ajustar_sim(sim, p_all, local, visitante, inicio):
-    """Corrige en el sim las lineas por equipo de remates y tiros al arco. Devuelve (sim, x_rival_local, x_rival_visit)."""
-    d_vis = dominio(p_all, visitante, False, inicio)   # rival del local, jugando de visitante
-    d_loc = dominio(p_all, local, True, inicio)        # rival del visitante, jugando de local
-    x_l = (d_vis - 0.5) * 10 if not np.isnan(d_vis) else np.nan
-    x_v = (d_loc - 0.5) * 10 if not np.isnan(d_loc) else np.nan
-    for clave, g in GAMMA.items():
-        sim[f"{clave}_ou_local"] = _ajustar_ou(sim.get(f"{clave}_ou_local"), x_l, g)
-        sim[f"{clave}_ou_visitante"] = _ajustar_ou(sim.get(f"{clave}_ou_visitante"), x_v, g)
-    return sim, x_l, x_v
+    """Aplica las correcciones que entraron. Devuelve (sim, info) con x de cada lado."""
+    xl_own, xv_own = _x(dominio(p_all, local, True, inicio)), _x(dominio(p_all, visitante, False, inicio))
+    # el rival del local es el visitante (jugando de visitante) y viceversa
+    info = dict(x_local=xl_own, x_visitante=xv_own)
+    for lado, x_rival, x_prop, mu_key in (("local", xv_own, xl_own, "goles_local_proj"), ("visitante", xl_own, xv_own, "goles_visitante_proj")):
+        def a_de(clave):
+            g = G[clave]
+            a = 0.0
+            if "rival" in g:
+                if np.isnan(x_rival):
+                    return np.nan
+                a += g["rival"] * x_rival
+            if "propio" in g and not np.isnan(x_prop):
+                a += g["propio"] * x_prop
+            return a
+        for clave in ("tiros_total", "tiros_arco", "corners"):
+            k = f"{clave}_ou_{lado}"
+            sim[k] = _escalar_ou(sim.get(k), a_de(clave))
+        k = f"goles_ou_{lado}"
+        sim[k] = _goles_ou(sim.get(k), sim.get(mu_key), a_de("goles"))
+    return sim, info
+
+
+def perfil(p_all, equipo, local, antes, n=10):
+    """Perfil del equipo en su condicion (ultimos n partidos): posesion, pases, precision, remates/arco/corners hechos y concedidos."""
+    c = _hist(p_all, equipo, local, antes, n)
+    if c.empty:
+        return {}
+    yo, el = ("local", "visitante") if local else ("visitante", "local")
+
+    def m(col):
+        v = pd.to_numeric(c[col], errors="coerce").dropna()
+        return round(float(v.mean()), 1) if len(v) >= 3 else np.nan
+    pt, pp = pd.to_numeric(c[f"pases_total_{yo}"], errors="coerce"), pd.to_numeric(c[f"pases_precisos_{yo}"], errors="coerce")
+    ok = pt.notna() & pp.notna() & (pt > 0)
+    return dict(n=len(c), posesion=m(f"posesion_{yo}"), pases=m(f"pases_total_{yo}"),
+                precision=round(float((pp[ok] / pt[ok]).mean() * 100), 1) if ok.sum() >= 3 else np.nan,
+                remates=m(f"tiros_total_{yo}"), remates_concedidos=m(f"tiros_total_{el}"),
+                arco=m(f"tiros_arco_{yo}"), arco_concedidos=m(f"tiros_arco_{el}"),
+                corners=m(f"corners_{yo}"), corners_concedidos=m(f"corners_{el}"))
+
+
+def texto_perfil(nombre, cond, p):
+    if not p:
+        return f"{nombre} ({cond}): sin datos"
+    f = lambda v, s="": "s/d" if v is None or (isinstance(v, float) and np.isnan(v)) else f"{v:g}{s}"  # noqa: E731
+    return (f"{nombre} ({cond}, {p['n']}p): pos {f(p['posesion'], '%')} | pases {f(p['pases'])} ({f(p['precision'], '%')}) | "
+            f"remates {f(p['remates'])}/{f(p['remates_concedidos'])} | arco {f(p['arco'])}/{f(p['arco_concedidos'])} | "
+            f"corners {f(p['corners'])}/{f(p['corners_concedidos'])}")

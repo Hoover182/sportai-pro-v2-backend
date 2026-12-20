@@ -1,0 +1,48 @@
+{
+ "E2_pases_propios_remates": {
+  "partidos_eleccion": 677,
+  "partidos_evaluacion": 5337,
+  "parametro": 0.0207,
+  "mejora": 0.00471,
+  "ic90": [
+   0.00342,
+   0.00609
+  ],
+  "estado": "ENTRA"
+ },
+ "E3_split_remates": {
+  "partidos_eleccion": 969,
+  "partidos_evaluacion": 5544,
+  "parametro": -0.0299,
+  "estado": "cerrada sin evaluar (signo contrario o muy chico)"
+ },
+ "E4_rival_goles_equipo": {
+  "partidos_eleccion": 1025,
+  "partidos_evaluacion": 6641,
+  "parametro": -0.1185,
+  "mejora": 0.00436,
+  "ic90": [
+   0.00266,
+   0.00603
+  ],
+  "estado": "ENTRA"
+ },
+ "E5_rival_corners_equipo": {
+  "partidos_eleccion": 962,
+  "partidos_evaluacion": 6140,
+  "parametro": -0.1148,
+  "mejora": 0.00925,
+  "ic90": [
+   0.0051,
+   0.01333
+  ],
+  "estado": "ENTRA"
+ },
+ "E6_pases_propios_corners": {
+  "partidos_eleccion": 673,
+  "partidos_evaluacion": 5294,
+  "parametro": 0.0049,
+  "estado": "cerrada sin evaluar (signo contrario o muy chico)",
+  "base_con_E5": true
+ }
+}

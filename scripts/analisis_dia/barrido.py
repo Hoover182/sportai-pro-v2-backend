@@ -154,7 +154,7 @@ def main():
         print(f"  {k:18s} pasan {int(b[k].sum()):5d}")
     ok = b[b.pasa].sort_values(["ev_cons", "p_cons"], ascending=False)
     print(f"PASAN TODOS LOS FILTROS: {len(ok)}")
-    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "cuota_b365", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle"]
+    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "cuota_b365", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil"]
     with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
         print(ok[cols].head(25).to_string(index=False))
         casi = b[(~b.pasa) & (b.n_filtros == len(fc) - 1)].sort_values("ev_cons", ascending=False)
@@ -186,7 +186,7 @@ def _tasa(v, sentido, ln):
 
 def chequeo_estilo(b):
     c = pd.read_csv(os.path.join(ANALISTA, "futbol_partidos.csv"), low_memory=False)
-    c = c[(c.fecha >= TEMPORADA) & c.estado.isin(["FT", "AET", "PEN"])]
+    c = c[(c.fecha >= TEMPORADA) & c.estado.isin(["FT", "AET", "PEN"])].sort_values("fecha")
     est, lec, det = [], [], []
     for r in b.itertuples():
         ap = str(r.apuesta)
@@ -228,7 +228,21 @@ def chequeo_estilo(b):
         else:
             lec.append("ok")
         det.append(d)
-    return b.assign(EST_tasa=est, EST_lectura=lec, EST_detalle=det, F8_estilo=[x != "CONTRADICE FUERTE" for x in lec])
+    # fila de estilo por partido (perfil de cada equipo en su condicion; hecho/concedido)
+    import estilo as ESTILO
+    ahora = pd.Timestamp.now(tz="UTC")
+    cache, perf = {}, []
+    for part in b.partido:
+        if part not in cache:
+            if " - " in str(part):
+                l, v = str(part).split(" - ", 1)
+                cache[part] = ESTILO.texto_perfil(l, "local", ESTILO.perfil(c, l, True, ahora)) + " || " + \
+                    ESTILO.texto_perfil(v, "visitante", ESTILO.perfil(c, v, False, ahora))
+            else:
+                cache[part] = ""
+        perf.append(cache[part])
+    return b.assign(EST_tasa=est, EST_lectura=lec, EST_detalle=det, EST_perfil=perf,
+                    F8_estilo=[x != "CONTRADICE FUERTE" for x in lec])
 
 
 # ------------------------------------------------ modo SOÑADORA (Hoover 19/12: "los mismos filtros, pero menos exigentes";

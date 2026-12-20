@@ -1,0 +1,3483 @@
+equipo,partidos,con_pases,liga,condicion,con_estilo
+ Kahramanmaraş İstiklal Spor,9,0,2. Lig Turquia,local,False
+1. FC Kaiserslautern,1,1,DFB Pokal,local,False
+1. FC Köln,8,8,Bundesliga,local,True
+12 Bingölspor,7,0,2. Lig Turquia,local,False
+1461 Trabzon FK,9,0,2. Lig Turquia,local,False
+1899 Hoffenheim,11,10,Bundesliga,local,True
+1º Dezembro,1,0,Taça de Portugal,local,False
+2 de Mayo,3,3,Division Profesional - Clausura,local,False
+24 Erzincanspor,9,0,2. Lig Turquia,local,False
+68 Aksaray Belediyespor,9,0,2. Lig Turquia,local,False
+A. Italiano,8,7,Primera Division Chile,local,True
+ABB,15,10,Primera Division Bolivia,local,True
+ABC,3,0,Serie D Brasil,local,False
+AC Horsens,2,2,Superliga Denmark,local,False
+AC Milan,11,10,Serie A,local,True
+AC Oulu,1,1,Veikkausliiga Finland,local,False
+ACV,3,1,KNVB Beker,local,False
+AD Ceuta FC,1,0,Copa del Rey,local,False
+AD Fornos Algodres,1,0,Taça de Portugal,local,False
+AD Marco 09,7,0,Liga 3 Portugal,local,False
+AD Nogueirense,1,0,Taça de Portugal,local,False
+ADO '20,1,0,KNVB Beker,local,False
+ADO Den Haag,7,7,Eredivisie,local,True
+ADT,9,8,Primera Division Peru,local,True
+AEK Athens FC,13,10,Super League 1 Greece,local,True
+AEK Larnaca,3,2,1. Division Cyprus,local,False
+AF Elbasani,1,0,Superliga Albania,local,False
+AFC '34,1,0,KNVB Beker,local,False
+AFC Amsterdam,1,0,KNVB Beker,local,False
+AFC Dunstable,1,0,FA Cup,local,False
+AFC Emley,2,0,FA Cup,local,False
+AFC Fylde,2,1,FA Cup,local,False
+AFC Hornchurch,1,0,FA Cup,local,False
+AFC Portchester,1,0,FA Cup,local,False
+AFC Rushden & Diamonds,3,0,FA Cup,local,False
+AFC Stoneham,1,0,FA Cup,local,False
+AFC Telford United,1,0,FA Cup,local,False
+AFC Totton,1,0,FA Cup,local,False
+AFC Wimbledon,1,1,EFL Cup Inglaterra,local,False
+AIK Stockholm,1,1,Allsvenskan Sweden,local,False
+AL Masry,8,6,Premier League Egipto,local,True
+AS Roma,10,10,Serie A,local,True
+AS Trencin,1,1,Super Liga Slovakia,local,False
+ASA,4,0,Serie D Brasil,local,False
+ASPTT Dijon,1,0,Coupe de France,local,False
+ATC 65,1,0,KNVB Beker,local,False
+AVS,3,0,Taça de Portugal,local,False
+AZ Alkmaar,11,11,Eredivisie,local,True
+Aalesund,1,1,Eliteserien Norway,local,False
+Aarhus,15,13,Superliga Denmark,local,True
+Aarhus Fremad,1,0,DBU Pokalen Denmark,local,False
+Aberdeen,1,1,Premiership Scotland,local,False
+Abha,8,8,Pro League Arabia,local,True
+Abu Qair Semad,6,5,Premier League Egipto,local,True
+Academica,1,0,Taça de Portugal,local,False
+Academico Viseu,7,7,Primeira Liga,local,True
+Académico do Fundão,1,0,Taça de Portugal,local,False
+Acassuso,9,0,Primera Nacional Argentina,local,False
+Accrington ST,1,0,EFL Cup Inglaterra,local,False
+Achilles Veen,1,0,KNVB Beker,local,False
+Adana 01 FK,10,0,2. Lig Turquia,local,False
+Adana Adaletgucu,1,0,Turkiye Kupasi,local,False
+Adana Demirspor,8,0,2. Lig Turquia,local,False
+Adanaspor,1,0,Turkiye Kupasi,local,False
+Afyonkarahisarspor,1,0,Turkiye Kupasi,local,False
+Agropecuario,8,0,Primera Nacional Argentina,local,False
+Ajax,16,16,Eredivisie,local,True
+Aktobe,1,0,Premier League Kazakhstan,local,False
+Al Ahly,7,6,Premier League Egipto,local,True
+Al Anwar,8,0,Division 1 Arabia Saudita,local,False
+Al Bukayriyah,9,0,Division 1 Arabia Saudita,local,False
+Al Diriyah,8,8,Pro League Arabia,local,True
+Al Ittihad,5,5,Premier League Egipto,local,True
+Al Jabalain,7,0,Division 1 Arabia Saudita,local,False
+Al Jandal,8,0,Division 1 Arabia Saudita,local,False
+Al Jeel,6,0,Division 1 Arabia Saudita,local,False
+Al Khaleej Saihat,8,8,Pro League Arabia,local,True
+Al Kholood,7,7,Pro League Arabia,local,True
+Al Najma,7,0,Division 1 Arabia Saudita,local,False
+Al Okhdood,7,0,Division 1 Arabia Saudita,local,False
+Al Orubah,7,0,Division 1 Arabia Saudita,local,False
+Al Riyadh,7,7,Pro League Arabia,local,True
+Al Saqer,8,0,Division 1 Arabia Saudita,local,False
+Al Shabab,9,9,Pro League Arabia,local,True
+Al Taawon,8,8,Pro League Arabia,local,True
+Al Taee,8,0,Division 1 Arabia Saudita,local,False
+Al Ula,7,0,Division 1 Arabia Saudita,local,False
+Al Wehda Club,8,0,Division 1 Arabia Saudita,local,False
+Al Zulfi,7,0,Division 1 Arabia Saudita,local,False
+Al-Adalah,8,0,Division 1 Arabia Saudita,local,False
+Al-Ahli Jeddah,8,8,Pro League Arabia,local,True
+Al-Ettifaq,8,8,Pro League Arabia,local,True
+Al-Faisaly FC,9,8,Pro League Arabia,local,True
+Al-Fateh,8,8,Pro League Arabia,local,True
+Al-Fayha,8,8,Pro League Arabia,local,True
+Al-Hazm,8,8,Pro League Arabia,local,True
+Al-Hilal Saudi FC,8,8,Pro League Arabia,local,True
+Al-Ittihad FC,7,7,Pro League Arabia,local,True
+Al-Nassr,8,8,Pro League Arabia,local,True
+Al-Qadisiyah FC,8,8,Pro League Arabia,local,True
+Al-Raed,7,0,Division 1 Arabia Saudita,local,False
+Alanyaspor,8,7,Super Lig Turquia,local,True
+Alashkert,1,0,Conference League,local,False
+Alaves,8,8,La Liga,local,True
+Albacete,1,0,Copa del Rey,local,False
+Albion FC,10,0,Primera Division Uruguay,local,False
+Alcains,2,0,Taça de Portugal,local,False
+Alcazar,2,0,Copa del Rey,local,False
+Alcochetense,3,0,Taça de Portugal,local,False
+Alcoyano,1,0,Copa del Rey,local,False
+Aldershot Town,1,0,FA Cup,local,False
+Aldosivi,9,8,Liga Profesional Argentina,local,True
+Alebrijes de Oaxaca,8,2,Liga de Expansion MX,local,False
+Alfreton Town,1,0,FA Cup,local,False
+Alianza Atletico,10,9,Primera Division Peru,local,True
+Alianza Lima,10,9,Primera Division Peru,local,True
+Alianza Valledupar,10,10,Liga Colombia,local,True
+Aliağa FAŞ,8,0,2. Lig Turquia,local,False
+All Boys,8,0,Primera Nacional Argentina,local,False
+Almagro,8,0,Primera Nacional Argentina,local,False
+Almere City FC,1,1,Eerste Divisie,local,False
+Almeria,2,1,Copa del Rey,local,False
+Almirante Brown,8,0,Primera Nacional Argentina,local,False
+Alpendorada,2,0,Taça de Portugal,local,False
+Altay,1,0,Premier League Kazakhstan,local,False
+Altglienicke,1,1,DFB Pokal,local,False
+Altrincham,2,1,FA Cup,local,False
+Aluminij,3,0,1. SNL Slovenia,local,False
+Alvechurch,3,0,FA Cup,local,False
+Alverca,8,7,Primeira Liga,local,True
+Always Ready,18,10,Primera Division Bolivia,local,True
+Amasyaspor 1968,1,0,Turkiye Kupasi,local,False
+Amed,10,9,Super Lig Turquia,local,True
+America de Cali,17,13,Liga Colombia,local,True
+America-RN,1,0,Serie D Brasil,local,False
+Amnéville,1,0,Coupe de France,local,False
+Amora,1,0,Taça de Portugal,local,False
+Amorebieta,2,1,Copa del Rey,local,False
+Anadolu Üniversitesi,3,0,Turkiye Kupasi,local,False
+Anaitasuna,2,1,Copa del Rey,local,False
+Anderlecht,13,11,Pro League Belgica,local,True
+Anderlecht W,6,0,Copa Belgica,local,False
+Angers,9,8,Ligue 1,local,True
+Ankara Demirspor,8,0,2. Lig Turquia,local,False
+Ankaragücü,9,0,2. Lig Turquia,local,False
+Ankaraspor,9,0,2. Lig Turquia,local,False
+Anorthosis,2,1,1. Division Cyprus,local,False
+Anstey Nomads,2,0,FA Cup,local,False
+Antalyaspor,1,0,Turkiye Kupasi,local,False
+Antequera,3,1,Copa del Rey,local,False
+Antofagasta,2,0,Copa Chile,local,False
+Antwerp,8,8,Pro League Belgica,local,True
+Anzoátegui FC,6,0,Primera Division Venezuela,local,False
+Ançã,1,0,Taça de Portugal,local,False
+Apollon Limassol,3,1,Conference League,local,False
+Ararat,1,0,Premier League Armenia,local,False
+Ararat-Armenia,12,3,Premier League Armenia,local,False
+Araz,1,0,Premyer Liqa Azerbaijan,local,False
+Arda Kardzhali,1,0,First League Bulgaria,local,False
+Arezzo,1,0,Coppa Italia,local,False
+Argentino Rosario,7,0,Primera C Argentina,local,False
+Argentinos JRS,8,8,Liga Profesional Argentina,local,True
+Aris,1,1,1. Division Cyprus,local,False
+Aris Thessalonikis,1,1,Super League 1 Greece,local,False
+Arnavutköy Belediyespor,8,0,2. Lig Turquia,local,False
+Arosa,4,2,Copa del Rey,local,False
+Arouca,6,6,Primeira Liga,local,True
+Arsenal,11,11,Premier League,local,True
+Artis,4,3,Czech Liga Czech-Republic,local,False
+Ascoli,1,0,Coppa Italia,local,False
+Ascot United,1,0,FA Cup,local,False
+Asteras Tripolis,2,2,Super League 1 Greece,local,False
+Aston Villa,11,11,Premier League,local,True
+Asyut Petrol,7,6,Premier League Egipto,local,True
+Atalanta,12,12,Serie A,local,True
+Atert Bissen,2,1,Conference League,local,False
+Atherton Collieries,2,0,FA Cup,local,False
+Athletic Club,8,8,La Liga,local,True
+Atlanta,10,0,Primera Nacional Argentina,local,False
+Atlanta United FC,9,9,MLS,local,True
+Atlante FC,8,8,Liga MX,local,True
+Atlas,10,10,Liga MX,local,True
+Atlas Paillade,1,0,Coupe de France,local,False
+Atletico Atlas,7,0,Primera C Argentina,local,False
+Atletico Calatayud,2,0,Copa del Rey,local,False
+Atletico DE Rafaela,8,0,Primera Nacional Argentina,local,False
+Atletico Grau,10,9,Primera Division Peru,local,True
+Atletico Madrid,12,11,La Liga,local,True
+Atletico Mitre,9,0,Primera Nacional Argentina,local,False
+Atletico Nacional,17,13,Liga Colombia,local,True
+Atletico Paranaense,10,10,Brasileirao,local,True
+Atletico San Luis,9,9,Liga MX,local,True
+Atletico Torque,14,3,Primera Division Uruguay,local,False
+Atletico Tucuman,10,8,Liga Profesional Argentina,local,True
+Atletico-MG,18,18,Brasileirao,local,True
+Atlètic Club d'Escaldes,1,0,Conference League,local,False
+Atlético Baleares,1,0,Copa del Rey,local,False
+Atlético CP,9,0,Liga 3 Portugal,local,False
+Atlético Malveira,1,0,Taça de Portugal,local,False
+Atlético Melilla,1,0,Copa del Rey,local,False
+Atlético Paso,2,1,Copa del Rey,local,False
+Atlético Tordesillas,1,0,Copa del Rey,local,False
+Atromitos,1,1,Super League 1 Greece,local,False
+Aucas,11,11,Liga Pro Ecuador,local,True
+Auda,3,0,Conference League,local,False
+Auriense,2,0,Copa del Rey,local,False
+Aurora,16,11,Primera Division Bolivia,local,True
+Aurskog Finstadbru,1,0,NM Cupen Norway,local,False
+Austin,9,9,MLS,local,True
+Austria Lustenau,2,1,Bundesliga Austria,local,False
+Austria Vienna,6,6,Conference League,local,True
+Auxerre,7,7,Ligue 1,local,True
+Aveley,2,0,FA Cup,local,False
+Avenir Foot Lozère,2,0,Coupe de France,local,False
+Avro,1,0,FA Cup,local,False
+Ağrı 1970,1,0,Turkiye Kupasi,local,False
+BK Hacken,1,1,Allsvenskan Sweden,local,False
+BKMA,1,0,Premier League Armenia,local,False
+BSC Young Boys,1,1,Super League Switzerland,local,False
+BSK Banja Luka,1,1,Premijer Liga Bosnia,local,False
+Badajoz,1,0,Copa del Rey,local,False
+Baffins Milton Rovers,1,0,FA Cup,local,False
+Bahia,10,10,Brasileirao,local,True
+Bahlinger SC,1,1,DFB Pokal,local,False
+Balagne,1,0,Coupe de France,local,False
+Ballkani,2,0,Conference League,local,False
+Balma,1,0,Coupe de France,local,False
+Balıkesirspor,2,0,Turkiye Kupasi,local,False
+Bamber Bridge,1,0,FA Cup,local,False
+Banbury United,1,0,FA Cup,local,False
+Bandırmaspor,1,0,Turkiye Kupasi,local,False
+Banfield,10,8,Liga Profesional Argentina,local,True
+Banga,1,0,A Lyga Lithuania,local,False
+Baník Ostrava,3,3,Czech Liga Czech-Republic,local,False
+Barcelona,12,12,La Liga,local,True
+Barcelona SC,12,12,Liga Pro Ecuador,local,True
+Barendrecht,1,1,KNVB Beker,local,False
+Barnet,1,0,FA Cup,local,False
+Barnsley,3,2,EFL Cup Inglaterra,local,False
+Barracas Central,8,8,Liga Profesional Argentina,local,True
+Barranquilla,3,0,Copa Colombia,local,False
+Barrow,2,0,FA Cup,local,False
+Barton Town Old Boys,3,0,FA Cup,local,False
+Basingstoke Town,1,0,FA Cup,local,False
+Bate Borisov,2,1,Conference League,local,False
+Bath City,1,0,FA Cup,local,False
+Batman Petrolspor,1,0,Turkiye Kupasi,local,False
+Bayburtspor,1,0,Turkiye Kupasi,local,False
+Bayer Leverkusen,11,11,Bundesliga,local,True
+Bayern München,13,12,Bundesliga,local,True
+Bayonne,2,0,Coupe de France,local,False
+Baztán,1,0,Copa del Rey,local,False
+Başakşehir,10,10,Super Lig Turquia,local,True
+Be Quick 1887,1,0,KNVB Beker,local,False
+Bedem Ivankovo,1,0,Cup Croatia,local,False
+Bedford Town,3,0,FA Cup,local,False
+Beerschot VA,1,1,Challenger Pro League,local,False
+Beira-Mar,2,0,Taça de Portugal,local,False
+Beitar Jerusalem,2,1,Conference League,local,False
+Belgrano Cordoba,8,8,Liga Profesional Argentina,local,True
+Belper Town,1,0,FA Cup,local,False
+Beltinci,1,0,Cup Slovenia,local,False
+Benevento,1,0,Coppa Italia,local,False
+Benfica,15,11,Primeira Liga,local,True
+Berazategui,11,0,Primera C Argentina,local,False
+Berkhamsted,1,0,FA Cup,local,False
+Beyoğlu Yeni Çarşı,8,0,2. Lig Turquia,local,False
+Beşiktaş,14,12,Super Lig Turquia,local,True
+Bicskei,1,0,Magyar Kupa Hungary,local,False
+Biesheim,1,0,Coupe de France,local,False
+Bigaspor,1,0,Turkiye Kupasi,local,False
+Biggleswade Town,1,0,FA Cup,local,False
+Billericay Town,1,0,FA Cup,local,False
+Birmingham,1,1,EFL Cup Inglaterra,local,False
+Bishop Auckland,1,0,FA Cup,local,False
+Bishop's Cleeve,2,0,FA Cup,local,False
+Bishop's Stortford,1,0,FA Cup,local,False
+Bitlis Özgüzelderespor,3,0,Turkiye Kupasi,local,False
+Blackburn,1,1,EFL Cup Inglaterra,local,False
+Blackpool,1,1,EFL Cup Inglaterra,local,False
+Blooming,16,12,Primera Division Bolivia,local,True
+Boca Juniors,14,13,Liga Profesional Argentina,local,True
+Bodo/Glimt,12,12,Eliteserien Norway,local,True
+Bodrum FK,1,0,Turkiye Kupasi,local,False
+Bogota FC,1,0,Copa Colombia,local,False
+Bohemians,2,1,Conference League,local,False
+Bohemians 1905,3,3,Czech Liga Czech-Republic,local,False
+Boldmere St. Michaels,1,0,FA Cup,local,False
+Bologna,8,7,Serie A,local,True
+Boluspor,1,0,Turkiye Kupasi,local,False
+Bolívar,18,13,Primera Division Bolivia,local,True
+Bombarralense,1,0,Taça de Portugal,local,False
+Borac Banja Luka,14,9,Premijer Liga Bosnia,local,True
+Boreham Wood,2,0,FA Cup,local,False
+Borussia Dortmund,12,12,Bundesliga,local,True
+Borussia Mönchengladbach,8,8,Bundesliga,local,True
+Boston River,7,0,Primera Division Uruguay,local,False
+Boston United,1,0,FA Cup,local,False
+Botafogo,13,13,Brasileirao,local,True
+Botev Plovdiv,2,0,First League Bulgaria,local,False
+Botev Vratsa,1,0,First League Bulgaria,local,False
+Boulay,1,0,Coupe de France,local,False
+Boulazac,1,0,Coupe de France,local,False
+Bourg-en-bresse 01,2,0,Coupe de France,local,False
+Bourne Town,1,0,FA Cup,local,False
+Bournemouth,13,13,Premier League,local,True
+Brabrand,1,0,DBU Pokalen Denmark,local,False
+Brackley Town,2,0,FA Cup,local,False
+Bradford,5,4,EFL Cup Inglaterra,local,False
+Bradford (Park Avenue),1,0,FA Cup,local,False
+Bragança,1,0,Taça de Portugal,local,False
+Braintree,1,0,FA Cup,local,False
+Brann,13,10,Eliteserien Norway,local,True
+Brantham Athletic,1,0,FA Cup,local,False
+Bravo,2,0,Conference League,local,False
+Brentford,9,9,Premier League,local,True
+Brentwood Town,2,0,FA Cup,local,False
+Bressuire,2,0,Coupe de France,local,False
+Brighton,11,11,Premier League,local,True
+Brinje-Grosuplje,1,0,1. SNL Slovenia,local,False
+Bristol City,1,1,EFL Cup Inglaterra,local,False
+Bristol Rovers,3,2,FA Cup,local,False
+Brito,1,0,Taça de Portugal,local,False
+Brive,1,0,Coupe de France,local,False
+Brixham,1,0,FA Cup,local,False
+Broadfields United,1,0,FA Cup,local,False
+Brodd,1,0,NM Cupen Norway,local,False
+Bromley,2,1,EFL Cup Inglaterra,local,False
+Bromsgrove Sporting,2,0,FA Cup,local,False
+Brondby,3,3,Superliga Denmark,local,False
+Bucaramanga,14,13,Liga Colombia,local,True
+Bucaspor 1928,1,0,Turkiye Kupasi,local,False
+Buckhurst Hill,1,0,FA Cup,local,False
+Burgess Hill Town,1,0,FA Cup,local,False
+Burnley,2,2,EFL Cup Inglaterra,local,False
+Bursa Yıldırımspor,1,0,Turkiye Kupasi,local,False
+Burton Albion,2,1,FA Cup,local,False
+Bury,4,0,FA Cup,local,False
+Bury Town,1,0,FA Cup,local,False
+Buxerolles,1,0,Coupe de France,local,False
+Buxton,2,0,FA Cup,local,False
+Bærum,1,0,NM Cupen Norway,local,False
+CA Estudiantes,8,0,Primera Nacional Argentina,local,False
+CA La Paz,11,3,Liga de Expansion MX,local,False
+CD Coria,1,0,Copa del Rey,local,False
+CD San Jose,1,0,Copa del Rey,local,False
+CDS Tampico Madero,7,0,Liga de Expansion MX,local,False
+CF Benfica,1,0,Taça de Portugal,local,False
+CF Montreal,12,11,MLS,local,True
+CF Os Belenenses,8,0,Liga 3 Portugal,local,False
+CF Pachuca,9,9,Liga MX,local,True
+CFR 1907 Cluj,3,1,Conference League,local,False
+CPB Brequigny,1,0,Coupe de France,local,False
+CSA,3,0,Serie D Brasil,local,False
+CSKA 1948,3,2,Conference League,local,False
+CSKA Sofia,12,4,First League Bulgaria,local,False
+Cadiz,8,5,Copa del Rey,local,True
+Caen PTT,1,0,Coupe de France,local,False
+Cagliari,9,9,Serie A,local,True
+Calamocha,1,0,Copa del Rey,local,False
+Caldas,7,0,Liga 3 Portugal,local,False
+Calvo Sotelo,1,0,Copa del Rey,local,False
+Camacha,1,0,Taça de Portugal,local,False
+Cambridge City,3,0,FA Cup,local,False
+Cambridge United,2,2,EFL Cup Inglaterra,local,False
+Cambuur,8,8,Eredivisie,local,True
+Cancún,9,1,Liga de Expansion MX,local,False
+Cannes,2,0,Coupe de France,local,False
+Canuelas,11,0,Primera C Argentina,local,False
+Canvey Island,2,0,FA Cup,local,False
+Carabobo FC,10,0,Primera Division Venezuela,local,False
+Caracas FC,10,1,Primera Division Venezuela,local,False
+Cardiff,2,2,EFL Cup Inglaterra,local,False
+Carlisle,3,0,FA Cup,local,False
+Carroi,1,0,1a Divisió Andorra,local,False
+Carshalton Athletic,1,0,FA Cup,local,False
+Casa Pia,7,7,Primeira Liga,local,True
+Castanet,1,0,Coupe de France,local,False
+Castelbourgeois,1,0,Coupe de France,local,False
+Castellonense,1,0,Copa del Rey,local,False
+Castellón,2,2,Copa del Rey,local,False
+Castrense,1,0,Taça de Portugal,local,False
+Castro Daire,1,0,Taça de Portugal,local,False
+Catanzaro,1,1,Coppa Italia,local,False
+Cazin,1,0,Cup Bosnia,local,False
+Celje,13,4,1. SNL Slovenia,local,False
+Celoricense,1,0,Taça de Portugal,local,False
+Celta Vigo,11,11,La Liga,local,True
+Celtic,12,12,Premiership Scotland,local,True
+Central Ballester,6,0,Primera C Argentina,local,False
+Central Cordoba,8,0,Primera C Argentina,local,False
+Central Cordoba de Santiago,8,8,Liga Profesional Argentina,local,True
+Central Espanol,11,0,Primera Division Uruguay,local,False
+Central Norte,9,0,Primera Nacional Argentina,local,False
+Centro Español,8,0,Primera C Argentina,local,False
+Ceramica Cleopatra,7,6,Premier League Egipto,local,True
+Cercle Brugge,7,7,Pro League Belgica,local,True
+Cerro,9,0,Primera Division Uruguay,local,False
+Cerro Largo,9,0,Primera Division Uruguay,local,False
+Cerro Porteno,4,4,Division Profesional - Clausura,local,False
+Ceuta 6 de Junio,1,0,Copa del Rey,local,False
+Chacarita Juniors,8,0,Primera Nacional Argentina,local,False
+Chaco For Ever,8,0,Primera Nacional Argentina,local,False
+Chalon,1,0,Coupe de France,local,False
+Chambly Thelle FC,1,0,Coupe de France,local,False
+Chambéry,1,0,Coupe de France,local,False
+Chapecoense-sc,11,11,Brasileirao,local,True
+Charleroi,7,7,Pro League Belgica,local,True
+Charlotte,10,10,MLS,local,True
+Chatou,1,0,Coupe de France,local,False
+Chauny,1,0,Coupe de France,local,False
+Chaves,2,0,Friendlies Clubs,local,False
+Chelsea,11,10,Premier League,local,True
+Cheltenham,3,2,FA Cup,local,False
+Cheminots Paray,1,0,Coupe de France,local,False
+Cherno More Varna,1,0,First League Bulgaria,local,False
+Chertsey Town,2,0,FA Cup,local,False
+Cheruy,1,0,Coupe de France,local,False
+Chesham United,3,0,FA Cup,local,False
+Chesterfield,2,0,FA Cup,local,False
+Chicago Fire,10,10,MLS,local,True
+Chichester City,1,0,FA Cup,local,False
+Chico,10,10,Liga Colombia,local,True
+Chippenham Town,2,0,FA Cup,local,False
+Choisy au Bac,1,0,Coupe de France,local,False
+Chorley,1,0,FA Cup,local,False
+Châteaubriant,1,0,Coupe de France,local,False
+Cianorte,1,0,Serie D Brasil,local,False
+Cienciano,11,11,Primera Division Peru,local,True
+Cieza,1,0,Copa del Rey,local,False
+Cinfães,2,0,Taça de Portugal,local,False
+Cirencester Town,1,0,FA Cup,local,False
+Ciudad de Bolívar,9,0,Primera Nacional Argentina,local,False
+Ciudad de Lucena,1,0,Copa del Rey,local,False
+Claira/Laurent,1,0,Coupe de France,local,False
+Claypole,8,0,Primera C Argentina,local,False
+Cleethorpes Town,1,0,FA Cup,local,False
+Clermont Foot,4,3,Coupe de France,local,False
+Club America,10,10,Liga MX,local,True
+Club Atlético Güemes,7,0,Primera Nacional Argentina,local,False
+Club Brugge KV,11,10,Pro League Belgica,local,True
+Club Brugge W,6,0,Copa Belgica,local,False
+Club Deportivo Los Chankas,8,8,Primera Division Peru,local,True
+Club Franciscain,1,0,Coupe de France,local,False
+Club Guarani,6,6,Division Profesional - Clausura,local,True
+Club Nacional,12,1,Primera Division Uruguay,local,False
+Club Queretaro,9,9,Liga MX,local,True
+Club Tijuana,9,9,Liga MX,local,True
+Cobreloa,1,0,Copa Chile,local,False
+Cobresal,8,8,Primera Division Chile,local,True
+Colchester,3,1,FA Cup,local,False
+Colegiales,8,0,Primera Nacional Argentina,local,False
+Coleraine FC,1,0,Conference League,local,False
+Colo Colo,12,7,Primera Division Chile,local,True
+Colon Santa Fe,12,0,Primera Nacional Argentina,local,False
+Colorado Rapids,12,11,MLS,local,True
+Columbus Crew,12,11,MLS,local,True
+Comerciantes Unidos,8,8,Primera Division Peru,local,True
+Como,11,11,Serie A,local,True
+Concarneau,1,0,Coupe de France,local,False
+Concepción,10,8,Primera Division Chile,local,True
+Concord Rangers,1,0,FA Cup,local,False
+Conquense,1,0,Copa del Rey,local,False
+Contres,1,0,Coupe de France,local,False
+Coquimbo Unido,14,8,Primera Division Chile,local,True
+Corinthians,13,13,Brasileirao,local,True
+Coritiba,11,11,Brasileirao,local,True
+Correcaminos Uat,8,1,Liga de Expansion MX,local,False
+Correlhã,1,0,Taça de Portugal,local,False
+Coruxo,1,0,Copa del Rey,local,False
+Corvinul Hunedoara,1,1,Liga I Romania,local,False
+Cournon,1,0,Coupe de France,local,False
+Covadonga,1,0,Copa del Rey,local,False
+Coventry,9,9,Premier League,local,True
+Coventry United,1,0,FA Cup,local,False
+Cracovia Krakow,1,1,Ekstraklasa Poland,local,False
+Cray Wanderers,5,1,FA Cup,local,False
+Cremonese,1,1,Coppa Italia,local,False
+Crewe,3,2,EFL Cup Inglaterra,local,False
+Croix Football IC,1,0,Coupe de France,local,False
+Crowborough Athletic,3,0,FA Cup,local,False
+Cruz Azul,11,11,Liga MX,local,True
+Cruz Azul Hidalgo,7,0,Liga de Expansion MX,local,False
+Cruzeiro,12,12,Brasileirao,local,True
+Crystal Palace,12,12,Premier League,local,True
+Csikszereda,1,1,Liga I Romania,local,False
+Cuarte,1,0,Copa del Rey,local,False
+Cucuta,10,10,Liga Colombia,local,True
+Cultural Leonesa,1,0,Copa del Rey,local,False
+Curico Unido,1,0,Copa Chile,local,False
+Curzon Ashton,1,0,FA Cup,local,False
+Cusco,9,9,Primera Division Peru,local,True
+D. La Serena,7,7,Primera Division Chile,local,True
+D. Puerto Montt,2,0,Copa Chile,local,False
+DC United,10,10,MLS,local,True
+DEAC,1,0,Magyar Kupa Hungary,local,False
+Dagenham & Redbridge,1,0,FA Cup,local,False
+Damac,8,0,Division 1 Arabia Saudita,local,False
+Danubio,8,0,Primera Division Uruguay,local,False
+Dartford,2,0,FA Cup,local,False
+De Graafschap,3,1,Friendlies Clubs,local,False
+De Treffers,1,1,KNVB Beker,local,False
+Debreceni VSC,2,2,Conference League,local,False
+Defensa Y Justicia,9,9,Liga Profesional Argentina,local,True
+Defensor Sporting,10,0,Primera Division Uruguay,local,False
+Defensores De Belgrano,8,0,Primera Nacional Argentina,local,False
+Defensores Glew,1,0,Primera C Argentina,local,False
+Defensores de Cambaceres,7,0,Primera C Argentina,local,False
+Delfin SC,11,11,Liga Pro Ecuador,local,True
+Den Bosch,1,1,Eerste Divisie,local,False
+Denizli İYG,1,0,Turkiye Kupasi,local,False
+Deportes Iquique,2,0,Copa Chile,local,False
+Deportes Limache,8,8,Primera Division Chile,local,True
+Deportes Santa Cruz,1,0,Copa Chile,local,False
+Deportes Tolima,11,10,Liga Colombia,local,True
+Deportiva Minera,1,0,Copa del Rey,local,False
+Deportivo Cali,11,11,Liga Colombia,local,True
+Deportivo Cuenca,11,11,Liga Pro Ecuador,local,True
+Deportivo Español,9,0,Primera C Argentina,local,False
+Deportivo Garcilaso,8,8,Primera Division Peru,local,True
+Deportivo La Coruna,9,8,La Liga,local,True
+Deportivo La Guaira,10,0,Primera Division Venezuela,local,False
+Deportivo Madryn,11,0,Primera Nacional Argentina,local,False
+Deportivo Maipu,8,0,Primera Nacional Argentina,local,False
+Deportivo Maldonado,9,0,Primera Division Uruguay,local,False
+Deportivo Moron,10,0,Primera Nacional Argentina,local,False
+Deportivo Muñiz,7,0,Primera C Argentina,local,False
+Deportivo Paraguayo,7,0,Primera C Argentina,local,False
+Deportivo Pasto,11,9,Liga Colombia,local,True
+Deportivo Pereira,10,10,Liga Colombia,local,True
+Deportivo Recoleta,5,5,Division Profesional - Clausura,local,True
+Deportivo Riestra,10,8,Liga Profesional Argentina,local,True
+Deportivo Tachira FC,11,0,Primera Division Venezuela,local,False
+Derby,1,1,EFL Cup Inglaterra,local,False
+Derry City,2,0,Conference League,local,False
+Dersimspor,1,0,Turkiye Kupasi,local,False
+Desborough Town,1,0,FA Cup,local,False
+Deutschlandsberger SC,1,0,Cup Austria,local,False
+Dečić,1,0,Conference League,local,False
+Dijon,1,0,Coupe de France,local,False
+Dila,2,0,Conference League,local,False
+Dinamo Batumi,1,0,Erovnuli Liga Georgia,local,False
+Dinamo Minsk,2,0,Conference League,local,False
+Dinamo Tbilisi,3,0,Conference League,local,False
+Dinamo Tirana,4,0,Conference League,local,False
+Dinamo Zagreb,13,12,HNL Croatia,local,True
+Djurgardens IF,1,1,Allsvenskan Sweden,local,False
+Don Benito,1,0,Copa del Rey,local,False
+Doncaster,1,1,EFL Cup Inglaterra,local,False
+Dongen,1,0,KNVB Beker,local,False
+Dorados,8,0,Liga de Expansion MX,local,False
+Dorchester Town,1,0,FA Cup,local,False
+Dorking Wanderers,2,0,FA Cup,local,False
+Dover,5,1,FA Cup,local,False
+Drita,3,0,Conference League,local,False
+Dukagjini,1,1,Conference League,local,False
+Dukla Banská Bystrica,1,1,Super Liga Slovakia,local,False
+Dukla Praha,1,0,Cup Czech-Republic,local,False
+Dulwich Hamlet,2,0,FA Cup,local,False
+Dunajska Streda,3,2,Conference League,local,False
+Dunav Ruse,1,0,First League Bulgaria,local,False
+Dundee,1,1,Premiership Scotland,local,False
+Dundee Utd,2,1,Premiership Scotland,local,False
+Dunkerque,1,0,Coupe de France,local,False
+Dunston UTS,1,0,FA Cup,local,False
+Durango,8,1,Liga de Expansion MX,local,False
+Dynamo Dresden,1,1,DFB Pokal,local,False
+Dynamo Kyiv,2,0,Europa League,local,False
+Düzcespor,1,0,Turkiye Kupasi,local,False
+EVV,1,0,KNVB Beker,local,False
+Eastbourne Borough,1,0,FA Cup,local,False
+Eastleigh,2,0,FA Cup,local,False
+Ebbsfleet United,1,0,FA Cup,local,False
+Eemdijk,1,0,KNVB Beker,local,False
+Egham Town,1,0,FA Cup,local,False
+Egnatia Rrogozhinë,15,3,Superliga Albania,local,False
+Eintracht Braunschweig,1,1,DFB Pokal,local,False
+Eintracht Frankfurt,7,7,Bundesliga,local,True
+Eintracht Trier,1,1,DFB Pokal,local,False
+El Geish,7,6,Premier League Egipto,local,True
+El Gouna FC,8,6,Premier League Egipto,local,True
+El Mokawloon,7,5,Premier League Egipto,local,True
+El Porvenir,6,0,Primera C Argentina,local,False
+Elazığspor,9,0,2. Lig Turquia,local,False
+Elche,8,8,La Liga,local,True
+Eldense,1,0,Copa del Rey,local,False
+Elinkwijk,1,0,KNVB Beker,local,False
+Emelec,8,8,Liga Pro Ecuador,local,True
+Emmen,1,1,KNVB Beker,local,False
+Energie Cottbus,1,1,DFB Pokal,local,False
+England,1,1,Mundial 2026,local,False
+Enppi,8,6,Premier League Egipto,local,True
+Envigado,2,0,Copa Colombia,local,False
+Epinal,2,0,Coupe de France,local,False
+Epitsentr Dunayivtsi,1,0,Premier League Ukraine,local,False
+Erbaaspor,8,0,2. Lig Turquia,local,False
+Ermesinde,1,0,Taça de Portugal,local,False
+Erzgebirge Aue,1,1,DFB Pokal,local,False
+Erzurumspor FK,9,8,Super Lig Turquia,local,True
+Esbjerg,1,0,DBU Pokalen Denmark,local,False
+Eskişehirspor,2,0,Turkiye Kupasi,local,False
+Espanyol,8,8,La Liga,local,True
+Esperança d'Andorra,1,0,1a Divisió Andorra,local,False
+Estac Troyes,7,7,Ligue 1,local,True
+Estoril,8,7,Primeira Liga,local,True
+Estrela,9,7,Primeira Liga,local,True
+Estrela Calheta,1,0,Taça de Portugal,local,False
+Estrella Del Sur,11,0,Primera C Argentina,local,False
+Estudiantes L.P.,12,11,Liga Profesional Argentina,local,True
+Estudiantes de Merida FC,7,0,Primera Division Venezuela,local,False
+Estudiantes de Rio Cuarto,8,8,Liga Profesional Argentina,local,True
+Etimesgut SK,1,0,Turkiye Kupasi,local,False
+Etoile Matoury,1,0,Coupe de France,local,False
+Europa Fc,2,1,Copa del Rey,local,False
+Europa Point,1,0,Premier Division Gibraltar,local,False
+Everton,9,9,Premier League,local,True
+Everton de Vina,8,7,Primera Division Chile,local,True
+Excelsior,7,7,Eredivisie,local,True
+Excelsior '31,3,2,KNVB Beker,local,False
+Excelsior Maassluis,1,1,KNVB Beker,local,False
+Exeter City,1,0,FA Cup,local,False
+Exmouth,2,0,FA Cup,local,False
+Extremadura 1924,1,1,Copa del Rey,local,False
+Eyüpspor,9,8,Super Lig Turquia,local,True
+FBC Melgar,8,8,Primera Division Peru,local,True
+FC 's-Gravenzande,1,0,KNVB Beker,local,False
+FC 2 Rives 82,2,0,Coupe de France,local,False
+FC Andorra,1,0,Copa del Rey,local,False
+FC Astana,2,0,Conference League,local,False
+FC Augsburg,7,7,Bundesliga,local,True
+FC Bacau,1,0,Cupa României Romania,local,False
+FC Basel 1893,1,1,Super League Switzerland,local,False
+FC Cajamarca,9,9,Primera Division Peru,local,True
+FC Carl Zeiss Jena,1,1,DFB Pokal,local,False
+FC Cartagena,2,1,Copa del Rey,local,False
+FC Cincinnati,11,11,MLS,local,True
+FC Copenhagen,14,13,Superliga Denmark,local,True
+FC Dallas,10,10,MLS,local,True
+FC Eindhoven,2,2,KNVB Beker,local,False
+FC Halifax Town,1,0,FA Cup,local,False
+FC Heidenheim,2,1,Friendlies Clubs,local,False
+FC Iberia 1999,12,3,Erovnuli Liga Georgia,local,False
+FC Juarez,9,9,Liga MX,local,True
+FC Kharkiv,1,0,Premier League Ukraine,local,False
+FC Levadia Tallinn,2,0,Conference League,local,False
+FC Lugano,13,13,Super League Switzerland,local,True
+FC Luzern,1,1,Super League Switzerland,local,False
+FC Midtjylland,15,12,Superliga Denmark,local,True
+FC Noah,2,1,Conference League,local,False
+FC Nordsjaelland,13,12,Superliga Denmark,local,True
+FC Porto,12,10,Primeira Liga,local,True
+FC ST. Gallen,6,4,Conference League,local,False
+FC Saarbrücken,1,1,DFB Pokal,local,False
+FC Santa Coloma,3,1,Conference League,local,False
+FC Schaffhausen,1,0,Schweizer Cup Switzerland,local,False
+FC Schalke 04,6,6,Bundesliga,local,True
+FC Serpa,2,0,Taça de Portugal,local,False
+FC Sion,5,5,Conference League,local,True
+FC St. Pauli,1,1,2. Bundesliga,local,False
+FC Thun,13,11,Super League Switzerland,local,True
+FC Vaduz,3,1,Conference League,local,False
+FC Viktoria Köln,1,1,DFB Pokal,local,False
+FC Volendam,1,1,Eerste Divisie,local,False
+FC Voluntari,1,0,Cupa României Romania,local,False
+FC Zurich,2,2,Super League Switzerland,local,False
+FCSB,1,0,Conference League,local,False
+FK Crvena Zvezda,12,9,Super Liga Serbia,local,True
+FK Jablonec,13,11,Czech Liga Czech-Republic,local,True
+FK Košice,1,0,Super Liga Slovakia,local,False
+FK Liepaja,2,2,Conference League,local,False
+FK Partizan,3,1,Conference League,local,False
+FK Sarajevo,1,1,Premijer Liga Bosnia,local,False
+FK Tobol Kostanay,2,0,Conference League,local,False
+FK Zalgiris Vilnius,4,0,Conference League,local,False
+FS Jelgava,1,1,Virsliga Latvia,local,False
+FSV Mainz 05,8,7,Bundesliga,local,True
+Fafe,6,0,Liga 3 Portugal,local,False
+Fakenham Town,1,0,FA Cup,local,False
+Falkirk,2,2,Premiership Scotland,local,False
+Falmouth Town,1,0,FA Cup,local,False
+Famalicao,7,6,Primeira Liga,local,True
+Farense,2,0,Taça de Portugal,local,False
+Farnborough,1,0,FA Cup,local,False
+Farnham Town,1,0,FA Cup,local,False
+Fatih Karagümrük,2,1,Turkiye Kupasi,local,False
+Fauske Sprint,1,0,NM Cupen Norway,local,False
+Faversham Town,1,0,FA Cup,local,False
+Fazendense,3,0,Taça de Portugal,local,False
+Felgueiras 1932,1,0,Taça de Portugal,local,False
+Felixstowe & Walton Utd,1,0,FA Cup,local,False
+Fenerbahçe,13,13,Super Lig Turquia,local,True
+Ferencvarosi TC,13,8,Europa League,local,True
+Ferreiras,1,0,Taça de Portugal,local,False
+Ferro Carril Oeste,10,0,Primera Nacional Argentina,local,False
+Ferroviario,1,0,Serie D Brasil,local,False
+Fethiyespor,9,0,2. Lig Turquia,local,False
+Feurs,1,0,Coupe de France,local,False
+Feyenoord,10,10,Eredivisie,local,True
+Fiorentina,9,9,Serie A,local,True
+Firminy,1,0,Coupe de France,local,False
+Flackwell Heath,1,0,FA Cup,local,False
+Flamengo,14,14,Brasileirao,local,True
+Fleetlands,1,0,FA Cup,local,False
+Fleetwood Town,7,5,EFL Cup Inglaterra,local,True
+Flora Tallinn,2,0,Conference League,local,False
+Florgrade,2,0,Taça de Portugal,local,False
+Floriana,1,0,Conference League,local,False
+Fluminense,14,14,Brasileirao,local,True
+Forest Green,1,0,FA Cup,local,False
+Fortaleza EC,1,1,Copa do Brasil,local,False
+Fortaleza FC,9,9,Liga Colombia,local,True
+Fortuna Düsseldorf,1,1,DFB Pokal,local,False
+Fortuna Sittard,9,9,Eredivisie,local,True
+France,1,1,Mundial 2026,local,False
+Fredrikstad,2,2,Eliteserien Norway,local,False
+Frenford,1,0,FA Cup,local,False
+Frome Town,1,0,FA Cup,local,False
+Frosinone,11,10,Serie A,local,True
+Fulham,10,9,Premier League,local,True
+Furiani-Agliani,1,0,Coupe de France,local,False
+Future FC,6,5,Premier League Egipto,local,True
+Fyllingen,1,0,NM Cupen Norway,local,False
+Fátima,3,0,Taça de Portugal,local,False
+Fénix,6,0,Primera C Argentina,local,False
+GIL Vicente,11,8,Primeira Liga,local,True
+GKS Katowice,3,1,Conference League,local,False
+GO Ahead Eagles,8,8,Eredivisie,local,True
+GOES,1,0,KNVB Beker,local,False
+GSV 28,1,0,KNVB Beker,local,False
+GVVV Veenendaal,3,2,KNVB Beker,local,False
+Gagra,1,0,Erovnuli Liga Georgia,local,False
+Gainsborough Trinity,2,0,FA Cup,local,False
+Gais,1,1,Conference League,local,False
+Galata,1,0,Turkiye Kupasi,local,False
+Galatasaray,11,11,Super Lig Turquia,local,True
+Gama,3,0,Serie D Brasil,local,False
+Garforth Town,1,0,FA Cup,local,False
+Gateshead,1,0,FA Cup,local,False
+Gaziantep FK,9,8,Super Lig Turquia,local,True
+Gaziemirspor,1,0,Turkiye Kupasi,local,False
+General Lamadrid,6,0,Primera C Argentina,local,False
+Genk,7,7,Pro League Belgica,local,True
+Genk W,6,0,Copa Belgica,local,False
+Genoa,10,10,Serie A,local,True
+Gent,13,10,Pro League Belgica,local,True
+Gent W,6,0,Copa Belgica,local,False
+Gençlerbirliği S.K.,9,8,Super Lig Turquia,local,True
+Getafe,12,12,La Liga,local,True
+Ghazl El Mehalla,8,6,Premier League Egipto,local,True
+Gillingham,2,1,EFL Cup Inglaterra,local,False
+Gimnasia Jujuy,10,0,Primera Nacional Argentina,local,False
+Gimnasia L.P.,9,9,Liga Profesional Argentina,local,True
+Gimnasia M.,8,8,Liga Profesional Argentina,local,True
+Gimnasia Y Tiro,8,0,Primera Nacional Argentina,local,False
+Gimnástica Segoviana,1,0,Copa del Rey,local,False
+Gimnástica Torrelavega,2,0,Copa del Rey,local,False
+Girona,4,3,Copa del Rey,local,False
+Glacis United,1,0,Premier Division Gibraltar,local,False
+Gloucester City,2,0,FA Cup,local,False
+Gnistan,2,2,Veikkausliiga Finland,local,False
+Gobelins,1,0,Coupe de France,local,False
+Godoy Cruz,9,0,Primera Nacional Argentina,local,False
+Goiatuba EC,3,0,Serie D Brasil,local,False
+Gole Spor,1,0,Turkiye Kupasi,local,False
+Gorleston,1,0,FA Cup,local,False
+Gornik Zabrze,4,4,Champions League,local,False
+Gosport Borough,1,0,FA Cup,local,False
+Granada CF,4,2,Copa del Rey,local,False
+Grau-du-Roi,1,0,Coupe de France,local,False
+Grays Athletic,1,0,FA Cup,local,False
+Grazer AK,1,1,Bundesliga Austria,local,False
+Gremio,15,15,Brasileirao,local,True
+Grimsby,2,1,FA Cup,local,False
+Grobiņa,1,1,Virsliga Latvia,local,False
+Groene Ster,2,0,KNVB Beker,local,False
+Groesbeek,1,0,KNVB Beker,local,False
+Groningen,10,10,Eredivisie,local,True
+Grorud,1,0,NM Cupen Norway,local,False
+Guabirá,15,11,Primera Division Bolivia,local,True
+Guadalajara Chivas,12,11,Liga MX,local,True
+Gualberto Villarroel SJ,15,11,Primera Division Bolivia,local,True
+Guarda,1,0,Taça de Portugal,local,False
+Guayaquil City FC,9,9,Liga Pro Ecuador,local,True
+Guijuelo,1,0,Copa del Rey,local,False
+Guimaraes,1,0,Friendlies Clubs,local,False
+Guimaraes B,6,0,Liga 3 Portugal,local,False
+Guiseley AFC,4,1,FA Cup,local,False
+Gyori ETO FC,3,3,Conference League,local,False
+Gölcükspor,1,0,Turkiye Kupasi,local,False
+Göztepe,9,7,Super Lig Turquia,local,True
+Güzide Gebzespor,10,0,2. Lig Turquia,local,False
+Güímar,1,0,Copa del Rey,local,False
+HB Torshavn,1,0,Conference League,local,False
+HEBC,1,1,DFB Pokal,local,False
+HHC,1,0,KNVB Beker,local,False
+HJK Helsinki,3,1,Conference League,local,False
+HNK Gorica,1,1,HNL Croatia,local,False
+HNK Hajduk Split,14,11,HNL Croatia,local,True
+HNK Rijeka,4,2,Conference League,local,False
+HZVV,1,0,KNVB Beker,local,False
+Hajer,8,0,Division 1 Arabia Saudita,local,False
+Hakkari Zapspor,1,0,Turkiye Kupasi,local,False
+Halesowen Town,3,0,FA Cup,local,False
+Hallescher FC,1,1,DFB Pokal,local,False
+Halmstad,1,1,Allsvenskan Sweden,local,False
+Ham-Kam,1,1,Eliteserien Norway,local,False
+Hamburger SV,7,7,Bundesliga,local,True
+Hammarby FF,2,0,Conference League,local,False
+Hampton & Richmond,1,0,FA Cup,local,False
+Hamrun Spartans,1,0,Conference League,local,False
+Hanley Town,1,0,FA Cup,local,False
+Hannover 96,1,1,DFB Pokal,local,False
+Hansa Rostock,1,1,DFB Pokal,local,False
+Hanwell Town,2,0,FA Cup,local,False
+Hanworth Villa,1,0,FA Cup,local,False
+Hapoel Beer Sheva,11,9,Ligat Ha'al Israel,local,True
+Hapoel Haifa,1,0,Ligat Ha'al Israel,local,False
+Hapoel Petah Tikva,1,1,Ligat Ha'al Israel,local,False
+Hapoel Ramat Gan,1,1,Ligat Ha'al Israel,local,False
+Hapoel Tel Aviv,3,1,Conference League,local,False
+Harborough Town,3,0,FA Cup,local,False
+Harkemase Boys,1,0,KNVB Beker,local,False
+Harleston Town,2,0,FA Cup,local,False
+Harrogate Town,3,0,FA Cup,local,False
+Hartlepool,1,0,FA Cup,local,False
+Hashtag United,1,0,FA Cup,local,False
+Hatayspor,9,0,2. Lig Turquia,local,False
+Havant & Wville,1,0,FA Cup,local,False
+Hayes & Yeading United,1,0,FA Cup,local,False
+Heart Of Midlothian,17,15,Premiership Scotland,local,True
+Heaton Stannington,2,0,FA Cup,local,False
+Hebburn Town,1,0,FA Cup,local,False
+Hednesford Town,1,0,FA Cup,local,False
+Heerenveen,10,10,Eredivisie,local,True
+Hegelmann Litauen,1,0,A Lyga Lithuania,local,False
+Hellas Verona,1,1,Coppa Italia,local,False
+Helmond Sport,1,1,KNVB Beker,local,False
+Hemel Hempstead Town,1,0,FA Cup,local,False
+Hemelingen,1,1,DFB Pokal,local,False
+Hendon,1,0,FA Cup,local,False
+Hercules,1,0,KNVB Beker,local,False
+Hibernian,5,3,Conference League,local,False
+Hitchin Town,2,0,FA Cup,local,False
+Hoek,2,2,KNVB Beker,local,False
+Hollandia,1,0,KNVB Beker,local,False
+Holmesdale,1,0,FA Cup,local,False
+Holstein Kiel,3,3,DFB Pokal,local,False
+Hoogeveen,1,0,KNVB Beker,local,False
+Hortaleza,2,0,Copa del Rey,local,False
+Hound Dogs,1,0,Premier Division Gibraltar,local,False
+Houston Dynamo,11,11,MLS,local,True
+Hradec Králové,6,4,Czech Liga Czech-Republic,local,False
+Huachipato,8,8,Primera Division Chile,local,True
+Huddersfield,1,0,EFL Cup Inglaterra,local,False
+Huesca,1,0,Copa del Rey,local,False
+Hull City,8,8,Premier League,local,True
+Huracan,8,8,Liga Profesional Argentina,local,True
+IF Brommapojkarna,1,1,Allsvenskan Sweden,local,False
+IFK Goteborg,2,0,Conference League,local,False
+IMT Novi Beograd,1,1,Super Liga Serbia,local,False
+Iguatu,1,0,Serie D Brasil,local,False
+Ijsselmeervogels,1,0,KNVB Beker,local,False
+Ilves,3,0,Conference League,local,False
+Imortal Albufeira,1,0,Taça de Portugal,local,False
+Independ. Rivadavia,9,8,Liga Profesional Argentina,local,True
+Independiente,8,8,Liga Profesional Argentina,local,True
+Independiente Medellin,13,12,Liga Colombia,local,True
+Independiente Petrolero,17,11,Primera Division Bolivia,local,True
+Independiente del Valle,14,13,Liga Pro Ecuador,local,True
+Instituto Cordoba,10,10,Liga Profesional Argentina,local,True
+Inter,12,12,Serie A,local,True
+Inter Club d'Escaldes,13,3,1a Divisió Andorra,local,False
+Inter Miami,12,12,MLS,local,True
+Inter Turku,6,4,Conference League,local,False
+Internacional,12,12,Brasileirao,local,True
+Internacional Palmira,1,0,Copa Colombia,local,False
+Internacional de Bogota,13,9,Liga Colombia,local,True
+Ipswich,9,9,Premier League,local,True
+Iraklis 1908,1,1,Super League 1 Greece,local,False
+Ironi Tiberias,1,1,Ligat Ha'al Israel,local,False
+Isparta 32 Spor,9,0,2. Lig Turquia,local,False
+Istra 1961,2,2,HNL Croatia,local,False
+JJ Urquiza,8,0,Primera C Argentina,local,False
+JOS Watergraafsmeer,2,1,KNVB Beker,local,False
+Jagiellonia,12,10,Ekstraklasa Poland,local,True
+Jaguares,9,9,Liga Colombia,local,True
+Jeddah Club,7,0,Division 1 Arabia Saudita,local,False
+Jedinstvo Ub,1,0,Cup Serbia,local,False
+Jersey Bulls,1,0,FA Cup,local,False
+Juan Pablo II College,8,8,Primera Division Peru,local,True
+Junior,10,9,Liga Colombia,local,True
+Juventud,8,0,Primera Division Uruguay,local,False
+Juventud Unida,6,0,Primera C Argentina,local,False
+Juventude,1,1,Copa do Brasil,local,False
+Juventus,13,12,Serie A,local,True
+KFUM Oslo,2,2,Eliteserien Norway,local,False
+KI Klaksvik,3,0,Champions League,local,False
+KV Mechelen,7,7,Pro League Belgica,local,True
+KVC Westerlo,7,7,Pro League Belgica,local,True
+Kahraba Ismailia,2,0,Copa Egipto,local,False
+Kairat Almaty,12,4,Premier League Kazakhstan,local,False
+Kalamata,3,3,Super League 1 Greece,local,False
+Kalju Nomme,1,0,Conference League,local,False
+Kalsdorf,1,0,Cup Austria,local,False
+Karabük İdman Yurdu,2,0,Turkiye Kupasi,local,False
+Karacabey Belediyespor,10,0,2. Lig Turquia,local,False
+Karaman FK,1,0,Turkiye Kupasi,local,False
+Karmiotissa,2,1,1. Division Cyprus,local,False
+Karpaty,1,0,Premier League Ukraine,local,False
+Kars 36,2,0,Turkiye Kupasi,local,False
+Karsiyaka,1,0,Turkiye Kupasi,local,False
+Kaspiy,1,0,Premier League Kazakhstan,local,False
+Kastamonuspor,9,0,2. Lig Turquia,local,False
+Kasımpaşa,11,8,Super Lig Turquia,local,True
+Kauno Žalgiris,9,3,A Lyga Lithuania,local,False
+Kellermann,2,0,Coupe de France,local,False
+Kettering Town,3,0,FA Cup,local,False
+Keçiörengücü,1,0,Turkiye Kupasi,local,False
+Kidderminster Harriers,3,0,FA Cup,local,False
+Kifisia,3,2,Super League 1 Greece,local,False
+Kilis Birlikgucu,1,0,Turkiye Kupasi,local,False
+Kilmarnock,2,2,Premiership Scotland,local,False
+Kingstonian,1,0,FA Cup,local,False
+Kisvarda FC,1,1,NB I Hungary,local,False
+Kloetinge,2,1,KNVB Beker,local,False
+Knowle,1,0,FA Cup,local,False
+Kocaelispor,9,7,Super Lig Turquia,local,True
+Koetzingue,1,0,Coupe de France,local,False
+Komárno,1,1,Super Liga Slovakia,local,False
+Koninklijke HFC,2,1,KNVB Beker,local,False
+Konyaspor,9,9,Super Lig Turquia,local,True
+Koper,1,0,Conference League,local,False
+Korotan Prevalje,1,0,Cup Slovenia,local,False
+Kortrijk,7,7,Pro League Belgica,local,True
+Kozakken Boys,1,1,KNVB Beker,local,False
+Krieschow,1,1,DFB Pokal,local,False
+KuPS,14,11,Veikkausliiga Finland,local,True
+Kütahyaspor,8,0,2. Lig Turquia,local,False
+Küçükçekmece Sinopspor,1,0,Turkiye Kupasi,local,False
+Kırklarelispor,8,0,2. Lig Turquia,local,False
+Kırıkkale Büyük Anadolu,1,0,Turkiye Kupasi,local,False
+LDU de Quito,15,13,Liga Pro Ecuador,local,True
+LNZ Cherkasy,1,0,Conference League,local,False
+LONGA '30,1,0,KNVB Beker,local,False
+La Neuvillette,1,0,Coupe de France,local,False
+La Roche VF,1,0,Coupe de France,local,False
+La Tamponnaise,1,0,Coupe de France,local,False
+Laci,1,0,Superliga Albania,local,False
+Lahti,1,1,Veikkausliiga Finland,local,False
+Lancaster City,1,0,FA Cup,local,False
+Lannion,2,0,Coupe de France,local,False
+Lanus,9,9,Liga Profesional Argentina,local,True
+Laredo,1,0,Copa del Rey,local,False
+Larisa,2,0,Cup Greece,local,False
+Larne,3,0,Champions League,local,False
+Las Palmas,2,2,Segunda División,local,False
+Lask Linz,12,11,Bundesliga Austria,local,True
+Lausanne,2,2,Super League Switzerland,local,False
+Lazio,9,9,Serie A,local,True
+Le Havre,8,8,Ligue 1,local,True
+Le Mans,6,6,Ligue 1,local,True
+Le Pays du Valois,1,0,Coupe de France,local,False
+Le Poiré sur Vie,2,0,Coupe de France,local,False
+Le Puy Foot,1,0,Coupe de France,local,False
+Le Touquet,1,0,Coupe de France,local,False
+Leamington,2,0,FA Cup,local,False
+Leandro N. Alem,5,0,Primera C Argentina,local,False
+Leatherhead,3,0,FA Cup,local,False
+Lebrijana,2,0,Copa del Rey,local,False
+Lecce,8,8,Serie A,local,True
+Lech Poznan,15,12,Ekstraklasa Poland,local,True
+Lechia Gdansk,1,0,Cup Poland,local,False
+Leeds,7,7,Premier League,local,True
+Legia Warszawa,1,1,Ekstraklasa Poland,local,False
+Leicester,1,1,EFL Cup Inglaterra,local,False
+Leighton Town,1,0,FA Cup,local,False
+Leiston,3,0,FA Cup,local,False
+Lens,11,11,Ligue 1,local,True
+Leon,10,10,Liga MX,local,True
+Leones Negros UDG,9,3,Liga de Expansion MX,local,False
+Leones de Rosario,8,0,Primera C Argentina,local,False
+Leones del Norte,9,9,Liga Pro Ecuador,local,True
+Les Ulis,2,1,Coupe de France,local,False
+Levadiakos,2,2,Super League 1 Greece,local,False
+Levante,8,8,La Liga,local,True
+Levski Sofia,14,4,First League Bulgaria,local,False
+Lewes,1,0,FA Cup,local,False
+Leyton Orient,3,2,EFL Cup Inglaterra,local,False
+Leça,6,0,Liga 3 Portugal,local,False
+Libertad,10,10,Liga Pro Ecuador,local,True
+Libertad Asuncion,2,2,Division Profesional - Clausura,local,False
+Lierop,1,0,KNVB Beker,local,False
+Lille,10,10,Ligue 1,local,True
+Lillestrom,13,11,Eliteserien Norway,local,True
+Limonest,1,0,Coupe de France,local,False
+Lincoln Red Imps FC,12,3,Premier Division Gibraltar,local,False
+Linfield,1,0,Conference League,local,False
+Liverpool,15,13,Premier League,local,True
+Liverpool Montevideo,11,0,Primera Division Uruguay,local,False
+Llanera,1,0,Copa del Rey,local,False
+Llaneros,10,10,Liga Colombia,local,True
+Lokomotiv Plovdiv,1,0,First League Bulgaria,local,False
+Lokomotiv Sofia,2,0,First League Bulgaria,local,False
+Lommel United,7,7,Pro League Belgica,local,True
+London Lions,1,0,FA Cup,local,False
+Loon-Plage,1,0,Coupe de France,local,False
+Lorient,8,7,Ligue 1,local,True
+Los Andes,7,0,Primera Nacional Argentina,local,False
+Los Angeles FC,10,10,MLS,local,True
+Los Angeles Galaxy,10,10,MLS,local,True
+Louletano,8,0,Liga 3 Portugal,local,False
+Lourdes,1,0,Coupe de France,local,False
+Lower Breck,2,0,FA Cup,local,False
+Ludogorets,1,0,Conference League,local,False
+Lugano,9,0,Primera C Argentina,local,False
+Lujan,7,0,Primera C Argentina,local,False
+Lusitano Évora 1911,7,0,Liga 3 Portugal,local,False
+Lusitânia Lourosa,1,0,Taça de Portugal,local,False
+Luton,1,0,EFL Cup Inglaterra,local,False
+Luverdense,1,0,Serie D Brasil,local,False
+Lye Town,1,0,FA Cup,local,False
+Lyngby,2,1,Superliga Denmark,local,False
+Lynx,1,0,Premier Division Gibraltar,local,False
+Lyon,12,12,Ligue 1,local,True
+Lyon Duchere,1,0,Coupe de France,local,False
+Lüneburger SK Hansa,1,1,DFB Pokal,local,False
+ML Vitebsk,2,0,Conference League,local,False
+MSV Duisburg,1,1,DFB Pokal,local,False
+MVV,1,1,KNVB Beker,local,False
+Macaire,1,0,Coupe de France,local,False
+Macara,11,11,Liga Pro Ecuador,local,True
+Maccabi Haifa,1,1,Ligat Ha'al Israel,local,False
+Maccabi Petah Tikva,1,1,Ligat Ha'al Israel,local,False
+Maccabi Tel Aviv,3,1,Europa League,local,False
+Macclesfield,2,0,FA Cup,local,False
+Machico,1,0,Taça de Portugal,local,False
+Macva,1,1,Super Liga Serbia,local,False
+Madalena,1,0,Taça de Portugal,local,False
+Madla,1,0,NM Cupen Norway,local,False
+Mafra,9,0,Liga 3 Portugal,local,False
+Magpies,1,0,Premier Division Gibraltar,local,False
+Maia Lidador,1,0,Taça de Portugal,local,False
+Maidenhead,1,0,FA Cup,local,False
+Maidstone Utd,1,0,FA Cup,local,False
+Malaga,8,8,La Liga,local,True
+Malisheva,2,0,Conference League,local,False
+Mallorca,1,1,Copa del Rey,local,False
+Malvern Town,1,0,FA Cup,local,False
+Manacor,1,0,Copa del Rey,local,False
+Manchester City,14,13,Premier League,local,True
+Manchester United,13,11,Premier League,local,True
+Mangotsfield United,1,0,FA Cup,local,False
+Manisa F.K.,1,0,Turkiye Kupasi,local,False
+Manresa,1,0,Copa del Rey,local,False
+Mansfield Town,2,1,FA Cup,local,False
+Manta FC,11,11,Liga Pro Ecuador,local,True
+Maracena,1,0,Copa del Rey,local,False
+Margate,1,0,FA Cup,local,False
+Margveti 2006,1,0,David Kipiani Cup Georgia,local,False
+Maria da Fonte,1,0,Taça de Portugal,local,False
+Maribor,1,0,1. SNL Slovenia,local,False
+Marine,2,0,FA Cup,local,False
+Maritimo,9,7,Primeira Liga,local,True
+Marko,1,0,Cup Greece,local,False
+Marseille,11,10,Ligue 1,local,True
+Marseille Endoume,2,0,Coupe de France,local,False
+Masr,7,5,Premier League Egipto,local,True
+Massay,2,0,Coupe de France,local,False
+Mazıdağı Fosfatspor,1,0,Turkiye Kupasi,local,False
+Mação,1,0,Taça de Portugal,local,False
+Menemen FK,10,0,2. Lig Turquia,local,False
+Mercedes,8,0,Primera C Argentina,local,False
+Merelinense,1,0,Taça de Portugal,local,False
+Merthyr Town,1,0,FA Cup,local,False
+Meshakhte,1,0,Erovnuli Liga Georgia,local,False
+Messejanense,1,0,Taça de Portugal,local,False
+Metropolitanos FC,9,0,Primera Division Venezuela,local,False
+Metz,2,2,Ligue 2,local,False
+Metz ESAP,1,0,Coupe de France,local,False
+Middlesbrough,1,1,EFL Cup Inglaterra,local,False
+Midland,7,0,Primera Nacional Argentina,local,False
+Mierlo-Hout,1,0,KNVB Beker,local,False
+Mijas Las Lagunas,1,0,Copa del Rey,local,False
+Millonarios,12,12,Liga Colombia,local,True
+Millwall,1,1,EFL Cup Inglaterra,local,False
+Milsami Orhei,1,0,Conference League,local,False
+Milton Keynes Dons,1,0,FA Cup,local,False
+Mineros Potosi,1,1,Primera Division Bolivia,local,False
+Mineros de Zacatecas,8,0,Liga de Expansion MX,local,False
+Minija,1,0,Cup Lithuania,local,False
+Minnesota United FC,10,10,MLS,local,True
+Mirandes,2,1,Copa del Rey,local,False
+Mirassol,12,12,Brasileirao,local,True
+Mjallby AIF,13,10,Allsvenskan Sweden,local,True
+Molde,2,2,Eliteserien Norway,local,False
+Monaco,10,10,Ligue 1,local,True
+Monagas SC,9,0,Primera Division Venezuela,local,False
+Monarcas,10,3,Liga de Expansion MX,local,False
+Mons Calpe,1,0,Premier Division Gibraltar,local,False
+Montalegre,1,0,Taça de Portugal,local,False
+Monterrey,10,10,Liga MX,local,True
+Montigny,1,0,Coupe de France,local,False
+Montluçon,1,0,Coupe de France,local,False
+Monza,8,8,Serie A,local,True
+Morecambe,2,0,FA Cup,local,False
+Moreirense,8,7,Primeira Liga,local,True
+Mornar,1,0,Conference League,local,False
+Mortágua,1,0,Taça de Portugal,local,False
+Motherwell,5,3,Conference League,local,False
+Motor Lublin,1,1,Ekstraklasa Poland,local,False
+Mulbarton Wanderers,2,0,FA Cup,local,False
+Mura,1,0,1. SNL Slovenia,local,False
+Mushuc Runa SC,10,10,Liga Pro Ecuador,local,True
+Muş Sport Klübü,9,0,2. Lig Turquia,local,False
+NAC Breda,1,1,KNVB Beker,local,False
+NEC Nijmegen,13,13,Eredivisie,local,True
+NEOM,8,8,Pro League Arabia,local,True
+NK Lokomotiva Zagreb,1,1,HNL Croatia,local,False
+NK Osijek,2,2,HNL Croatia,local,False
+NK Slaven Belupo,1,1,HNL Croatia,local,False
+NK Varazdin,2,1,HNL Croatia,local,False
+NSI Runavik,2,1,Conference League,local,False
+NSVV,1,0,KNVB Beker,local,False
+Nacional,7,7,Primeira Liga,local,True
+Nacional AM,3,0,Serie D Brasil,local,False
+Nacional Asuncion,3,3,Division Profesional - Clausura,local,False
+Nacional Potosí,18,12,Primera Division Bolivia,local,True
+Nafta,1,0,1. SNL Slovenia,local,False
+Nantes,1,0,Coupe de France,local,False
+Napoli,12,11,Serie A,local,True
+Nashville SC,11,11,MLS,local,True
+National Bank of Egypt,6,5,Premier League Egipto,local,True
+Naval 1893,1,0,Taça de Portugal,local,False
+Navalcarnero,1,1,Copa del Rey,local,False
+Nazarenos,1,0,Taça de Portugal,local,False
+Nea Salamis,1,1,1. Division Cyprus,local,False
+Necaxa,9,9,Liga MX,local,True
+Needham Market,2,0,FA Cup,local,False
+Neftchi Baku,2,0,Conference League,local,False
+Nesebar,1,0,Cup Bulgaria,local,False
+Nestos Chrisoupolis,1,0,Cup Greece,local,False
+New England Revolution,13,13,MLS,local,True
+New York City FC,9,9,MLS,local,True
+New York Red Bulls,10,10,MLS,local,True
+Newcastle,10,9,Premier League,local,True
+Newells Old Boys,8,8,Liga Profesional Argentina,local,True
+Newmarket,1,0,FA Cup,local,False
+Newport County,2,1,FA Cup,local,False
+Nice,9,9,Ligue 1,local,True
+Nilüfer Belediye,2,0,Turkiye Kupasi,local,False
+Nimes,2,0,Coupe de France,local,False
+Nitra,1,0,Cup Slovakia,local,False
+Niğde Belediyesispor,1,0,Turkiye Kupasi,local,False
+Noja,1,0,Copa del Rey,local,False
+Noordwijk,1,0,KNVB Beker,local,False
+North Ferriby,1,0,FA Cup,local,False
+Northwich Victoria,1,0,FA Cup,local,False
+Norwich,1,1,EFL Cup Inglaterra,local,False
+Nottingham Forest,8,8,Premier League,local,True
+Novi Pazar,1,1,Super Liga Serbia,local,False
+Nublense,9,7,Primera Division Chile,local,True
+Nueva Chicago,8,0,Primera Nacional Argentina,local,False
+Numancia,2,1,Copa del Rey,local,False
+Nyiregyhaza,1,1,NB I Hungary,local,False
+O Elvas,2,0,Taça de Portugal,local,False
+O'Higgins,11,8,Primera Division Chile,local,True
+OCPAM,2,0,Coupe de France,local,False
+OFI,10,8,Super League 1 Greece,local,True
+OFK Beograd,1,1,Super Liga Serbia,local,False
+OH Leuven,8,7,Pro League Belgica,local,True
+OH Leuven W,6,0,Copa Belgica,local,False
+OM Cambrai,1,0,Coupe de France,local,False
+Oberlauterbach,1,1,Coupe de France,local,False
+Oberwart,1,0,Cup Austria,local,False
+Odense,3,3,Superliga Denmark,local,False
+Ogre United,1,1,Virsliga Latvia,local,False
+Oldham,2,1,FA Cup,local,False
+Olhanense,2,0,Taça de Portugal,local,False
+Olimpia,7,7,Division Profesional - Clausura,local,True
+Olimpija Ljubljana,1,0,1. SNL Slovenia,local,False
+Oliveira Hospital,2,0,Taça de Portugal,local,False
+Oliveirense,7,0,Liga 3 Portugal,local,False
+Olympia Yerevan,1,0,Cup Armenia,local,False
+Olympiakos Piraeus,12,10,Super League 1 Greece,local,True
+Olympic El Qanah,6,5,Premier League Egipto,local,True
+Olympique Cayenne,1,0,Coupe de France,local,False
+Olímpico do Montijo,1,0,Taça de Portugal,local,False
+Omonia Aradippou,1,0,1. Division Cyprus,local,False
+Omonia Nicosia,14,7,1. Division Cyprus,local,True
+Once Caldas,15,12,Liga Colombia,local,True
+Ordino,1,0,1a Divisió Andorra,local,False
+Orduspor 1967,4,0,Turkiye Kupasi,local,False
+Orense SC,11,10,Liga Pro Ecuador,local,True
+Orgryte IS,1,1,Allsvenskan Sweden,local,False
+Oriente Petrolero,15,10,Primera Division Bolivia,local,True
+Orlando City SC,11,11,MLS,local,True
+Os,1,0,NM Cupen Norway,local,False
+Os Limianos,1,0,Taça de Portugal,local,False
+Osasuna,9,8,La Liga,local,True
+Osmaneli Belediyespor,1,0,Turkiye Kupasi,local,False
+Osmaniyespor,1,0,Turkiye Kupasi,local,False
+Ossett United,1,0,FA Cup,local,False
+Ovarense,1,0,Taça de Portugal,local,False
+Oviedo,1,1,Copa del Rey,local,False
+Oxford City,2,1,FA Cup,local,False
+Oxford United,1,0,EFL Cup Inglaterra,local,False
+Oţelul,1,1,Liga I Romania,local,False
+PAOK,6,2,Super League 1 Greece,local,False
+PEC Zwolle,9,9,Eredivisie,local,True
+PSV Eindhoven,13,13,Eredivisie,local,True
+Pacos Ferreira,7,0,Liga 3 Portugal,local,False
+Pafos,13,8,1. Division Cyprus,local,True
+Pagham,2,0,FA Cup,local,False
+Paide,3,1,Conference League,local,False
+Paks,2,2,Conference League,local,False
+Palermo,2,2,Coppa Italia,local,False
+Palestino,7,7,Primera Division Chile,local,True
+Palmeiras,17,17,Brasileirao,local,True
+Pamplona,1,0,Copa del Rey,local,False
+Panathinaikos,15,12,Super League 1 Greece,local,True
+Panetolikos,2,2,Super League 1 Greece,local,False
+Panevėžys,2,0,Conference League,local,False
+Pardubice,1,1,Czech Liga Czech-Republic,local,False
+Paredes,8,0,Liga 3 Portugal,local,False
+Paris FC,7,7,Ligue 1,local,True
+Paris Saint Germain,10,10,Ligue 1,local,True
+Parma,10,10,Serie A,local,True
+Partizani,1,0,Superliga Albania,local,False
+Patronato,8,0,Primera Nacional Argentina,local,False
+Pays Neslois,1,0,Coupe de France,local,False
+Pazarspor,2,0,Turkiye Kupasi,local,False
+Penafiel,1,0,Taça de Portugal,local,False
+Penarol,12,0,Primera Division Uruguay,local,False
+Perros-Louannec,1,0,Coupe de France,local,False
+Peterborough,2,2,EFL Cup Inglaterra,local,False
+Peterborough Sports,1,0,FA Cup,local,False
+Petrocub,1,0,Conference League,local,False
+Petrojet,6,5,Premier League Egipto,local,True
+Petrolul Ploiesti,1,1,Liga I Romania,local,False
+Peña Sport,1,0,Copa del Rey,local,False
+Philadelphia Union,12,12,MLS,local,True
+Phönix Lübeck,1,1,DFB Pokal,local,False
+Pinatar,2,0,Copa del Rey,local,False
+Piratas,9,3,Liga de Expansion MX,local,False
+Pisa,1,1,Coppa Italia,local,False
+Platense,12,9,Liga Profesional Argentina,local,True
+Plymouth,3,2,EFL Cup Inglaterra,local,False
+Plymouth Parkway,4,2,FA Cup,local,False
+Plzen,12,11,Czech Liga Czech-Republic,local,True
+Poblense,1,0,Copa del Rey,local,False
+Podbrezová,1,1,Super Liga Slovakia,local,False
+Polessya,1,1,Conference League,local,False
+Ponferradina,1,0,Copa del Rey,local,False
+Pontarlier,2,1,Coupe de France,local,False
+Ponte da Barca,1,0,Taça de Portugal,local,False
+Pontivy GSI,1,0,Coupe de France,local,False
+Port Vale,2,0,FA Cup,local,False
+Portalegrense,1,0,Taça de Portugal,local,False
+Portimonense,3,0,Taça de Portugal,local,False
+Portishead Town,1,0,FA Cup,local,False
+Portland Timbers,12,12,MLS,local,True
+Portugalete,2,1,Copa del Rey,local,False
+Portuguesa,1,0,Serie D Brasil,local,False
+Portuguesa FC,10,0,Primera Division Venezuela,local,False
+Prat,2,1,Copa del Rey,local,False
+Prescot Cables,1,0,FA Cup,local,False
+Preston,2,2,EFL Cup Inglaterra,local,False
+Prestwich Heys,1,0,FA Cup,local,False
+Preußen Münster,1,1,DFB Pokal,local,False
+Progreso,9,0,Primera Division Uruguay,local,False
+Puebla,8,8,Liga MX,local,True
+Puerto Cabello,10,0,Primera Division Venezuela,local,False
+Puerto Nuevo,7,0,Primera C Argentina,local,False
+Puissalicon,1,0,Coupe de France,local,False
+Pully Football,1,0,Schweizer Cup Switzerland,local,False
+Purmersteijn,2,1,KNVB Beker,local,False
+Puskas Academy,1,1,NB I Hungary,local,False
+Pyramids FC,6,5,Premier League Egipto,local,True
+Pyunik Yerevan,3,1,Conference League,local,False
+QPR,1,1,EFL Cup Inglaterra,local,False
+Qabala,1,0,Premyer Liqa Azerbaijan,local,False
+Qarabag,3,1,Conference League,local,False
+Quick Boys,1,1,KNVB Beker,local,False
+Quilmes,9,0,Primera Nacional Argentina,local,False
+Quindio,2,0,Copa Colombia,local,False
+Quorn,1,0,FA Cup,local,False
+RAAL La Louviere W,5,0,Copa Belgica,local,False
+RAAL La Louvière,7,7,Pro League Belgica,local,True
+RB Bragantino,12,12,Brasileirao,local,True
+RB Leipzig,9,9,Bundesliga,local,True
+RC Chambery,2,0,Coupe de France,local,False
+RED Star FC 93,1,1,Coupe de France,local,False
+RKAV Volendam,2,1,KNVB Beker,local,False
+ROHDA Raalte,1,0,KNVB Beker,local,False
+RSD Alcalá,1,0,Copa del Rey,local,False
+Racing Besançon,1,0,Coupe de France,local,False
+Racing Club,12,9,Liga Profesional Argentina,local,True
+Racing Cordoba,8,0,Primera Nacional Argentina,local,False
+Racing Montevideo,9,0,Primera Division Uruguay,local,False
+Racing Santander,9,8,La Liga,local,True
+Radnicki 1923,1,1,Super Liga Serbia,local,False
+Radnik Bijeljina,1,0,Premijer Liga Bosnia,local,False
+Radnik Surdulica,1,1,Super Liga Serbia,local,False
+Radomlje,1,0,1. SNL Slovenia,local,False
+Raków Częstochowa,4,2,Conference League,local,False
+Ramsgate,1,0,FA Cup,local,False
+Rana,1,0,NM Cupen Norway,local,False
+Randers FC,2,2,Superliga Denmark,local,False
+Rangers,5,2,Premiership Scotland,local,False
+Rapid,1,1,Liga I Romania,local,False
+Rapid Vienna,7,7,Bundesliga Austria,local,True
+Rayo Majadahonda,2,1,Copa del Rey,local,False
+Rayo Vallecano,8,8,La Liga,local,True
+Rayo Zuliano,7,0,Primera Division Venezuela,local,False
+Reading,2,1,EFL Cup Inglaterra,local,False
+Real,1,0,Taça de Portugal,local,False
+Real Bedford,1,0,FA Cup,local,False
+Real Betis,12,11,La Liga,local,True
+Real Cartagena,1,0,Copa Colombia,local,False
+Real Cundinamarca,1,0,Copa Colombia,local,False
+Real Jaén,1,1,Copa del Rey,local,False
+Real Madrid,12,11,La Liga,local,True
+Real Oruro,14,10,Primera Division Bolivia,local,True
+Real Potosí,17,10,Primera Division Bolivia,local,True
+Real Salt Lake,10,10,MLS,local,True
+Real Sociedad,12,12,La Liga,local,True
+Real Tomayapo,14,10,Primera Division Bolivia,local,True
+Real Ávila,4,2,Copa del Rey,local,False
+Rebordelo,1,0,Taça de Portugal,local,False
+Rebordosa,1,0,Taça de Portugal,local,False
+Recoleta,1,0,Copa Chile,local,False
+Recreativa de Lamelas,2,0,Taça de Portugal,local,False
+Recreativo Huelva,1,1,Copa del Rey,local,False
+Red Bull Salzburg,12,10,Bundesliga Austria,local,True
+Redcar Athletic,2,0,FA Cup,local,False
+Redcar Town,2,0,FA Cup,local,False
+Reddis,3,1,Copa del Rey,local,False
+Redditch United,3,0,FA Cup,local,False
+Redhill,1,0,FA Cup,local,False
+Reims,2,1,Coupe de France,local,False
+Reipertswiller,1,0,Coupe de France,local,False
+Remo,11,11,Brasileirao,local,True
+Rennes,11,11,Ligue 1,local,True
+Rhone-Crussol,1,0,Coupe de France,local,False
+Ribadesella CF,2,0,Copa del Rey,local,False
+Ried,3,3,Bundesliga Austria,local,False
+Riga,9,7,Conference League,local,True
+Rijnsburgse Boys,1,1,KNVB Beker,local,False
+Rijnvogels,2,0,KNVB Beker,local,False
+Rio Ave,7,7,Primeira Liga,local,True
+Riom,1,0,Coupe de France,local,False
+River Plate,12,11,Liga Profesional Argentina,local,True
+Rizespor,7,7,Super Lig Turquia,local,True
+Rkvv Spartaan,1,0,KNVB Beker,local,False
+Rochdale,1,0,EFL Cup Inglaterra,local,False
+Rochefort,2,0,Coupe de France,local,False
+Roda,2,1,KNVB Beker,local,False
+Rosario Central,13,11,Liga Profesional Argentina,local,True
+Roskilde,1,0,DBU Pokalen Denmark,local,False
+Rot-Weiß Essen,2,2,DFB Pokal,local,False
+Rotherham,2,1,FA Cup,local,False
+Rubio NU,2,2,Division Profesional - Clausura,local,False
+Rudes,2,2,HNL Croatia,local,False
+Rumilly Vallières,1,0,Coupe de France,local,False
+Rustavi,1,0,Erovnuli Liga Georgia,local,False
+Ružomberok,1,1,Super Liga Slovakia,local,False
+Rylands,2,0,FA Cup,local,False
+Régua,1,0,Taça de Portugal,local,False
+Rīgas FS,5,1,Conference League,local,False
+SAG Cestas,1,0,Coupe de France,local,False
+SC Barreiro,1,0,Taça de Portugal,local,False
+SC Braga,13,10,Primeira Liga,local,True
+SC Covilha,7,0,Liga 3 Portugal,local,False
+SC Freiburg,12,12,Bundesliga,local,True
+SC Genemuiden,2,1,KNVB Beker,local,False
+SC Paderborn 07,8,8,Bundesliga,local,True
+SC St. Tönis,1,1,DFB Pokal,local,False
+SCR Altach,1,1,Bundesliga Austria,local,False
+SE Dons,1,0,FA Cup,local,False
+SG Sonnenhof Grossaspach,2,2,DFB Pokal,local,False
+SJK,1,1,Veikkausliiga Finland,local,False
+SK Beveren,7,7,Pro League Belgica,local,True
+SKN ST. Polten,1,0,Cup Austria,local,False
+SS Reyes,1,0,Copa del Rey,local,False
+SSV Jeddeloh,2,2,DFB Pokal,local,False
+ST Johnstone,1,1,Premiership Scotland,local,False
+ST Mirren,2,2,Premiership Scotland,local,False
+SV Elversberg,7,7,Bundesliga,local,True
+SV Wehen,1,1,DFB Pokal,local,False
+Sabadell,1,0,Copa del Rey,local,False
+Sabah FA,13,5,Premyer Liqa Azerbaijan,local,True
+Saburtalo,2,0,Champions League,local,False
+Sacachispas,6,0,Primera C Argentina,local,False
+Sacavenense,2,0,Taça de Portugal,local,False
+Safa Baku,1,0,Premyer Liqa Azerbaijan,local,False
+Saint Etienne,2,1,Coupe de France,local,False
+Saint Paul en Jarez,1,0,Coupe de France,local,False
+Saint-Brieuc,1,0,Coupe de France,local,False
+Saint-Omer,2,0,Coupe de France,local,False
+Saint-Pauloise,1,0,Coupe de France,local,False
+Saint-Pierre Milizac,1,0,Coupe de France,local,False
+Saint-Renan,1,0,Coupe de France,local,False
+Sakaryaspor,9,0,2. Lig Turquia,local,False
+Salamanca UDS,1,0,Copa del Rey,local,False
+Salford City,1,1,EFL Cup Inglaterra,local,False
+Salgueiros,3,0,Taça de Portugal,local,False
+Salisbury,5,1,FA Cup,local,False
+Samgurali,1,0,Erovnuli Liga Georgia,local,False
+Samsunspor,7,7,Super Lig Turquia,local,True
+Samtredia,1,0,David Kipiani Cup Georgia,local,False
+San Antonio Bulo Bulo,14,10,Primera Division Bolivia,local,True
+San Diego,8,8,MLS,local,True
+San Jose Earthquakes,12,12,MLS,local,True
+San Lorenzo,9,8,Liga Profesional Argentina,local,True
+San Martin S.J.,9,0,Primera Nacional Argentina,local,False
+San Martin Tucuman,8,0,Primera Nacional Argentina,local,False
+San Miguel,8,0,Primera Nacional Argentina,local,False
+San Rafael,1,0,Copa del Rey,local,False
+San Telmo,7,0,Primera Nacional Argentina,local,False
+Sandefjord,3,3,Eliteserien Norway,local,False
+Sanjoanense,3,0,Taça de Portugal,local,False
+Sant Andreu,3,1,Copa del Rey,local,False
+Santa Clara,9,7,Primeira Liga,local,True
+Santa Fe,20,17,Liga Colombia,local,True
+Santiago Wanderers,1,0,Copa Chile,local,False
+Santos,14,14,Brasileirao,local,True
+Santos Laguna,9,9,Liga MX,local,True
+Sao Jose,3,0,Serie D Brasil,local,False
+Sao Paulo,13,13,Brasileirao,local,True
+Sarmiento Junin,9,8,Liga Profesional Argentina,local,True
+Sarpsborg 08 FF,2,2,Eliteserien Norway,local,False
+Sarıyer,1,0,Turkiye Kupasi,local,False
+Sassuolo,10,9,Serie A,local,True
+Saxon Sports,1,0,Schweizer Cup Switzerland,local,False
+Scarborough Athletic,1,0,FA Cup,local,False
+Schott Mainz,1,1,DFB Pokal,local,False
+Schwarz-Weiß Bregenz,1,0,Cup Austria,local,False
+Seattle Sounders,12,12,MLS,local,True
+Sebat Gençlikspor,8,0,2. Lig Turquia,local,False
+Sedan,1,0,Coupe de France,local,False
+Senlis,1,0,Coupe de France,local,False
+Sepsi OSK Sfantu Gheorghe,1,1,Liga I Romania,local,False
+Serik Spor,9,0,2. Lig Turquia,local,False
+Sestao River,2,2,Copa del Rey,local,False
+Sevilla,9,9,La Liga,local,True
+Seyssinet-Pariset,1,0,Coupe de France,local,False
+Shakhtar Donetsk,15,3,Premier League Ukraine,local,False
+Shamrock Rovers,3,0,Champions League,local,False
+Sheffield Utd,1,1,EFL Cup Inglaterra,local,False
+Sheffield Wednesday,2,2,EFL Cup Inglaterra,local,False
+Shelbourne,2,1,Conference League,local,False
+Sheppey United,1,0,FA Cup,local,False
+Sheriff Tiraspol,2,1,Europa League,local,False
+Sherwood Colliery,1,0,FA Cup,local,False
+Shildon AFC,1,0,FA Cup,local,False
+Shirak,1,0,Premier League Armenia,local,False
+Shkendija,3,0,Conference League,local,False
+Sholing,2,0,FA Cup,local,False
+Shrewsbury,1,0,EFL Cup Inglaterra,local,False
+Siarka Tarnobrzeg,1,0,Cup Poland,local,False
+Sigma Olomouc,2,2,Czech Liga Czech-Republic,local,False
+Sileby Rangers,1,0,FA Cup,local,False
+Sileks,1,0,Conference League,local,False
+Silivrispor,3,0,Turkiye Kupasi,local,False
+Silkeborg,3,3,Superliga Denmark,local,False
+Sinopspor,1,0,Turkiye Kupasi,local,False
+Sintrense,1,0,Taça de Portugal,local,False
+Siroki Brijeg,1,1,Premijer Liga Bosnia,local,False
+Sittingbourne,1,0,FA Cup,local,False
+Sivasspor,2,1,1. Lig,local,False
+Skalica,1,1,Super Liga Slovakia,local,False
+Skenderbeu Korce,1,0,Superliga Albania,local,False
+Skjold Sæby,1,0,DBU Pokalen Denmark,local,False
+Skovshoved,1,0,DBU Pokalen Denmark,local,False
+Slask Wroclaw,1,1,Ekstraklasa Poland,local,False
+Slavia Praha,13,12,Czech Liga Czech-Republic,local,True
+Slavia Sofia,2,0,First League Bulgaria,local,False
+Slavonija Požega,1,0,Cup Croatia,local,False
+Slimbridge,1,0,FA Cup,local,False
+Sloga Doboj,1,1,Premijer Liga Bosnia,local,False
+Slough Town,1,0,FA Cup,local,False
+Slovan Bratislava,13,10,Super Liga Slovakia,local,True
+Slovan Liberec,1,1,Czech Liga Czech-Republic,local,False
+Slovan Nitra-Chrenová,1,0,Cup Slovakia,local,False
+Sloven Ruma,1,0,Cup Serbia,local,False
+Slovácko,1,1,Czech Liga Czech-Republic,local,False
+Smouha SC,6,5,Premier League Egipto,local,True
+Snodland,1,0,FA Cup,local,False
+Somaspor,10,0,2. Lig Turquia,local,False
+Sonderjyske,2,2,Superliga Denmark,local,False
+Sottevillais,2,0,Coupe de France,local,False
+South Liverpool,1,0,FA Cup,local,False
+South Shields,1,0,FA Cup,local,False
+Southall,2,0,FA Cup,local,False
+Southampton,1,1,EFL Cup Inglaterra,local,False
+Southend,1,0,FA Cup,local,False
+SpVgg Greuther Fürth,1,1,DFB Pokal,local,False
+Spaeri,1,0,Erovnuli Liga Georgia,local,False
+Spain,1,1,Mundial 2026,local,False
+Spalding United,3,0,FA Cup,local,False
+Sparta Nijkerk,2,0,KNVB Beker,local,False
+Sparta Praha,11,10,Czech Liga Czech-Republic,local,True
+Sparta Rotterdam,9,9,Eredivisie,local,True
+Spartak Pleven,1,0,Cup Bulgaria,local,False
+Spartak Trnava,2,1,Conference League,local,False
+Spartak Varna,1,0,First League Bulgaria,local,False
+Spennymoor Town,1,0,FA Cup,local,False
+Sport Boys,7,7,Primera Division Peru,local,True
+Sport Huancayo,10,10,Primera Division Peru,local,True
+Sporting Baie-Mahault,1,0,Coupe de France,local,False
+Sporting CP,13,10,Primeira Liga,local,True
+Sporting Cristal,11,10,Primera Division Peru,local,True
+Sporting Escaldes,1,0,1a Divisió Andorra,local,False
+Sporting Gijon,1,1,Copa del Rey,local,False
+Sporting Kansas City,10,10,MLS,local,True
+Sporting Khalsa,1,0,FA Cup,local,False
+Sportivo Ameliano,5,5,Division Profesional - Clausura,local,True
+Sportivo Barracas,8,0,Primera C Argentina,local,False
+Sportivo Luqueno,6,6,Division Profesional - Clausura,local,True
+Sportivo Trinidense,3,3,Division Profesional - Clausura,local,False
+Sportlust '46,2,0,KNVB Beker,local,False
+St Albans City,1,0,FA Cup,local,False
+St Joseph S Fc,2,0,Conference League,local,False
+St Ouen l'Aumône,2,0,Coupe de France,local,False
+St Sebastien,1,0,Coupe de France,local,False
+St-Philbert Gd Lieu,1,0,Coupe de France,local,False
+St-Pryvé St-Hilaire,1,0,Coupe de France,local,False
+St. Blazey,1,0,FA Cup,local,False
+St. Louis City,13,13,MLS,local,True
+St. Truiden,11,10,Pro League Belgica,local,True
+Stade Bordelais,2,1,Coupe de France,local,False
+Stade Brestois 29,7,7,Ligue 1,local,True
+Stade Béthunois,1,0,Coupe de France,local,False
+Stade Pontivy,1,0,Coupe de France,local,False
+Stafford Rangers,5,1,FA Cup,local,False
+Stamford,1,0,FA Cup,local,False
+Standard Liege,7,7,Pro League Belgica,local,True
+Standard Liege W,6,0,Copa Belgica,local,False
+Stanway Rovers,1,0,FA Cup,local,False
+Staphorst,2,0,KNVB Beker,local,False
+Start,2,2,Eliteserien Norway,local,False
+Stenhousemuir,1,0,League Cup Scotland,local,False
+Stevenage,2,2,EFL Cup Inglaterra,local,False
+Stjarnan,1,0,Conference League,local,False
+Stockport County,2,2,FA Cup,local,False
+Stockton Town,1,0,FA Cup,local,False
+Stoke City,2,2,EFL Cup Inglaterra,local,False
+Stourbridge,1,0,FA Cup,local,False
+Strasbourg,6,6,Ligue 1,local,True
+Strasbourg Koenigshoffen,1,0,Coupe de France,local,False
+Sturm Graz,11,11,Bundesliga Austria,local,True
+Suduva Marijampole,1,0,A Lyga Lithuania,local,False
+Sumqayıt,1,0,Premyer Liqa Azerbaijan,local,False
+Sundby,1,0,DBU Pokalen Denmark,local,False
+Sunderland,13,12,Premier League,local,True
+Super Nova,1,1,Virsliga Latvia,local,False
+Surhusterfean,1,0,KNVB Beker,local,False
+Sutjeska,2,0,Conference League,local,False
+Sutton Utd,1,0,FA Cup,local,False
+Swansea,1,1,EFL Cup Inglaterra,local,False
+Swindon Supermarine,2,0,FA Cup,local,False
+São João Ver,6,0,Liga 3 Portugal,local,False
+São Luiz,1,0,Serie D Brasil,local,False
+Söke 1970,1,0,Turkiye Kupasi,local,False
+TA Rennes,1,0,Coupe de France,local,False
+TEC,1,0,KNVB Beker,local,False
+TOGB,2,0,KNVB Beker,local,False
+TSV 1860 München,1,1,DFB Pokal,local,False
+TSV Hartberg,2,2,Bundesliga Austria,local,False
+Tadcaster Albion,1,0,FA Cup,local,False
+Tadley Calleva,3,0,FA Cup,local,False
+Talange,2,0,Coupe de France,local,False
+Talasgücü Belediyespor,1,0,Turkiye Kupasi,local,False
+Talayuela,1,0,Copa del Rey,local,False
+Talleres Cordoba,9,9,Liga Profesional Argentina,local,True
+Tapatío,8,0,Liga de Expansion MX,local,False
+Tarancón,1,0,Copa del Rey,local,False
+Tatinghem,1,0,Coupe de France,local,False
+Taunton Town,1,0,FA Cup,local,False
+Tavernes,2,0,Copa del Rey,local,False
+Tecnico Universitario,11,11,Liga Pro Ecuador,local,True
+Tedeón,1,0,Copa del Rey,local,False
+Tefana,1,0,Coupe de France,local,False
+Telstar,10,10,Eredivisie,local,True
+Temperley,10,0,Primera Nacional Argentina,local,False
+Tenerife,1,1,Copa del Rey,local,False
+Tepatitlán,8,0,Liga de Expansion MX,local,False
+Teplice,3,3,Czech Liga Czech-Republic,local,False
+Thame United,3,0,FA Cup,local,False
+The New Saints,1,0,Conference League,local,False
+The Strongest,16,10,Primera Division Bolivia,local,True
+Three Bridges,1,0,FA Cup,local,False
+Tigre,9,9,Liga Profesional Argentina,local,True
+Tigres FC,1,0,Copa Colombia,local,False
+Tigres UANL,8,8,Liga MX,local,True
+Tinteniac,1,0,Coupe de France,local,False
+Tirana,1,0,Superliga Albania,local,False
+Tiverton Town,1,0,FA Cup,local,False
+Tlaxcala,8,1,Liga de Expansion MX,local,False
+Tokat Bld Plevnespor,2,0,Turkiye Kupasi,local,False
+Toluca,13,12,Liga MX,local,True
+Tonbridge Angels,2,0,FA Cup,local,False
+Tondela,2,0,Taça de Portugal,local,False
+Torino,9,9,Serie A,local,True
+Toronto FC,8,8,MLS,local,True
+Torpedo Kutaisi,2,0,Erovnuli Liga Georgia,local,False
+Torquay,2,0,FA Cup,local,False
+Torreense,5,4,Europa League,local,False
+Tottenham,9,9,Premier League,local,True
+Toulouse,7,7,Ligue 1,local,True
+Tourcoing,1,0,Coupe de France,local,False
+Trabzonspor,11,10,Super Lig Turquia,local,True
+Trafford,1,0,FA Cup,local,False
+Tranmere,2,2,EFL Cup Inglaterra,local,False
+TransINVEST Vilnius,1,0,A Lyga Lithuania,local,False
+Tre Fiori,1,0,Conference League,local,False
+Tremblay,2,0,Coupe de France,local,False
+Treze,1,0,Serie D Brasil,local,False
+Tristan Suarez,10,0,Primera Nacional Argentina,local,False
+Trival Valderas,1,0,Copa del Rey,local,False
+Trofense,5,0,Liga 3 Portugal,local,False
+Trollhättan,1,0,Svenska Cupen Sweden,local,False
+Tromso,5,3,Conference League,local,False
+Trujillanos FC,7,0,Primera Division Venezuela,local,False
+Truro City,2,0,FA Cup,local,False
+Tudelano,1,0,Copa del Rey,local,False
+Tukums,1,1,Virsliga Latvia,local,False
+Turan,1,0,Premyer Liqa Azerbaijan,local,False
+Twente,13,12,Eredivisie,local,True
+U. Catolica,11,9,Primera Division Chile,local,True
+U.N.A.M. - Pumas,9,9,Liga MX,local,True
+UCV,8,1,Primera Division Venezuela,local,False
+UCV Moquegua,9,9,Primera Division Peru,local,True
+UD da Serra,1,0,Taça de Portugal,local,False
+UNA Strassen,1,0,Conference League,local,False
+US Montreuil-sur-Mer,1,0,Coupe de France,local,False
+US Vermelles,1,0,Coupe de France,local,False
+UTC Cajamarca,9,9,Primera Division Peru,local,True
+Uberlandia,4,0,Serie D Brasil,local,False
+Udinese,10,10,Serie A,local,True
+Union Berlin,7,7,Bundesliga,local,True
+Union Cosnoise,1,0,Coupe de France,local,False
+Union La Calera,8,6,Primera Division Chile,local,True
+Union Magdalena,1,0,Copa Colombia,local,False
+Union San Felipe,1,0,Copa Chile,local,False
+Union Santa Fe,7,7,Liga Profesional Argentina,local,True
+Union St. Gilloise,11,10,Pro League Belgica,local,True
+United of Manchester,2,0,FA Cup,local,False
+Universidad Catolica,11,11,Liga Pro Ecuador,local,True
+Universidad de Chile,11,8,Primera Division Chile,local,True
+Universidad de Concepcion,9,8,Primera Division Chile,local,True
+Universitario,10,10,Primera Division Peru,local,True
+Universitario de Vinto,14,10,Primera Division Bolivia,local,True
+Universitatea Cluj,2,0,Conference League,local,False
+Universitatea Craiova,14,9,Liga I Romania,local,True
+União Montemor,1,0,Taça de Portugal,local,False
+União Santarém,9,0,Liga 3 Portugal,local,False
+União de Leiria,3,0,Taça de Portugal,local,False
+Uta Arad,1,1,Liga I Romania,local,False
+Utebo,1,0,Copa del Rey,local,False
+Utrecht,8,8,Eredivisie,local,True
+Uxbridge,4,0,FA Cup,local,False
+Uzunkopruspor,1,0,Turkiye Kupasi,local,False
+VPS,1,1,Veikkausliiga Finland,local,False
+VVV Venlo,1,1,KNVB Beker,local,False
+Valencia,8,8,La Liga,local,True
+Valerenga,1,1,Eliteserien Norway,local,False
+Valladolid,1,0,Copa del Rey,local,False
+Valletta FC,1,0,Conference League,local,False
+Valur Reykjavik,2,1,Conference League,local,False
+Van,1,0,Premier League Armenia,local,False
+Vancouver Whitecaps,14,13,MLS,local,True
+Vandœuvre,1,0,Coupe de France,local,False
+Vannes,1,0,Coupe de France,local,False
+Vardar Skopje,1,0,Conference League,local,False
+Vardarac,1,0,Cup Croatia,local,False
+Varea,1,0,Copa del Rey,local,False
+Varnsdorf,1,0,Cup Czech-Republic,local,False
+Varzim,8,0,Liga 3 Portugal,local,False
+Vasas,1,1,NB I Hungary,local,False
+Vasco DA Gama,16,15,Brasileirao,local,True
+Vasteras SK FK,1,1,Allsvenskan Sweden,local,False
+Vatanspor,1,0,DBU Pokalen Denmark,local,False
+Vauxhall Motors,1,0,FA Cup,local,False
+Veauche,1,0,Coupe de France,local,False
+Vedeggio,1,0,Schweizer Cup Switzerland,local,False
+Velez Sarsfield,11,9,Liga Profesional Argentina,local,True
+Velež,1,0,Conference League,local,False
+Venados FC,8,2,Liga de Expansion MX,local,False
+Vendée Fontenay,1,0,Coupe de France,local,False
+Venezia,9,9,Serie A,local,True
+Veres Rivne,1,0,Premier League Ukraine,local,False
+Verl,1,1,DFB Pokal,local,False
+Versailles,2,1,Coupe de France,local,False
+Verson,1,0,Coupe de France,local,False
+Vesoul,1,0,Coupe de France,local,False
+Vestri,2,0,Conference League,local,False
+VfB Stuttgart,11,10,Bundesliga,local,True
+VfL Bochum,2,2,DFB Pokal,local,False
+VfL Osnabrück,1,1,DFB Pokal,local,False
+VfL Wolfsburg,1,1,2. Bundesliga,local,False
+Vianense,11,0,Liga 3 Portugal,local,False
+Viborg,3,3,Superliga Denmark,local,False
+Vicenza Virtus,1,0,Coppa Italia,local,False
+Victoriano Arenas,7,0,Primera C Argentina,local,False
+Viking,11,11,Eliteserien Norway,local,True
+Vikingur Gota,1,0,Conference League,local,False
+Vikingur Reykjavik,3,0,Champions League,local,False
+Viktoria Žižkov,1,0,Cup Czech-Republic,local,False
+Vila Pouca,1,0,Taça de Portugal,local,False
+Vilkhivtsi,1,0,Cup Ukraine,local,False
+Villarreal,12,11,La Liga,local,True
+Violaines,1,0,Coupe de France,local,False
+Virtus,1,0,Conference League,local,False
+Vitoria,13,13,Brasileirao,local,True
+Vitoria Setubal,1,0,Taça de Portugal,local,False
+Vitré,1,0,Coupe de France,local,False
+Vitória SC,9,8,Primeira Liga,local,True
+Vitória de Sernache,8,0,Liga 3 Portugal,local,False
+Vizela,1,0,Segunda Liga,local,False
+Vllaznia Shkodër,1,0,Superliga Albania,local,False
+Voitsberg,1,0,Cup Austria,local,False
+Vojvodina,2,2,Conference League,local,False
+Volos NFC,3,3,Super League 1 Greece,local,False
+Vora,1,0,Superliga Albania,local,False
+Vukovar,1,0,Cup Croatia,local,False
+Vvsb,2,1,KNVB Beker,local,False
+Vysočina Jihlava,1,0,Cup Czech-Republic,local,False
+WSG Wattens,1,1,Bundesliga Austria,local,False
+Waalwijk,1,1,KNVB Beker,local,False
+Wadi Degla,7,6,Premier League Egipto,local,True
+Waldhof Mannheim,1,1,DFB Pokal,local,False
+Walsall,1,1,EFL Cup Inglaterra,local,False
+Waltham Abbey,1,0,FA Cup,local,False
+Walton & Hersham,1,0,FA Cup,local,False
+Wanderers,8,0,Primera Division Uruguay,local,False
+Ware,1,0,FA Cup,local,False
+Warrington Town,2,0,FA Cup,local,False
+Watford,2,2,EFL Cup Inglaterra,local,False
+Wealdstone,1,0,FA Cup,local,False
+Welling United,1,0,FA Cup,local,False
+Wellingborough Town,1,0,FA Cup,local,False
+Wells City,1,0,FA Cup,local,False
+Werder Bremen,9,7,Bundesliga,local,True
+West Ham,3,3,EFL Cup Inglaterra,local,False
+Westfalia Rhynern,1,1,DFB Pokal,local,False
+Westfield (Surrey),1,0,FA Cup,local,False
+Weston-super-Mare,1,0,FA Cup,local,False
+Weymouth,1,0,FA Cup,local,False
+Whitby Town,1,0,FA Cup,local,False
+Whitehawk,1,0,FA Cup,local,False
+Whyteleafe,1,0,FA Cup,local,False
+Widzew Łódź,1,1,Ekstraklasa Poland,local,False
+Wieczysta Kraków,2,2,Ekstraklasa Poland,local,False
+Wienerberg,1,0,Cup Austria,local,False
+Wigan,2,1,FA Cup,local,False
+Willem II,9,8,Eredivisie,local,True
+Wimborne Town,5,2,FA Cup,local,False
+Wingate & Finchley,3,0,FA Cup,local,False
+Winslow United,1,0,FA Cup,local,False
+Wisla Krakow,1,1,Ekstraklasa Poland,local,False
+Witham Town,2,0,FA Cup,local,False
+Wolfsberger AC,3,3,Bundesliga Austria,local,False
+Wolves,1,1,EFL Cup Inglaterra,local,False
+Woodford Town,1,0,FA Cup,local,False
+Worcester City,3,0,FA Cup,local,False
+Workington,1,0,FA Cup,local,False
+Worksop Town,2,0,FA Cup,local,False
+Worthing,1,0,FA Cup,local,False
+Wycombe,3,2,FA Cup,local,False
+Würzburger Kickers,1,1,DFB Pokal,local,False
+Xerez,1,0,Copa del Rey,local,False
+Yate Town,2,0,FA Cup,local,False
+Yaxley,1,0,FA Cup,local,False
+Yelimay Semey,2,0,Conference League,local,False
+Yeni Mersin Idmanyurdu,2,0,Turkiye Kupasi,local,False
+Yeni Orduspor,8,0,2. Lig Turquia,local,False
+Yeovil Town,1,0,FA Cup,local,False
+Yerres Crosne,1,0,Coupe de France,local,False
+Yeşilyurt Belediyespor,1,0,Turkiye Kupasi,local,False
+York,4,2,FA Cup,local,False
+Yupanqui,6,0,Primera C Argentina,local,False
+Yverdon Sport,1,0,Schweizer Cup Switzerland,local,False
+Zaglebie Lubin,1,1,Ekstraklasa Poland,local,False
+Zalaegerszegi TE,1,1,NB I Hungary,local,False
+Zamalek SC,7,6,Premier League Egipto,local,True
+Zamora,2,1,Copa del Rey,local,False
+Zamora FC,7,0,Primera Division Venezuela,local,False
+Zaragoza,2,1,Copa del Rey,local,False
+Zbrojovka Brno,1,1,Czech Liga Czech-Republic,local,False
+Zeljeznicar Sarajevo,1,1,Premijer Liga Bosnia,local,False
+Zemplín Michalovce,1,0,Super Liga Slovakia,local,False
+Zemun,1,1,Super Liga Serbia,local,False
+Zimbru,1,0,Conference League,local,False
+Zira,2,0,Conference League,local,False
+Zlin,1,1,Czech Liga Czech-Republic,local,False
+Zonguldak Kömürspor,1,0,Turkiye Kupasi,local,False
+Zrinjski,2,1,Conference League,local,False
+Zulte Waregem,7,7,Pro League Belgica,local,True
+Zulte-Waregem W,5,0,Copa Belgica,local,False
+Zwaluwen,1,0,KNVB Beker,local,False
+Águilas Doradas,9,9,Liga Colombia,local,True
+Çorluspor 1947,8,0,2. Lig Turquia,local,False
+Çorum FK,7,7,Super Lig Turquia,local,True
+Ümraniyespor,1,0,Turkiye Kupasi,local,False
+Čelik,1,1,Premijer Liga Bosnia,local,False
+İnegöl Kafkas Gençlik,9,0,2. Lig Turquia,local,False
+İnegölspor,9,0,2. Lig Turquia,local,False
+İnkılapspor,1,0,Turkiye Kupasi,local,False
+İskenderunspor,7,0,2. Lig Turquia,local,False
+Şanlıurfaspor,10,0,2. Lig Turquia,local,False
+Šiauliai,2,0,A Lyga Lithuania,local,False
+Železničar Pančevo,2,1,Conference League,local,False
+Žilina,2,0,Conference League,local,False
+ Kahramanmaraş İstiklal Spor,8,0,2. Lig Turquia,visitante,False
+1. FC Kaiserslautern,2,2,DFB Pokal,visitante,False
+1. FC Köln,8,8,Bundesliga,visitante,True
+1. FC Magdeburg,2,2,DFB Pokal,visitante,False
+1. FC Nürnberg,2,2,DFB Pokal,visitante,False
+12 Bingölspor,9,0,2. Lig Turquia,visitante,False
+1461 Trabzon FK,9,0,2. Lig Turquia,visitante,False
+1899 Hoffenheim,11,11,Bundesliga,visitante,True
+2 de Mayo,3,3,Division Profesional - Clausura,visitante,False
+24 Erzincanspor,9,0,2. Lig Turquia,visitante,False
+68 Aksaray Belediyespor,9,0,2. Lig Turquia,visitante,False
+A. Italiano,9,8,Primera Division Chile,visitante,True
+ABB,16,12,Primera Division Bolivia,visitante,True
+ABC,3,0,Serie D Brasil,visitante,False
+AC Horsens,2,2,Superliga Denmark,visitante,False
+AC Milan,11,11,Serie A,visitante,True
+AC Oulu,1,1,Veikkausliiga Finland,visitante,False
+AD Ceuta FC,3,1,Copa del Rey,visitante,False
+AD Marco 09,8,0,Liga 3 Portugal,visitante,False
+ADO Den Haag,9,9,Eredivisie,visitante,True
+ADT,8,8,Primera Division Peru,visitante,True
+AEK Athens FC,11,9,Super League 1 Greece,visitante,True
+AEK Larnaca,1,0,1. Division Cyprus,visitante,False
+AEL,2,2,1. Division Cyprus,visitante,False
+AF Elbasani,2,0,Superliga Albania,visitante,False
+AFC '34,1,0,KNVB Beker,visitante,False
+AFC Amsterdam,3,1,KNVB Beker,visitante,False
+AFC Emley,1,0,FA Cup,visitante,False
+AFC Fylde,2,0,FA Cup,visitante,False
+AFC Hornchurch,1,0,FA Cup,visitante,False
+AFC Portchester,1,0,FA Cup,visitante,False
+AFC Rushden & Diamonds,2,0,FA Cup,visitante,False
+AFC Stoneham,2,0,FA Cup,visitante,False
+AFC Telford United,1,0,FA Cup,visitante,False
+AFC Wimbledon,2,1,EFL Cup Inglaterra,visitante,False
+AL Masry,5,5,Premier League Egipto,visitante,True
+APM Metz,1,0,Coupe de France,visitante,False
+AS Roma,11,11,Serie A,visitante,True
+AS Trencin,1,1,Super Liga Slovakia,visitante,False
+ASA,4,0,Serie D Brasil,visitante,False
+AVS,2,0,Taça de Portugal,visitante,False
+AZ Alkmaar,13,13,Eredivisie,visitante,True
+Aalesund,3,3,Eliteserien Norway,visitante,False
+Aarhus,15,11,Superliga Denmark,visitante,True
+Abbey Hulton,1,0,FA Cup,visitante,False
+Aberdeen,2,2,Premiership Scotland,visitante,False
+Abha,8,8,Pro League Arabia,visitante,True
+Abu Qair Semad,8,6,Premier League Egipto,visitante,True
+Academica,2,0,Taça de Portugal,visitante,False
+Academico Viseu,9,7,Primeira Liga,visitante,True
+Acassuso,7,0,Primera Nacional Argentina,visitante,False
+Accrington ST,1,1,EFL Cup Inglaterra,visitante,False
+Achilles Veen,1,0,KNVB Beker,visitante,False
+Adana 01 FK,8,0,2. Lig Turquia,visitante,False
+Adana Adaletgucu,1,0,Turkiye Kupasi,visitante,False
+Adana Demirspor,9,0,2. Lig Turquia,visitante,False
+Afyonkarahisarspor,1,0,Turkiye Kupasi,visitante,False
+Agropecuario,8,0,Primera Nacional Argentina,visitante,False
+Aiglon,1,0,Coupe de France,visitante,False
+Ajax,13,13,Eredivisie,visitante,True
+Ajax Amateurs,1,0,KNVB Beker,visitante,False
+Akşehirspor,1,0,Turkiye Kupasi,visitante,False
+Al Ahly,6,5,Premier League Egipto,visitante,True
+Al Anwar,7,0,Division 1 Arabia Saudita,visitante,False
+Al Bukayriyah,6,0,Division 1 Arabia Saudita,visitante,False
+Al Diriyah,8,8,Pro League Arabia,visitante,True
+Al Ittihad,8,6,Premier League Egipto,visitante,True
+Al Jabalain,8,0,Division 1 Arabia Saudita,visitante,False
+Al Jandal,6,0,Division 1 Arabia Saudita,visitante,False
+Al Jeel,8,0,Division 1 Arabia Saudita,visitante,False
+Al Khaleej Saihat,9,8,Pro League Arabia,visitante,True
+Al Kholood,9,9,Pro League Arabia,visitante,True
+Al Najma,8,0,Division 1 Arabia Saudita,visitante,False
+Al Okhdood,9,0,Division 1 Arabia Saudita,visitante,False
+Al Orubah,8,0,Division 1 Arabia Saudita,visitante,False
+Al Riyadh,8,8,Pro League Arabia,visitante,True
+Al Saqer,7,0,Division 1 Arabia Saudita,visitante,False
+Al Shabab,6,6,Pro League Arabia,visitante,True
+Al Taawon,8,8,Pro League Arabia,visitante,True
+Al Taee,7,0,Division 1 Arabia Saudita,visitante,False
+Al Ula,8,0,Division 1 Arabia Saudita,visitante,False
+Al Wehda Club,7,0,Division 1 Arabia Saudita,visitante,False
+Al Zulfi,8,0,Division 1 Arabia Saudita,visitante,False
+Al-Adalah,7,0,Division 1 Arabia Saudita,visitante,False
+Al-Ahli Jeddah,8,8,Pro League Arabia,visitante,True
+Al-Ettifaq,8,8,Pro League Arabia,visitante,True
+Al-Faisaly FC,8,8,Pro League Arabia,visitante,True
+Al-Fateh,8,8,Pro League Arabia,visitante,True
+Al-Fayha,8,8,Pro League Arabia,visitante,True
+Al-Hazm,8,8,Pro League Arabia,visitante,True
+Al-Hilal Saudi FC,7,7,Pro League Arabia,visitante,True
+Al-Ittihad FC,8,8,Pro League Arabia,visitante,True
+Al-Nassr,8,8,Pro League Arabia,visitante,True
+Al-Qadisiyah FC,8,8,Pro League Arabia,visitante,True
+Al-Raed,8,0,Division 1 Arabia Saudita,visitante,False
+Alanya 1221 FK,1,0,Turkiye Kupasi,visitante,False
+Alanyaspor,9,8,Super Lig Turquia,visitante,True
+Alashkert,3,0,Conference League,visitante,False
+Alaves,13,10,La Liga,visitante,True
+Albacete,4,3,Copa del Rey,visitante,False
+Albion FC,9,0,Primera Division Uruguay,visitante,False
+Alcazar,1,0,Copa del Rey,visitante,False
+Aldershot Town,2,0,FA Cup,visitante,False
+Aldosivi,9,8,Liga Profesional Argentina,visitante,True
+Alebrijes de Oaxaca,7,0,Liga de Expansion MX,visitante,False
+Alianza Atletico,8,8,Primera Division Peru,visitante,True
+Alianza Lima,9,9,Primera Division Peru,visitante,True
+Alianza Valledupar,10,9,Liga Colombia,visitante,True
+Aliağa FAŞ,11,0,2. Lig Turquia,visitante,False
+Aljustrelense,2,0,Taça de Portugal,visitante,False
+All Boys,8,0,Primera Nacional Argentina,visitante,False
+Almagro,8,0,Primera Nacional Argentina,visitante,False
+Almere City FC,3,3,Eerste Divisie,visitante,False
+Almeria,3,0,Copa del Rey,visitante,False
+Almirante Brown,9,0,Primera Nacional Argentina,visitante,False
+Almkerk,1,0,KNVB Beker,visitante,False
+Alpendorada,1,0,Taça de Portugal,visitante,False
+Altay,1,0,Premier League Kazakhstan,visitante,False
+Altrincham,1,0,FA Cup,visitante,False
+Aluminij,2,0,1. SNL Slovenia,visitante,False
+Alvechurch,3,0,FA Cup,visitante,False
+Alverca,8,7,Primeira Liga,visitante,True
+Always Ready,17,10,Primera Division Bolivia,visitante,True
+Amarante,2,0,Taça de Portugal,visitante,False
+Amasyaspor 1968,1,0,Turkiye Kupasi,visitante,False
+Amed,7,7,Super Lig Turquia,visitante,True
+America de Cali,15,12,Liga Colombia,visitante,True
+America-RN,1,0,Serie D Brasil,visitante,False
+Amiens,2,0,Coupe de France,visitante,False
+Anadolu Üniversitesi,1,0,Turkiye Kupasi,visitante,False
+Anaitasuna,1,0,Copa del Rey,visitante,False
+Anderlecht,13,10,Pro League Belgica,visitante,True
+Anderlecht W,5,0,Copa Belgica,visitante,False
+Andover New Street,1,0,FA Cup,visitante,False
+Angers,7,6,Ligue 1,visitante,True
+Anglet Genets,2,0,Coupe de France,visitante,False
+Angoulême,2,0,Coupe de France,visitante,False
+Angrense,1,0,Taça de Portugal,visitante,False
+Ankara Demirspor,8,0,2. Lig Turquia,visitante,False
+Ankaragücü,8,0,2. Lig Turquia,visitante,False
+Ankaraspor,9,0,2. Lig Turquia,visitante,False
+Annecy,2,0,Coupe de France,visitante,False
+Anstey Nomads,3,0,FA Cup,visitante,False
+Antalyaspor,1,0,Turkiye Kupasi,visitante,False
+Antofagasta,2,0,Copa Chile,visitante,False
+Antwerp,7,7,Pro League Belgica,visitante,True
+Anzoátegui FC,6,0,Primera Division Venezuela,visitante,False
+Apoel Nicosia,2,1,1. Division Cyprus,visitante,False
+Apollon Limassol,3,1,Conference League,visitante,False
+Ararat-Armenia,12,3,Premier League Armenia,visitante,False
+Araz,1,0,Premyer Liqa Azerbaijan,visitante,False
+Arda Kardzhali,1,0,First League Bulgaria,visitante,False
+Arezzo,1,1,Coppa Italia,visitante,False
+Argentina,2,2,Mundial 2026,visitante,False
+Argentino Rosario,9,0,Primera C Argentina,visitante,False
+Argentinos JRS,9,9,Liga Profesional Argentina,visitante,True
+Aris,1,0,1. Division Cyprus,visitante,False
+Aris Thessalonikis,3,2,Super League 1 Greece,visitante,False
+Arit Kayadibi,2,0,Turkiye Kupasi,visitante,False
+Arminia Bielefeld,1,1,DFB Pokal,visitante,False
+Arnavutköy Belediyespor,9,0,2. Lig Turquia,visitante,False
+Arouca,12,8,Primeira Liga,visitante,True
+Arsenal,13,12,Premier League,visitante,True
+Artis,1,1,Czech Liga Czech-Republic,visitante,False
+Ascoli,1,1,Coppa Italia,visitante,False
+Ascot United,1,0,FA Cup,visitante,False
+Ashton United,2,0,FA Cup,visitante,False
+Asteras Tripolis,3,2,Super League 1 Greece,visitante,False
+Aston Villa,13,13,Premier League,visitante,True
+Asyut Petrol,8,5,Premier League Egipto,visitante,True
+Atalanta,11,11,Serie A,visitante,True
+Atert Bissen,1,1,Conference League,visitante,False
+Atherton Collieries,3,0,FA Cup,visitante,False
+Athletic Club,11,11,La Liga,visitante,True
+Atlanta,11,0,Primera Nacional Argentina,visitante,False
+Atlanta United FC,11,11,MLS,visitante,True
+Atlante FC,9,9,Liga MX,visitante,True
+Atlas,9,9,Liga MX,visitante,True
+Atletico Atlas,6,0,Primera C Argentina,visitante,False
+Atletico Calatayud,1,0,Copa del Rey,visitante,False
+Atletico DE Rafaela,8,0,Primera Nacional Argentina,visitante,False
+Atletico Grau,8,8,Primera Division Peru,visitante,True
+Atletico Madrid,14,13,La Liga,visitante,True
+Atletico Mitre,7,0,Primera Nacional Argentina,visitante,False
+Atletico Nacional,14,12,Liga Colombia,visitante,True
+Atletico Paranaense,12,12,Brasileirao,visitante,True
+Atletico San Luis,8,8,Liga MX,visitante,True
+Atletico Torque,11,3,Primera Division Uruguay,visitante,False
+Atletico Tucuman,9,8,Liga Profesional Argentina,visitante,True
+Atletico-MG,15,15,Brasileirao,visitante,True
+Atlètic Club d'Escaldes,4,0,Conference League,visitante,False
+Atlético Arcos,1,0,Taça de Portugal,visitante,False
+Atlético CP,8,0,Liga 3 Portugal,visitante,False
+Atlético Melilla,1,0,Copa del Rey,visitante,False
+Atromitos,2,2,Super League 1 Greece,visitante,False
+Aucas,12,11,Liga Pro Ecuador,visitante,True
+Auda,3,1,Conference League,visitante,False
+Auriense,1,0,Copa del Rey,visitante,False
+Aurora,15,9,Primera Division Bolivia,visitante,True
+Austin,9,9,MLS,visitante,True
+Austria Lustenau,2,2,Bundesliga Austria,visitante,False
+Austria Vienna,4,4,Conference League,visitante,False
+Auxerre,7,7,Ligue 1,visitante,True
+Avellino,1,1,Coppa Italia,visitante,False
+Avranches,2,0,Coupe de France,visitante,False
+Ayvalikgucu,2,0,Turkiye Kupasi,visitante,False
+Ağrı 1970,1,0,Turkiye Kupasi,visitante,False
+BFC Daugavpils,1,1,Virsliga Latvia,visitante,False
+BSC Young Boys,1,1,Super League Switzerland,visitante,False
+BSK Banja Luka,1,1,Premijer Liga Bosnia,visitante,False
+Bahia,11,11,Brasileirao,visitante,True
+Ballkani,1,0,Conference League,visitante,False
+Balıkesirspor,1,0,Turkiye Kupasi,visitante,False
+Banbury United,1,0,FA Cup,visitante,False
+Banfield,9,8,Liga Profesional Argentina,visitante,True
+Baník Ostrava,3,2,Czech Liga Czech-Republic,visitante,False
+Barakaldo,1,0,Copa del Rey,visitante,False
+Barcelona,12,12,La Liga,visitante,True
+Barcelona SC,10,10,Liga Pro Ecuador,visitante,True
+Barendrecht,1,0,KNVB Beker,visitante,False
+Barnet,3,3,FA Cup,visitante,False
+Barnsley,3,2,EFL Cup Inglaterra,visitante,False
+Barracas Central,11,9,Liga Profesional Argentina,visitante,True
+Barranquilla,1,0,Copa Colombia,visitante,False
+Barrow,3,0,FA Cup,visitante,False
+Barton Town Old Boys,1,0,FA Cup,visitante,False
+Basford United,1,0,FA Cup,visitante,False
+Basingstoke Town,1,0,FA Cup,visitante,False
+Bate Borisov,1,1,Conference League,visitante,False
+Baume Dames,1,0,Coupe de France,visitante,False
+Bayburtspor,1,0,Turkiye Kupasi,visitante,False
+Bayer Leverkusen,11,11,Bundesliga,visitante,True
+Bayern München,13,12,Bundesliga,visitante,True
+Bayonne,1,0,Coupe de France,visitante,False
+Baztán,1,0,Copa del Rey,visitante,False
+Başakşehir,8,8,Super Lig Turquia,visitante,True
+Bedford Town,2,0,FA Cup,visitante,False
+Bedworth United,1,0,FA Cup,visitante,False
+Beitar Jerusalem,2,1,Conference League,visitante,False
+Belgrano Cordoba,9,8,Liga Profesional Argentina,visitante,True
+Benevento,1,1,Coppa Italia,visitante,False
+Benfica,14,12,Primeira Liga,visitante,True
+Benfica Castelo Branco,1,0,Taça de Portugal,visitante,False
+Bennekom,1,0,KNVB Beker,visitante,False
+Berazategui,8,0,Primera C Argentina,visitante,False
+Berkhamsted,4,1,FA Cup,visitante,False
+Beykoz Anadolu,2,0,Turkiye Kupasi,visitante,False
+Beykoz İshaklıspor,1,0,Turkiye Kupasi,visitante,False
+Beyoğlu Yeni Çarşı,9,0,2. Lig Turquia,visitante,False
+Beşiktaş,13,10,Super Lig Turquia,visitante,True
+Biesheim,1,0,Coupe de France,visitante,False
+Biggleswade Town,1,0,FA Cup,visitante,False
+Birmingham,1,1,EFL Cup Inglaterra,visitante,False
+Bishop Auckland,1,0,FA Cup,visitante,False
+Blackburn,1,1,EFL Cup Inglaterra,visitante,False
+Blackpool,3,2,EFL Cup Inglaterra,visitante,False
+Blauw Geel,1,0,KNVB Beker,visitante,False
+Blooming,14,10,Primera Division Bolivia,visitante,True
+Blyth Spartans,1,0,FA Cup,visitante,False
+Boca Juniors,18,13,Liga Profesional Argentina,visitante,True
+Bodo/Glimt,13,10,Eliteserien Norway,visitante,True
+Bogota FC,1,0,Copa Colombia,visitante,False
+Bohemians,3,1,Conference League,visitante,False
+Bohemians 1905,1,1,Czech Liga Czech-Republic,visitante,False
+Boldmere St. Michaels,2,0,FA Cup,visitante,False
+Bologna,8,8,Serie A,visitante,True
+Bolton,1,1,EFL Cup Inglaterra,visitante,False
+Bolívar,17,12,Primera Division Bolivia,visitante,True
+Borac Banja Luka,15,10,Premijer Liga Bosnia,visitante,True
+Borcka Spor,1,0,Turkiye Kupasi,visitante,False
+Borussia Dortmund,11,11,Bundesliga,visitante,True
+Borussia Mönchengladbach,8,8,Bundesliga,visitante,True
+Boston River,11,0,Primera Division Uruguay,visitante,False
+Botafogo,10,10,Brasileirao,visitante,True
+Botev Vratsa,1,0,First League Bulgaria,visitante,False
+Boulogne,1,0,Coupe de France,visitante,False
+Bourg-en-bresse 01,1,0,Coupe de France,visitante,False
+Bourges Foot 18,1,0,Coupe de France,visitante,False
+Bourne Town,1,0,FA Cup,visitante,False
+Bournemouth,11,11,Premier League,visitante,True
+Brabrand,1,0,DBU Pokalen Denmark,visitante,False
+Bracknell Town,1,0,FA Cup,visitante,False
+Bradford,3,3,EFL Cup Inglaterra,visitante,False
+Bradford (Park Avenue),2,0,FA Cup,visitante,False
+Bragança,2,0,Taça de Portugal,visitante,False
+Braintree,2,0,FA Cup,visitante,False
+Brann,16,11,Eliteserien Norway,visitante,True
+Bravo,1,0,Conference League,visitante,False
+Brentford,10,10,Premier League,visitante,True
+Brentwood Town,3,0,FA Cup,visitante,False
+Brighton,14,13,Premier League,visitante,True
+Brinje-Grosuplje,1,0,1. SNL Slovenia,visitante,False
+Bristol Rovers,1,0,FA Cup,visitante,False
+Brito,1,0,Taça de Portugal,visitante,False
+Bromsgrove Sporting,1,0,FA Cup,visitante,False
+Brondby,3,3,Superliga Denmark,visitante,False
+Bucak Oğuzhanspor,1,0,Turkiye Kupasi,visitante,False
+Bucaramanga,13,13,Liga Colombia,visitante,True
+Buckhurst Hill,2,0,FA Cup,visitante,False
+Bukovyna,1,0,Premier League Ukraine,visitante,False
+Bur Fouad,1,0,Copa Egipto,visitante,False
+Burgess Hill Town,2,0,FA Cup,visitante,False
+Burgos,2,0,Copa del Rey,visitante,False
+Burnley,1,1,EFL Cup Inglaterra,visitante,False
+Bursa Yıldırımspor,2,0,Turkiye Kupasi,visitante,False
+Bursaspor,1,0,Turkiye Kupasi,visitante,False
+Burton Albion,1,0,FA Cup,visitante,False
+Bury,1,0,FA Cup,visitante,False
+Bury Town,3,0,FA Cup,visitante,False
+CA Estudiantes,9,0,Primera Nacional Argentina,visitante,False
+CA La Paz,10,3,Liga de Expansion MX,visitante,False
+CD Coria,1,0,Copa del Rey,visitante,False
+CD San Jose,1,0,Copa del Rey,visitante,False
+CDS Tampico Madero,8,0,Liga de Expansion MX,visitante,False
+CF Benfica,1,0,Taça de Portugal,visitante,False
+CF Montreal,10,9,MLS,visitante,True
+CF Os Belenenses,8,0,Liga 3 Portugal,visitante,False
+CF Pachuca,10,10,Liga MX,visitante,True
+CFR 1907 Cluj,2,0,Conference League,visitante,False
+CSA,3,0,Serie D Brasil,visitante,False
+CSKA 1948,3,1,Conference League,visitante,False
+CSKA Sofia,16,4,First League Bulgaria,visitante,False
+Cadiz,3,1,Copa del Rey,visitante,False
+Caen,2,0,Coupe de France,visitante,False
+Caernarfon Town,1,0,Conference League,visitante,False
+Cagliari,8,8,Serie A,visitante,True
+Caldas,6,0,Liga 3 Portugal,visitante,False
+Camacha,1,0,Taça de Portugal,visitante,False
+Camberley Town,1,0,FA Cup,visitante,False
+Cambridge United,1,0,EFL Cup Inglaterra,visitante,False
+Cambuur,10,10,Eredivisie,visitante,True
+Cancún,8,1,Liga de Expansion MX,visitante,False
+Cankirigucu,1,0,Turkiye Kupasi,visitante,False
+Cannes,2,0,Coupe de France,visitante,False
+Canuelas,8,0,Primera C Argentina,visitante,False
+Canvey Island,1,0,FA Cup,visitante,False
+Carabobo FC,12,0,Primera Division Venezuela,visitante,False
+Caracas FC,11,1,Primera Division Venezuela,visitante,False
+Carlisle,1,0,FA Cup,visitante,False
+Carrarese,1,1,Coppa Italia,visitante,False
+Carroi,1,0,1a Divisió Andorra,visitante,False
+Carshalton Athletic,1,0,FA Cup,visitante,False
+Casa Pia,10,7,Primeira Liga,visitante,True
+Casa de Portugal,2,0,1a Divisió Andorra,visitante,False
+Castanet,1,0,Coupe de France,visitante,False
+Castellón,2,0,Copa del Rey,visitante,False
+Catania,2,1,Coppa Italia,visitante,False
+Celje,16,4,1. SNL Slovenia,visitante,False
+Celoricense,1,0,Taça de Portugal,visitante,False
+Celta Vigo,13,12,La Liga,visitante,True
+Celtic,13,11,Premiership Scotland,visitante,True
+Central Ballester,7,0,Primera C Argentina,visitante,False
+Central Cordoba,9,0,Primera C Argentina,visitante,False
+Central Cordoba de Santiago,8,8,Liga Profesional Argentina,visitante,True
+Central Espanol,8,0,Primera Division Uruguay,visitante,False
+Central Norte,7,0,Primera Nacional Argentina,visitante,False
+Centro Español,7,0,Primera C Argentina,visitante,False
+Ceramica Cleopatra,7,5,Premier League Egipto,visitante,True
+Cercle Brugge,7,7,Pro League Belgica,visitante,True
+Cerro,10,0,Primera Division Uruguay,visitante,False
+Cerro Largo,9,0,Primera Division Uruguay,visitante,False
+Cerro Porteno,5,5,Division Profesional - Clausura,visitante,True
+Cesena,1,1,Coppa Italia,visitante,False
+Ceuta 6 de Junio,1,0,Copa del Rey,visitante,False
+Chacarita Juniors,8,0,Primera Nacional Argentina,visitante,False
+Chaco For Ever,8,0,Primera Nacional Argentina,visitante,False
+Challans,1,0,Coupe de France,visitante,False
+Chambly Thelle FC,2,0,Coupe de France,visitante,False
+Chapecoense-sc,12,12,Brasileirao,visitante,True
+Charleroi,7,7,Pro League Belgica,visitante,True
+Charlotte,13,13,MLS,visitante,True
+Charlton,2,2,EFL Cup Inglaterra,visitante,False
+Chassieu Décines,2,0,Coupe de France,visitante,False
+Chatham Town,3,0,FA Cup,visitante,False
+Chaves,4,0,Friendlies Clubs,visitante,False
+Chelmsford City,3,0,FA Cup,visitante,False
+Chelsea,8,7,Premier League,visitante,True
+Cheltenham,1,0,FA Cup,visitante,False
+Cherno More Varna,1,0,First League Bulgaria,visitante,False
+Chertsey Town,3,0,FA Cup,visitante,False
+Chesham United,1,0,FA Cup,visitante,False
+Cheshunt,1,0,FA Cup,visitante,False
+Chester,2,0,FA Cup,visitante,False
+Chesterfield,2,2,FA Cup,visitante,False
+Chicago Fire,12,12,MLS,visitante,True
+Chichester City,1,0,FA Cup,visitante,False
+Chico,9,9,Liga Colombia,visitante,True
+Chippenham Town,3,0,FA Cup,visitante,False
+Chorley,3,0,FA Cup,visitante,False
+Chornomorets,1,0,Premier League Ukraine,visitante,False
+Châteaubriant,1,0,Coupe de France,visitante,False
+Cianorte,1,0,Serie D Brasil,visitante,False
+Cienciano,12,12,Primera Division Peru,visitante,True
+Cirencester Town,3,0,FA Cup,visitante,False
+Ciudad de Bolívar,10,0,Primera Nacional Argentina,visitante,False
+Claypole,5,0,Primera C Argentina,visitante,False
+Clermont Foot,2,0,Coupe de France,visitante,False
+Club America,11,11,Liga MX,visitante,True
+Club Atlético Güemes,9,0,Primera Nacional Argentina,visitante,False
+Club Brugge KV,10,10,Pro League Belgica,visitante,True
+Club Brugge W,6,0,Copa Belgica,visitante,False
+Club Deportivo Los Chankas,9,9,Primera Division Peru,visitante,True
+Club Franciscain,1,0,Coupe de France,visitante,False
+Club Guarani,5,5,Division Profesional - Clausura,visitante,True
+Club Nacional,9,1,Primera Division Uruguay,visitante,False
+Club Queretaro,8,8,Liga MX,visitante,True
+Club Tijuana,8,8,Liga MX,visitante,True
+Cobham,1,0,FA Cup,visitante,False
+Cobreloa,1,0,Copa Chile,visitante,False
+Cobresal,7,7,Primera Division Chile,visitante,True
+Colegiales,9,0,Primera Nacional Argentina,visitante,False
+Coleraine FC,1,0,Conference League,visitante,False
+College 1975,1,0,Premier Division Gibraltar,visitante,False
+Colo Colo,11,8,Primera Division Chile,visitante,True
+Colon Santa Fe,10,0,Primera Nacional Argentina,visitante,False
+Colorado Rapids,8,8,MLS,visitante,True
+Columbus Crew,11,11,MLS,visitante,True
+Comerciantes Unidos,9,9,Primera Division Peru,visitante,True
+Como,11,11,Serie A,visitante,True
+Concarneau,2,0,Coupe de France,visitante,False
+Concepción,9,7,Primera Division Chile,visitante,True
+Concord Rangers,1,0,FA Cup,visitante,False
+Coquimbo Unido,11,8,Primera Division Chile,visitante,True
+Cordoba,1,0,Copa del Rey,visitante,False
+Corinthians,13,13,Brasileirao,visitante,True
+Coritiba,9,9,Brasileirao,visitante,True
+Cornard United,1,0,FA Cup,visitante,False
+Correcaminos Uat,7,1,Liga de Expansion MX,visitante,False
+Coventry,8,8,Premier League,visitante,True
+Coventry United,2,0,FA Cup,visitante,False
+Cracovia Krakow,1,1,Ekstraklasa Poland,visitante,False
+Crawley Town,3,3,EFL Cup Inglaterra,visitante,False
+Cray Wanderers,3,0,FA Cup,visitante,False
+Cremonese,2,2,Coppa Italia,visitante,False
+Crewe,1,1,EFL Cup Inglaterra,visitante,False
+Crowborough Athletic,2,0,FA Cup,visitante,False
+Croydon Athletic,1,0,FA Cup,visitante,False
+Cruz Azul,13,11,Liga MX,visitante,True
+Cruz Azul Hidalgo,8,0,Liga de Expansion MX,visitante,False
+Cruzeiro,14,14,Brasileirao,visitante,True
+Crystal Palace,13,12,Premier League,visitante,True
+Cucuta,9,8,Liga Colombia,visitante,True
+Cukaricki,1,1,Super Liga Serbia,visitante,False
+Cultural Leonesa,1,0,Copa del Rey,visitante,False
+Curico Unido,2,0,Copa Chile,visitante,False
+Cusco,8,8,Primera Division Peru,visitante,True
+D. La Serena,8,8,Primera Division Chile,visitante,True
+D. Puerto Montt,2,0,Copa Chile,visitante,False
+DC United,9,9,MLS,visitante,True
+DVS 33 Ermelo,2,0,KNVB Beker,visitante,False
+Dagenham & Redbridge,2,0,FA Cup,visitante,False
+Damac,7,0,Division 1 Arabia Saudita,visitante,False
+Danubio,10,0,Primera Division Uruguay,visitante,False
+Darlington 1883,2,0,FA Cup,visitante,False
+Dartford,2,0,FA Cup,visitante,False
+De Graafschap,1,1,Friendlies Clubs,visitante,False
+De Treffers,1,1,KNVB Beker,visitante,False
+Debreceni VSC,3,3,Conference League,visitante,False
+Defensa Y Justicia,9,8,Liga Profesional Argentina,visitante,True
+Defensor Sporting,8,0,Primera Division Uruguay,visitante,False
+Defensores De Belgrano,8,0,Primera Nacional Argentina,visitante,False
+Defensores Glew,1,0,Primera C Argentina,visitante,False
+Defensores de Cambaceres,6,0,Primera C Argentina,visitante,False
+Degerfors IF,1,1,Allsvenskan Sweden,visitante,False
+Delfin SC,11,11,Liga Pro Ecuador,visitante,True
+Delphi,1,0,Copa Egipto,visitante,False
+Den Bosch,3,3,Eerste Divisie,visitante,False
+Deportes Iquique,1,0,Copa Chile,visitante,False
+Deportes Limache,8,7,Primera Division Chile,visitante,True
+Deportes Santa Cruz,1,0,Copa Chile,visitante,False
+Deportes Tolima,12,11,Liga Colombia,visitante,True
+Deportivo Cali,14,13,Liga Colombia,visitante,True
+Deportivo Cuenca,11,11,Liga Pro Ecuador,visitante,True
+Deportivo Español,8,0,Primera C Argentina,visitante,False
+Deportivo Garcilaso,9,9,Primera Division Peru,visitante,True
+Deportivo La Coruna,11,10,La Liga,visitante,True
+Deportivo La Guaira,9,0,Primera Division Venezuela,visitante,False
+Deportivo Madryn,11,0,Primera Nacional Argentina,visitante,False
+Deportivo Maipu,9,0,Primera Nacional Argentina,visitante,False
+Deportivo Maldonado,9,0,Primera Division Uruguay,visitante,False
+Deportivo Moron,9,0,Primera Nacional Argentina,visitante,False
+Deportivo Muñiz,7,0,Primera C Argentina,visitante,False
+Deportivo Paraguayo,6,0,Primera C Argentina,visitante,False
+Deportivo Pasto,11,10,Liga Colombia,visitante,True
+Deportivo Pereira,10,9,Liga Colombia,visitante,True
+Deportivo Recoleta,4,4,Division Profesional - Clausura,visitante,False
+Deportivo Riestra,9,8,Liga Profesional Argentina,visitante,True
+Deportivo Tachira FC,10,0,Primera Division Venezuela,visitante,False
+Derry City,1,0,Conference League,visitante,False
+Devizes Town,1,0,FA Cup,visitante,False
+Diables Noirs,1,0,Coupe de France,visitante,False
+Dila,3,0,Conference League,visitante,False
+Dinamo Batumi,1,0,Erovnuli Liga Georgia,visitante,False
+Dinamo Bucuresti,2,1,Cupa României Romania,visitante,False
+Dinamo Minsk,3,0,Conference League,visitante,False
+Dinamo Tbilisi,2,0,Conference League,visitante,False
+Dinamo Tirana,4,1,Conference League,visitante,False
+Dinamo Zagreb,14,11,HNL Croatia,visitante,True
+Djurgardens IF,1,1,Allsvenskan Sweden,visitante,False
+Doncaster,2,1,EFL Cup Inglaterra,visitante,False
+Dorados,7,0,Liga de Expansion MX,visitante,False
+Dorchester Town,1,0,FA Cup,visitante,False
+Dordrecht,1,1,KNVB Beker,visitante,False
+Dorking Wanderers,3,0,FA Cup,visitante,False
+Dover,1,0,FA Cup,visitante,False
+Dovo,2,0,KNVB Beker,visitante,False
+Drita,3,0,Conference League,visitante,False
+Dukagjini,1,1,Conference League,visitante,False
+Dukla Banská Bystrica,1,1,Super Liga Slovakia,visitante,False
+Dulwich Hamlet,1,0,FA Cup,visitante,False
+Dunajska Streda,2,1,Conference League,visitante,False
+Dunav Ruse,1,0,First League Bulgaria,visitante,False
+Dundee,2,2,Premiership Scotland,visitante,False
+Dundee Utd,2,2,Premiership Scotland,visitante,False
+Dunston UTS,1,0,FA Cup,visitante,False
+Durango,9,2,Liga de Expansion MX,visitante,False
+Dynamo Dresden,2,2,DFB Pokal,visitante,False
+Dynamo Kyiv,5,0,Europa League,visitante,False
+Düzcespor,1,0,Turkiye Kupasi,visitante,False
+Džiugas Telšiai,1,0,A Lyga Lithuania,visitante,False
+EVV,2,1,KNVB Beker,visitante,False
+East Grinstead Town,1,0,FA Cup,visitante,False
+Eastbourne Borough,3,0,FA Cup,visitante,False
+Ebbsfleet United,1,0,FA Cup,visitante,False
+Eemdijk,2,1,KNVB Beker,visitante,False
+Egnatia Rrogozhinë,14,3,Superliga Albania,visitante,False
+Eibar,2,0,Copa del Rey,visitante,False
+Eintracht Frankfurt,9,9,Bundesliga,visitante,True
+El Dakhleya,1,0,Copa Egipto,visitante,False
+El Geish,5,5,Premier League Egipto,visitante,True
+El Gouna FC,5,5,Premier League Egipto,visitante,True
+El Minya,1,0,Copa Egipto,visitante,False
+El Mokawloon,6,6,Premier League Egipto,visitante,True
+El Porvenir,7,0,Primera C Argentina,visitante,False
+El Seka El Hadid,1,0,Copa Egipto,visitante,False
+El Shorta,1,0,Copa Egipto,visitante,False
+Elazığspor,8,0,2. Lig Turquia,visitante,False
+Elche,10,9,La Liga,visitante,True
+Eldense,1,0,Copa del Rey,visitante,False
+Emelec,10,10,Liga Pro Ecuador,visitante,True
+Emmen,1,1,KNVB Beker,visitante,False
+Empoli,1,1,Coppa Italia,visitante,False
+Enfield Town,3,0,FA Cup,visitante,False
+England,1,1,Mundial 2026,visitante,False
+Enppi,5,5,Premier League Egipto,visitante,True
+Entente Crest-Aouste,1,0,Coupe de France,visitante,False
+Envigado,1,0,Copa Colombia,visitante,False
+Epinal,1,0,Coupe de France,visitante,False
+Erbaaspor,9,0,2. Lig Turquia,visitante,False
+Erith Town,1,0,FA Cup,visitante,False
+Erzurumspor FK,9,8,Super Lig Turquia,visitante,True
+Esenler Erokspor,1,0,Turkiye Kupasi,visitante,False
+Eskişehirspor,1,0,Turkiye Kupasi,visitante,False
+Espanyol,9,9,La Liga,visitante,True
+Espinho,1,0,Taça de Portugal,visitante,False
+Estac Troyes,7,7,Ligue 1,visitante,True
+Estoril,8,6,Primeira Liga,visitante,True
+Estrela,8,7,Primeira Liga,visitante,True
+Estrella Del Sur,10,0,Primera C Argentina,visitante,False
+Estudiantes L.P.,12,11,Liga Profesional Argentina,visitante,True
+Estudiantes de Merida FC,7,0,Primera Division Venezuela,visitante,False
+Estudiantes de Rio Cuarto,8,8,Liga Profesional Argentina,visitante,True
+Etimesgut SK,1,0,Turkiye Kupasi,visitante,False
+Etoile Matoury,1,0,Coupe de France,visitante,False
+Europa,2,0,Conference League,visitante,False
+Europa Fc,1,0,Copa del Rey,visitante,False
+Europa Point,1,0,Premier Division Gibraltar,visitante,False
+Everton,11,10,Premier League,visitante,True
+Everton de Vina,9,7,Primera Division Chile,visitante,True
+Evesham United,2,0,FA Cup,visitante,False
+Excelsior,11,9,Eredivisie,visitante,True
+Excelsior '31,1,0,KNVB Beker,visitante,False
+Excelsior Maassluis,2,0,KNVB Beker,visitante,False
+Exeter City,2,1,FA Cup,visitante,False
+Exmouth,2,0,FA Cup,visitante,False
+Extremadura 1924,1,0,Copa del Rey,visitante,False
+Eyüpspor,9,8,Super Lig Turquia,visitante,True
+FBC Melgar,9,9,Primera Division Peru,visitante,True
+FC Andorra,3,1,Copa del Rey,visitante,False
+FC Augsburg,9,9,Bundesliga,visitante,True
+FC Basel 1893,2,2,Super League Switzerland,visitante,False
+FC Botosani,1,1,Liga I Romania,visitante,False
+FC Cajamarca,8,8,Primera Division Peru,visitante,True
+FC Cartagena,1,0,Copa del Rey,visitante,False
+FC Cincinnati,12,12,MLS,visitante,True
+FC Copenhagen,16,13,Superliga Denmark,visitante,True
+FC Dallas,12,12,MLS,visitante,True
+FC Differdange 03,1,0,Conference League,visitante,False
+FC Halifax Town,1,0,FA Cup,visitante,False
+FC Heidenheim,2,1,Friendlies Clubs,visitante,False
+FC Iberia 1999,15,3,Erovnuli Liga Georgia,visitante,False
+FC Juarez,8,8,Liga MX,visitante,True
+FC Levadia Tallinn,1,0,Conference League,visitante,False
+FC Lisse,1,0,KNVB Beker,visitante,False
+FC Lugano,16,13,Super League Switzerland,visitante,True
+FC Luzern,2,2,Super League Switzerland,visitante,False
+FC Midtjylland,15,12,Superliga Denmark,visitante,True
+FC Noah,3,1,Conference League,visitante,False
+FC Nordsjaelland,17,14,Superliga Denmark,visitante,True
+FC OSS,2,2,KNVB Beker,visitante,False
+FC Porto,12,10,Primeira Liga,visitante,True
+FC ST. Gallen,5,4,Conference League,visitante,False
+FC Santa Coloma,2,1,Conference League,visitante,False
+FC Schalke 04,9,9,Bundesliga,visitante,True
+FC Sion,3,3,Conference League,visitante,False
+FC St. Pauli,2,2,2. Bundesliga,visitante,False
+FC Thun,16,11,Super League Switzerland,visitante,True
+FC Vaduz,2,0,Conference League,visitante,False
+FC Volendam,1,1,Eerste Divisie,visitante,False
+FC Voluntari,1,1,Cupa României Romania,visitante,False
+FCSB,2,1,Conference League,visitante,False
+FK Crvena Zvezda,17,12,Super Liga Serbia,visitante,True
+FK Jablonec,15,11,Czech Liga Czech-Republic,visitante,True
+FK Košice,1,1,Super Liga Slovakia,visitante,False
+FK Liepaja,2,1,Conference League,visitante,False
+FK Partizan,4,2,Conference League,visitante,False
+FK Sarajevo,2,1,Premijer Liga Bosnia,visitante,False
+FK Tobol Kostanay,3,0,Conference League,visitante,False
+FK Zalgiris Vilnius,3,0,Conference League,visitante,False
+FSV Mainz 05,8,8,Bundesliga,visitante,True
+Fafe,9,0,Liga 3 Portugal,visitante,False
+Fakenham Town,1,0,FA Cup,visitante,False
+Falkirk,2,2,Premiership Scotland,visitante,False
+Famalicao,10,8,Primeira Liga,visitante,True
+Farense,2,0,Taça de Portugal,visitante,False
+Farnborough,1,0,FA Cup,visitante,False
+Farnham Town,1,0,FA Cup,visitante,False
+Farul Constanta,1,1,Liga I Romania,visitante,False
+Fatih Karagümrük,1,0,Turkiye Kupasi,visitante,False
+Fatsa Belediyespor,1,0,Turkiye Kupasi,visitante,False
+Faversham Town,1,0,FA Cup,visitante,False
+Fayal,1,0,Taça de Portugal,visitante,False
+Fecamp,1,0,Coupe de France,visitante,False
+Feirense,1,0,Taça de Portugal,visitante,False
+Felgueiras 1932,2,0,Taça de Portugal,visitante,False
+Felixstowe & Walton Utd,1,0,FA Cup,visitante,False
+Fenerbahçe,15,15,Super Lig Turquia,visitante,True
+Ferencvarosi TC,15,11,Europa League,visitante,True
+Ferro Carril Oeste,7,0,Primera Nacional Argentina,visitante,False
+Ferroviario,1,0,Serie D Brasil,visitante,False
+Fethiyespor,8,0,2. Lig Turquia,visitante,False
+Feurs,1,0,Coupe de France,visitante,False
+Feyenoord,13,13,Eredivisie,visitante,True
+Fiorentina,9,8,Serie A,visitante,True
+Flamengo,13,13,Brasileirao,visitante,True
+Fleury 91,3,0,Coupe de France,visitante,False
+Flora Tallinn,2,0,Conference League,visitante,False
+Florgrade,1,0,Taça de Portugal,visitante,False
+Floriana,1,0,Conference League,visitante,False
+Fluminense,14,14,Brasileirao,visitante,True
+Folkestone Invicta,1,0,FA Cup,visitante,False
+Forest Green,2,0,FA Cup,visitante,False
+Fortaleza EC,1,1,Copa do Brasil,visitante,False
+Fortaleza FC,11,10,Liga Colombia,visitante,True
+Fortuna Sittard,9,9,Eredivisie,visitante,True
+Fredrikstad,2,2,Eliteserien Norway,visitante,False
+Frisia,2,0,KNVB Beker,visitante,False
+Frome Town,1,0,FA Cup,visitante,False
+Frosinone,8,8,Serie A,visitante,True
+Fréjus St-Raphaël,2,0,Coupe de France,visitante,False
+Fulham,9,9,Premier League,visitante,True
+Furiani-Agliani,1,0,Coupe de France,visitante,False
+Future FC,7,6,Premier League Egipto,visitante,True
+Fátima,1,0,Taça de Portugal,visitante,False
+Fénix,7,0,Primera C Argentina,visitante,False
+GAP Connah S Quay FC,1,0,Conference League,visitante,False
+GIL Vicente,8,6,Primeira Liga,visitante,True
+GKS Katowice,3,1,Conference League,visitante,False
+GO Ahead Eagles,10,10,Eredivisie,visitante,True
+Gagra,1,0,Erovnuli Liga Georgia,visitante,False
+Gainsborough Trinity,2,0,FA Cup,visitante,False
+Gais,2,2,Conference League,visitante,False
+Galata,1,0,Turkiye Kupasi,visitante,False
+Galatasaray,10,10,Super Lig Turquia,visitante,True
+Gama,3,0,Serie D Brasil,visitante,False
+Gandzasar,1,0,Premier League Armenia,visitante,False
+Gateshead,1,0,FA Cup,visitante,False
+Gavionenses,1,0,Taça de Portugal,visitante,False
+Gaziantep FK,8,7,Super Lig Turquia,visitante,True
+Gaziemirspor,1,0,Turkiye Kupasi,visitante,False
+Gelecek Siirt,2,0,Turkiye Kupasi,visitante,False
+Gemert,3,1,KNVB Beker,visitante,False
+General Lamadrid,9,0,Primera C Argentina,visitante,False
+Genk,7,7,Pro League Belgica,visitante,True
+Genk W,6,0,Copa Belgica,visitante,False
+Genoa,8,8,Serie A,visitante,True
+Gent,13,11,Pro League Belgica,visitante,True
+Gent W,6,0,Copa Belgica,visitante,False
+Gençlerbirliği S.K.,9,7,Super Lig Turquia,visitante,True
+Getafe,16,13,La Liga,visitante,True
+Ghazl El Mehalla,5,5,Premier League Egipto,visitante,True
+Gimnasia Jujuy,9,0,Primera Nacional Argentina,visitante,False
+Gimnasia L.P.,10,9,Liga Profesional Argentina,visitante,True
+Gimnasia M.,9,9,Liga Profesional Argentina,visitante,True
+Gimnasia Y Tiro,11,0,Primera Nacional Argentina,visitante,False
+Ginásio Figueirense,1,0,Taça de Portugal,visitante,False
+Girona,3,1,Copa del Rey,visitante,False
+Glacis United,1,0,Premier Division Gibraltar,visitante,False
+Glentoran,1,0,Conference League,visitante,False
+Gloucester City,4,0,FA Cup,visitante,False
+Gnistan,1,1,Veikkausliiga Finland,visitante,False
+Godoy Cruz,8,0,Primera Nacional Argentina,visitante,False
+Goiatuba EC,3,0,Serie D Brasil,visitante,False
+Gorleston,1,0,FA Cup,visitante,False
+Gornik Zabrze,5,3,Champions League,visitante,False
+Granada CF,4,1,Copa del Rey,visitante,False
+Grasshoppers,2,2,Super League Switzerland,visitante,False
+Grays Athletic,1,0,FA Cup,visitante,False
+Grazer AK,3,3,Bundesliga Austria,visitante,False
+Greenwich Borough,2,0,FA Cup,visitante,False
+Gremio,14,14,Brasileirao,visitante,True
+Grenoble,2,0,Coupe de France,visitante,False
+Grimsby,1,1,FA Cup,visitante,False
+Groesbeek,1,0,KNVB Beker,visitante,False
+Groningen,7,7,Eredivisie,visitante,True
+Guabirá,14,10,Primera Division Bolivia,visitante,True
+Guadalajara Chivas,11,11,Liga MX,visitante,True
+Gualberto Villarroel SJ,15,11,Primera Division Bolivia,visitante,True
+Guarda,1,0,Taça de Portugal,visitante,False
+Guayaquil City FC,9,9,Liga Pro Ecuador,visitante,True
+Guimaraes B,7,0,Liga 3 Portugal,visitante,False
+Guingamp,1,0,Coupe de France,visitante,False
+Guiseley AFC,3,0,FA Cup,visitante,False
+Gyori ETO FC,3,3,Conference League,visitante,False
+Gölcükspor,1,0,Turkiye Kupasi,visitante,False
+Göztepe,9,9,Super Lig Turquia,visitante,True
+Güzide Gebzespor,8,0,2. Lig Turquia,visitante,False
+Güímar,1,0,Copa del Rey,visitante,False
+HB Torshavn,1,0,Conference League,visitante,False
+HJK Helsinki,3,1,Conference League,visitante,False
+HNK Gorica,2,2,HNL Croatia,visitante,False
+HNK Hajduk Split,15,10,HNL Croatia,visitante,True
+HNK Rijeka,5,3,Conference League,visitante,False
+Hajer,7,0,Division 1 Arabia Saudita,visitante,False
+Hakkari Zapspor,1,0,Turkiye Kupasi,visitante,False
+Halesowen Town,1,0,FA Cup,visitante,False
+Halsteren,2,0,KNVB Beker,visitante,False
+Ham-Kam,1,1,Eliteserien Norway,visitante,False
+Hamburger SV,8,8,Bundesliga,visitante,True
+Hammarby FF,3,1,Conference League,visitante,False
+Hampton & Richmond,1,0,FA Cup,visitante,False
+Hanley Town,1,0,FA Cup,visitante,False
+Hannover 96,1,1,DFB Pokal,visitante,False
+Hanwell Town,1,0,FA Cup,visitante,False
+Hanworth Villa,2,0,FA Cup,visitante,False
+Hapoel Beer Sheva,12,9,Ligat Ha'al Israel,visitante,True
+Hapoel Haifa,1,1,Ligat Ha'al Israel,visitante,False
+Hapoel Katamon,1,1,Ligat Ha'al Israel,visitante,False
+Hapoel Tel Aviv,4,2,Conference League,visitante,False
+Harborough Town,1,0,FA Cup,visitante,False
+Harrogate Town,1,0,FA Cup,visitante,False
+Hashtag United,1,0,FA Cup,visitante,False
+Hatayspor,9,0,2. Lig Turquia,visitante,False
+Hauts Lyonnais,2,0,Coupe de France,visitante,False
+Havant & Wville,1,0,FA Cup,visitante,False
+Hayes & Yeading United,1,0,FA Cup,visitante,False
+Haywards Heath Town,1,0,FA Cup,visitante,False
+Heart Of Midlothian,15,13,Premiership Scotland,visitante,True
+Heerenveen,8,8,Eredivisie,visitante,True
+Heerjansdam,1,0,KNVB Beker,visitante,False
+Hegelmann Litauen,1,0,A Lyga Lithuania,visitante,False
+Hellas Verona,1,1,Coppa Italia,visitante,False
+Hemel Hempstead Town,1,0,FA Cup,visitante,False
+Hendon,1,0,FA Cup,visitante,False
+Heracles,1,1,KNVB Beker,visitante,False
+Hereford,1,0,FA Cup,visitante,False
+Hertha BSC,3,3,DFB Pokal,visitante,False
+Hibernian,5,1,Conference League,visitante,False
+Hitchin Town,1,0,FA Cup,visitante,False
+Holstein Kiel,4,2,DFB Pokal,visitante,False
+Hoogeveen,1,0,KNVB Beker,visitante,False
+Horbury Town,1,0,FA Cup,visitante,False
+Horizon Patho,1,0,Coupe de France,visitante,False
+Horsham,2,0,FA Cup,visitante,False
+Hortaleza,1,0,Copa del Rey,visitante,False
+Houston Dynamo,12,12,MLS,visitante,True
+Hradec Králové,4,2,Czech Liga Czech-Republic,visitante,False
+Huachipato,7,6,Primera Division Chile,visitante,True
+Huddersfield,1,1,EFL Cup Inglaterra,visitante,False
+Huesca,1,0,Copa del Rey,visitante,False
+Hull City,9,9,Premier League,visitante,True
+Hullbridge Sports,1,0,FA Cup,visitante,False
+Hungerford Town,3,0,FA Cup,visitante,False
+Huracan,9,9,Liga Profesional Argentina,visitante,True
+Hyde United,1,0,FA Cup,visitante,False
+IFK Goteborg,3,1,Conference League,visitante,False
+Iguatu,1,0,Serie D Brasil,visitante,False
+Ilkeston Town,1,0,FA Cup,visitante,False
+Ilves,2,0,Conference League,visitante,False
+Imisli FK,2,0,Cup Azerbaijan,visitante,False
+Independ. Rivadavia,12,11,Liga Profesional Argentina,visitante,True
+Independiente,12,10,Liga Profesional Argentina,visitante,True
+Independiente Medellin,16,14,Liga Colombia,visitante,True
+Independiente Petrolero,17,10,Primera Division Bolivia,visitante,True
+Independiente del Valle,13,13,Liga Pro Ecuador,visitante,True
+Instituto Cordoba,9,8,Liga Profesional Argentina,visitante,True
+Inter,13,11,Serie A,visitante,True
+Inter Club d'Escaldes,10,3,1a Divisió Andorra,visitante,False
+Inter Miami,9,9,MLS,visitante,True
+Inter Turku,4,3,Conference League,visitante,False
+Internacional,12,12,Brasileirao,visitante,True
+Internacional Palmira,1,0,Copa Colombia,visitante,False
+Internacional de Bogota,11,8,Liga Colombia,visitante,True
+Inverness CT,1,0,League Cup Scotland,visitante,False
+Ipswich,8,8,Premier League,visitante,True
+Ipswich Wanderers,1,0,FA Cup,visitante,False
+Iraklis 1908,2,2,Super League 1 Greece,visitante,False
+Ironi Kiryat Shmona,1,1,Ligat Ha'al Israel,visitante,False
+Irtysh,1,0,Premier League Kazakhstan,visitante,False
+Isparta 32 Spor,9,0,2. Lig Turquia,visitante,False
+Istra 1961,1,1,HNL Croatia,visitante,False
+Itesalat,1,0,Copa Egipto,visitante,False
+Iğdır FK,1,0,Turkiye Kupasi,visitante,False
+JJ Urquiza,5,0,Primera C Argentina,visitante,False
+JOS Watergraafsmeer,1,0,KNVB Beker,visitante,False
+Jagiellonia,13,10,Ekstraklasa Poland,visitante,True
+Jaguares,10,9,Liga Colombia,visitante,True
+Jeddah Club,8,0,Division 1 Arabia Saudita,visitante,False
+Jersey Bulls,1,0,FA Cup,visitante,False
+Juan Pablo II College,9,9,Primera Division Peru,visitante,True
+Junior,11,10,Liga Colombia,visitante,True
+Juve Stabia,1,1,Coppa Italia,visitante,False
+Juventud,11,0,Primera Division Uruguay,visitante,False
+Juventud Unida,7,0,Primera C Argentina,visitante,False
+Juventude,1,1,Copa do Brasil,visitante,False
+Juventude Évora,2,0,Taça de Portugal,visitante,False
+Juventus,10,10,Serie A,visitante,True
+Juventus Papus,1,0,Coupe de France,visitante,False
+KFUM Oslo,3,3,Eliteserien Norway,visitante,False
+KI Klaksvik,4,0,Champions League,visitante,False
+KV Mechelen,7,7,Pro League Belgica,visitante,True
+KVC Westerlo,7,7,Pro League Belgica,visitante,True
+Kahraba Ismailia,1,0,Copa Egipto,visitante,False
+Kahta 02 Spor,2,0,Turkiye Kupasi,visitante,False
+Kairat Almaty,11,3,Premier League Kazakhstan,visitante,False
+Kalamata,1,1,Super League 1 Greece,visitante,False
+Kalju Nomme,2,0,Conference League,visitante,False
+Kalmar FF,1,1,Allsvenskan Sweden,visitante,False
+Kapaz,1,0,Premyer Liqa Azerbaijan,visitante,False
+Karacabey Belediyespor,8,0,2. Lig Turquia,visitante,False
+Karadeniz Ereğli BSK,1,0,Turkiye Kupasi,visitante,False
+Karaköprü Belediyespor,2,0,Turkiye Kupasi,visitante,False
+Karlsruher SC,2,2,DFB Pokal,visitante,False
+Karmiotissa,1,0,1. Division Cyprus,visitante,False
+Kars 36,1,0,Turkiye Kupasi,visitante,False
+Karsiyaka,2,0,Turkiye Kupasi,visitante,False
+Kartal Bulvarspor,2,0,Turkiye Kupasi,visitante,False
+Kastamonuspor,9,0,2. Lig Turquia,visitante,False
+Kasımpaşa,9,8,Super Lig Turquia,visitante,True
+Katwijk,1,0,KNVB Beker,visitante,False
+Kauno Žalgiris,15,3,A Lyga Lithuania,visitante,False
+Kayserispor,2,1,1. Lig,visitante,False
+Kepezspor,2,0,Turkiye Kupasi,visitante,False
+Kesap,1,0,Turkiye Kupasi,visitante,False
+Kettering Town,1,0,FA Cup,visitante,False
+Kidderminster Harriers,1,0,FA Cup,visitante,False
+Kifisia,2,2,Super League 1 Greece,visitante,False
+Kilmarnock,1,1,Premiership Scotland,visitante,False
+King's Lynn Town,1,0,FA Cup,visitante,False
+Kingstonian,1,0,FA Cup,visitante,False
+Kloetinge,1,0,KNVB Beker,visitante,False
+Knaresborough Town,1,0,FA Cup,visitante,False
+Knowle,1,0,FA Cup,visitante,False
+Kocaelispor,8,8,Super Lig Turquia,visitante,True
+Kolos Kovalivka,1,0,Premier League Ukraine,visitante,False
+Koninklijke HFC,1,0,KNVB Beker,visitante,False
+Konyaspor,8,7,Super Lig Turquia,visitante,True
+Koper,2,0,Conference League,visitante,False
+Korona Kielce,2,2,Ekstraklasa Poland,visitante,False
+Kortrijk,7,7,Pro League Belgica,visitante,True
+Kozakken Boys,1,0,KNVB Beker,visitante,False
+Krasava Ypsonas,2,1,1. Division Cyprus,visitante,False
+Kristiansund BK,3,3,Eliteserien Norway,visitante,False
+Kryvbas KR,1,0,Premier League Ukraine,visitante,False
+KuPS,15,12,Veikkausliiga Finland,visitante,True
+Kudrivka,1,0,Premier League Ukraine,visitante,False
+Kütahyaspor,8,0,2. Lig Turquia,visitante,False
+Küçükçekmece Sinopspor,1,0,Turkiye Kupasi,visitante,False
+Kırklarelispor,9,0,2. Lig Turquia,visitante,False
+Kırşehir Belediyespor,2,0,Turkiye Kupasi,visitante,False
+LDU de Quito,13,13,Liga Pro Ecuador,visitante,True
+LNZ Cherkasy,2,0,Conference League,visitante,False
+La Baule-Le Pouliguen,2,0,Coupe de France,visitante,False
+La Roche VF,1,0,Coupe de France,visitante,False
+La Tamponnaise,1,0,Coupe de France,visitante,False
+Laci,1,0,Superliga Albania,visitante,False
+Lagoa,1,0,Taça de Portugal,visitante,False
+Lajense,1,0,Taça de Portugal,visitante,False
+Lancaster City,2,0,FA Cup,visitante,False
+Lanus,9,9,Liga Profesional Argentina,visitante,True
+Larne,3,0,Champions League,visitante,False
+Las Palmas,5,2,Segunda División,visitante,False
+Lask Linz,14,12,Bundesliga Austria,visitante,True
+Lausanne,1,1,Super League Switzerland,visitante,False
+Laval,2,0,Coupe de France,visitante,False
+Laverstock & Ford,1,0,FA Cup,visitante,False
+Lazio,9,8,Serie A,visitante,True
+Le Havre,6,6,Ligue 1,visitante,True
+Le Mans,8,8,Ligue 1,visitante,True
+Le Pays du Valois,1,0,Coupe de France,visitante,False
+Le Puy Foot,2,0,Coupe de France,visitante,False
+Leamington,1,0,FA Cup,visitante,False
+Leandro N. Alem,8,0,Primera C Argentina,visitante,False
+Leatherhead,2,0,FA Cup,visitante,False
+Lebrijana,1,0,Copa del Rey,visitante,False
+Lecce,9,9,Serie A,visitante,True
+Lech Poznan,13,10,Ekstraklasa Poland,visitante,True
+Leeds,12,10,Premier League,visitante,True
+Leek Town,2,0,FA Cup,visitante,False
+Leganes,5,2,Copa del Rey,visitante,False
+Legia Warszawa,1,1,Ekstraklasa Poland,visitante,False
+Leicester,3,3,EFL Cup Inglaterra,visitante,False
+Leiston,2,0,FA Cup,visitante,False
+Leixoes,2,0,Taça de Portugal,visitante,False
+Lens,10,10,Ligue 1,visitante,True
+Leon,11,11,Liga MX,visitante,True
+Leones Negros UDG,10,2,Liga de Expansion MX,visitante,False
+Leones de Rosario,9,0,Primera C Argentina,visitante,False
+Leones del Norte,10,9,Liga Pro Ecuador,visitante,True
+Les Ulis,1,0,Coupe de France,visitante,False
+Levadiakos,1,1,Super League 1 Greece,visitante,False
+Levante,11,9,La Liga,visitante,True
+Levski Sofia,14,5,First League Bulgaria,visitante,True
+Lewes,1,0,FA Cup,visitante,False
+Leyton Orient,2,1,EFL Cup Inglaterra,visitante,False
+Leça,9,0,Liga 3 Portugal,visitante,False
+Libertad,8,8,Liga Pro Ecuador,visitante,True
+Libertad Asuncion,5,5,Division Profesional - Clausura,visitante,True
+Lille,10,10,Ligue 1,visitante,True
+Lillestrom,13,10,Eliteserien Norway,visitante,True
+Limonest,1,0,Coupe de France,visitante,False
+Linas-Montlhery,2,0,Coupe de France,visitante,False
+Lincoln,3,3,EFL Cup Inglaterra,visitante,False
+Lincoln Red Imps FC,13,3,Premier Division Gibraltar,visitante,False
+Lions Gibraltar,1,0,Premier Division Gibraltar,visitante,False
+Liverpool,10,10,Premier League,visitante,True
+Liverpool Montevideo,10,0,Primera Division Uruguay,visitante,False
+Livyi Bereh,1,0,Premier League Ukraine,visitante,False
+Llaneros,11,9,Liga Colombia,visitante,True
+Lokomotiv Plovdiv,1,0,First League Bulgaria,visitante,False
+Lokomotiv Sofia,1,0,First League Bulgaria,visitante,False
+Lommel United,8,7,Pro League Belgica,visitante,True
+Loon-Plage,1,0,Coupe de France,visitante,False
+Lorient,9,8,Ligue 1,visitante,True
+Los Andes,9,0,Primera Nacional Argentina,visitante,False
+Los Angeles FC,12,12,MLS,visitante,True
+Los Angeles Galaxy,9,9,MLS,visitante,True
+Louletano,7,0,Liga 3 Portugal,visitante,False
+Ludogorets,2,0,Conference League,visitante,False
+Lugano,6,0,Primera C Argentina,visitante,False
+Lujan,8,0,Primera C Argentina,visitante,False
+Lusitano Évora 1911,7,0,Liga 3 Portugal,visitante,False
+Lusitânia Lourosa,3,0,Taça de Portugal,visitante,False
+Luton,3,3,EFL Cup Inglaterra,visitante,False
+Luverdense,1,0,Serie D Brasil,visitante,False
+Lyngby,4,3,Superliga Denmark,visitante,False
+Lyon,12,12,Ligue 1,visitante,True
+ML Vitebsk,3,0,Conference League,visitante,False
+MTK Budapest,1,1,NB I Hungary,visitante,False
+Macara,12,12,Liga Pro Ecuador,visitante,True
+Maccabi Tel Aviv,4,2,Europa League,visitante,False
+Macclesfield,4,0,FA Cup,visitante,False
+Madalena,1,0,Taça de Portugal,visitante,False
+Mafra,8,0,Liga 3 Portugal,visitante,False
+Maia Lidador,1,0,Taça de Portugal,visitante,False
+Maidstone Utd,1,0,FA Cup,visitante,False
+Maisons Alfort,1,0,Coupe de France,visitante,False
+Malaga,11,9,La Liga,visitante,True
+Maldon & Tiptree,1,0,FA Cup,visitante,False
+Malisheva,1,0,Conference League,visitante,False
+Mallorca,3,1,Copa del Rey,visitante,False
+Malmo FF,1,1,Allsvenskan Sweden,visitante,False
+Malvern Town,1,0,FA Cup,visitante,False
+Manchester City,11,11,Premier League,visitante,True
+Manchester United,11,11,Premier League,visitante,True
+Mangotsfield United,1,0,FA Cup,visitante,False
+Manresa,1,0,Copa del Rey,visitante,False
+Mansfield Town,1,0,FA Cup,visitante,False
+Manta FC,12,11,Liga Pro Ecuador,visitante,True
+Mantova,2,2,Coppa Italia,visitante,False
+Maracena,1,0,Copa del Rey,visitante,False
+Mardin 1969,1,0,Turkiye Kupasi,visitante,False
+Maria da Fonte,1,0,Taça de Portugal,visitante,False
+Maribor,1,0,1. SNL Slovenia,visitante,False
+Mariehamn,1,1,Veikkausliiga Finland,visitante,False
+Marine,2,0,FA Cup,visitante,False
+Maritimo,8,6,Primeira Liga,visitante,True
+Marsaxlokk,1,0,Conference League,visitante,False
+Marseille,10,10,Ligue 1,visitante,True
+Marske United,1,0,FA Cup,visitante,False
+Masr,6,6,Premier League Egipto,visitante,True
+Mazeres,1,0,Coupe de France,visitante,False
+Mazıdağı Fosfatspor,1,0,Turkiye Kupasi,visitante,False
+Mação,1,0,Taça de Portugal,visitante,False
+Menemen FK,8,0,2. Lig Turquia,visitante,False
+Mercedes,7,0,Primera C Argentina,visitante,False
+Merelinense,1,0,Taça de Portugal,visitante,False
+Merthyr Town,1,0,FA Cup,visitante,False
+Metropolitanos FC,10,0,Primera Division Venezuela,visitante,False
+Metz,2,1,Ligue 2,visitante,False
+Mickleover Sports,2,0,FA Cup,visitante,False
+Middlesbrough,2,2,EFL Cup Inglaterra,visitante,False
+Midland,11,0,Primera Nacional Argentina,visitante,False
+Millbrook,1,0,FA Cup,visitante,False
+Millonarios,14,13,Liga Colombia,visitante,True
+Millwall,2,2,EFL Cup Inglaterra,visitante,False
+Milton Keynes Dons,3,2,FA Cup,visitante,False
+Minas de Argozelo,1,0,Taça de Portugal,visitante,False
+Mineros de Zacatecas,7,1,Liga de Expansion MX,visitante,False
+Minnesota United FC,9,9,MLS,visitante,True
+Mirandes,1,0,Copa del Rey,visitante,False
+Mirassol,13,13,Brasileirao,visitante,True
+Misr EL Makasa,1,0,Copa Egipto,visitante,False
+Misr Insurance,1,0,Copa Egipto,visitante,False
+Mjallby AIF,14,10,Allsvenskan Sweden,visitante,True
+Mlada Boleslav,3,3,Czech Liga Czech-Republic,visitante,False
+Mladost Lucani,1,1,Super Liga Serbia,visitante,False
+Mocarriense,1,0,Taça de Portugal,visitante,False
+Modena,1,1,Coppa Italia,visitante,False
+Molde,2,2,Eliteserien Norway,visitante,False
+Monaco,12,12,Ligue 1,visitante,True
+Monagas SC,10,0,Primera Division Venezuela,visitante,False
+Monarcas,11,3,Liga de Expansion MX,visitante,False
+Monterrey,13,13,Liga MX,visitante,True
+Montlouis,1,0,Coupe de France,visitante,False
+Montluçon,1,0,Coupe de France,visitante,False
+Montpellier,5,2,Coupe de France,visitante,False
+Monza,9,9,Serie A,visitante,True
+Morecambe,1,0,FA Cup,visitante,False
+Moreirense,10,7,Primeira Liga,visitante,True
+Mortágua,1,0,Taça de Portugal,visitante,False
+Motherwell,4,2,Conference League,visitante,False
+Mulbarton Wanderers,1,0,FA Cup,visitante,False
+Mura,1,0,1. SNL Slovenia,visitante,False
+Mushuc Runa SC,11,10,Liga Pro Ecuador,visitante,True
+Muğlaspor,2,1,1. Lig,visitante,False
+Muş Sport Klübü,10,0,2. Lig Turquia,visitante,False
+NAC Breda,1,1,KNVB Beker,visitante,False
+NEC Nijmegen,14,14,Eredivisie,visitante,True
+NEOM,9,8,Pro League Arabia,visitante,True
+NK Lokomotiva Zagreb,2,2,HNL Croatia,visitante,False
+NK Osijek,1,1,HNL Croatia,visitante,False
+NK Slaven Belupo,2,2,HNL Croatia,visitante,False
+NK Varazdin,3,2,HNL Croatia,visitante,False
+NSI Runavik,3,1,Conference League,visitante,False
+Nacional,9,7,Primeira Liga,visitante,True
+Nacional AM,3,0,Serie D Brasil,visitante,False
+Nacional Asuncion,5,5,Division Profesional - Clausura,visitante,True
+Nacional Potosí,15,9,Primera Division Bolivia,visitante,True
+Nafta,1,0,1. SNL Slovenia,visitante,False
+Nancy,2,0,Coupe de France,visitante,False
+Nantes,3,1,Coupe de France,visitante,False
+Napoli,10,10,Serie A,visitante,True
+Nashville SC,11,11,MLS,visitante,True
+National Bank of Egypt,6,6,Premier League Egipto,visitante,True
+Naval 1893,1,0,Taça de Portugal,visitante,False
+Necaxa,8,8,Liga MX,visitante,True
+Needham Market,2,0,FA Cup,visitante,False
+Neftchi Baku,1,0,Conference League,visitante,False
+Nestos Chrisoupolis,1,0,Cup Greece,visitante,False
+New England Revolution,13,13,MLS,visitante,True
+New York City FC,10,10,MLS,visitante,True
+New York Red Bulls,9,9,MLS,visitante,True
+Newcastle,10,10,Premier League,visitante,True
+Newcastle Town,2,0,FA Cup,visitante,False
+Newells Old Boys,9,9,Liga Profesional Argentina,visitante,True
+Newmarket,1,0,FA Cup,visitante,False
+Newport County,2,1,FA Cup,visitante,False
+Nice,7,6,Ligue 1,visitante,True
+Niki Volos,1,0,Cup Greece,visitante,False
+Nilüfer Belediye,1,0,Turkiye Kupasi,visitante,False
+Nimes,1,0,Coupe de France,visitante,False
+Niort,1,0,Coupe de France,visitante,False
+Noja,1,0,Copa del Rey,visitante,False
+Noordwijk,2,1,KNVB Beker,visitante,False
+North Ferriby,1,0,FA Cup,visitante,False
+Northampton,3,2,EFL Cup Inglaterra,visitante,False
+Northampton ON Chenecks,1,0,FA Cup,visitante,False
+Norwich,2,2,EFL Cup Inglaterra,visitante,False
+Nottingham Forest,8,8,Premier League,visitante,True
+Notts County,3,3,FA Cup,visitante,False
+Nublense,9,8,Primera Division Chile,visitante,True
+Nueillaubiers,2,0,Coupe de France,visitante,False
+Nueva Chicago,9,0,Primera Nacional Argentina,visitante,False
+Nuneaton Town,1,0,FA Cup,visitante,False
+O Grandolense,1,0,Taça de Portugal,visitante,False
+O'Higgins,14,9,Primera Division Chile,visitante,True
+OFI,13,9,Super League 1 Greece,visitante,True
+OH Leuven,8,8,Pro League Belgica,visitante,True
+OH Leuven W,5,0,Copa Belgica,visitante,False
+Oberlauterbach,2,0,Coupe de France,visitante,False
+Obolon'-Brovar,1,0,Premier League Ukraine,visitante,False
+Odense,4,3,Superliga Denmark,visitante,False
+Oldham,2,1,FA Cup,visitante,False
+Olhanense,1,0,Taça de Portugal,visitante,False
+Olimpia,2,2,Division Profesional - Clausura,visitante,False
+Olimpija Ljubljana,1,0,1. SNL Slovenia,visitante,False
+Oliveira Hospital,1,0,Taça de Portugal,visitante,False
+Oliveirense,7,0,Liga 3 Portugal,visitante,False
+Olympiakos,2,2,1. Division Cyprus,visitante,False
+Olympiakos Piraeus,11,9,Super League 1 Greece,visitante,True
+Olympic El Qanah,8,6,Premier League Egipto,visitante,True
+Olympique Marcquois,1,0,Coupe de France,visitante,False
+Omonia 29is Maiou,1,0,1. Division Cyprus,visitante,False
+Omonia Aradippou,1,0,1. Division Cyprus,visitante,False
+Omonia Nicosia,10,6,1. Division Cyprus,visitante,True
+Once Caldas,17,13,Liga Colombia,visitante,True
+Orense SC,11,11,Liga Pro Ecuador,visitante,True
+Oriente Petrolero,17,11,Primera Division Bolivia,visitante,True
+Orlando City SC,10,9,MLS,visitante,True
+Orleans,2,0,Coupe de France,visitante,False
+Os Limianos,2,0,Taça de Portugal,visitante,False
+Os Marialvas,3,0,Taça de Portugal,visitante,False
+Osasuna,11,10,La Liga,visitante,True
+Ossett United,1,0,FA Cup,visitante,False
+Oviedo,1,0,Copa del Rey,visitante,False
+Oxford City,2,0,FA Cup,visitante,False
+Oxford United,2,2,EFL Cup Inglaterra,visitante,False
+PAOK,7,5,Super League 1 Greece,visitante,True
+PAU,2,0,Coupe de France,visitante,False
+PEC Zwolle,8,8,Eredivisie,visitante,True
+PSV Eindhoven,11,11,Eredivisie,visitante,True
+Pacos Ferreira,6,0,Liga 3 Portugal,visitante,False
+Pacos de Brandao,1,0,Taça de Portugal,visitante,False
+Padova,1,1,Coppa Italia,visitante,False
+Pafos,14,7,1. Division Cyprus,visitante,True
+Pagham,1,0,FA Cup,visitante,False
+Paide,2,1,Conference League,visitante,False
+Paks,2,2,Conference League,visitante,False
+Palermo,1,0,Coppa Italia,visitante,False
+Palestino,8,8,Primera Division Chile,visitante,True
+Palmeiras,17,16,Brasileirao,visitante,True
+Panathinaikos,15,13,Super League 1 Greece,visitante,True
+Panetolikos,2,2,Super League 1 Greece,visitante,False
+Panevėžys,1,0,Conference League,visitante,False
+Panserraikos,1,0,Cup Greece,visitante,False
+Pardubice,4,4,Czech Liga Czech-Republic,visitante,False
+Paredes,8,0,Liga 3 Portugal,visitante,False
+Paris FC,7,7,Ligue 1,visitante,True
+Paris Saint Germain,12,12,Ligue 1,visitante,True
+Parma,8,7,Serie A,visitante,True
+Partizani,1,0,Superliga Albania,visitante,False
+Patro Eisden,1,1,Challenger Pro League,visitante,False
+Patronato,8,0,Primera Nacional Argentina,visitante,False
+Penafiel,1,0,Taça de Portugal,visitante,False
+Penalva Castelo,1,0,Taça de Portugal,visitante,False
+Penarol,9,0,Primera Division Uruguay,visitante,False
+Pendikspor,1,0,Turkiye Kupasi,visitante,False
+Penya Encarnada,1,0,1a Divisió Andorra,visitante,False
+Penybont,1,0,Conference League,visitante,False
+Peterborough,4,4,EFL Cup Inglaterra,visitante,False
+Peterborough Sports,1,0,FA Cup,visitante,False
+Petrocub,2,0,Conference League,visitante,False
+Petrojet,6,6,Premier League Egipto,visitante,True
+Petrovac,1,0,Conference League,visitante,False
+Pevidem,1,0,Taça de Portugal,visitante,False
+Pharco,1,0,Second League,visitante,False
+Philadelphia Union,10,10,MLS,visitante,True
+Piast Gliwice,1,1,Ekstraklasa Poland,visitante,False
+Pinatar,1,0,Copa del Rey,visitante,False
+Piratas,10,2,Liga de Expansion MX,visitante,False
+Pisa,1,1,Coppa Italia,visitante,False
+Platense,12,10,Liga Profesional Argentina,visitante,True
+Plymouth,1,1,EFL Cup Inglaterra,visitante,False
+Plymouth Parkway,2,0,FA Cup,visitante,False
+Plzen,12,10,Czech Liga Czech-Republic,visitante,True
+Podbrezová,1,1,Super Liga Slovakia,visitante,False
+Polessya,2,1,Conference League,visitante,False
+Ponferradina,1,0,Copa del Rey,visitante,False
+Pontarlier,1,0,Coupe de France,visitante,False
+Ponte da Barca,1,0,Taça de Portugal,visitante,False
+Pontefract Collieries,1,0,FA Cup,visitante,False
+Pontevedra,2,0,Copa del Rey,visitante,False
+Poole Town,1,0,FA Cup,visitante,False
+Poortugaal,1,0,KNVB Beker,visitante,False
+Port Vale,1,1,FA Cup,visitante,False
+Portel,2,0,Taça de Portugal,visitante,False
+Portimonense,3,0,Taça de Portugal,visitante,False
+Portishead Town,1,0,FA Cup,visitante,False
+Portland Timbers,10,10,MLS,visitante,True
+Portland United,1,0,FA Cup,visitante,False
+Portsmouth,1,1,EFL Cup Inglaterra,visitante,False
+Portuguesa,1,0,Serie D Brasil,visitante,False
+Portuguesa FC,10,0,Primera Division Venezuela,visitante,False
+Potenza,1,0,Coppa Italia,visitante,False
+Prat,1,0,Copa del Rey,visitante,False
+Prescot Cables,1,0,FA Cup,visitante,False
+Prestwich Heys,1,0,FA Cup,visitante,False
+Progreso,10,0,Primera Division Uruguay,visitante,False
+Proxy,1,0,Copa Egipto,visitante,False
+Puebla,9,9,Liga MX,visitante,True
+Puerto Cabello,9,0,Primera Division Venezuela,visitante,False
+Puerto Nuevo,6,0,Primera C Argentina,visitante,False
+Puissalicon,1,0,Coupe de France,visitante,False
+Purmersteijn,2,0,KNVB Beker,visitante,False
+Pyramids FC,6,6,Premier League Egipto,visitante,True
+Pyunik Yerevan,1,1,Conference League,visitante,False
+Qarabag,5,1,Conference League,visitante,False
+Quevilly,2,0,Coupe de France,visitante,False
+Quick Boys,1,1,KNVB Beker,visitante,False
+Quilmes,7,0,Primera Nacional Argentina,visitante,False
+Quindio,1,0,Copa Colombia,visitante,False
+Quorn,1,0,FA Cup,visitante,False
+RAAL La Louviere W,6,0,Copa Belgica,visitante,False
+RAAL La Louvière,7,7,Pro League Belgica,visitante,True
+RB Bragantino,12,12,Brasileirao,visitante,True
+RB Leipzig,14,13,Bundesliga,visitante,True
+RC Calais,2,0,Coupe de France,visitante,False
+RED Star FC 93,4,2,Coupe de France,visitante,False
+RKAV Volendam,2,0,KNVB Beker,visitante,False
+ROHDA Raalte,2,1,KNVB Beker,visitante,False
+Racing Besançon,1,0,Coupe de France,visitante,False
+Racing Club,7,7,Liga Profesional Argentina,visitante,True
+Racing Club Warwick,2,0,FA Cup,visitante,False
+Racing Colombes 92,2,0,Coupe de France,visitante,False
+Racing Cordoba,8,0,Primera Nacional Argentina,visitante,False
+Racing Montevideo,11,0,Primera Division Uruguay,visitante,False
+Racing Santander,12,9,La Liga,visitante,True
+Radcliffe,1,0,FA Cup,visitante,False
+Radnicki NIS,1,1,Super Liga Serbia,visitante,False
+Radnik Bijeljina,1,0,Premijer Liga Bosnia,visitante,False
+Radnik Surdulica,1,1,Super Liga Serbia,visitante,False
+Radomiak Radom,1,1,Ekstraklasa Poland,visitante,False
+Raków Częstochowa,4,1,Conference League,visitante,False
+Ramsgate,1,0,FA Cup,visitante,False
+Randers FC,2,2,Superliga Denmark,visitante,False
+Ranger's,1,0,1a Divisió Andorra,visitante,False
+Rangers,5,4,Premiership Scotland,visitante,False
+Rangers de Talca,1,0,Copa Chile,visitante,False
+Rapid Vienna,7,6,Bundesliga Austria,visitante,True
+Ravenna,1,0,Coppa Italia,visitante,False
+Rayo Majadahonda,1,0,Copa del Rey,visitante,False
+Rayo Vallecano,10,9,La Liga,visitante,True
+Rayo Zuliano,7,0,Primera Division Venezuela,visitante,False
+Reading,4,4,EFL Cup Inglaterra,visitante,False
+Reading City,1,0,FA Cup,visitante,False
+Real,1,0,Taça de Portugal,visitante,False
+Real Bedford,2,0,FA Cup,visitante,False
+Real Betis,15,14,La Liga,visitante,True
+Real Cartagena,1,0,Copa Colombia,visitante,False
+Real Jaén,1,0,Copa del Rey,visitante,False
+Real Madrid,14,13,La Liga,visitante,True
+Real Oruro,15,11,Primera Division Bolivia,visitante,True
+Real Potosí,19,12,Primera Division Bolivia,visitante,True
+Real Salt Lake,13,13,MLS,visitante,True
+Real Sociedad,12,12,La Liga,visitante,True
+Real Tomayapo,15,11,Primera Division Bolivia,visitante,True
+Real Unión,1,0,Copa del Rey,visitante,False
+Red Bull Salzburg,15,11,Bundesliga Austria,visitante,True
+Redditch United,1,0,FA Cup,visitante,False
+Reims,3,1,Coupe de France,visitante,False
+Reipertswiller,1,0,Coupe de France,visitante,False
+Remo,11,11,Brasileirao,visitante,True
+Rennes,9,9,Ligue 1,visitante,True
+Ribadesella CF,1,0,Copa del Rey,visitante,False
+Ried,3,2,Bundesliga Austria,visitante,False
+Riga,15,11,Conference League,visitante,True
+Rio Ave,10,7,Primeira Liga,visitante,True
+River Plate,11,10,Liga Profesional Argentina,visitante,True
+Riviera,2,0,Coupe de France,visitante,False
+Rizespor,10,8,Super Lig Turquia,visitante,True
+Rochdale,5,4,EFL Cup Inglaterra,visitante,False
+Rodez,2,1,Coupe de France,visitante,False
+Romford,1,0,FA Cup,visitante,False
+Roosendaal,2,0,KNVB Beker,visitante,False
+Rosario Central,9,9,Liga Profesional Argentina,visitante,True
+Rosenborg,2,2,Eliteserien Norway,visitante,False
+Rotherham,2,1,FA Cup,visitante,False
+Rouen,3,0,Coupe de France,visitante,False
+Royston Town,1,0,FA Cup,visitante,False
+Rubio NU,6,6,Division Profesional - Clausura,visitante,True
+Rudes,2,2,HNL Croatia,visitante,False
+Rushall Olympic,2,0,FA Cup,visitante,False
+Rustavi,1,0,Erovnuli Liga Georgia,visitante,False
+Ružomberok,1,1,Super Liga Slovakia,visitante,False
+Rīgas FS,2,0,Conference League,visitante,False
+SC Braga,15,12,Primeira Liga,visitante,True
+SC Covilha,7,0,Liga 3 Portugal,visitante,False
+SC Freiburg,12,12,Bundesliga,visitante,True
+SC Genemuiden,2,1,KNVB Beker,visitante,False
+SC Paderborn 07,8,7,Bundesliga,visitante,True
+SCR Altach,4,4,Bundesliga Austria,visitante,False
+SE Dons,3,0,FA Cup,visitante,False
+SK Beveren,7,7,Pro League Belgica,visitante,True
+ST Johnstone,1,1,Premiership Scotland,visitante,False
+ST Mirren,3,2,Premiership Scotland,visitante,False
+SV Darmstadt 98,4,4,DFB Pokal,visitante,False
+SV Elversberg,8,8,Bundesliga,visitante,True
+SVZW,1,0,KNVB Beker,visitante,False
+Sabadell,2,1,Copa del Rey,visitante,False
+Sabah FA,13,5,Premyer Liqa Azerbaijan,visitante,True
+Sablé,2,0,Coupe de France,visitante,False
+Saburtalo,2,0,Champions League,visitante,False
+Sacachispas,9,0,Primera C Argentina,visitante,False
+Saint Etienne,3,2,Coupe de France,visitante,False
+Saint Paul en Jarez,1,0,Coupe de France,visitante,False
+Saint-Pierre Milizac,1,0,Coupe de France,visitante,False
+Sakaryaspor,8,0,2. Lig Turquia,visitante,False
+Salford City,2,0,EFL Cup Inglaterra,visitante,False
+Samanod,1,0,Copa Egipto,visitante,False
+Samgurali,1,0,Erovnuli Liga Georgia,visitante,False
+Sampdoria,1,1,Coppa Italia,visitante,False
+Samsunspor,10,8,Super Lig Turquia,visitante,True
+San Antonio Bulo Bulo,16,12,Primera Division Bolivia,visitante,True
+San Diego,11,11,MLS,visitante,True
+San Jose Earthquakes,11,11,MLS,visitante,True
+San Lorenzo,8,8,Liga Profesional Argentina,visitante,True
+San Marcos de Arica,1,0,Copa Chile,visitante,False
+San Martin S.J.,8,0,Primera Nacional Argentina,visitante,False
+San Martin Tucuman,8,0,Primera Nacional Argentina,visitante,False
+San Miguel,8,0,Primera Nacional Argentina,visitante,False
+San Rafael,1,0,Copa del Rey,visitante,False
+San Telmo,9,0,Primera Nacional Argentina,visitante,False
+Sandefjord,1,1,Eliteserien Norway,visitante,False
+Sanjoanense,1,0,Taça de Portugal,visitante,False
+Sant Andreu,1,0,Copa del Rey,visitante,False
+Santa Clara,8,7,Primeira Liga,visitante,True
+Santa Fe,17,15,Liga Colombia,visitante,True
+Santo Antonio,2,0,Taça de Portugal,visitante,False
+Santos,16,16,Brasileirao,visitante,True
+Santos Laguna,8,8,Liga MX,visitante,True
+Sao Jose,3,0,Serie D Brasil,visitante,False
+Sao Paulo,11,11,Brasileirao,visitante,True
+Sardarapat,1,0,Premier League Armenia,visitante,False
+Sarmiento Junin,8,8,Liga Profesional Argentina,visitante,True
+Sarıyer,1,0,Turkiye Kupasi,visitante,False
+Sassuolo,9,9,Serie A,visitante,True
+Scarborough Athletic,2,0,FA Cup,visitante,False
+Scunthorpe,2,0,FA Cup,visitante,False
+Seattle Sounders,9,9,MLS,visitante,True
+Sebat Gençlikspor,10,0,2. Lig Turquia,visitante,False
+Sedan,1,0,Coupe de France,visitante,False
+Selongey,2,0,Coupe de France,visitante,False
+Septemvri Sofia,2,1,First League Bulgaria,visitante,False
+Serik Spor,10,0,2. Lig Turquia,visitante,False
+Sertanense,1,0,Taça de Portugal,visitante,False
+Servette FC,2,2,Super League Switzerland,visitante,False
+Sevilla,11,9,La Liga,visitante,True
+Shakhtar Donetsk,8,3,Premier League Ukraine,visitante,False
+Shamrock Rovers,3,0,Champions League,visitante,False
+Sheffield Utd,3,3,EFL Cup Inglaterra,visitante,False
+Sheffield Wednesday,2,1,EFL Cup Inglaterra,visitante,False
+Shelbourne,2,1,Conference League,visitante,False
+Sheppey United,2,0,FA Cup,visitante,False
+Shepshed Dynamo,1,0,FA Cup,visitante,False
+Sheriff Tiraspol,3,1,Europa League,visitante,False
+Shildon AFC,1,0,FA Cup,visitante,False
+Shkendija,2,0,Conference League,visitante,False
+Sholing,3,0,FA Cup,visitante,False
+Shrewsbury,3,2,EFL Cup Inglaterra,visitante,False
+Sigma Olomouc,1,1,Czech Liga Czech-Republic,visitante,False
+Silifke Belediyespor,1,0,Turkiye Kupasi,visitante,False
+Silkeborg,2,2,Superliga Denmark,visitante,False
+Sintrense,1,0,Taça de Portugal,visitante,False
+Siroco Les Abymes,2,0,Coupe de France,visitante,False
+Siroki Brijeg,1,1,Premijer Liga Bosnia,visitante,False
+Skenderbeu Korce,1,0,Superliga Albania,visitante,False
+Slask Wroclaw,1,1,Ekstraklasa Poland,visitante,False
+Slavia Praha,12,11,Czech Liga Czech-Republic,visitante,True
+Slavia Sofia,1,0,First League Bulgaria,visitante,False
+Slimbridge,1,0,FA Cup,visitante,False
+Sloga Doboj,1,1,Premijer Liga Bosnia,visitante,False
+Slovan Bratislava,18,12,Super Liga Slovakia,visitante,True
+Slovan Liberec,3,3,Czech Liga Czech-Republic,visitante,False
+Slovácko,3,3,Czech Liga Czech-Republic,visitante,False
+Smouha SC,7,6,Premier League Egipto,visitante,True
+Snodland,1,0,FA Cup,visitante,False
+Sochaux,2,0,Coupe de France,visitante,False
+Sogndal,1,0,NM Cupen Norway,visitante,False
+Solihull Moors,1,0,FA Cup,visitante,False
+Somaspor,9,0,2. Lig Turquia,visitante,False
+Sonderjyske,3,3,Superliga Denmark,visitante,False
+Sourense,1,0,Taça de Portugal,visitante,False
+Sousense,1,0,Taça de Portugal,visitante,False
+South Liverpool,2,0,FA Cup,visitante,False
+South Shields,2,0,FA Cup,visitante,False
+Southall,1,0,FA Cup,visitante,False
+Southampton,1,1,EFL Cup Inglaterra,visitante,False
+Southport,1,0,FA Cup,visitante,False
+Spaeri,1,0,Erovnuli Liga Georgia,visitante,False
+Spakenburg,1,0,KNVB Beker,visitante,False
+Spalding United,2,0,FA Cup,visitante,False
+Sparta Nijkerk,1,1,KNVB Beker,visitante,False
+Sparta Praha,11,10,Czech Liga Czech-Republic,visitante,True
+Sparta Rotterdam,7,7,Eredivisie,visitante,True
+Spartak Trnava,1,0,Conference League,visitante,False
+Spartak Varna,1,0,First League Bulgaria,visitante,False
+Spennymoor Town,2,0,FA Cup,visitante,False
+Sport Boys,10,9,Primera Division Peru,visitante,True
+Sport Huancayo,10,9,Primera Division Peru,visitante,True
+Sporting CP,10,10,Primeira Liga,visitante,True
+Sporting Cristal,9,9,Primera Division Peru,visitante,True
+Sporting Gijon,4,2,Copa del Rey,visitante,False
+Sporting Kansas City,10,10,MLS,visitante,True
+Sportivo Ameliano,4,4,Division Profesional - Clausura,visitante,False
+Sportivo Barracas,11,0,Primera C Argentina,visitante,False
+Sportivo Luqueno,2,2,Division Profesional - Clausura,visitante,False
+Sportivo Trinidense,5,5,Division Profesional - Clausura,visitante,True
+St Albans City,3,0,FA Cup,visitante,False
+St Joseph S Fc,1,0,Conference League,visitante,False
+St Ouen l'Aumône,1,1,Coupe de France,visitante,False
+St-Pryvé St-Hilaire,1,0,Coupe de France,visitante,False
+St. Louis City,13,12,MLS,visitante,True
+St. Truiden,11,10,Pro League Belgica,visitante,True
+Stade Bordelais,1,0,Coupe de France,visitante,False
+Stade Brestois 29,7,7,Ligue 1,visitante,True
+Stade Plabennec,1,0,Coupe de France,visitante,False
+Stade Pontivy,1,0,Coupe de France,visitante,False
+Stafford Rangers,2,0,FA Cup,visitante,False
+Standard Liege,7,7,Pro League Belgica,visitante,True
+Standard Liege W,6,0,Copa Belgica,visitante,False
+Stanway Rovers,1,0,FA Cup,visitante,False
+Stevenage,3,1,EFL Cup Inglaterra,visitante,False
+Stjarnan,2,0,Conference League,visitante,False
+Stockport County,2,1,FA Cup,visitante,False
+Stocksbridge Park Steels,1,0,FA Cup,visitante,False
+Stockton Town,1,0,FA Cup,visitante,False
+Stotfold,1,0,FA Cup,visitante,False
+Strasbourg,9,9,Ligue 1,visitante,True
+Stratford Town,2,0,FA Cup,visitante,False
+Sturm Graz,13,11,Bundesliga Austria,visitante,True
+Sudtirol,2,2,Coppa Italia,visitante,False
+Suduva Marijampole,1,0,A Lyga Lithuania,visitante,False
+Sunderland,13,12,Premier League,visitante,True
+Sundhoffen,2,0,Coupe de France,visitante,False
+Super Nova,1,1,Virsliga Latvia,visitante,False
+Sutjeska,1,0,Conference League,visitante,False
+Sutton Utd,1,0,FA Cup,visitante,False
+Swindon Supermarine,1,0,FA Cup,visitante,False
+Swindon Town,2,1,EFL Cup Inglaterra,visitante,False
+Syunik,1,0,Premier League Armenia,visitante,False
+São João Ver,7,0,Liga 3 Portugal,visitante,False
+São Luiz,1,0,Serie D Brasil,visitante,False
+São Roque (Açores),1,0,Taça de Portugal,visitante,False
+Söke 1970,1,0,Turkiye Kupasi,visitante,False
+TA Rennes,1,0,Coupe de France,visitante,False
+TEC,1,0,KNVB Beker,visitante,False
+TSV Hartberg,2,2,Bundesliga Austria,visitante,False
+Tadcaster Albion,1,0,FA Cup,visitante,False
+Tadley Calleva,2,0,FA Cup,visitante,False
+Talasgücü Belediyespor,2,0,Turkiye Kupasi,visitante,False
+Talayuela,1,0,Copa del Rey,visitante,False
+Talleres Cordoba,7,7,Liga Profesional Argentina,visitante,True
+Tamworth,1,0,FA Cup,visitante,False
+Tapatío,7,1,Liga de Expansion MX,visitante,False
+Taunton Town,1,0,FA Cup,visitante,False
+Tavernes,1,0,Copa del Rey,visitante,False
+Tecnico Universitario,11,11,Liga Pro Ecuador,visitante,True
+Tedeón,1,0,Copa del Rey,visitante,False
+Telstar,9,8,Eredivisie,visitante,True
+Temperley,7,0,Primera Nacional Argentina,visitante,False
+Tenerife,3,0,Copa del Rey,visitante,False
+Tepatitlán,7,1,Liga de Expansion MX,visitante,False
+Teplice,1,1,Czech Liga Czech-Republic,visitante,False
+Teuta Durrës,1,0,Superliga Albania,visitante,False
+Thame United,1,0,FA Cup,visitante,False
+Thaon,2,0,Coupe de France,visitante,False
+The New Saints,1,0,Conference League,visitante,False
+The Strongest,16,11,Primera Division Bolivia,visitante,True
+Thionville Lusitanos,3,0,Coupe de France,visitante,False
+Thornaby,1,0,FA Cup,visitante,False
+Tigre,10,10,Liga Profesional Argentina,visitante,True
+Tigres FC,1,0,Copa Colombia,visitante,False
+Tigres UANL,9,9,Liga MX,visitante,True
+Tirana,1,0,Superliga Albania,visitante,False
+Tirsense,1,0,Taça de Portugal,visitante,False
+Tiverton Town,1,0,FA Cup,visitante,False
+Tlaxcala,9,1,Liga de Expansion MX,visitante,False
+Toluca,11,11,Liga MX,visitante,True
+Tondela,4,1,Taça de Portugal,visitante,False
+Torino,8,8,Serie A,visitante,True
+Toronto FC,12,12,MLS,visitante,True
+Torpedo Kutaisi,1,0,Erovnuli Liga Georgia,visitante,False
+Torquay,1,0,FA Cup,visitante,False
+Torreense,3,3,Europa League,visitante,False
+Torul Belediye Genclik,1,0,Turkiye Kupasi,visitante,False
+Tottenham,9,8,Premier League,visitante,True
+Toulon,1,0,Coupe de France,visitante,False
+Toulouse,8,8,Ligue 1,visitante,True
+Trabzonspor,13,11,Super Lig Turquia,visitante,True
+Trafford,3,0,FA Cup,visitante,False
+Tranmere,1,0,EFL Cup Inglaterra,visitante,False
+Tre Fiori,1,0,Conference League,visitante,False
+Treze,1,0,Serie D Brasil,visitante,False
+Tristan Suarez,11,0,Primera Nacional Argentina,visitante,False
+Trofense,8,0,Liga 3 Portugal,visitante,False
+Tromso,4,2,Conference League,visitante,False
+Trujillanos FC,7,0,Primera Division Venezuela,visitante,False
+Truro City,2,0,FA Cup,visitante,False
+Trélissac,1,0,Coupe de France,visitante,False
+Turku PS,1,1,Veikkausliiga Finland,visitante,False
+Twente,15,14,Eredivisie,visitante,True
+U. Catolica,9,8,Primera Division Chile,visitante,True
+U.N.A.M. - Pumas,8,8,Liga MX,visitante,True
+UCV,7,1,Primera Division Venezuela,visitante,False
+UCV Moquegua,9,8,Primera Division Peru,visitante,True
+UD Logroñés,1,0,Copa del Rey,visitante,False
+UD Ourense,1,0,Copa del Rey,visitante,False
+UD da Serra,3,0,Taça de Portugal,visitante,False
+UDI '19,2,0,KNVB Beker,visitante,False
+UNA,1,0,KNVB Beker,visitante,False
+UNA Strassen,1,0,Conference League,visitante,False
+US Mondorf-les-bains,1,0,Conference League,visitante,False
+US Vermelles,1,0,Coupe de France,visitante,False
+USSA Vertou,1,0,Coupe de France,visitante,False
+UTC Cajamarca,9,8,Primera Division Peru,visitante,True
+Uberlandia,4,0,Serie D Brasil,visitante,False
+Udinese,7,7,Serie A,visitante,True
+Ujpest,1,1,NB I Hungary,visitante,False
+Ulytau,1,0,Premier League Kazakhstan,visitante,False
+Uniao Nogueirense,1,0,Taça de Portugal,visitante,False
+Uniao de Pombal,1,0,Taça de Portugal,visitante,False
+Union Berlin,8,8,Bundesliga,visitante,True
+Union Brescia,1,0,Coppa Italia,visitante,False
+Union Cosnoise,1,0,Coupe de France,visitante,False
+Union Espanola,1,0,Copa Chile,visitante,False
+Union La Calera,11,8,Primera Division Chile,visitante,True
+Union Magdalena,2,0,Copa Colombia,visitante,False
+Union Santa Fe,8,8,Liga Profesional Argentina,visitante,True
+Union St. Gilloise,12,11,Pro League Belgica,visitante,True
+Unionistas de Salamanca,2,0,Copa del Rey,visitante,False
+United of Manchester,3,0,FA Cup,visitante,False
+Universidad Catolica,11,11,Liga Pro Ecuador,visitante,True
+Universidad de Chile,12,7,Primera Division Chile,visitante,True
+Universidad de Concepcion,7,7,Primera Division Chile,visitante,True
+Universitario,11,10,Primera Division Peru,visitante,True
+Universitario de Vinto,15,11,Primera Division Bolivia,visitante,True
+Universitatea Cluj,2,1,Conference League,visitante,False
+Universitatea Craiova,16,11,Liga I Romania,visitante,True
+União Lamas,1,0,Taça de Portugal,visitante,False
+União Santarém,5,0,Liga 3 Portugal,visitante,False
+União de Leiria,1,0,Taça de Portugal,visitante,False
+Urgupspor,1,0,Turkiye Kupasi,visitante,False
+Utrecht,10,10,Eredivisie,visitante,True
+Uxbridge,1,0,FA Cup,visitante,False
+Uşak Spor,1,0,Turkiye Kupasi,visitante,False
+VPS,2,2,Veikkausliiga Finland,visitante,False
+VV Scherpenzeel,1,0,KNVB Beker,visitante,False
+Valencia,11,10,La Liga,visitante,True
+Valenciennes,2,0,Coupe de France,visitante,False
+Valerenga,3,3,Eliteserien Norway,visitante,False
+Valladolid,3,1,Copa del Rey,visitante,False
+Valletta FC,1,0,Conference League,visitante,False
+Valur Reykjavik,2,1,Conference League,visitante,False
+Van,1,0,Premier League Armenia,visitante,False
+Vancouver Whitecaps,13,12,MLS,visitante,True
+Vannes,1,0,Coupe de France,visitante,False
+Vanspor FK,1,0,Turkiye Kupasi,visitante,False
+Vardar Skopje,1,0,Conference League,visitante,False
+Varzim,6,0,Liga 3 Portugal,visitante,False
+Vasas,1,0,NB I Hungary,visitante,False
+Vasco DA Gama,18,18,Brasileirao,visitante,True
+Velez Sarsfield,8,8,Liga Profesional Argentina,visitante,True
+Velež,2,0,Conference League,visitante,False
+Venados FC,9,2,Liga de Expansion MX,visitante,False
+Venezia,8,8,Serie A,visitante,True
+Venray,1,0,KNVB Beker,visitante,False
+Versailles,1,0,Coupe de France,visitante,False
+Vestri,1,0,Conference League,visitante,False
+VfB Stuttgart,12,12,Bundesliga,visitante,True
+VfL Bochum,2,1,DFB Pokal,visitante,False
+VfL Wolfsburg,3,3,2. Bundesliga,visitante,False
+Viana Alentejo,1,0,Taça de Portugal,visitante,False
+Vianense,6,0,Liga 3 Portugal,visitante,False
+Viborg,1,1,Superliga Denmark,visitante,False
+Victoriano Arenas,8,0,Primera C Argentina,visitante,False
+Viking,12,10,Eliteserien Norway,visitante,True
+Vikingur Reykjavik,3,0,Champions League,visitante,False
+Vila Meã,1,0,Taça de Portugal,visitante,False
+Villarreal,14,12,La Liga,visitante,True
+Villefranche,2,0,Coupe de France,visitante,False
+Vinhais,1,0,Taça de Portugal,visitante,False
+Vire,1,0,Coupe de France,visitante,False
+Virtus Entella,1,1,Coppa Italia,visitante,False
+Vitesse,2,2,KNVB Beker,visitante,False
+Vitoria,12,12,Brasileirao,visitante,True
+Vitoria Setubal,1,0,Taça de Portugal,visitante,False
+Vitória SC,7,6,Primeira Liga,visitante,True
+Vitória de Sernache,9,0,Liga 3 Portugal,visitante,False
+Vizela,4,0,Segunda Liga,visitante,False
+Vllaznia Shkodër,2,0,Superliga Albania,visitante,False
+Vojvodina,2,1,Conference League,visitante,False
+Volos NFC,2,1,Super League 1 Greece,visitante,False
+Vora,1,0,Superliga Albania,visitante,False
+Vvsb,2,1,KNVB Beker,visitante,False
+WSG Wattens,1,1,Bundesliga Austria,visitante,False
+Waalwijk,1,1,KNVB Beker,visitante,False
+Wadi Degla,5,5,Premier League Egipto,visitante,True
+Walsall,2,1,EFL Cup Inglaterra,visitante,False
+Waltham Abbey,2,0,FA Cup,visitante,False
+Wanderers,11,0,Primera Division Uruguay,visitante,False
+Ware,2,0,FA Cup,visitante,False
+Warrington Town,2,0,FA Cup,visitante,False
+Wealdstone,2,0,FA Cup,visitante,False
+Welling United,2,0,FA Cup,visitante,False
+Wellingborough Town,1,0,FA Cup,visitante,False
+Werder Bremen,9,9,Bundesliga,visitante,True
+West Brom,2,2,EFL Cup Inglaterra,visitante,False
+West Ham,2,2,EFL Cup Inglaterra,visitante,False
+Westfield (Surrey),1,0,FA Cup,visitante,False
+Westlandia,1,0,KNVB Beker,visitante,False
+Weston-super-Mare,1,0,FA Cup,visitante,False
+Weymouth,2,0,FA Cup,visitante,False
+Whitstable Town,1,0,FA Cup,visitante,False
+Whyteleafe,1,0,FA Cup,visitante,False
+Widzew Łódź,1,1,Ekstraklasa Poland,visitante,False
+Wigan,2,1,FA Cup,visitante,False
+Willem II,10,10,Eredivisie,visitante,True
+Wimborne Town,3,0,FA Cup,visitante,False
+Windsor,2,0,FA Cup,visitante,False
+Wingate & Finchley,3,0,FA Cup,visitante,False
+Winslow United,1,0,FA Cup,visitante,False
+Wisla Krakow,1,1,Ekstraklasa Poland,visitante,False
+Wisla Plock,1,1,Ekstraklasa Poland,visitante,False
+Witton Albion,2,0,FA Cup,visitante,False
+Woking,1,0,FA Cup,visitante,False
+Wolverhampton City,1,0,FA Cup,visitante,False
+Wolves,4,4,EFL Cup Inglaterra,visitante,False
+Woodford Town,1,0,FA Cup,visitante,False
+Worcester City,4,0,FA Cup,visitante,False
+Workington,1,0,FA Cup,visitante,False
+Worksop Town,1,0,FA Cup,visitante,False
+Worthing,1,0,FA Cup,visitante,False
+Wrexham,1,1,EFL Cup Inglaterra,visitante,False
+Wycombe,1,0,FA Cup,visitante,False
+Wythenshawe Amateurs,1,0,FA Cup,visitante,False
+Yalova Yeşilovaspor,1,0,Turkiye Kupasi,visitante,False
+Yate Town,1,0,FA Cup,visitante,False
+Yaxley,1,0,FA Cup,visitante,False
+Yeni Mersin Idmanyurdu,1,0,Turkiye Kupasi,visitante,False
+Yeni Orduspor,8,0,2. Lig Turquia,visitante,False
+Yeovil Town,2,0,FA Cup,visitante,False
+Yeşilyurt Belediyespor,2,0,Turkiye Kupasi,visitante,False
+Yozgat Bld Bozokspor,1,0,Turkiye Kupasi,visitante,False
+Yupanqui,7,0,Primera C Argentina,visitante,False
+Zaglebie Lubin,1,1,Ekstraklasa Poland,visitante,False
+Zamalek SC,5,5,Premier League Egipto,visitante,True
+Zamora,1,0,Copa del Rey,visitante,False
+Zamora FC,6,0,Primera Division Venezuela,visitante,False
+Zaragoza,1,0,Copa del Rey,visitante,False
+Zbrojovka Brno,3,2,Czech Liga Czech-Republic,visitante,False
+Zeljeznicar Sarajevo,1,1,Premijer Liga Bosnia,visitante,False
+Zemplín Michalovce,1,0,Super Liga Slovakia,visitante,False
+Zhenys,1,0,Premier League Kazakhstan,visitante,False
+Zhetysu,1,0,Premier League Kazakhstan,visitante,False
+Zimbru,1,0,Conference League,visitante,False
+Zira,3,0,Conference League,visitante,False
+Zlin,2,2,Czech Liga Czech-Republic,visitante,False
+Zorya Luhansk,1,0,Premier League Ukraine,visitante,False
+Zrinjski,2,1,Conference League,visitante,False
+Zulte Waregem,7,7,Pro League Belgica,visitante,True
+Zulte-Waregem W,6,0,Copa Belgica,visitante,False
+Zwaluw VFC,1,0,KNVB Beker,visitante,False
+Zwaluwen,1,0,KNVB Beker,visitante,False
+Águilas,1,0,Copa del Rey,visitante,False
+Águilas Doradas,10,10,Liga Colombia,visitante,True
+Çorluspor 1947,10,0,2. Lig Turquia,visitante,False
+Çorum FK,9,8,Super Lig Turquia,visitante,True
+Ümraniyespor,1,0,Turkiye Kupasi,visitante,False
+Čelik,1,0,Premijer Liga Bosnia,visitante,False
+İnegöl Kafkas Gençlik,8,0,2. Lig Turquia,visitante,False
+İnegölspor,7,0,2. Lig Turquia,visitante,False
+İskenderunspor,8,0,2. Lig Turquia,visitante,False
+İstanbulspor,2,0,Turkiye Kupasi,visitante,False
+Şamaxı FK,1,0,Premyer Liqa Azerbaijan,visitante,False
+Şanlıurfaspor,9,0,2. Lig Turquia,visitante,False
+Železničar Pančevo,2,1,Conference League,visitante,False
+Žilina,2,1,Conference League,visitante,False
