@@ -156,6 +156,7 @@ def main():
         print(f"  {k:18s} pasan {int(b[k].sum()):5d}")
     ok = b[b.pasa].sort_values(["ev_cons", "p_cons"], ascending=False)
     print(f"PASAN TODOS LOS FILTROS: {len(ok)}")
+    print(H.estado_prueba()[2])
     cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "cuota_b365", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil", "DIS_lectura", "DIS_detalle"]
     with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
         print(ok[cols].head(25).to_string(index=False))
