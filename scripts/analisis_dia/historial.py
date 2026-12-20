@@ -43,6 +43,42 @@ def estado_prueba(ruta=RUTA):
 
 
 
+def resumen(filas):
+    g = defaultdict(lambda: {"n": 0, "ok": 0, "probs": [], "pend": 0, "u": 0.0, "con_cuota": 0})
+    for r in filas:
+        m = g[r["mercado"]]
+        if r["resultado"] == "":
+            m["pend"] += 1
+            continue
+        res = int(float(r["resultado"]))
+        m["n"] += 1
+        m["ok"] += res
+        p = r["prob_modelo"] or r["prob_mercado"]
+        if p:
+            m["probs"].append(float(p))
+        if r["cuota"]:
+            m["con_cuota"] += 1
+            m["u"] += (float(r["cuota"]) - 1) if res else -1
+    return g
+
+
+def lectura(m):
+    if m["n"] == 0:
+        return "sin resultados"
+    real = 100 * m["ok"] / m["n"]
+    if not m["probs"]:
+        return f"{real:.0f} % de acierto, sin prob anotada; muestra chica" if m["n"] < MIN_N else f"{real:.0f} % de acierto, sin prob anotada"
+    prom = sum(m["probs"]) / len(m["probs"])
+    dif = real - prom
+    if m["n"] < MIN_N:
+        return f"muestra chica ({m['n']}): {'va bien' if dif >= 0 else 'viene flojo'}, no concluye"
+    if dif <= -ALERTA_PUNTOS:
+        return f"ALERTA: el modelo prometio de mas ({dif:+.0f} pts)"
+    if dif >= 0:
+        return "va bien"
+    return f"algo por debajo ({dif:+.0f} pts)"
+
+
 def main(argv):
     filas = cargar()
     g = resumen(filas)
