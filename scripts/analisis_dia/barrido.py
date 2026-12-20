@@ -144,19 +144,91 @@ def main():
                           ev_cons=p_cons * cuota - 1 if not pd.isna(p_cons) else np.nan,
                           pasa=all(f.values()), n_filtros=sum(f.values()), **f, fixture_id=r.fixture_id))
     b = pd.DataFrame(filas)
+    b = chequeo_estilo(b)
+    fc = [c for c in b.columns if re.match(r"F\d", c)]
+    b["pasa"] = b[fc].all(axis=1)
+    b["n_filtros"] = b[fc].sum(axis=1)
     b.to_csv(os.path.join(DIA, "barrido.csv"), index=False)
     print(f"{len(b)} cuotas en {b.fixture_id.nunique()} partidos")
     for k in [c for c in b.columns if c.startswith("F")]:
         print(f"  {k:18s} pasan {int(b[k].sum()):5d}")
     ok = b[b.pasa].sort_values(["ev_cons", "p_cons"], ascending=False)
     print(f"PASAN TODOS LOS FILTROS: {len(ok)}")
-    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "cuota_b365", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura"]
+    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "cuota_b365", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle"]
     with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
         print(ok[cols].head(25).to_string(index=False))
-        casi = b[(~b.pasa) & (b.n_filtros == 6)].sort_values("ev_cons", ascending=False)
+        casi = b[(~b.pasa) & (b.n_filtros == len(fc) - 1)].sort_values("ev_cons", ascending=False)
         print(f"\nA UN FILTRO (top 15 de {len(casi)}):")
-        casi = casi.assign(falla=casi[[c for c in b.columns if c.startswith("F")]].apply(lambda s: ",".join(s.index[~s.astype(bool)]), axis=1))
-        print(casi[cols[:10] + ["falla"]].head(15).to_string(index=False))
+        casi = casi.assign(falla=casi[fc].apply(lambda s: ",".join(s.index[~s.astype(bool)]), axis=1))
+        print(casi[cols[:10] + ["falla", "EST_lectura"]].head(15).to_string(index=False))
+
+
+# ------------------------------------------------ chequeo de ESTILO (Hoover 19/12, caso Barca-Real Sociedad)
+# Para picks de remates, tiros al arco, corners y goles (por equipo y del partido): que paso esta temporada en los
+# partidos del RIVAL jugando en la misma condicion (local/visitante) y del propio equipo en la suya. Si la tasa real de
+# esos partidos queda muy por debajo de la probabilidad de las herramientas, el pick contradice el estilo.
+#   >= 12 pts por debajo: "contradice" (baja prioridad)   >= 25 pts por debajo: "CONTRADICE FUERTE" (F8 lo excluye)
+# Sin prueba de backtest: es un control de sentido comun como la revision a mano; la prueba formal es
+# PREREGISTRO_estilo_posesion.md.
+ANALISTA = os.environ.get("ANALISTA", r"C:\Users\hoove\sportai-pro-v2\analista-finde")
+TEMPORADA = "2026-07-15"
+EST_STAT = {"Remates": "tiros_total", "Tiros al arco": "tiros_arco", "Corners": "corners", "Goles": "goles"}
+RX_EQ = re.compile(r"^(Remates|Tiros al arco|Corners|Goles) de (.+): (mas|menos) de ([\d.]+)$")
+RX_TOT = re.compile(r"^(Remates|Tiros al arco|Corners|Goles) del partido: (mas|menos) de ([\d.]+)$")
+
+
+def _tasa(v, sentido, ln):
+    v = v.dropna()
+    if len(v) < 6:
+        return np.nan, len(v)
+    return float((v > ln).mean() if sentido == "mas" else (v < ln).mean()), len(v)
+
+
+def chequeo_estilo(b):
+    c = pd.read_csv(os.path.join(ANALISTA, "futbol_partidos.csv"), low_memory=False)
+    c = c[(c.fecha >= TEMPORADA) & c.estado.isin(["FT", "AET", "PEN"])]
+    est, lec, det = [], [], []
+    for r in b.itertuples():
+        ap = str(r.apuesta)
+        loc, vis = str(r.partido).split(" - ", 1) if " - " in str(r.partido) else ("", "")
+        m, t = RX_EQ.match(ap), RX_TOT.match(ap)
+        if not (m or t) or pd.isna(r.p_cons):
+            est.append(np.nan); lec.append(""); det.append(""); continue
+        if m:
+            stat, eq, sentido, ln = EST_STAT[m.group(1)], m.group(2), m.group(3), float(m.group(4))
+            if eq not in (loc, vis):
+                est.append(np.nan); lec.append(""); det.append(""); continue
+            yo_l = eq == loc
+            rival = vis if yo_l else loc
+            # rival en su condicion: lo que le hicieron (stat del lado contrario al rival)
+            rp = c[c.equipo_visitante == rival] if yo_l else c[c.equipo_local == rival]
+            tr, nr = _tasa(rp[f"{stat}_local"] if yo_l else rp[f"{stat}_visitante"], sentido, ln)
+            pp = c[c.equipo_local == eq] if yo_l else c[c.equipo_visitante == eq]
+            tp, npp = _tasa(pp[f"{stat}_local"] if yo_l else pp[f"{stat}_visitante"], sentido, ln)
+            pos = (rp.posesion_visitante if yo_l else rp.posesion_local).mean()
+            base = tr
+            d = f"rival {rival} ({'visitante' if yo_l else 'local'}): {tr:.0%} de {nr}" if not np.isnan(tr) else f"rival: pocos datos ({nr})"
+            d += f" | {eq}: {tp:.0%} de {npp}" if not np.isnan(tp) else f" | {eq}: pocos datos"
+            if not np.isnan(pos):
+                d += f" | posesion del rival {pos:.0f}%"
+        else:
+            stat, sentido, ln = EST_STAT[t.group(1)], t.group(2), float(t.group(3))
+            hl, av = c[c.equipo_local == loc], c[c.equipo_visitante == vis]
+            t1, n1 = _tasa(hl[f"{stat}_local"] + hl[f"{stat}_visitante"], sentido, ln)
+            t2, n2 = _tasa(av[f"{stat}_local"] + av[f"{stat}_visitante"], sentido, ln)
+            base = np.nanmean([t1, t2]) if not (np.isnan(t1) and np.isnan(t2)) else np.nan
+            d = f"{loc} de local: {t1:.0%} de {n1} | {vis} de visitante: {t2:.0%} de {n2}" if not np.isnan(base) else "pocos datos"
+        est.append(base)
+        if np.isnan(base):
+            lec.append("sin datos de estilo")
+        elif base <= r.p_cons - 0.25:
+            lec.append("CONTRADICE FUERTE")
+        elif base <= r.p_cons - 0.12:
+            lec.append("contradice")
+        else:
+            lec.append("ok")
+        det.append(d)
+    return b.assign(EST_tasa=est, EST_lectura=lec, EST_detalle=det, F8_estilo=[x != "CONTRADICE FUERTE" for x in lec])
 
 
 # ------------------------------------------------ modo SOÑADORA (Hoover 19/12: "los mismos filtros, pero menos exigentes";
@@ -184,6 +256,8 @@ def filtros_sonadora(b):
                  S5_prob=b.p_cons >= s["prob_min"], S6_valor=b.p_cons * b.cuota_b365 >= s["valor"],
                  S7_alerta=b.HIS_lectura.astype(str).str.startswith("ALERTA"))
     b["pasa_sonadora"] = b[["S1_cuota", "S2_sin_copa", "S3_mercado_usable", "S4_acuerdo", "S5_prob", "S6_valor"]].all(axis=1)
+    if "F8_estilo" in b:
+        b["pasa_sonadora"] &= b.F8_estilo.fillna(True).astype(bool)
     return b
 
 
