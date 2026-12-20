@@ -70,6 +70,7 @@ from football_model import (
 from simulator import simular_partido_futbol, probabilidad_linea_personalizada, tarjetas_esperadas_por_parejez, _muestrear_conteo
 from value_bet import edge_ratio
 from elo_ranking import cargar_elo_ratings, peso_elo_confianza, asegurar_elo
+import estilo_juego as ESTILO
 import numpy as np
 
 LIGAS_IDS = {
@@ -903,6 +904,13 @@ def simular(df, local, visitante):
                         "over": float(np.mean(valores_sim_visit > linea_ou)),
                         "under": float(np.mean(valores_sim_visit < linea_ou)),
                     }
+
+    # Estilo de juego (posesion del rival y pases propios) sobre remates, tiros al arco,
+    # goles y corners por equipo. Solo lo que paso su prueba (ver estilo.py). Si falla, sin cambios.
+    try:
+        sim, _ = ESTILO.ajustar_sim(sim, df, local, visitante)
+    except Exception as e:  # noqa: BLE001
+        print(f"estilo: sin ajuste para {local} - {visitante}: {e}")
 
     return sim, stats_a, stats_b
 
