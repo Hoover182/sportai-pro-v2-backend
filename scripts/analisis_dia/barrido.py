@@ -24,6 +24,7 @@ Despues, a mano y solo para los finalistas: bajas, cruces, arbitro, instancia de
 Uso: python barrido.py <carpeta del dia> <clon sportai-top3-registro> [<backend-futbol-bt>]
 Sale: <dia>/barrido.csv (todas las filas con cada herramienta y filtro) y la lista de finalistas.
 """
+import json
 import os
 import re
 import subprocess
@@ -145,6 +146,7 @@ def main():
                           pasa=all(f.values()), n_filtros=sum(f.values()), **f, fixture_id=r.fixture_id))
     b = pd.DataFrame(filas)
     b = chequeo_estilo(b)
+    b = chequeo_discrepancia(b)
     fc = [c for c in b.columns if re.match(r"F\d", c)]
     b["pasa"] = b[fc].all(axis=1)
     b["n_filtros"] = b[fc].sum(axis=1)
@@ -154,13 +156,13 @@ def main():
         print(f"  {k:18s} pasan {int(b[k].sum()):5d}")
     ok = b[b.pasa].sort_values(["ev_cons", "p_cons"], ascending=False)
     print(f"PASAN TODOS LOS FILTROS: {len(ok)}")
-    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "cuota_b365", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil"]
+    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "cuota_b365", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil", "DIS_lectura", "DIS_detalle"]
     with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
         print(ok[cols].head(25).to_string(index=False))
         casi = b[(~b.pasa) & (b.n_filtros == len(fc) - 1)].sort_values("ev_cons", ascending=False)
         print(f"\nA UN FILTRO (top 15 de {len(casi)}):")
         casi = casi.assign(falla=casi[fc].apply(lambda s: ",".join(s.index[~s.astype(bool)]), axis=1))
-        print(casi[cols[:10] + ["falla", "EST_lectura"]].head(15).to_string(index=False))
+        print(casi[cols[:10] + ["falla", "EST_lectura", "DIS_lectura"]].head(15).to_string(index=False))
 
 
 # ------------------------------------------------ chequeo de ESTILO (Hoover 19/12, caso Barca-Real Sociedad)
@@ -246,6 +248,141 @@ def chequeo_estilo(b):
                     F8_estilo=[x != "CONTRADICE FUERTE" for x in lec])
 
 
+
+# ------------------------------------------------ chequeo de DISCREPANCIA (Hoover 20/12, caso Deportivo-Real Madrid:
+# "esa es la logica que el sistema tiene que mirar al momento de dar el analisis")
+# Cuando el modelo y la casa difieren >= 10 pts en el lado del pick, se buscan explicaciones a favor de la casa:
+#   (1) etapa: tasa del pick en los ultimos 5 partidos del equipo (cualquier condicion) vs los 10 anteriores
+#   (2) nivel: tasa del equipo contra rivales de Elo parecido al de hoy (+-120) y lo que el rival concede contra
+#       equipos de Elo parecido al del equipo
+#   (3) sesgo conocido: favorito/local fuerte (corregido en estilo.py desde 20/12; se anota si el equipo es favorito)
+#   (4) linea: cuota del mismo pick en corridas anteriores (otras carpetas del dia); si se movio contra el pick
+#   (5) bajas de los 3 que mas rematan del equipo (para remates/arco/goles del equipo)
+# Decide: evidencia = media de (1) ultimos 5, (2) y (2b). Si la evidencia queda mas cerca de la casa que del modelo,
+# o la linea se movio >= 5 pts contra el pick, F9 lo excluye y la tabla dice por que.
+# Sin backtest: control de sentido comun (como el de estilo).
+DIS_UMBRAL, DIS_ELO, DIS_MOV = 0.10, 120, 0.05
+
+
+def _elo():
+    try:
+        e = json.load(open(os.path.join(ANALISTA, "elo_ratings.json"), encoding="utf-8"))
+        return {k: v["rating"] for k, v in e.items() if isinstance(v, dict) and "rating" in v}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _serie_equipo(c, eq, stat, propia=True):
+    """Valores de stat del equipo (o concedidos si propia=False) en todos sus partidos, ordenados, con el rival."""
+    l = c[c.equipo_local == eq].assign(v=lambda x: x[f"{stat}_local" if propia else f"{stat}_visitante"], rival=lambda x: x.equipo_visitante)
+    v = c[c.equipo_visitante == eq].assign(v=lambda x: x[f"{stat}_visitante" if propia else f"{stat}_local"], rival=lambda x: x.equipo_local)
+    return pd.concat([l, v]).sort_values("fecha")[["fecha", "rival", "v"]].dropna(subset=["v"])
+
+
+def _ok(v, sentido, ln):
+    return (v > ln) if sentido == "mas" else (v < ln)
+
+
+def _movimientos():
+    """Cuota por (partido, apuesta) en las corridas anteriores (otras carpetas con dom_mercados.csv)."""
+    import glob
+    base = os.path.dirname(os.path.abspath(__file__))   # todas las corridas guardadas
+    out = {}
+    for f in sorted(glob.glob(os.path.join(base, "**", "dom_mercados.csv"), recursive=True)):
+        if os.path.abspath(os.path.dirname(f)) == os.path.abspath(DIA):
+            continue
+        try:
+            m = pd.read_csv(f, usecols=["partido", "apuesta", "cuota_betano"])
+        except Exception:  # noqa: BLE001
+            continue
+        for r in m.itertuples():
+            out.setdefault((r.partido, r.apuesta), r.cuota_betano)   # la primera (mas vieja) que aparece
+    return out
+
+
+def chequeo_discrepancia(b):
+    c = pd.read_csv(os.path.join(ANALISTA, "futbol_partidos.csv"), low_memory=False)
+    c = c[(c.fecha >= TEMPORADA) & c.estado.isin(["FT", "AET", "PEN"])].sort_values("fecha")
+    elo, movs = _elo(), _movimientos()
+    try:
+        bajas = json.load(open(os.path.join(DIA, "bajas_todas.json"), encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        bajas = {}
+    try:
+        jug = pd.read_csv(os.path.join(DIA, "dom_jugadores.csv"))
+    except Exception:  # noqa: BLE001
+        jug = pd.DataFrame()
+    lec, det, fil = [], [], []
+    for r in b.itertuples():
+        mod = r.MOD
+        mkt = r.MKT if not pd.isna(r.MKT) else (1 / r.cuota_b365 / 1.05 if not pd.isna(r.cuota_b365) and r.cuota_b365 > 0 else np.nan)
+        if pd.isna(mod) or pd.isna(mkt) or abs(mod - mkt) < DIS_UMBRAL:
+            lec.append(""); det.append(""); fil.append(True); continue
+        partes, evid, contra = [f"modelo {mod:.0%} vs casa {mkt:.0%}"], [], []
+        ap = str(r.apuesta)
+        loc, vis = str(r.partido).split(" - ", 1) if " - " in str(r.partido) else ("", "")
+        m, t = RX_EQ.match(ap), RX_TOT.match(ap)
+        if m and m.group(2) in (loc, vis):
+            stat, eq, sentido, ln = EST_STAT[m.group(1)], m.group(2), m.group(3), float(m.group(4))
+            rival = vis if eq == loc else loc
+            s = _serie_equipo(c, eq, stat)
+            if len(s) >= 8:
+                a5, a10 = _ok(s.v.tail(5), sentido, ln).mean(), _ok(s.v.iloc[-15:-5], sentido, ln).mean()
+                evid.append(a5); partes.append(f"(1) etapa {eq}: ultimos 5 {a5:.0%} vs 10 anteriores {a10:.0%} ({s.v.tail(5).astype(int).tolist()})")
+            er, ee = elo.get(rival), elo.get(eq)
+            if er is not None:
+                sp = s[s.rival.map(lambda x: abs(elo.get(x, -9e9) - er) <= DIS_ELO)]
+                if len(sp) >= 3:
+                    tp = _ok(sp.v, sentido, ln).mean(); evid.append(tp)
+                    partes.append(f"(2) {eq} vs rivales del nivel de {rival}: {tp:.0%} de {len(sp)}")
+            if ee is not None:
+                sr = _serie_equipo(c, rival, stat, propia=False)
+                sr = sr[sr.rival.map(lambda x: abs(elo.get(x, -9e9) - ee) <= DIS_ELO)]
+                if len(sr) >= 3:
+                    tc = _ok(sr.v, sentido, ln).mean(); evid.append(tc)
+                    partes.append(f"(2b) {rival} concediendo a equipos del nivel de {eq}: {tc:.0%} de {len(sr)}")
+            if er is not None and ee is not None and ee - er >= 150:
+                partes.append(f"(3) {eq} favorito claro (Elo +{ee - er:.0f}): sesgo de remates/corners ya corregido; vigilar")
+            if stat in ("tiros_total", "tiros_arco", "goles") and not jug.empty:
+                top = jug[(jug.equipo == eq) & (jug.partido == r.partido)].sort_values("J-tiros2", ascending=False).jugador.head(3).tolist()
+                lista = " ".join(sum((v for v in (bajas.get(str(int(r.fixture_id)), {}) or {}).values()), [])) if not pd.isna(r.fixture_id) else ""
+                fuera = [j for j in top if j and j.split()[-1] in lista]
+                partes.append(f"(5) bajas de rematadores de {eq}: {', '.join(fuera)}" if fuera else f"(5) los 3 que mas rematan de {eq} estan")
+        elif t:
+            stat, sentido, ln = EST_STAT[t.group(1)], t.group(2), float(t.group(3))
+            tot = []
+            for eq in (loc, vis):
+                l_ = c[c.equipo_local == eq]; v_ = c[c.equipo_visitante == eq]
+                s = pd.concat([l_, v_]).sort_values("fecha")
+                s = (s[f"{stat}_local"] + s[f"{stat}_visitante"]).dropna()
+                if len(s) >= 5:
+                    tot.append(_ok(s.tail(5), sentido, ln).mean())
+            if tot:
+                evid.append(float(np.mean(tot))); partes.append(f"(1) etapa: ultimos 5 de cada uno {np.mean(tot):.0%}")
+        else:
+            partes.append("(1)(2) sin chequeo de datos para este mercado")
+        c0 = movs.get((r.partido, ap))
+        if c0 and not pd.isna(r.cuota_b365) and c0 > 0:
+            dmov = 1 / r.cuota_b365 - 1 / c0
+            partes.append(f"(4) cuota {c0:.2f} -> {r.cuota_b365:.2f}")
+            if (mod > mkt and dmov <= -DIS_MOV) or (mod < mkt and dmov >= DIS_MOV):
+                contra.append("la linea se movio contra el pick")
+        else:
+            partes.append("(4) sin corrida anterior para ver la linea")
+        if evid:
+            ev = float(np.mean(evid))
+            partes.append(f"evidencia {ev:.0%}")
+            if abs(ev - mkt) < abs(ev - mod):
+                contra.append(f"la evidencia ({ev:.0%}) da la razon a la casa")
+        if contra:
+            lec.append("A FAVOR DE LA CASA: " + "; ".join(contra)); fil.append(False)
+        elif evid:
+            lec.append("explica a favor del modelo"); fil.append(True)
+        else:
+            lec.append("sin evidencia suficiente"); fil.append(True)
+        det.append(" | ".join(partes))
+    return b.assign(DIS_lectura=lec, DIS_detalle=det, F9_discrepancia=fil)
+
 # ------------------------------------------------ modo SOÑADORA (Hoover 19/12: "los mismos filtros, pero menos exigentes";
 # "entre menos combinadas sean y de una cuota alta, mejor": 6 o 7 patas)
 # Mismos 7 filtros con umbrales suaves. Razones:
@@ -273,6 +410,8 @@ def filtros_sonadora(b):
     b["pasa_sonadora"] = b[["S1_cuota", "S2_sin_copa", "S3_mercado_usable", "S4_acuerdo", "S5_prob", "S6_valor"]].all(axis=1)
     if "F8_estilo" in b:
         b["pasa_sonadora"] &= b.F8_estilo.fillna(True).astype(bool)
+    if "F9_discrepancia" in b:
+        b["pasa_sonadora"] &= b.F9_discrepancia.fillna(True).astype(bool)
     return b
 
 
