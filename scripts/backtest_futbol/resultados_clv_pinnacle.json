@@ -1,0 +1,352 @@
+{
+ "n_predicciones": 820,
+ "n_con_resultado": 820,
+ "M1_1x2": {
+  "mercado": "1X2",
+  "n": 715,
+  "brier_modelo": 0.6086,
+  "brier_ref": 0.5531,
+  "dif_brier_mod_menos_ref": 0.0555,
+  "ic90_dif_brier": [
+   0.04249698618668575,
+   0.06853266808555883
+  ],
+  "logloss_modelo": 1.0177,
+  "logloss_ref": 0.936,
+  "ic90_dif_logloss": [
+   0.061739274935419926,
+   0.1019011561180878
+  ],
+  "benter_w": -0.223,
+  "benter_c_local": 0.054,
+  "ic90_w": [
+   -0.44152890939463113,
+   -0.0305418630135511
+  ],
+  "calibracion_modelo_favorito": [
+   {
+    "tramo": "0.00-0.40",
+    "n": 169,
+    "dice": 0.377,
+    "pasa": 0.485
+   },
+   {
+    "tramo": "0.40-0.50",
+    "n": 314,
+    "dice": 0.447,
+    "pasa": 0.465
+   },
+   {
+    "tramo": "0.50-0.60",
+    "n": 161,
+    "dice": 0.546,
+    "pasa": 0.59
+   },
+   {
+    "tramo": "0.60-0.70",
+    "n": 62,
+    "dice": 0.643,
+    "pasa": 0.694
+   },
+   {
+    "tramo": "0.70-0.77",
+    "n": 8,
+    "dice": 0.723,
+    "pasa": 0.75
+   },
+   {
+    "tramo": "0.77-1.00",
+    "n": 1,
+    "dice": 0.772,
+    "pasa": 1.0
+   }
+  ],
+  "calibracion_ref_favorito": [
+   {
+    "tramo": "0.00-0.40",
+    "n": 96,
+    "dice": 0.379,
+    "pasa": 0.333
+   },
+   {
+    "tramo": "0.40-0.50",
+    "n": 236,
+    "dice": 0.449,
+    "pasa": 0.47
+   },
+   {
+    "tramo": "0.50-0.60",
+    "n": 148,
+    "dice": 0.547,
+    "pasa": 0.561
+   },
+   {
+    "tramo": "0.60-0.70",
+    "n": 114,
+    "dice": 0.648,
+    "pasa": 0.614
+   },
+   {
+    "tramo": "0.70-0.77",
+    "n": 54,
+    "dice": 0.737,
+    "pasa": 0.815
+   },
+   {
+    "tramo": "0.77-1.00",
+    "n": 67,
+    "dice": 0.827,
+    "pasa": 0.866
+   }
+  ]
+ },
+ "M2_ou25": {
+  "mercado": "Mas/menos 2,5 goles",
+  "n": 681,
+  "frecuencia": 0.598,
+  "brier_modelo": 0.2408,
+  "brier_ref": 0.2324,
+  "dif_brier_mod_menos_ref": 0.0084,
+  "ic90_dif_brier": [
+   0.0028267458179515657,
+   0.01400522900831836
+  ],
+  "logloss_modelo": 0.6744,
+  "logloss_ref": 0.6565,
+  "ic90_dif_logloss": [
+   0.006228709218829954,
+   0.02919452333685788
+  ],
+  "benter_w": 0.109,
+  "benter_c": 0.18,
+  "ic90_w": [
+   -0.2566984622591878,
+   0.4950948128924862
+  ],
+  "calibracion_modelo_lado_favorecido": [
+   {
+    "tramo": "0.50-0.60",
+    "n": 409,
+    "dice": 0.547,
+    "pasa": 0.543
+   },
+   {
+    "tramo": "0.60-0.70",
+    "n": 242,
+    "dice": 0.638,
+    "pasa": 0.616
+   },
+   {
+    "tramo": "0.70-0.77",
+    "n": 28,
+    "dice": 0.72,
+    "pasa": 0.714
+   },
+   {
+    "tramo": "0.77-0.85",
+    "n": 2,
+    "dice": 0.774,
+    "pasa": 1.0
+   }
+  ],
+  "calibracion_ref_lado_favorecido": [
+   {
+    "tramo": "0.50-0.60",
+    "n": 393,
+    "dice": 0.547,
+    "pasa": 0.56
+   },
+   {
+    "tramo": "0.60-0.70",
+    "n": 240,
+    "dice": 0.643,
+    "pasa": 0.662
+   },
+   {
+    "tramo": "0.70-0.77",
+    "n": 39,
+    "dice": 0.727,
+    "pasa": 0.897
+   },
+   {
+    "tramo": "0.77-0.85",
+    "n": 8,
+    "dice": 0.811,
+    "pasa": 0.625
+   },
+   {
+    "tramo": "0.85-1.00",
+    "n": 1,
+    "dice": 0.853,
+    "pasa": 1.0
+   }
+  ]
+ },
+ "M3_btts_consenso": {
+  "mercado": "Ambos marcan (vs consenso)",
+  "n": 728,
+  "frecuencia": 0.571,
+  "brier_modelo": 0.2488,
+  "brier_ref": 0.2422,
+  "dif_brier_mod_menos_ref": 0.0066,
+  "ic90_dif_brier": [
+   0.0007212807896033068,
+   0.012245202612248143
+  ],
+  "logloss_modelo": 0.6913,
+  "logloss_ref": 0.6774,
+  "ic90_dif_logloss": [
+   0.0021964800858856226,
+   0.02557444066923277
+  ],
+  "benter_w": 0.153,
+  "benter_c": 0.115,
+  "ic90_w": [
+   -0.17923362223328912,
+   0.4812005973822852
+  ],
+  "calibracion_modelo_lado_favorecido": [
+   {
+    "tramo": "0.50-0.60",
+    "n": 458,
+    "dice": 0.547,
+    "pasa": 0.511
+   },
+   {
+    "tramo": "0.60-0.70",
+    "n": 237,
+    "dice": 0.64,
+    "pasa": 0.608
+   },
+   {
+    "tramo": "0.70-0.77",
+    "n": 33,
+    "dice": 0.725,
+    "pasa": 0.485
+   }
+  ],
+  "calibracion_ref_lado_favorecido": [
+   {
+    "tramo": "0.50-0.60",
+    "n": 541,
+    "dice": 0.546,
+    "pasa": 0.545
+   },
+   {
+    "tramo": "0.60-0.70",
+    "n": 171,
+    "dice": 0.638,
+    "pasa": 0.649
+   },
+   {
+    "tramo": "0.70-0.77",
+    "n": 15,
+    "dice": 0.719,
+    "pasa": 0.733
+   },
+   {
+    "tramo": "0.77-0.85",
+    "n": 1,
+    "dice": 0.785,
+    "pasa": 1.0
+   }
+  ]
+ },
+ "acierto_necesario": {
+  "1.3": 0.769,
+  "1.4": 0.714,
+  "1.5": 0.667,
+  "1.6": 0.625,
+  "1.8": 0.556,
+  "2.0": 0.5
+ },
+ "clv_picks_historial": [
+  {
+   "fecha": "2026-11-29",
+   "partido": "Feyenoord-Ajax",
+   "pick": "Ajax o empate",
+   "cuota_tomada": 1.7,
+   "cuota_justa_cierre": 1.783,
+   "clv_pct": -4.7,
+   "resultado": 1.0
+  },
+  {
+   "partido": "Dortmund-Leverkusen",
+   "pick": "Dortmund o empate",
+   "estado": "sin cierre Pinnacle"
+  },
+  {
+   "fecha": "2026-11-29",
+   "partido": "Porto-Sporting",
+   "pick": "Sporting o empate",
+   "cuota_tomada": 1.9,
+   "cuota_justa_cierre": 2.006,
+   "clv_pct": -5.3,
+   "resultado": 0.0
+  },
+  {
+   "fecha": "2026-12-17",
+   "partido": "Panathinaikos-Brighton",
+   "pick": "Menos de 3.5 goles",
+   "cuota_tomada": 1.36,
+   "cuota_justa_cierre": 1.583,
+   "clv_pct": -14.1,
+   "resultado": 1.0
+  },
+  {
+   "fecha": "2026-12-17",
+   "partido": "Panathinaikos-Brighton",
+   "pick": "Mas de 1.5 goles",
+   "cuota_tomada": 1.22,
+   "cuota_justa_cierre": 1.259,
+   "clv_pct": -3.1,
+   "resultado": 1.0
+  },
+  {
+   "fecha": "2026-12-18",
+   "partido": "Lecce-Inter",
+   "pick": "Mas de 2.5 goles",
+   "cuota_tomada": 1.4,
+   "cuota_justa_cierre": 1.556,
+   "clv_pct": -10.0,
+   "resultado": 1.0
+  },
+  {
+   "partido": "Bayern-Werder",
+   "pick": "Mas de 2.5 goles",
+   "estado": "sin cierre Pinnacle"
+  },
+  {
+   "partido": "Elversberg-HSV",
+   "pick": "Mas de 2.5 goles",
+   "estado": "sin cruce (0)"
+  },
+  {
+   "fecha": "2026-12-06",
+   "partido": "O'Higgins - Coquimbo Unido",
+   "pick": "gana O'Higgins",
+   "cuota_tomada": 1.83,
+   "cuota_justa_cierre": 1.765,
+   "clv_pct": 3.7,
+   "resultado": 1.0
+  },
+  {
+   "fecha": "2026-12-06",
+   "partido": "Atletico Madrid - Real Betis",
+   "pick": "gana Atletico Madrid",
+   "cuota_tomada": 1.57,
+   "cuota_justa_cierre": 1.589,
+   "clv_pct": -1.2,
+   "resultado": 0.0
+  },
+  {
+   "fecha": "2026-12-06",
+   "partido": "Athletic Club - Real Madrid",
+   "pick": "gana Real Madrid",
+   "cuota_tomada": 1.57,
+   "cuota_justa_cierre": 1.558,
+   "clv_pct": 0.7,
+   "resultado": 0.0
+  }
+ ]
+}
