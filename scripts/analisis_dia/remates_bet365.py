@@ -87,7 +87,7 @@ def main():
     t = pd.DataFrame(filas)
     t.to_csv(os.path.join(DIA, "remates_bet365.csv"), index=False)
     print(f"{t.partido.nunique()} partidos, {len(t)} apuestas")
-    cand = t[(t.cuota >= 1.30) & (t.cuota <= 3.0) & (t.p_corr >= 0.55) & (t.ev >= -0.03)].sort_values("ev", ascending=False)
+    cand = t[(t.cuota >= 1.50) & (t.cuota <= 3.0) & (t.p_corr >= 0.55) & (t.ev >= -0.03)].sort_values("ev", ascending=False)
     print(cand.drop(columns=["liga"]).to_string(index=False))
 
 

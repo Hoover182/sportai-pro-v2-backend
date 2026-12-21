@@ -20,3 +20,19 @@ point-in-time sobre 820 partidos del 29/11 al 19/12. Detalle: resultados_clv_pin
   CLV positivo fueron de picks v2 (Betano vs Pinnacle). Muestra minima.
 - No medido: corners, remates, tarjetas, jugadores (no hay cierres guardados). Muestra de 3 semanas, incluye copas y
   ligas chicas tal como se pre-registro.
+
+## Backtest de los 3 cambios aprobados (PREREGISTRO_cambios_pinnacle.md, b19bb4e)
+1X2, doble oportunidad, goles 2,5 y ambos marcan, 29/11-19/12, cuotas de cierre de Betano (Bet365 si no hay).
+
+| Regla | n | acierto | cuota media | ROI (IC90) | CLV vs Pinnacle |
+|---|---|---|---|---|---|
+| A0 hoy | 161 | 60,2 % | 1,54 | -8,4 % [-18,1; +1,2] | -1,2 % |
+| A1 sin voto del modelo | 640 | 63,3 % | 1,52 | -4,4 % [-9,2; +0,2] | -0,9 % |
+| A2 + casa paga mas que Pinnacle | 21 | 47,6 % | 1,65 | -23,6 % [-53; +5,5] | +3,4 % |
+| A3 + minimo 1,50 | 97 | 57,7 % | 1,63 | -6,8 % [-20,2; +7,1] | -0,9 % |
+| A123 todo junto | 93 | 58,1 % | 1,66 | -3,9 % [-17,7; +10,2] | +2,4 % |
+
+- Lo unico que pasa a CLV positivo es exigir que la casa pague mas que Pinnacle (A2, A123): es la medida que importa a
+  largo plazo. El ROI de 3 semanas es ruido (IC90 de +-14 pts); no prueba ganancia ni perdida.
+- Sacar el voto del modelo no empeora (mejora ROI y CLV un poco) y deja pasar mas candidatos para los otros filtros.
+- Limitacion: cuotas de cierre en los dos lados; en uso real Pinnacle se mira a la hora del analisis.

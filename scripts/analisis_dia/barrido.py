@@ -14,11 +14,14 @@ Herramientas (columnas):
   HIS  historial de ganadas y perdidas (historial_picks.csv): alerta por mercado
   BT   confiabilidad del backtest de cada mercado (analisis_completo_casa.py)
 Filtros (todos deben pasar):
-  F1 cuota 1,30-3,00 (Hoover 19/12: "puede ser 1.30 el minimo") | F2 sin copa ni partido decisivo | F3 mercado no "NO USAR" (tarjetas)
+  F1 cuota 1,50-3,00 (Hoover 20/12, tras la medicion contra Pinnacle; antes 1,30) | F2 sin copa ni partido decisivo | F3 mercado no "NO USAR" (tarjetas)
   F4 >=3 herramientas con dato, todas >= 55 % y a menos de 12 pts entre si
   F5 probabilidad conservadora (minimo de MOD corregido, MCF, MCX, MKT) >= 55 %
   F6 valor conservador: p_cons x cuota >= 0,97 (Bet365 cobra margen; Betano suele pagar algo mas)
   F7 historial: el mercado no esta en ALERTA (si lo esta, queda marcado y baja de lista)
+  F10 Pinnacle (Hoover 20/12): en 1X2, doble oportunidad, goles del partido y ambos marcan el modelo NO vota (el cierre
+      de Pinnacle le gana: RESULTADO_clv_pinnacle.md) y solo pasa si la casa paga mas que la cuota justa de Pinnacle.
+  PIN (todas las filas): prob justa de Pinnacle (misma linea, o derivada de su 1X2 + goles) y clv_pin = cuota x PIN - 1.
 Despues, a mano y solo para los finalistas: bajas, cruces, arbitro, instancia del partido.
 
 Uso: python barrido.py <carpeta del dia> <clon sportai-top3-registro> [<backend-futbol-bt>]
@@ -39,6 +42,24 @@ import historial as H  # noqa: E402
 
 DIA, TOP3 = sys.argv[1:3]
 BT = sys.argv[3] if len(sys.argv) > 3 else os.path.join(AQUI, "..", "backend-futbol-bt")
+
+
+SIN_MODELO = {"ganador_1x2", "doble_oportunidad", "goles_mas", "goles_menos", "ambos_marcan"}
+
+
+def pinnacle_dia():
+    """{fixture_id: {(mercado, seleccion): {nivel: prob}}} con las cuotas del dia (dom_odds.json)."""
+    sys.path.insert(0, os.path.join(AQUI, "..", "analista-finde", "picks_v2"))
+    from referencia import precios_por_nivel
+    import re as _re
+    odds = json.load(open(os.path.join(DIA, "dom_odds.json"), encoding="utf-8"))["odds"]
+    out = {}
+    for fid, bks in odds.items():
+        casas = {b["name"]: {bet["name"]: {str(v["value"]): float(v["odd"]) for v in bet["values"]
+                                           if _re.match(r"^\d+(\.\d+)?$", str(v["odd"]))} for bet in b["bets"]}
+                 for b in bks}
+        out[int(fid)] = precios_por_nivel(casas) if "Pinnacle" in casas else {}
+    return out
 
 
 def tabla_tracking():
@@ -111,6 +132,7 @@ def main():
     dos = dos.set_index(["fixture_id", "mercado"])
     trk = tabla_tracking()
     his = H.resumen(H.cargar())
+    pinn = pinnacle_dia()
     filas = []
     for r in t.itertuples():
         kd, gt, mh = claves(r)
@@ -125,28 +147,40 @@ def main():
         if tr and not np.isnan(mod):
             dl = logit(tr["corr"]) - logit(tr["modelo"])
             mod_c = min(mod, expit(logit(mod) + min(dl, 0)))
+        niv = pinn.get(int(r.fixture_id), {}).get((r.mercado_api, str(r.seleccion)), {})
+        pin = niv.get("pinnacle", niv.get("pinnacle_marcador", np.nan))
+        sin_mod = mh in SIN_MODELO
+        if sin_mod:
+            mod_c = np.nan   # el modelo no vota en este mercado (Hoover 20/12)
         herr = [x for x in (mod_c, mcf, mcx, mkt) if not pd.isna(x)]
         p_cons = min(herr) if herr else np.nan
         hm = his.get(mh)
         lect = H.lectura(hm) if hm else "sin historial"
         f = {
-            "F1_cuota": 1.30 <= cuota <= 3.00 if not pd.isna(cuota) else False,
+            "F1_cuota": 1.50 <= cuota <= 3.00 if not pd.isna(cuota) else False,
             "F2_sin_copa": pd.isna(r.contexto) and not re.search(r"final|play.?off|semi|quarter", str(r.ronda), re.I),
             "F3_mercado_usable": r.confiabilidad != "NO USAR",
             "F4_acuerdo": len(herr) >= 3 and min(herr) >= 0.55 and (max(herr) - min(herr)) <= 0.12,
             "F5_prob": not pd.isna(p_cons) and p_cons >= 0.55,
             "F6_valor": not pd.isna(p_cons) and p_cons * cuota >= 0.97,
             "F7_historial": not lect.startswith("ALERTA"),
+            "F10_pinnacle": (not pd.isna(pin) and not pd.isna(cuota) and cuota > 1 / pin) if sin_mod else True,
         }
         filas.append(dict(partido=r.partido, liga=r.liga, hora=r.hora, apuesta=r.apuesta, clase=r.clase,
                           BT=r.confiabilidad, MOD=mod, TRK=mod_c, MCF=mcf, MCX=mcx, MKT=mkt, cuota_b365=cuota,
-                          trk_grupo=gt, trk_n=tr["n"] if tr else 0, trk_real=tr["real"] if tr else np.nan,
+                          PIN=pin, PIN_nivel=next((k for k in ("pinnacle", "pinnacle_marcador") if k in niv), ""),
+                          cuota_justa_pin=round(1 / pin, 3) if not pd.isna(pin) and pin > 0 else np.nan,
+                          clv_pin=cuota * pin - 1 if not pd.isna(pin) and not pd.isna(cuota) else np.nan,
+                          modelo_vota=not sin_mod, trk_grupo=gt, trk_n=tr["n"] if tr else 0, trk_real=tr["real"] if tr else np.nan,
                           HIS=mh, HIS_lectura=lect, n_herr=len(herr), p_cons=p_cons,
                           ev_cons=p_cons * cuota - 1 if not pd.isna(p_cons) else np.nan,
                           pasa=all(f.values()), n_filtros=sum(f.values()), **f, fixture_id=r.fixture_id))
     b = pd.DataFrame(filas)
     b = chequeo_estilo(b)
     b = chequeo_discrepancia(b)
+    nv = ~b.modelo_vota.astype(bool)
+    b.loc[nv, "F9_discrepancia"] = True
+    b.loc[nv, "DIS_lectura"] = "modelo no vota (manda Pinnacle)"
     fc = [c for c in b.columns if re.match(r"F\d", c)]
     b["pasa"] = b[fc].all(axis=1)
     b["n_filtros"] = b[fc].sum(axis=1)
@@ -157,13 +191,13 @@ def main():
     ok = b[b.pasa].sort_values(["ev_cons", "p_cons"], ascending=False)
     print(f"PASAN TODOS LOS FILTROS: {len(ok)}")
     print(H.estado_prueba()[2])
-    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "cuota_b365", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil", "DIS_lectura", "DIS_detalle"]
+    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "PIN", "cuota_b365", "cuota_justa_pin", "clv_pin", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil", "DIS_lectura", "DIS_detalle"]
     with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
         print(ok[cols].head(25).to_string(index=False))
         casi = b[(~b.pasa) & (b.n_filtros == len(fc) - 1)].sort_values("ev_cons", ascending=False)
         print(f"\nA UN FILTRO (top 15 de {len(casi)}):")
         casi = casi.assign(falla=casi[fc].apply(lambda s: ",".join(s.index[~s.astype(bool)]), axis=1))
-        print(casi[cols[:10] + ["falla", "EST_lectura", "DIS_lectura"]].head(15).to_string(index=False))
+        print(casi[cols[:13] + ["falla", "EST_lectura", "DIS_lectura"]].head(15).to_string(index=False))
 
 
 # ------------------------------------------------ chequeo de ESTILO (Hoover 19/12, caso Barca-Real Sociedad)
@@ -413,10 +447,12 @@ def filtros_sonadora(b):
         b["pasa_sonadora"] &= b.F8_estilo.fillna(True).astype(bool)
     if "F9_discrepancia" in b:
         b["pasa_sonadora"] &= b.F9_discrepancia.fillna(True).astype(bool)
+    if "F10_pinnacle" in b:
+        b["pasa_sonadora"] &= b.F10_pinnacle.fillna(True).astype(bool)
     return b
 
 
-MINI = dict(cuota=(1.30, 2.50), patas=(4, 5, 6), total=(10, 50), max_por_clase=2, top=28)
+MINI = dict(cuota=(1.50, 2.50), patas=(4, 5, 6), total=(10, 50), max_por_clase=2, top=28)
 
 
 def armar_mini(b):

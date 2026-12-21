@@ -1,0 +1,93 @@
+{
+ "n_selecciones": 6282,
+ "casas": {
+  "Betano": 5561,
+  "Bet365": 721
+ },
+ "con_pinnacle": 6052,
+ "A0_hoy": {
+  "n": 161,
+  "acierto": 0.602,
+  "cuota_media": 1.54,
+  "roi": -0.084,
+  "ic90_roi": [
+   -0.181,
+   0.012
+  ],
+  "clv_medio_vs_pinnacle": -0.012,
+  "por_mercado": {
+   "Goals Over/Under": 75,
+   "Double Chance": 68,
+   "Both Teams Score": 11,
+   "Match Winner": 7
+  }
+ },
+ "A1_sin_modelo": {
+  "n": 640,
+  "acierto": 0.633,
+  "cuota_media": 1.52,
+  "roi": -0.044,
+  "ic90_roi": [
+   -0.092,
+   0.002
+  ],
+  "clv_medio_vs_pinnacle": -0.009,
+  "por_mercado": {
+   "Goals Over/Under": 250,
+   "Match Winner": 168,
+   "Double Chance": 166,
+   "Both Teams Score": 56
+  }
+ },
+ "A2_mas_que_pinnacle": {
+  "n": 21,
+  "acierto": 0.476,
+  "cuota_media": 1.65,
+  "roi": -0.236,
+  "ic90_roi": [
+   -0.53,
+   0.055
+  ],
+  "clv_medio_vs_pinnacle": 0.034,
+  "por_mercado": {
+   "Goals Over/Under": 11,
+   "Match Winner": 4,
+   "Double Chance": 4,
+   "Both Teams Score": 2
+  }
+ },
+ "A3_minimo_1_50": {
+  "n": 97,
+  "acierto": 0.577,
+  "cuota_media": 1.63,
+  "roi": -0.068,
+  "ic90_roi": [
+   -0.202,
+   0.071
+  ],
+  "clv_medio_vs_pinnacle": -0.009,
+  "por_mercado": {
+   "Goals Over/Under": 62,
+   "Double Chance": 20,
+   "Both Teams Score": 9,
+   "Match Winner": 6
+  }
+ },
+ "A123_todo": {
+  "n": 93,
+  "acierto": 0.581,
+  "cuota_media": 1.66,
+  "roi": -0.039,
+  "ic90_roi": [
+   -0.177,
+   0.102
+  ],
+  "clv_medio_vs_pinnacle": 0.024,
+  "por_mercado": {
+   "Match Winner": 55,
+   "Goals Over/Under": 21,
+   "Both Teams Score": 12,
+   "Double Chance": 5
+  }
+ }
+}
