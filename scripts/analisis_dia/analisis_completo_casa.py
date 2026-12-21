@@ -91,7 +91,9 @@ def ah(sim, sel):
     lado, h = m.group(1), float(m.group(2))
     if abs(h * 2 - round(h * 2)) > 1e-9:   # cuartos (x.25 / x.75)
         return None
-    linea = h if lado == "Home" else -h
+    # api-football pone la linea DEL LOCAL en los dos lados ("Home +2" / "Away +2" = local +2 / visitante -2), igual que
+    # picks_v2/liquidar.py. Hasta el 21/12 aca se leia "Away +2" como visitante +2 (prob y texto al reves).
+    linea = h
     tabla_ah = sim["handicap_asiatico"]
     r = tabla_ah.get(float(linea)) or tabla_ah.get(f"{linea:.1f}")
     if r is None:
@@ -151,6 +153,10 @@ ES = {"Match Winner": "Resultado", "Double Chance": "Doble oportunidad", "Home/A
 
 
 def texto(m, sel, L, V):
+    mm = re.match(r"(Home|Away) ([+-]?\d+(?:\.\d+)?)$", str(sel)) if "Handicap" in m else None
+    if mm:   # linea del local en los dos lados: el visitante lleva el signo contrario
+        h = float(mm.group(2))
+        return f"{ES.get(m, m).format(L=L, V=V)}: " + (f"{L} {h:+g}" if mm.group(1) == "Home" else f"{V} {-h:+g}")
     s = (sel.replace("Home/Draw", f"{L} o empate").replace("Draw/Away", f"empate o {V}")
          .replace("Home/Away", f"{L} o {V}").replace("Home", L).replace("Away", V).replace("Draw", "empate")
          .replace("Over", "mas de").replace("Under", "menos de").replace("Yes", "si").replace("No", "no"))

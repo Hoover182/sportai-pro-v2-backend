@@ -89,7 +89,7 @@ def resultado(r, p):
         if not mm:
             return None
         lado, h = mm.group(1), float(mm.group(2))
-        dif = (gl - gv if lado == "Home" else gv - gl) + h
+        dif = (gl - gv + h) if lado == "Home" else (gv - gl - h)   # linea del local en los dos lados
         return 1.0 if dif > 0 else 0.0 if dif < 0 else 0.5
     return None
 

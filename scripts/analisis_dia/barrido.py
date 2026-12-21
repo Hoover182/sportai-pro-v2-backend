@@ -66,6 +66,37 @@ def pinnacle_dia():
     return out
 
 
+def lista_8020(b):
+    """Sistema aparte en prueba (PREREGISTRO_lista_8020.md, 9e1f7a7): p_mix = 0,8 Pinnacle + 0,2 modelo."""
+    p = 0.8 * b.PIN + 0.2 * b.MOD
+    est = b.F8_estilo.fillna(True).astype(bool) if "F8_estilo" in b else True
+    ok = (b.cuota_b365.between(1.50, 3.00) & b.F2_sin_copa & b.F3_mercado_usable & b.F7_historial & est
+          & p.notna() & (p >= 0.55) & (p * b.cuota_b365 >= 1.00))
+    return b.assign(p_mix=p, ev_mix=p * b.cuota_b365 - 1, lista_8020=ok.fillna(False))
+
+
+def registrar_8020(b):
+    ahora = pd.Timestamp.now(tz="UTC")
+    if os.environ.get("HIST_HASTA") or ahora < pd.Timestamp("2026-12-22", tz="UTC"):
+        return
+    t = b[b.pasa | b.lista_8020].copy()
+    if t.empty:
+        return
+    pp = pd.read_csv(os.path.join(DIA, "dom_partidos.csv"))[["fixture_id", "fecha"]]
+    t = t.merge(pp, on="fixture_id", how="left")
+    t = t[pd.to_datetime(t.fecha, utc=True) > ahora]
+    t = t.assign(registrado=ahora.isoformat(), nuestra=t.pasa, l8020=t.lista_8020)
+    cols = ["registrado", "fecha", "fixture_id", "partido", "liga", "apuesta", "clase", "HIS", "mercado_api", "seleccion",
+            "cuota_b365", "PIN", "MOD", "p_mix", "p_cons", "nuestra", "l8020"]
+    reg = os.path.join(AQUI, "prueba_8020.csv")
+    if os.path.exists(reg):
+        viejo = pd.read_csv(reg)
+        t = t[~(t.fixture_id.astype(str) + "|" + t.apuesta).isin(viejo.fixture_id.astype(str) + "|" + viejo.apuesta)]
+        t[cols].to_csv(reg, mode="a", header=False, index=False)
+    else:
+        t[cols].to_csv(reg, index=False)
+
+
 def registrar_p10(b):
     """Registro de la prueba P10 (solo corridas reales desde el 22/12, partidos no empezados)."""
     import datetime as _d
@@ -216,8 +247,10 @@ def main():
     fc = [c for c in b.columns if re.match(r"F\d", c)]
     b["pasa"] = b[fc].all(axis=1)
     b["n_filtros"] = b[fc].sum(axis=1)
+    b = lista_8020(b)
     b.to_csv(os.path.join(DIA, "barrido.csv"), index=False)
     registrar_p10(b)
+    registrar_8020(b)
     print(f"{len(b)} cuotas en {b.fixture_id.nunique()} partidos")
     for k in [c for c in b.columns if c.startswith("F")]:
         print(f"  {k:18s} pasan {int(b[k].sum()):5d}")
@@ -227,6 +260,9 @@ def main():
     cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "PIN", "cuota_b365", "cuota_justa_pin", "clv_pin", "P10_pinnacle_prueba", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil", "DIS_lectura", "DIS_detalle"]
     with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
         print(ok[cols].head(25).to_string(index=False))
+        l8 = b[b.lista_8020].sort_values("ev_mix", ascending=False)
+        print(f"\nLISTA 80-20 (sistema aparte EN PRUEBA: 80 % Pinnacle + 20 % modelo; sin picks en remates/jugadores): {len(l8)}")
+        print(l8[["partido", "apuesta", "cuota_b365", "PIN", "MOD", "p_mix", "ev_mix", "pasa"]].head(25).to_string(index=False))
         casi = b[(~b.pasa) & (b.n_filtros == len(fc) - 1)].sort_values("ev_cons", ascending=False)
         print(f"\nA UN FILTRO (top 15 de {len(casi)}):")
         casi = casi.assign(falla=casi[fc].apply(lambda s: ",".join(s.index[~s.astype(bool)]), axis=1))
