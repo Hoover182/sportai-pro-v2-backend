@@ -44,6 +44,10 @@ DIA, TOP3 = sys.argv[1:3]
 BT = sys.argv[3] if len(sys.argv) > 3 else os.path.join(AQUI, "..", "backend-futbol-bt")
 
 
+# Regla EN PRUEBA (PREREGISTRO_pinnacle_otros_mercados.md, ad5be60): casa > Pinnacle justo en estos mercados. NO filtra.
+P10_MERCADOS = {"corners_total_mas", "corners_total_menos", "corners_equipo_mas", "corners_equipo_menos", "equipo_marca",
+                "goles_equipo_mas", "goles_equipo_menos", "tarjetas_mas", "tarjetas_menos", "handicap"}
+REG_P10 = os.path.join(AQUI, "prueba_p10.csv")
 SIN_MODELO = {"ganador_1x2", "doble_oportunidad", "goles_mas", "goles_menos", "ambos_marcan"}
 
 
@@ -60,6 +64,32 @@ def pinnacle_dia():
                  for b in bks}
         out[int(fid)] = precios_por_nivel(casas) if "Pinnacle" in casas else {}
     return out
+
+
+def registrar_p10(b):
+    """Registro de la prueba P10 (solo corridas reales desde el 22/12, partidos no empezados)."""
+    import datetime as _d
+    ahora = pd.Timestamp.now(tz="UTC")
+    if os.environ.get("HIST_HASTA") or ahora < pd.Timestamp("2026-12-22", tz="UTC"):
+        return
+    t = b[b.P10_pinnacle_prueba != ""].copy()
+    sec = t[["F1_cuota", "F2_sin_copa", "F3_mercado_usable", "F5_prob", "F6_valor", "F7_historial"]].all(axis=1)
+    t = t[sec | t.pasa]
+    if t.empty:
+        return
+    pp = pd.read_csv(os.path.join(DIA, "dom_partidos.csv"))[["fixture_id", "fecha"]]
+    t = t.merge(pp, on="fixture_id", how="left")
+    t = t[pd.to_datetime(t.fecha, utc=True) > ahora]
+    t = t.assign(registrado=ahora.isoformat(), muestra=["principal" if x else "secundaria" for x in t.pasa])
+    cols = ["registrado", "fecha", "fixture_id", "partido", "liga", "apuesta", "clase", "HIS", "cuota_b365", "PIN",
+            "PIN_nivel", "clv_pin", "p_cons", "P10_pinnacle_prueba", "muestra", "mercado_api", "seleccion"]
+    if os.path.exists(REG_P10):
+        viejo = pd.read_csv(REG_P10)
+        t = t[~(t.fixture_id.astype(str) + "|" + t.apuesta).isin(viejo.fixture_id.astype(str) + "|" + viejo.apuesta)]
+        t[cols].to_csv(REG_P10, mode="a", header=False, index=False)
+    else:
+        t[cols].to_csv(REG_P10, index=False)
+    print(f"Prueba P10: {len(t)} casos nuevos registrados")
 
 
 def tabla_tracking():
@@ -171,7 +201,9 @@ def main():
                           PIN=pin, PIN_nivel=next((k for k in ("pinnacle", "pinnacle_marcador") if k in niv), ""),
                           cuota_justa_pin=round(1 / pin, 3) if not pd.isna(pin) and pin > 0 else np.nan,
                           clv_pin=cuota * pin - 1 if not pd.isna(pin) and not pd.isna(cuota) else np.nan,
-                          modelo_vota=not sin_mod, trk_grupo=gt, trk_n=tr["n"] if tr else 0, trk_real=tr["real"] if tr else np.nan,
+                          modelo_vota=not sin_mod, trk_grupo=gt, mercado_api=r.mercado_api, seleccion=r.seleccion,
+                          P10_pinnacle_prueba=("" if mh not in P10_MERCADOS else "sin dato" if pd.isna(pin) or pd.isna(cuota)
+                                               else "pasa" if cuota > 1 / pin else "falla"), trk_n=tr["n"] if tr else 0, trk_real=tr["real"] if tr else np.nan,
                           HIS=mh, HIS_lectura=lect, n_herr=len(herr), p_cons=p_cons,
                           ev_cons=p_cons * cuota - 1 if not pd.isna(p_cons) else np.nan,
                           pasa=all(f.values()), n_filtros=sum(f.values()), **f, fixture_id=r.fixture_id))
@@ -185,13 +217,14 @@ def main():
     b["pasa"] = b[fc].all(axis=1)
     b["n_filtros"] = b[fc].sum(axis=1)
     b.to_csv(os.path.join(DIA, "barrido.csv"), index=False)
+    registrar_p10(b)
     print(f"{len(b)} cuotas en {b.fixture_id.nunique()} partidos")
     for k in [c for c in b.columns if c.startswith("F")]:
         print(f"  {k:18s} pasan {int(b[k].sum()):5d}")
     ok = b[b.pasa].sort_values(["ev_cons", "p_cons"], ascending=False)
     print(f"PASAN TODOS LOS FILTROS: {len(ok)}")
     print(H.estado_prueba()[2])
-    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "PIN", "cuota_b365", "cuota_justa_pin", "clv_pin", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil", "DIS_lectura", "DIS_detalle"]
+    cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "PIN", "cuota_b365", "cuota_justa_pin", "clv_pin", "P10_pinnacle_prueba", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil", "DIS_lectura", "DIS_detalle"]
     with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
         print(ok[cols].head(25).to_string(index=False))
         casi = b[(~b.pasa) & (b.n_filtros == len(fc) - 1)].sort_values("ev_cons", ascending=False)
