@@ -1,58 +1,58 @@
 {
   "ganador": {
-    "partidos": 32,
-    "fechas": 4,
-    "brier_modelo": 0.23254,
-    "brier_mercado": 0.23275,
-    "mejora_brier": 0.0002,
+    "partidos": 42,
+    "fechas": 5,
+    "brier_modelo": 0.22297,
+    "brier_mercado": 0.22068,
+    "mejora_brier": -0.00229,
     "mejora_brier_ic90": [
-      -0.0101,
-      0.0096
+      -0.012,
+      0.0056
     ],
-    "picks": 7,
-    "acierto": 0.7143,
-    "roi": 0.3586,
+    "picks": 10,
+    "acierto": 0.6,
+    "roi": 0.119,
     "roi_ic90": [
-      0.091,
-      1.0275
+      -0.1986,
+      0.5072
     ],
     "evaluacion_formal": false
   },
   "handicap": {
-    "partidos": 31,
-    "fechas": 4,
-    "brier_modelo": 0.25427,
-    "brier_mercado": 0.25034,
-    "mejora_brier": -0.00393,
+    "partidos": 40,
+    "fechas": 5,
+    "brier_modelo": 0.2614,
+    "brier_mercado": 0.25064,
+    "mejora_brier": -0.01076,
     "mejora_brier_ic90": [
-      -0.0214,
-      0.0153
+      -0.0271,
+      0.0088
     ],
-    "picks": 17,
-    "acierto": 0.4706,
-    "roi": -0.0947,
+    "picks": 22,
+    "acierto": 0.4091,
+    "roi": -0.2127,
     "roi_ic90": [
-      -0.3567,
-      0.1987
+      -0.517,
+      0.0781
     ],
     "evaluacion_formal": false
   },
   "total": {
-    "partidos": 32,
-    "fechas": 4,
-    "brier_modelo": 0.26251,
-    "brier_mercado": 0.25003,
-    "mejora_brier": -0.01248,
+    "partidos": 42,
+    "fechas": 5,
+    "brier_modelo": 0.25222,
+    "brier_mercado": 0.24981,
+    "mejora_brier": -0.00241,
     "mejora_brier_ic90": [
-      -0.0178,
-      -0.0036
+      -0.0147,
+      0.0153
     ],
-    "picks": 17,
-    "acierto": 0.4706,
-    "roi": -0.1,
+    "picks": 22,
+    "acierto": 0.5455,
+    "roi": 0.0409,
     "roi_ic90": [
-      -0.2544,
-      0.0914
+      -0.2029,
+      0.3026
     ],
     "evaluacion_formal": false
   },

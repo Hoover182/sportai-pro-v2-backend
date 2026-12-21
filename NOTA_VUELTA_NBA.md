@@ -5,6 +5,14 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## Vuelta del 21/12 (a mano, pedido de Hoover)
+- Sync: 10 partidos nuevos. Líneas: 5 partidos jugador + 10 equipo. **Quedan 386 créditos.**
+- Jugador vs líneas (6 fechas, 817 líneas): Brier modelo 0,2503 vs mercado 0,2495; 280 picks 53 %, ROI −0,5 %.
+- Mezcla provisional: w 0,42, c −0,06 (en ajuste 0,2485 vs mercado 0,2495; no decide). Congelar antes del 11/01/2027.
+- Equipo (5 fechas): ganador 0,2230 vs 0,2207 (empata); hándicap pierde (0,2614 vs 0,2506); total empata.
+- Elo ganador 55/600 (picks 38, 68 %); puntos por equipo 58 casos, 20 picks 75 %; sueltos y DEC sin decisión.
+- Paso 5 (siguiente del plan) NO se hizo hoy: queda el modelo de jugador por minutos/lesiones con pre-registro.
+
 ## Vuelta del 20/12 (completa)
 - Sync: 4 partidos nuevos. Líneas: 5 partidos jugador + 10 equipo. **Quedan 404 créditos.**
 - Jugador vs líneas reales (5 fechas, línea principal): Brier modelo 0,2499 vs mercado 0,2495; 238 picks 53 %, ROI 0.
