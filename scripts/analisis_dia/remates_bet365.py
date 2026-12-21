@@ -58,6 +58,8 @@ def main():
         inicio0 = pd.Timestamp(f.fecha)
         inicio0 = inicio0.tz_localize("UTC") if inicio0.tzinfo is None else inicio0
         if not hasattr(FS, "ESTILO"):
+            if sim is None:
+                continue
             sim, _ = ESTILO.ajustar_sim(sim, p_all, f.equipo_local, f.equipo_visitante, inicio0)   # estilo + favorito (19-20/12)
         stats = min(sa.get("n_partidos_stats_12m", 0) or 0, sb.get("n_partidos_stats_12m", 0) or 0)
         for nombre_b, vals in bets.items():

@@ -1,0 +1,12 @@
+{
+ "nuevo": {
+  "n": 8,
+  "ganadas": 4,
+  "ganancia": -1.32
+ },
+ "viejo": {
+  "n": 16,
+  "ganadas": 10,
+  "ganancia": -0.1
+ }
+}

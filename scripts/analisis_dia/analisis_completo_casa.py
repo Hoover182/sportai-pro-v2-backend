@@ -328,7 +328,10 @@ def main():
         except Exception as e:
             print("sin modelo:", partido, e)
             continue
-        sim, _ = ESTILO.ajustar_sim(sim, p_all, fila.equipo_local, fila.equipo_visitante, inicio)   # estilo v1+v2 (19-20/12)
+        if sim is None:
+            print("sin modelo (simular devolvio vacio):", partido)
+            continue
+        if not hasattr(FS, "ESTILO"): sim, _ = ESTILO.ajustar_sim(sim, p_all, fila.equipo_local, fila.equipo_visitante, inicio)   # estilo v1+v2 (19-20/12)
         n_min = min(sa.get("n_partidos", 0), sb.get("n_partidos", 0))
         stats_ok = min(sa.get("n_partidos_stats_12m", 0) or 0, sb.get("n_partidos_stats_12m", 0) or 0) >= 3
         if n_min < 10:

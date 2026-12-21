@@ -321,7 +321,7 @@ def _ok(v, sentido, ln):
 def _movimientos():
     """Cuota por (partido, apuesta) en las corridas anteriores (otras carpetas con dom_mercados.csv)."""
     import glob
-    base = os.path.dirname(os.path.abspath(__file__))   # todas las corridas guardadas
+    base = os.environ.get("MOV_BASE") or os.path.dirname(os.path.abspath(__file__))   # todas las corridas guardadas
     out = {}
     for f in sorted(glob.glob(os.path.join(base, "**", "dom_mercados.csv"), recursive=True)):
         if os.path.abspath(os.path.dirname(f)) == os.path.abspath(DIA):

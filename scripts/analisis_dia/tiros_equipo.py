@@ -46,7 +46,9 @@ def main():
             continue
         inicio0 = pd.Timestamp(f.fecha)
         inicio0 = inicio0.tz_localize("UTC") if inicio0.tzinfo is None else inicio0
-        sim, _ = ESTILO.ajustar_sim(sim, p_all, f.equipo_local, f.equipo_visitante, inicio0)   # estilo v1+v2 (19-20/12)
+        if sim is None:
+            continue
+        if not hasattr(FS, "ESTILO"): sim, _ = ESTILO.ajustar_sim(sim, p_all, f.equipo_local, f.equipo_visitante, inicio0)   # estilo v1+v2 (19-20/12)
         n_min = min(sa.get("n_partidos", 0), sb.get("n_partidos", 0))
         stats = min(sa.get("n_partidos_stats_12m", 0) or 0, sb.get("n_partidos_stats_12m", 0) or 0)
         if n_min < 10 or stats < 5:   # equipos sin historia o sin stats: el modelo cae al promedio

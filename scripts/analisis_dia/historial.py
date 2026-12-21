@@ -29,7 +29,9 @@ PRUEBA_N = 50
 
 def cargar(ruta=RUTA):
     with open(ruta, encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        filas = list(csv.DictReader(f))
+    hasta = os.environ.get("HIST_HASTA")   # simulaciones: solo lo que ya se sabia antes de esa fecha
+    return [r for r in filas if r["fecha"] < hasta] if hasta else filas
 
 
 def estado_prueba(ruta=RUTA):
