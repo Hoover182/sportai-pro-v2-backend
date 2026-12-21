@@ -64,13 +64,15 @@ def faltantes(ids):
 
 
 def resultado(r, p):
-    """1 gana, 0 pierde, 0.5 media (asiaticos .25/.75 no se usan aqui), None sin dato. p: fila de resultados."""
+    """1 gana, 0 pierde, 0.5 devolucion (linea exacta o empate no va; los cuartos no se usan), None sin dato. p: fila de resultados."""
     m, s = r.mercado_api, str(r.seleccion)
     gl, gv = p.get("goles_local"), p.get("goles_visitante")
     if m == "Match Winner":
         return float({"Home": gl > gv, "Draw": gl == gv, "Away": gl < gv}[s])
     if m == "Double Chance":
         return float({"Home/Draw": gl >= gv, "Draw/Away": gl <= gv, "Home/Away": gl != gv}[s])
+    if m == "Home/Away":   # empate no va: empate = se devuelve
+        return 0.5 if gl == gv else float((gl > gv) == (s == "Home"))
     if m == "Both Teams Score":
         return float((gl > 0 and gv > 0) == (s == "Yes"))
     if m in STAT:
@@ -94,18 +96,21 @@ def resultado(r, p):
     return None
 
 
-def picks(carpeta):
+def picks(carpeta, col="pasa"):
     filas = []
     for d in sorted(glob.glob(os.path.join(carpeta, "2026-*"))):
         bf, rk = os.path.join(d, "barrido.csv"), os.path.join(d, "dom_mercados_rank.csv")
         if not (os.path.exists(bf) and os.path.exists(rk)):
             continue
         b = pd.read_csv(bf)
-        b = b[b.pasa.astype(bool)]
+        if col not in b:
+            continue
+        b = b[b[col].fillna(False).astype(bool)]
         if b.empty:
             continue
         rk = pd.read_csv(rk)[["fixture_id", "apuesta", "mercado_api", "seleccion"]].drop_duplicates(["fixture_id", "apuesta"])
-        b = b.merge(rk, on=["fixture_id", "apuesta"], how="left")
+        if "mercado_api" not in b:
+            b = b.merge(rk, on=["fixture_id", "apuesta"], how="left")
         b["dia"] = os.path.basename(d)
         filas.append(b)
     return pd.concat(filas, ignore_index=True) if filas else pd.DataFrame()
@@ -123,7 +128,7 @@ def liquidar(t):
         p = extra.get(int(r.fixture_id)) or (fin.loc[r.fixture_id].to_dict() if r.fixture_id in fin.index else None)
         out.append(None if p is None else resultado(r, p))
     t = t.assign(resultado=out)
-    t["ganancia"] = [None if pd.isna(x) else (r.cuota_b365 - 1 if x == 1 else -1 if x == 0 else (r.cuota_b365 - 1) / 2 - 0.5)
+    t["ganancia"] = [None if pd.isna(x) else (r.cuota_b365 - 1 if x == 1 else -1 if x == 0 else 0.0)   # 0.5 = devolucion (linea exacta / empate no va)
                      for x, r in zip(t.resultado, t.itertuples())]
     return t
 
@@ -138,7 +143,7 @@ def resumen(t, nombre):
     print(g.to_string())
     print(f"TOTAL: {int((ok.resultado == 1).sum())} de {len(ok)} ganadas, ganancia {ok.ganancia.sum():+.2f} unidades "
           f"(apostando 1 a cada una), sin resultado {t.resultado.isna().sum()}")
-    cols = ["dia", "hora", "partido", "apuesta", "cuota_b365", "PIN", "clv_pin", "p_cons", "MCF", "MCX", "MKT", "MOD",
+    cols = ["dia", "hora", "partido", "apuesta", "cuota_b365", "PIN", "p_mix", "clv_pin", "p_cons", "MCF", "MCX", "MKT", "MOD",
             "modelo_vota", "HIS_lectura", "EST_lectura", "DIS_lectura", "resultado", "ganancia"]
     with pd.option_context("display.width", 300, "display.max_colwidth", 50, "display.float_format", "{:.3f}".format):
         print(t[[c for c in cols if c in t]].to_string(index=False))
@@ -153,4 +158,8 @@ if __name__ == "__main__":
         viejo = liquidar(picks(os.path.join(SIM, sys.argv[2])))
         viejo.to_csv(os.path.join(SIM, "picks_viejo_liquidados.csv"), index=False)
         out["viejo"] = resumen(viejo, "SISTEMA VIEJO (mismos datos)")
+    l8 = liquidar(picks(SIM, "lista_8020"))
+    if not l8.empty:
+        l8.to_csv(os.path.join(SIM, "picks_8020_liquidados.csv"), index=False)
+        out["lista_8020"] = resumen(l8, "LISTA 80-20 (80 % Pinnacle + 20 % modelo)")
     json.dump(out, open(os.path.join(SIM, "resumen.json"), "w"), indent=1)
