@@ -1,0 +1,25 @@
+# Vuelta diaria de picks de fútbol (06:12 Bogotá, 22-28/12/2026)
+
+Reemplaza en la sesión de Remote Control a la tarea `trig_01B8NaTUTJ7feAC5k27Hsfp8`, que dispara en una sesión apagada.
+Responder en español rioplatense. Nada a main, app ni Telegram sin el sí de Hoover. No se apuesta nada.
+
+0. Datos al día: `cd analista-finde && git fetch -q && git checkout -q --detach origin/main` (sin cambios locales) y `git pull` en `C:\Users\hoove\sportai-top3-registro`.
+1. Liquidar los picks de ayer (historial_picks.csv recomendadas, prueba_8020.csv, prueba_p10.csv) con api-football. NO registrar picks propios de Hoover.
+2. `python cierres_extra.py` (sin argumentos).
+3. Pipeline (partidos desde ahora hasta ~24 h), D = `analisis_probabilidades/<fecha>/manana`:
+   ```
+   S=/c/Users/hoove/sportai-pro-v2/wt-telegram-bot/app/services; AN=/c/Users/hoove/sportai-pro-v2/analista-finde
+   python bajar_cuotas.py $D $AN/futbol_partidos.csv <desde UTC> <hasta UTC>
+   CASA=Bet365 python analisis_completo_casa.py $D $S $AN > $D/completo.log 2>&1
+   python rank.py $D; python bajas_todas.py $D; python dossier.py $D $S $AN
+   python tiros_equipo.py $D $S $AN; python remates_bet365.py $D $S $AN
+   python barrido.py $D /c/Users/hoove/sportai-top3-registro > $D/barrido.log 2>&1
+   ```
+   F1-F10: cuota mínima 1,50; F10 casa > Pinnacle justo en 1X2/doble/goles/ambos (el modelo NO vota ahí); F8 estilo, F9 discrepancia, historial por mercado; mirar instancia del partido (league.round).
+4. P10 en prueba: columna P10_pinnacle_prueba sin filtrar; `python eval_p10.py` solo conteos.
+5. Lista 80-20 en prueba: informe con DOS listas lado a lado ("nuestra lista" F1-F10 y "lista 80-20"). En remates/tiros/jugadores la 80-20 no saca picks: decirlo.
+5b. `python registro_unico.py` (registro único del plan: une historial + pruebas, cierre justo de Pinnacle, CLV, resultado).
+   Las plantillas del canal salen de ahí: `python plantillas.py dia <fecha>` y el domingo `python plantillas.py resumen <lunes> <domingo>`.
+6. Informe en `backend/reports/picks_<fecha>.md`: modelo vs casa vs Pinnacle justo, tabla por pick con cada herramienta y filtro (incluida P10), los que quedan a un filtro y por qué. Recomendadas EN PRUEBA hasta 50. Si nada pasa, decirlo tal cual.
+7. Copiar scripts cambiados a `wt-tiros-prereg/scripts/analisis_dia` y commitear en feat/tiros-prereg. `python ~/.claude/ping.py "[backend] ..."` con una línea y SendUserFile del informe.
+8. El 28/12: resumen semanal por lista y mercado (aciertos, ganancia a stake 1, CLV vs cierre de Pinnacle, n), estado de P10, sin concluir con pocos datos.
