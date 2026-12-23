@@ -1,0 +1,54 @@
+{
+  "desde": "2026-12-24",
+  "parametros": {
+    "beta": 1.25,
+    "rho": 0.7,
+    "gamma": {
+      "AST": 0.0,
+      "P+A": 0.25,
+      "P+R": 0.0,
+      "PRA": 0.0,
+      "PTS": 0.5,
+      "R+A": 0.0,
+      "REB": 0.0
+    }
+  },
+  "mercados": {
+    "PTS": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    },
+    "REB": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    },
+    "AST": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    },
+    "PRA": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    },
+    "P+R": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    },
+    "P+A": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    },
+    "R+A": {
+      "n": 0,
+      "fechas": 0,
+      "estado": "sin partidos todavia"
+    }
+  },
+  "regla_formal": ">= 20 fechas y >= 3000 casos por mercado, o 2027-03-15"
+}

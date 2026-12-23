@@ -5,6 +5,19 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## Vuelta del 23/12 (a mano, PC apagada 22-23 hasta la tarde)
+- Sync: 13 partidos nuevos. Líneas: 4 partidos jugador + 15 equipo. **Quedan 116 créditos** (el 21/12 quedaban 386 y hoy
+  arrancó con ~131: se gastaron ~255 fuera de las vueltas registradas; no hay rastro local de quién. Revisar con Hoover).
+  Con 116, ~6 días a 18/día; bajo 60 -> solo --solo-equipo.
+- Jugador vs líneas (7 fechas, 961 líneas): Brier modelo 0,2502 vs mercado 0,2491; 311 picks 53 %, ROI −0,7 %.
+- Mezcla provisional w 0,40, c −0,06. Equipo (6 fechas): ganador empata, hándicap y total pierden. Elo ganador 68/600.
+- **Paso 5 HECHO: modelo MIN (minutos y lesiones).** PREREGISTRO_minutos_jugador.md (032c35a) + anexo 1 (7fe079b, antes
+  del ajuste: ventana solo con el equipo y misma temporada). Ajuste 2024-25: β 1,25, ρ 0,70 (EN BORDE), γ PTS 0,5,
+  P+A 0,25, resto 0. Brier medio en ajuste 0,2429 vs CAL 0,2462 (en muestra, la mejora más grande hasta ahora; no decide).
+  Evaluación hacia adelante desde 24/12: `python scripts/backtest_nba/bt_minutos_jugador.py forward` en cada vuelta.
+  Ojo: usa quién jugó (box score) = parte de lesionados; para usarlo en vivo hace falta bajar el parte oficial.
+- La vuelta de las 12:47 ahora corre como cron de la sesión Remote Control (la tarea remota dispara en la sesión vieja apagada).
+
 ## Vuelta del 21/12 (a mano, pedido de Hoover)
 - Sync: 10 partidos nuevos. Líneas: 5 partidos jugador + 10 equipo. **Quedan 386 créditos.**
 - Jugador vs líneas (6 fechas, 817 líneas): Brier modelo 0,2503 vs mercado 0,2495; 280 picks 53 %, ROI −0,5 %.
