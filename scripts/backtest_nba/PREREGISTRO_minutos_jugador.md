@@ -62,3 +62,16 @@ líneas reales de PRA, P+A y R+A (`filas_forward_odds.csv`) frente a CAL y al me
 - No se usan los datos hacia adelante para ajustar.
 - Si pasa, **no va al vivo**: hace falta bajar el parte oficial de lesionados antes de cada partido (hoy el pipeline no
   lo hace). Eso, y conectar MIN a la app, se decide con Hoover.
+
+## Anexo 1 (23/12/2026, antes de correr el ajuste y sin mirar ningún Brier)
+
+Al armar los casos de 2026-27 para revisar que el código funciona (solo Δ, sin resultados), salió que un jugador que
+cambió de equipo tiene sus últimos 10 partidos con otro plantel: frac_k = 0 para todos sus compañeros nuevos y Δ llega a
+−250. Es un error de la definición, no del dato. Se corrige así, antes del ajuste:
+- frac_k se calcula solo sobre los partidos de la ventana de p jugados **con T**; si menos de 5 de sus últimos 10 fueron
+  con T, Δ = 0 (el caso se mantiene, sin ajuste de compañeros).
+- "Vuelve de ausencia" exige además que el último partido de p antes de g haya sido con T (un recién llegado no "vuelve").
+- Los "últimos 15 de T" y la ventana de p cuentan solo partidos **de la misma temporada** que g (en el arranque de
+  temporada los que se fueron en el receso aparecían como bajas). Con menos de 5 partidos de la ventana en la
+  temporada, Δ = 0.
+Nada más cambia.
