@@ -5,6 +5,19 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## Vuelta del 24/12 (12:47, segunda pasada del día)
+- La de la mañana (06:42) ya había hecho sync y líneas: hoy no hay partidos nuevos (sin NBA el 23 a la noche) y la foto de
+  líneas del 24 ya estaba (Spurs @ Knicks). **Quedan 110 créditos** (no se gastó nada). La vuelta de mañana a las 12:47
+  llega después del primer partido de Navidad (12:00 Bogotá), pero antes de los otros 4.
+- Sueltos (los que faltaron a la mañana), 716 casos, 7 fechas: Platt mejora a CAL en PTS, REB, AST y P+R; PTS cumple
+  C0-C4 en avance. NB no le gana a CAL (como se esperaba). Nada decide.
+- **Paso 5: parte oficial de lesiones** (`scripts/parte_lesiones_nba.py`, test en tests/test_parte_lesiones_nba.py).
+  Baja el PDF oficial (ak-static.cms.nba.com) y deja `app/services/nba_lesiones/<fecha>_<hora>.csv` con jugador,
+  equipo, estado y motivo. Probado con el parte del 23/12 05:00 PM: 154 jugadores; los conteos por estado cuadran con el PDF
+  (110 Out, 29 Questionable, 11 Available, 3 Probable, 1 Doubtful). Equipo: 126 de 2026-27, 18 de 2025-26 (bajas largas)
+  y 10 sin box (novatos o two-way). El parte de Navidad (24/12 01:15 PM) todavía tiene los 10 equipos sin enviar.
+  Es el dato que falta para usar el modelo MIN en vivo; no cambia ningún modelo. Requiere pypdf.
+
 ## Vuelta del 24/12 (a mano, con atraso)
 - Sync: 15 partidos nuevos. Líneas: 1 partido jugador + 1 equipo (Navidad: solo Spurs @ Knicks en ventana). **Quedan 110 créditos.**
 - Jugador vs líneas (8 fechas, 1.140 líneas): Brier modelo 0,2522 vs mercado 0,2491 (empeoró); 367 picks 50 %, ROI −6,8 %.
