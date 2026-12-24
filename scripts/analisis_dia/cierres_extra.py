@@ -32,6 +32,7 @@ class Extra(set):
 C.MERCADOS = Extra()
 C.CARPETA = os.path.join(AQUI, "cierres_extra")
 C.COMPLETOS = os.path.join(C.CARPETA, "completos")
+C.EXTRA_DIR = os.path.join(C.CARPETA, "_extra_del_cron")   # el cron nuevo separa otra tabla: aca no se usa, que no toque el repo
 C.REGISTRO = os.path.join(C.CARPETA, "no_existe.csv")   # sin json completos
 
 if __name__ == "__main__":

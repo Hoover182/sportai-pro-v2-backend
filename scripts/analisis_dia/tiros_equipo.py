@@ -30,7 +30,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from barrido import tabla_tracking, logit, expit  # noqa: E402
 import estilo as ESTILO  # noqa: E402
 
-COPA = re.compile(r"cup|copa|pokal|beker|ta[cç]a|coupe|coppa|trophy", re.I)
+COPA = re.compile(r"cup|copa|pokal|beker|ta[cç]a|coupe|coppa|trophy|kupa|kubok|puchar|cupa|kupasi|shield|troph|campeones|campe[oó]n de", re.I)
 
 
 def main():

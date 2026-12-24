@@ -312,7 +312,7 @@ def main():
         contexto = []
         if DECISIVO.search(ronda):
             contexto.append(f"DECISIVO ({ronda})")
-        if re.search(r"cup|copa|pokal|beker|ta[cç]a|coupe|coppa|trophy", fila.liga, re.I):
+        if re.search(r"cup|copa|pokal|beker|ta[cç]a|coupe|coppa|trophy|kupa|kubok|puchar|cupa|kupasi|shield|troph|campeones|campe[oó]n de", fila.liga, re.I):
             contexto.append("copa")
         CAP.clear()
         try:
