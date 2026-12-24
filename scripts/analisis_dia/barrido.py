@@ -187,6 +187,49 @@ def claves(r):
     return (None, None, c)
 
 
+# ------------------------------------------------ correccion de corners (PREREGISTRO_sesgo_corners.md, 9d708e2; resultado
+# resultados_sesgo_corners.json: E1, E2 y E3 pasan en las dos familias). MOD de corners = w*modelo + (1-w)*R1, con R1 la
+# tasa de esa linea en la liga en los 365 dias anteriores (min 50 partidos, si no la global). TOTAL w=0,3; EQUIPO w=0,6.
+# La alerta a mano de corners (historial.ALERTA_MANUAL) sigue hasta que Hoover la levante. MCF/MCX de corners sin probar.
+W_CORNERS = {"total": 0.3, "equipo": 0.6}
+
+
+class TasaCorners:
+    def __init__(self):
+        an = os.environ.get("ANALISTA", os.path.join(AQUI, "..", "analista-finde"))
+        d = pd.read_csv(os.path.join(an, "futbol_partidos.csv"), low_memory=False,
+                        usecols=["fecha", "estado", "liga", "corners_local", "corners_visitante"])
+        d["t"] = pd.to_datetime(d.fecha, utc=True)
+        corte = pd.Timestamp(os.environ.get("HIST_HASTA") or pd.Timestamp.now(tz="UTC"))
+        corte = corte.tz_localize("UTC") if corte.tzinfo is None else corte
+        d = d[d.estado.isin(["FT", "AET", "PEN"]) & (d.corners_local + d.corners_visitante > 0)
+              & (d.t < corte - pd.Timedelta(hours=1)) & (d.t >= corte - pd.Timedelta(days=365))]
+        self.d = d.assign(co=d.corners_local + d.corners_visitante)
+
+    def tasa(self, liga, col, ln):
+        g = self.d[self.d.liga == liga]
+        g = g if len(g) >= 50 else self.d
+        return float((g[col] > ln).mean()) if len(g) else np.nan
+
+
+def corregir_corners(tc, r, mod):
+    if pd.isna(mod) or r.mercado_api not in ("Corners Over Under", "Home Corners Over/Under", "Away Corners Over/Under"):
+        return mod
+    s = str(r.seleccion)
+    m = re.search(r"([\d.]+)$", s)
+    if not m:
+        return mod
+    ln = float(m.group(1))
+    col, fam = {"Corners Over Under": ("co", "total"), "Home Corners Over/Under": ("corners_local", "equipo"),
+                "Away Corners Over/Under": ("corners_visitante", "equipo")}[r.mercado_api]
+    r1 = tc.tasa(r.liga, col, ln)
+    if pd.isna(r1):
+        return mod
+    r1 = r1 if s.startswith("Over") else 1 - r1
+    w = W_CORNERS[fam]
+    return w * mod + (1 - w) * r1
+
+
 def main():
     t = pd.read_csv(os.path.join(DIA, "dom_mercados_rank.csv"))
     dos = pd.read_csv(os.path.join(DIA, "dossier_tabla.csv"))
@@ -194,10 +237,12 @@ def main():
     trk = tabla_tracking()
     his = H.resumen(H.cargar())
     pinn = pinnacle_dia()
+    tc = TasaCorners()
     filas = []
     for r in t.itertuples():
         kd, gt, mh = claves(r)
         mod, mkt, cuota = r.prob_modelo, r.prob_mercado_justa, r.cuota_betano
+        mod = corregir_corners(tc, r, mod)   # PREREGISTRO_sesgo_corners.md (24/12)
         mcf = mcx = np.nan
         if kd is not None and (r.fixture_id, kd) in dos.index:
             d = dos.loc[(r.fixture_id, kd)]
