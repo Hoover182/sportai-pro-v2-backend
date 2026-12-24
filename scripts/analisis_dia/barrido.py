@@ -215,8 +215,7 @@ def main():
             mod_c = np.nan   # el modelo no vota en este mercado (Hoover 20/12)
         herr = [x for x in (mod_c, mcf, mcx, mkt) if not pd.isna(x)]
         p_cons = min(herr) if herr else np.nan
-        hm = his.get(mh)
-        lect = H.lectura(hm) if hm else "sin historial"
+        lect = H.lectura_mercado(his, mh)   # incluye las alertas a mano (corners, Hoover 24/12)
         f = {
             "F1_cuota": 1.50 <= cuota <= 3.00 if not pd.isna(cuota) else False,
             "F2_sin_copa": pd.isna(r.contexto) and not re.search(r"final|play.?off|semi|quarter", str(r.ronda), re.I),

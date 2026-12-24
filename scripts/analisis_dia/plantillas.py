@@ -22,7 +22,11 @@ def fmt_pct(x):
 
 def dia(fecha):
     d = cargar()
-    d = d[(d.fecha == fecha) & d.recomendada.astype(bool)]
+    # picks retirados a mano (nota "RETIRADO", p. ej. corners del 24/12): fuera del post, tambien su copia de las pruebas
+    ret = d[d.nota.fillna("").str.contains("RETIRADO")]
+    fuera = set(zip(ret.fecha, ret.partido))
+    d = d[(d.fecha == fecha) & d.recomendada.astype(bool) & ~d.nota.fillna("").str.contains("RETIRADO")]
+    d = d[[(f, p) not in fuera for f, p in zip(d.fecha, d.partido)]]
     dd = pd.Timestamp(fecha).strftime("%d/%m")
     if d.empty:
         return f"⚽ PICKS SportAI | {dd}\n\nHoy no hay pick con valor: nada pasó todos los filtros.\n\n{PIE}"

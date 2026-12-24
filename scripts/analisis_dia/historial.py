@@ -26,6 +26,24 @@ ALERTA_PUNTOS = 15  # acierto real por debajo de lo prometido por mas de esto ->
 
 PRUEBA_N = 50
 
+# Alertas puestas a mano (Hoover 24/12/2026: "en los corners hemos perdido mucho"). Corners mas de X venia 4 de 8 (50 %)
+# contra 64,6 % prometido: -14,6 pts, apenas por encima del umbral de -15, y el registro unico iba 0 de 2; F7 no lo freno.
+# Quedan en ALERTA todos los mercados de corners hasta que el backtest de la correccion de corners diga otra cosa
+# (PREREGISTRO_sesgo_corners.md, rama feat/tiros-prereg).
+ALERTA_MANUAL = {"corners": "ALERTA (a mano, Hoover 24/12): corners viene ~15 pts por debajo de lo prometido; "
+                            "pendiente el backtest de la correccion"}
+
+
+def alerta_manual(mercado):
+    return next((v for k, v in ALERTA_MANUAL.items() if str(mercado or "").startswith(k)), None)
+
+
+def lectura_mercado(g, mercado):
+    """Lectura del historial para un mercado, con las alertas puestas a mano por encima."""
+    man = alerta_manual(mercado)
+    base = lectura(g[mercado]) if mercado in g else "sin historial"
+    return f"{man} | {base}" if man else base
+
 
 def cargar(ruta=RUTA):
     with open(ruta, encoding="utf-8") as f:
@@ -94,7 +112,7 @@ def main(argv):
         real = f"{100*m['ok']/m['n']:.0f}" if m["n"] else "-"
         prom = f"{sum(m['probs'])/len(m['probs']):.0f}" if m["probs"] else "-"
         u = f"{m['u']:+.2f}" if m["con_cuota"] else "-"
-        print(f"{k:22} {m['n']:>3} {m['ok']:>3} {real:>6} {prom:>6} {u:>6} {m['pend']:>4}  {lectura(m)}")
+        print(f"{k:22} {m['n']:>3} {m['ok']:>3} {real:>6} {prom:>6} {u:>6} {m['pend']:>4}  {lectura_mercado(g, k)}")
     n = sum(m["n"] for m in g.values())
     ok = sum(m["ok"] for m in g.values())
     probs = [p for m in g.values() for p in m["probs"]]
