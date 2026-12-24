@@ -176,9 +176,11 @@ def desde_historial(desde):
     h = pd.read_csv(os.path.join(AQUI, "historial_picks.csv"))
     h = h[h.fecha >= desde].copy()
     h["publicado"] = ~h.nota.fillna("").str.contains("sin publicar")
-    h["hora_publicacion"] = ""        # el historial no guardaba la hora: queda vacio, no se inventa
+    # el historial no guardaba la hora hasta el 24/12: vacio, no se inventa; desde ahi se anota al registrar
+    h["hora_publicacion"] = h["hora_publicacion"].fillna("") if "hora_publicacion" in h else ""
     h["casa"] = np.where(h.nota.fillna("").str.contains("Bet365"), "Bet365", "Betano")
-    h["stake_u"] = 1.0                 # antes del plan no se anotaba stake: 1 u para todos
+    # antes del plan no se anotaba stake: 1 u; desde el 24/12 se anota el de cada pick
+    h["stake_u"] = pd.to_numeric(h["stake_u"], errors="coerce").fillna(1.0) if "stake_u" in h else 1.0
     h["recomendada"] = h.recomendada.eq("si")
     return h.rename(columns={"cuota": "cuota_tomada"})
 
