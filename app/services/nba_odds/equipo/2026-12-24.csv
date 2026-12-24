@@ -1,0 +1,47 @@
+fecha_snapshot,event_id,commence_time,local,visitante,casa,mercado,lado,linea,cuota,last_update
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,ganador,New York Knicks,,2.56,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,ganador,San Antonio Spurs,,1.54,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,handicap,New York Knicks,4.5,1.88,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,handicap,San Antonio Spurs,-4.5,1.94,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,total,Over,214.5,1.91,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,total,Under,214.5,1.91,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betrivers,ganador,New York Knicks,,2.65,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betrivers,ganador,San Antonio Spurs,,1.5,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betrivers,handicap,New York Knicks,4.5,1.93,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betrivers,handicap,San Antonio Spurs,-4.5,1.87,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betrivers,total,Over,213.5,1.88,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betrivers,total,Under,213.5,1.93,2026-12-24T11:23:53Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,ganador,New York Knicks,,2.48,2026-12-24T11:23:52Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,ganador,San Antonio Spurs,,1.56,2026-12-24T11:23:52Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,handicap,New York Knicks,4.5,1.88,2026-12-24T11:23:52Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,handicap,San Antonio Spurs,-4.5,1.93,2026-12-24T11:23:52Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,total,Over,214.5,1.91,2026-12-24T11:23:52Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,total,Under,214.5,1.91,2026-12-24T11:23:52Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,ganador,New York Knicks,,2.5,2026-12-24T11:22:09Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,ganador,San Antonio Spurs,,1.54,2026-12-24T11:22:09Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,handicap,New York Knicks,4.5,1.93,2026-12-24T11:22:09Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,handicap,San Antonio Spurs,-4.5,1.91,2026-12-24T11:22:09Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,total,Over,214.5,1.91,2026-12-24T11:22:09Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,total,Under,214.5,1.93,2026-12-24T11:22:09Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,bovada,ganador,New York Knicks,,2.65,2026-12-24T11:23:18Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,bovada,ganador,San Antonio Spurs,,1.51,2026-12-24T11:23:18Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,bovada,handicap,New York Knicks,4.5,1.95,2026-12-24T11:23:18Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,bovada,handicap,San Antonio Spurs,-4.5,1.87,2026-12-24T11:23:18Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,bovada,total,Over,214.5,1.91,2026-12-24T11:23:18Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,bovada,total,Under,214.5,1.91,2026-12-24T11:23:18Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,ganador,New York Knicks,,2.57,2026-12-24T11:23:19Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,ganador,San Antonio Spurs,,1.56,2026-12-24T11:23:19Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,handicap,New York Knicks,4.5,1.93,2026-12-24T11:23:19Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,handicap,San Antonio Spurs,-4.5,1.88,2026-12-24T11:23:19Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,total,Over,214.5,1.91,2026-12-24T11:23:19Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,total,Under,214.5,1.91,2026-12-24T11:23:19Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,ganador,New York Knicks,,2.58,2026-12-24T11:24:00Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,ganador,San Antonio Spurs,,1.56,2026-12-24T11:24:00Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,handicap,New York Knicks,4.5,1.97,2026-12-24T11:24:00Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,handicap,San Antonio Spurs,-4.5,1.92,2026-12-24T11:24:00Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,total,Over,214.5,1.93,2026-12-24T11:24:00Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,total,Under,214.5,1.93,2026-12-24T11:24:00Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,mybookieag,ganador,New York Knicks,,2.58,2026-12-24T11:23:33Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,mybookieag,ganador,San Antonio Spurs,,1.51,2026-12-24T11:23:33Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,mybookieag,total,Over,214.5,1.91,2026-12-24T11:23:33Z
+2026-12-24T11:24:07+00:00,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,mybookieag,total,Under,214.5,1.91,2026-12-24T11:23:33Z

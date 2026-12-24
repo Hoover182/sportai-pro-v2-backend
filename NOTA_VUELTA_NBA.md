@@ -5,6 +5,13 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## Vuelta del 24/12 (a mano, con atraso)
+- Sync: 15 partidos nuevos. Líneas: 1 partido jugador + 1 equipo (Navidad: solo Spurs @ Knicks en ventana). **Quedan 110 créditos.**
+- Jugador vs líneas (8 fechas, 1.140 líneas): Brier modelo 0,2522 vs mercado 0,2491 (empeoró); 367 picks 50 %, ROI −6,8 %.
+- Mezcla provisional w 0,20, c −0,09 (bajando: el mercado manda). Equipo (7 fechas): ganador, hándicap y total pierden.
+- Elo ganador 83/600 (picks 55, 65 %); puntos por equipo 114 casos, 40 picks 65 %. MIN forward: sin partidos todavía.
+- Sueltos (NB/Platt) no se corrieron hoy (tiempo). Sigue pendiente aclarar los ~255 créditos gastados 21-23/12.
+
 ## Vuelta del 23/12 (a mano, PC apagada 22-23 hasta la tarde)
 - Sync: 13 partidos nuevos. Líneas: 4 partidos jugador + 15 equipo. **Quedan 116 créditos** (el 21/12 quedaban 386 y hoy
   arrancó con ~131: se gastaron ~255 fuera de las vueltas registradas; no hay rastro local de quién. Revisar con Hoover).
