@@ -13,7 +13,7 @@ Responder en español rioplatense. Nada a main ni a la app sin el sí de Hoover.
    - La lista sale de `/fixtures?date=` y se suma al CSV del analista igual que en `2026-12-26_finde`. El script es `scratchpad/finde/aumentar.py`; si se perdió, rehacerlo.
 2. **Pipeline con `CASA=Betano`:**
    - `bajar_cuotas` → `analisis_completo_casa` → `rank` → `bajas_todas` → `dossier` → `tiros_equipo` → `remates_bet365` → `barrido`;
-   - árbitros con `arbitros_finde.py <ids>`.
+   - **Árbitros por API, siempre** (pedido de Hoover 24/12): `python arbitros_dia.py $D $AN/futbol_partidos.csv`. Baja `fixture.referee` de api-football para todos los partidos de D, guarda `arbitros_api.json` y da, por partido, el árbitro con sus tarjetas por partido en 12 meses contra la media de la liga, o "sin árbitro en la API". En el informe va la lista por partido; nunca decir "no hay árbitros" sin haberlo bajado. Tarjetas sigue F3 = NO USAR: el árbitro se informa, no habilita picks de tarjetas.
    - Si el plan de api-football venció (el 25/12 a las 16:37 UTC) y no se renovó, decirlo y parar.
 3. **Córners en ALERTA** (`historial.ALERTA_MANUAL`): no se publican aunque pasen.
    - Mirar tarjetas (F3 = NO USAR: solo informar), remates contra Bet365, jugadores (`jugadores_tiros.py`), goles por equipo y hándicap.
