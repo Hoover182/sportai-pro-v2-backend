@@ -5,6 +5,23 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## 24/12 noche (pedido de Hoover: avanzar NBA)
+- **MIN en vivo** (`scripts/backtest_nba/min_en_vivo.py`): el "quién juega hoy" del modelo MIN sale del parte oficial
+  (no juegan Out/Doubtful; Questionable cuenta como que juega). `armar <fecha ET>` antes de los partidos y `medir <fecha ET>`
+  después del sync. Medido con el 23/12 (parte 05:00 PM, 232 jugadores habituales): el parte acierta quién juega 96,6 %;
+  0 "Out" que jugaron; 8 que el parte daba jugando y no jugaron (6 eran Questionable: jugaron 12 de 18); el delta de minutos
+  coincide con el real en 87 % de los que jugaron (error medio 4,4; correlación 0,81). No cambia la evaluación de MIN.
+- **Navidad (25/12):** en la vuelta de mañana correr `python scripts/parte_lesiones_nba.py` (último parte) y
+  `python scripts/backtest_nba/min_en_vivo.py armar 2026-12-25` antes de los partidos que falten; el 26/12, después del sync,
+  `min_en_vivo.py medir 2026-12-25`.
+- **Por qué bajó el jugador contra líneas reales** (línea principal, 363 picks, 49 %, ROI −8,3 %; con todas las líneas 806
+  picks 53 %, ROI −0,1 %): el problema son los OVER. Over 200 picks 42,5 %, ROI −20 %; under 163 picks 57,1 %, ROI +6 %.
+  Cuando el modelo está 3-10 puntos por encima del mercado, el over sale 45,5 % (el mercado decía 49 %, el modelo 55 %);
+  cuando está 10+ puntos por debajo, el over sale 39 % (el modelo 34 %, el mercado 50 %): el modelo acierta más bajando que
+  subiendo. Lectura: el mercado ya descuenta minutos y roles que el promedio no ve (justo lo que apunta MIN). Además la
+  muestra es chica y correlacionada (198 jugador-fecha; PRA, P+A y R+A del mismo jugador van juntos) y las fechas van de
+  36 % a 76 %. NO se cambia nada: "solo unders" o "MIN en los overs" piden pre-registro nuevo y partidos posteriores.
+
 ## Vuelta del 24/12 (12:47, segunda pasada del día)
 - La de la mañana (06:42) ya había hecho sync y líneas: hoy no hay partidos nuevos (sin NBA el 23 a la noche) y la foto de
   líneas del 24 ya estaba (Spurs @ Knicks). **Quedan 110 créditos** (no se gastó nada). La vuelta de mañana a las 12:47
