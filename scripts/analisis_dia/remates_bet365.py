@@ -88,6 +88,9 @@ def main():
                                       stats_min=stats))
     t = pd.DataFrame(filas)
     t.to_csv(os.path.join(DIA, "remates_bet365.csv"), index=False)
+    if t.empty:
+        print("Bet365 no ofrece remates ni tiros al arco en estos partidos: 0 apuestas")
+        return
     print(f"{t.partido.nunique()} partidos, {len(t)} apuestas")
     cand = t[(t.cuota >= 1.50) & (t.cuota <= 3.0) & (t.p_corr >= 0.55) & (t.ev >= -0.03)].sort_values("ev", ascending=False)
     print(cand.drop(columns=["liga"]).to_string(index=False))
