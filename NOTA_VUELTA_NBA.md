@@ -84,3 +84,11 @@ Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`
 - 12:47 Bogotá `trig_01UJZ6HB7AfTpXakp86PjDAH` (activa) y 20:17 `trig_01TohT3CMMoboxvmedixKcJD` (pausada): los prompts ya dicen trabajar en esta carpeta.
   Todavía disparan en la sesión vieja (session_011hm8AwJ5293a6Qogu52Cn2, la del fútbol). Para que disparen en la sesión nueva del NBA,
   esa sesión tiene que reasignarlas (update_trigger no cambia la sesión destino; hay que crear una nueva apuntando a su id y pausar la vieja).
+
+## Vuelta del 25/12 (12:47, relevo a mano)
+- Líneas de Navidad ya bajadas a las 13:04 (ec1db8a): 4 partidos jugador + equipo. **Quedan 95 créditos.**
+- Sync: 0 partidos nuevos (el 24/12 no hubo NBA; Navidad todavía sin terminar). Evaluaciones del paso 4 NO se re-corrieron: con los mismos datos dan lo mismo que el 24/12 (forward_odds y forward_equipo sí se corrieron a las 13:09).
+- MIN en vivo de Navidad: parte 13:45 ET, 73 regulares, 9 fuera (de9f07d). Pisó el armado de las 13:00; los dos son anteriores al segundo partido (14:30 ET).
+- **Paso 5: pre-registro `PREREGISTRO_min_vivo_lineas.md`** (antes de mirar resultados de Navidad). H1: MIN-vivo vs CAL contra líneas reales (formal con ≥15 fechas y ≥1.500 líneas; C1 Brier con IC, C2 ROI de overs ≥ CAL). H2: "solo unders" con CAL (formal con ≥200 picks). Solo líneas desde el 25/12.
+- Requisito diario nuevo: `parte_lesiones_nba.py` + `min_en_vivo.py armar <fecha>` antes del primer partido.
+- Siguiente: 26/12 sync de Navidad, `min_en_vivo.py medir 2026-12-25` y escribir el evaluador de H1/H2 (`bt_min_vivo_lineas.py`).
