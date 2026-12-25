@@ -12,8 +12,11 @@ import time
 import pandas as pd
 import requests
 
+import apif  # noqa: E402
+
 AQUI = os.path.dirname(os.path.abspath(__file__))
 AN = os.path.join(AQUI, "..", "analista-finde", "futbol_partidos.csv")
+CACHE = os.path.join(AQUI, "resultados_api.csv")  # resultados bajados aparte cuando el analista todavia no los tiene
 SIM = sys.argv[1]
 
 STAT = {"Corners Over Under": ("corners_local", "corners_visitante", "t"),
@@ -39,8 +42,18 @@ def faltantes(ids):
     """Goles a 90' y stats basicas desde api-football para partidos sin resultado en el CSV."""
     H = {"x-apisports-key": key()}
     out = {}
+    cache = pd.read_csv(CACHE).set_index("fixture_id") if os.path.exists(CACHE) else pd.DataFrame()
+    nuevas = []
     for fid in ids:
-        r = requests.get("https://v3.football.api-sports.io/fixtures", headers=H, params={"id": fid}, timeout=40).json()
+        if fid in cache.index:  # ya bajado antes: no gastar pedidos (plan Free, 100/dia)
+            out[fid] = {k: v for k, v in cache.loc[fid].to_dict().items() if v == v} | {"fixture_id": fid}
+            continue
+        time.sleep(7)  # plan Free: 10 pedidos por minuto
+        try:
+            r = apif.get("/fixtures", pausa=0, id=fid)  # curl (ver apif.py)
+        except RuntimeError as e:
+            print("api-football:", e)
+            break
         if not r.get("response"):
             continue
         f = r["response"][0]
@@ -59,7 +72,9 @@ def faltantes(ids):
             if f"amarillas_{lado}" in fila:
                 fila[f"tarjetas_{lado}"] = fila[f"amarillas_{lado}"] + fila.get(f"rojas_{lado}", 0)
         out[fid] = fila
-        time.sleep(0.2)
+        nuevas.append(fila)
+    if nuevas:
+        pd.concat([cache.reset_index() if len(cache) else pd.DataFrame(), pd.DataFrame(nuevas)], ignore_index=True).to_csv(CACHE, index=False)
     return out
 
 
@@ -121,7 +136,8 @@ def liquidar(t):
         return t
     res = pd.read_csv(AN, low_memory=False).set_index("fixture_id")
     fin = res[res.estado.isin(["FT", "AET", "PEN"])]
-    falta = [int(f) for f in t.fixture_id.unique() if f not in fin.index]
+    ya = pd.to_datetime(t.fecha, utc=True, errors="coerce") < pd.Timestamp.now(tz="UTC") - pd.Timedelta(hours=2)
+    falta = [int(f) for f in t[ya].fixture_id.unique() if f not in fin.index]  # solo partidos ya terminados: no gastar pedidos
     extra = faltantes(falta)
     out = []
     for r in t.itertuples():

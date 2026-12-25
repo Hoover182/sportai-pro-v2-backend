@@ -6,24 +6,27 @@ Si hay arbitro: sus partidos y tarjetas promedio del ultimo año contra la media
 el arbitro no entra al modelo de tarjetas, C5 empato con R1 el 06/11; tarjetas = F3 NO USAR).
 Pedido de Hoover 24/12: bajar los arbitros por la API en cada rechequeo, no dar por hecho que no hay."""
 import json, os, sys, winreg
-import pandas as pd, requests
+import pandas as pd
 
 DIA, CSV = sys.argv[1:3]
 KEY = os.environ.get("APIFOOTBALL_KEY") or winreg.QueryValueEx(
     winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment"), "APIFOOTBALL_KEY")[0]
 
 
-def bajar(ids):
-    out = {}
-    for i in range(0, len(ids), 20):
-        r = requests.get("https://v3.football.api-sports.io/fixtures", headers={"x-apisports-key": KEY},
-                         params={"ids": "-".join(map(str, ids[i:i + 20]))}, timeout=30).json()
-        if r.get("errors"):
-            sys.exit(f"api-football: {r['errors']}")
+def bajar(ids, fechas):
+    """Plan Free (desde 25/12): sin parametro ids. Un pedido por dia (/fixtures?date=) y se filtran los ids."""
+    import apif
+    out, ids = {}, set(ids)
+    for d in sorted(set(fechas)):
+        try:
+            r = apif.get("/fixtures", date=d, timezone="UTC")
+        except RuntimeError as e:
+            sys.exit(f"api-football: {e}")
         for f in r["response"]:
             fx = f["fixture"]
-            out[fx["id"]] = dict(referee=fx.get("referee"), status=fx["status"]["short"], ronda=f["league"]["round"],
-                                 partido=f"{f['teams']['home']['name']} - {f['teams']['away']['name']}")
+            if fx["id"] in ids:
+                out[fx["id"]] = dict(referee=fx.get("referee"), status=fx["status"]["short"], ronda=f["league"]["round"],
+                                     partido=f"{f['teams']['home']['name']} - {f['teams']['away']['name']}")
     return out
 
 
@@ -33,8 +36,9 @@ def nombre(s):
 
 def main():
     p = pd.read_csv(os.path.join(DIA, "dom_partidos.csv"))
-    ids = [int(i) for i in p.fixture_id.dropna()]
-    arb = bajar(ids)
+    p = p.dropna(subset=["fixture_id"])
+    ids = [int(i) for i in p.fixture_id]
+    arb = bajar(ids, pd.to_datetime(p.fecha, utc=True).dt.strftime("%Y-%m-%d"))
     json.dump(arb, open(os.path.join(DIA, "arbitros_api.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
     h = pd.read_csv(CSV, low_memory=False, usecols=lambda c: c in ("fecha", "liga", "arbitro", "tarjetas_local", "tarjetas_visitante"))
     h["fecha"] = pd.to_datetime(h.fecha, errors="coerce", utc=True)

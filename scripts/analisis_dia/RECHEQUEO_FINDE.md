@@ -14,7 +14,9 @@ Responder en español rioplatense. Nada a main ni a la app sin el sí de Hoover.
 2. **Pipeline con `CASA=Betano`:**
    - `bajar_cuotas` → `analisis_completo_casa` → `rank` → `bajas_todas` → `dossier` → `tiros_equipo` → `remates_bet365` → `barrido`;
    - **Árbitros por API, siempre** (pedido de Hoover 24/12): `python arbitros_dia.py $D $AN/futbol_partidos.csv`. Baja `fixture.referee` de api-football para todos los partidos de D, guarda `arbitros_api.json` y da, por partido, el árbitro con sus tarjetas por partido en 12 meses contra la media de la liga, o "sin árbitro en la API". En el informe va la lista por partido; nunca decir "no hay árbitros" sin haberlo bajado. Tarjetas sigue F3 = NO USAR: el árbitro se informa, no habilita picks de tarjetas.
-   - Si el plan de api-football venció (el 25/12 a las 16:37 UTC) y no se renovó, decirlo y parar.
+   - **Plan de api-football (25/12):** el Pro venció y la cuenta quedó en **Free**: 100 pedidos por día (se reinicia 00:00 UTC), 10 por minuto, sin parámetro `ids`. Python/requests recibe SSLEOFError del servidor, así que los scripts piden con curl vía `apif.py` (bajar_cuotas, bajas_todas, arbitros_dia, sim_liquidar).
+     - Costo aprox.: 1 (status) + 1 por día de partidos + 2 por partido (cuotas y bajas) + 1 por día (árbitros). Mirar `usados hoy` que imprime bajar_cuotas.
+     - Si no alcanzan los pedidos para todos los partidos del día, priorizar Premier y Portugal, decirlo en el informe y no inventar lo que falte.
 3. **Córners en ALERTA** (`historial.ALERTA_MANUAL`): no se publican aunque pasen.
    - Mirar tarjetas (F3 = NO USAR: solo informar), remates contra Bet365, jugadores (`jugadores_tiros.py`), goles por equipo y hándicap.
    - Regla Pinnacle: en 1X2, goles 2,5 y ambos marcan, solo si Betano paga más que Pinnacle justo **en su línea directa**. Si es `pinnacle_marcador` y existe el total por equipo directo, mandar con ese (caso Porto-Nacional).

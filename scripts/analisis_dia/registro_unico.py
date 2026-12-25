@@ -47,7 +47,17 @@ def cargar_partidos():
                     usecols=["fecha", "fixture_id", "estado", "liga", "equipo_local", "equipo_visitante", "goles_local",
                              "goles_visitante", "corners_local", "corners_visitante"])
     d["f"] = pd.to_datetime(d.fecha, utc=True, errors="coerce")
-    return d[d.f >= "2026-12-01"].copy()
+    d = d[d.f >= "2026-12-01"].copy()
+    extra = os.path.join(AQUI, "resultados_api.csv")  # resultados que el analista todavia no tiene (sim_liquidar.faltantes)
+    if os.path.exists(extra):
+        e = pd.read_csv(extra).drop_duplicates("fixture_id", keep="last").set_index("fixture_id")
+        d = d.set_index("fixture_id")
+        m = d.index.isin(e.index) & ~d.estado.isin(["FT", "AET", "PEN"])  # mascara UNA vez, antes de pisar estado
+        for c in ("estado", "goles_local", "goles_visitante", "corners_local", "corners_visitante"):
+            if c in e.columns:
+                d.loc[m, c] = e.loc[d.index[m], c].values
+        d = d.reset_index()
+    return d
 
 
 def buscar_fixture(P, fecha, partido):
