@@ -5,6 +5,14 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## Vuelta del 25/12 (12:47, Navidad)
+- Sync: 0 partidos nuevos (Spurs @ Knicks todavía no figura terminado). Líneas: 4 partidos jugador (883) + 4 equipo (210):
+  Heat @ Celtics, 76ers @ Lakers, Thunder @ Wolves, Nuggets @ Warriors. **Quedan 95 créditos** (~5 días a 18/día; bajo 60 -> solo --solo-equipo).
+- Parte de lesiones 25/12 01:00 PM bajado; `min_en_vivo.py armar 2026-12-25` hecho (73 regulares, 9 fuera).
+  **26/12 después del sync:** `min_en_vivo.py medir 2026-12-25`.
+- Evaluaciones: forward_odds, mezcla (w 0,20, c −0,09, igual que ayer) y forward_equipo sin cambios (sin partidos nuevos);
+  Elo y el resto quedaron cortados por tiempo: no hay datos nuevos, dan lo mismo que el 24/12. Tests: 70 pasan.
+
 ## 24/12 noche (pedido de Hoover: avanzar NBA)
 - **MIN en vivo** (`scripts/backtest_nba/min_en_vivo.py`): el "quién juega hoy" del modelo MIN sale del parte oficial
   (no juegan Out/Doubtful; Questionable cuenta como que juega). `armar <fecha ET>` antes de los partidos y `medir <fecha ET>`
