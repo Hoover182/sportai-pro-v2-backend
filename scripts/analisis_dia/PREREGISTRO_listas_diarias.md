@@ -32,3 +32,26 @@ Pedido fijo de Hoover del 27/12. Se commitea ANTES de correr la prueba. Solo an�
 - **A entra a la rama** como lista diaria informativa si el IC 90 % de (acierto − p_sis media) tiene límite superior ≥ 0. Es decir, si no promete de más de forma demostrada.
 - **B entra** con la misma condición y además con límite superior del IC 90 % del ROI > 0 (que no pierda de forma demostrada).
 - Las dos se registran desde la entrada como "EN PRUEBA", sin stake, para medirlas hacia adelante. No se publican sin el visto bueno de Hoover.
+
+## Resultado (27/12, `bt_listas_diarias.py`, `resultados_listas_diarias.json`)
+
+- **A, "más probables":** 119 picks en 14 días, 92 liquidados.
+  - Acierto **70,7 %** contra p_sis **83,8 %**.
+  - Acierto − p: IC 90 % [−19,5; −6,9] pts. **NO ENTRA:** promete de más.
+  - ROI −4,6 % [−12,8; +2,8].
+  - **La culpa es de los córners:** 41 picks dicen 88,6 % y aciertan 58,5 %. El resto va bien:
+    - goles por equipo: local 84 % contra 76 % prometido; visitante 81 % contra 84 %;
+    - doble oportunidad: 80 % contra 76 %;
+    - goles: 75 % contra 81 %.
+- **B, "1,50-1,60":** 29 picks en 9 días, 28 liquidados.
+  - Acierto **42,9 %** contra p_sis 73,0 %.
+  - ROI −34,7 % [−56,2; −18,1]. **NO ENTRA.**
+  - Casi todos son goles por equipo (20 picks, aciertan 40 %): con cuota 1,50-1,60 en ese mercado, Betano sabe algo que el modelo no.
+- **Ninguna lista entra a la rama.**
+- **Lectura:**
+  - El modelo calibrado con el Top3 no sirve para elegir entre todas las cuotas del día. El Top3 son los 3 picks más probables de cada partido; cuando el modelo elige contra la línea de la casa, se equivoca más (sesgo de selección).
+  - Lo que se puede probar hacia adelante con pre-registro nuevo: A sin córners, o calibrar con los barridos liquidados en lugar del Top3.
+- **Revisión de Crystal Palace 1-1 Arsenal, menos 2,5:** no fue un pick que el modelo "se perdió". Todas las herramientas daban el over como más probable:
+  - menos 2,5: MOD 47 %, MCF 32 %, MCX 35 %, Pinnacle 40 %, cuota 2,42;
+  - el 1-1 era un resultado de ~40 %.
+  - En diciembre (252 partidos) el over 2,5 pasó 62,7 % de las veces y todas las herramientas lo dieron por debajo: MOD 53,5 %, Pinnacle 57,9 %. No hay sesgo a favor del under que corregir.

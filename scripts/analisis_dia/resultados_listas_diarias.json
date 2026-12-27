@@ -1,0 +1,133 @@
+{
+ "barridos": 22,
+ "A": {
+  "picks": 119,
+  "liquidados": 92,
+  "dias": 14,
+  "acierto": 0.7065,
+  "p_media": 0.8382,
+  "cuota_media": 1.891,
+  "roi": -0.0462,
+  "acierto_menos_p_ic90": [
+   -0.1946,
+   -0.0691
+  ],
+  "roi_ic90": [
+   -0.1276,
+   0.0277
+  ],
+  "entra": false,
+  "por_mercado": {
+   "Away Corners Over/Under": {
+    "n": 1,
+    "acierto": 0.0,
+    "p": 0.979,
+    "roi": -1.0
+   },
+   "Away Player Shots Total": {
+    "n": 1,
+    "acierto": 1.0,
+    "p": 0.765,
+    "roi": 0.73
+   },
+   "Corners Over Under": {
+    "n": 41,
+    "acierto": 0.585,
+    "p": 0.886,
+    "roi": -0.14
+   },
+   "Double Chance": {
+    "n": 5,
+    "acierto": 0.8,
+    "p": 0.759,
+    "roi": -0.014
+   },
+   "Goals Over/Under": {
+    "n": 8,
+    "acierto": 0.75,
+    "p": 0.806,
+    "roi": -0.079
+   },
+   "Home Corners Over/Under": {
+    "n": 1,
+    "acierto": 1.0,
+    "p": 0.984,
+    "roi": 0.22
+   },
+   "Total - Away": {
+    "n": 16,
+    "acierto": 0.812,
+    "p": 0.84,
+    "roi": 0.04
+   },
+   "Total - Home": {
+    "n": 19,
+    "acierto": 0.842,
+    "p": 0.757,
+    "roi": 0.084
+   }
+  }
+ },
+ "B": {
+  "picks": 29,
+  "liquidados": 28,
+  "dias": 9,
+  "acierto": 0.4286,
+  "p_media": 0.7304,
+  "cuota_media": 1.526,
+  "roi": -0.3471,
+  "acierto_menos_p_ic90": [
+   -0.4445,
+   -0.1894
+  ],
+  "roi_ic90": [
+   -0.5615,
+   -0.1814
+  ],
+  "entra": false,
+  "por_mercado": {
+   "Away Corners Over/Under": {
+    "n": 2,
+    "acierto": 0.5,
+    "p": 0.727,
+    "roi": -0.215
+   },
+   "Both Teams Score": {
+    "n": 1,
+    "acierto": 1.0,
+    "p": 0.662,
+    "roi": 0.53
+   },
+   "Corners Over Under": {
+    "n": 3,
+    "acierto": 0.667,
+    "p": 0.822,
+    "roi": 0.017
+   },
+   "Goals Over/Under": {
+    "n": 1,
+    "acierto": 0.0,
+    "p": 0.666,
+    "roi": -1.0
+   },
+   "Home Corners Over/Under": {
+    "n": 1,
+    "acierto": 0.0,
+    "p": 0.81,
+    "roi": -1.0
+   },
+   "Total - Away": {
+    "n": 12,
+    "acierto": 0.417,
+    "p": 0.708,
+    "roi": -0.364
+   },
+   "Total - Home": {
+    "n": 8,
+    "acierto": 0.375,
+    "p": 0.737,
+    "roi": -0.438
+   }
+  }
+ }
+}
