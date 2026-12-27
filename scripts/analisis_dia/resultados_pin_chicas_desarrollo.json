@@ -1,0 +1,458 @@
+{
+ "fase": "desarrollo",
+ "S": {
+  "partidos": 10453,
+  "B365": {
+   "total": {
+    "picks": 125,
+    "acierto": 0.408,
+    "cuota_media": 1.96,
+    "roi": -0.2104,
+    "roi_ic90": [
+     -0.3603,
+     -0.056
+    ],
+    "clv": 0.0132,
+    "clv_ic90": [
+     0.0044,
+     0.0217
+    ],
+    "unidades": -26.3
+   },
+   "por_temporada": {
+    "2122": {
+     "picks": 64,
+     "acierto": 0.469,
+     "cuota_media": 1.96,
+     "roi": -0.0942,
+     "roi_ic90": [
+      -0.2789,
+      0.102
+     ],
+     "clv": 0.0102,
+     "clv_ic90": [
+      -0.0012,
+      0.0222
+     ],
+     "unidades": -6.0
+    },
+    "2223": {
+     "picks": 30,
+     "acierto": 0.333,
+     "cuota_media": 1.94,
+     "roi": -0.3633,
+     "roi_ic90": [
+      -0.6366,
+      0.0034
+     ],
+     "clv": 0.0267,
+     "clv_ic90": [
+      0.0079,
+      0.0472
+     ],
+     "unidades": -10.9
+    },
+    "2324": {
+     "picks": 28,
+     "acierto": 0.321,
+     "cuota_media": 1.98,
+     "roi": -0.375,
+     "roi_ic90": null,
+     "clv": 0.0086,
+     "clv_ic90": null,
+     "unidades": -10.5
+    },
+    "2425": {
+     "picks": 3,
+     "acierto": 0.667,
+     "cuota_media": 2.04,
+     "roi": 0.3767,
+     "roi_ic90": null,
+     "clv": -0.0141,
+     "clv_ic90": null,
+     "unidades": 1.1
+    }
+   },
+   "por_liga": {
+    "D2": {
+     "picks": 6,
+     "acierto": 0.333,
+     "cuota_media": 2.0,
+     "roi": -0.3667,
+     "roi_ic90": null,
+     "clv": 0.0335,
+     "clv_ic90": null,
+     "unidades": -2.2,
+     "pct_partidos_con_pick": 0.005
+    },
+    "E2": {
+     "picks": 47,
+     "acierto": 0.447,
+     "cuota_media": 1.94,
+     "roi": -0.1302,
+     "roi_ic90": [
+      -0.3782,
+      0.1147
+     ],
+     "clv": 0.0116,
+     "clv_ic90": [
+      -0.0021,
+      0.026
+     ],
+     "unidades": -6.1,
+     "pct_partidos_con_pick": 0.021
+    },
+    "E3": {
+     "picks": 44,
+     "acierto": 0.386,
+     "cuota_media": 1.96,
+     "roi": -0.2657,
+     "roi_ic90": [
+      -0.5,
+      -0.0553
+     ],
+     "clv": 0.0105,
+     "clv_ic90": [
+      -0.0003,
+      0.0196
+     ],
+     "unidades": -11.7,
+     "pct_partidos_con_pick": 0.02
+    },
+    "F2": {
+     "picks": 13,
+     "acierto": 0.385,
+     "cuota_media": 1.99,
+     "roi": -0.2515,
+     "roi_ic90": null,
+     "clv": 0.0322,
+     "clv_ic90": null,
+     "unidades": -3.3,
+     "pct_partidos_con_pick": 0.009
+    },
+    "I2": {
+     "picks": 7,
+     "acierto": 0.286,
+     "cuota_media": 1.91,
+     "roi": -0.45,
+     "roi_ic90": null,
+     "clv": -0.0082,
+     "clv_ic90": null,
+     "unidades": -3.2,
+     "pct_partidos_con_pick": 0.005
+    },
+    "SP2": {
+     "picks": 8,
+     "acierto": 0.5,
+     "cuota_media": 2.08,
+     "roi": 0.0162,
+     "roi_ic90": null,
+     "clv": 0.0099,
+     "clv_ic90": null,
+     "unidades": 0.1,
+     "pct_partidos_con_pick": 0.004
+    }
+   },
+   "por_mercado": {
+    "1X2-1": {
+     "picks": 15,
+     "acierto": 0.333,
+     "cuota_media": 2.12,
+     "roi": -0.2867,
+     "roi_ic90": null,
+     "clv": 0.005,
+     "clv_ic90": null,
+     "unidades": -4.3
+    },
+    "1X2-2": {
+     "picks": 5,
+     "acierto": 0.2,
+     "cuota_media": 1.89,
+     "roi": -0.668,
+     "roi_ic90": null,
+     "clv": -0.0084,
+     "clv_ic90": null,
+     "unidades": -3.3
+    },
+    "OU25-mas": {
+     "picks": 62,
+     "acierto": 0.355,
+     "cuota_media": 1.96,
+     "roi": -0.3098,
+     "roi_ic90": [
+      -0.5144,
+      -0.1036
+     ],
+     "clv": 0.0092,
+     "clv_ic90": [
+      -0.0002,
+      0.0175
+     ],
+     "unidades": -19.2
+    },
+    "OU25-menos": {
+     "picks": 43,
+     "acierto": 0.535,
+     "cuota_media": 1.91,
+     "roi": 0.0128,
+     "roi_ic90": [
+      -0.2298,
+      0.2444
+     ],
+     "clv": 0.0244,
+     "clv_ic90": [
+      0.0106,
+      0.0388
+     ],
+     "unidades": 0.5
+    }
+   },
+   "por_rango": {
+    "1,50-1,79": {
+     "picks": 7,
+     "acierto": 0.714,
+     "cuota_media": 1.7,
+     "roi": 0.2057,
+     "roi_ic90": null,
+     "clv": 0.0556,
+     "clv_ic90": null,
+     "unidades": 1.4
+    },
+    "1,80-2,19": {
+     "picks": 110,
+     "acierto": 0.4,
+     "cuota_media": 1.96,
+     "roi": -0.2199,
+     "roi_ic90": [
+      -0.3786,
+      -0.0645
+     ],
+     "clv": 0.0105,
+     "clv_ic90": [
+      0.0022,
+      0.0191
+     ],
+     "unidades": -24.2
+    },
+    "2,20-3,00": {
+     "picks": 8,
+     "acierto": 0.25,
+     "cuota_media": 2.24,
+     "roi": -0.4438,
+     "roi_ic90": null,
+     "clv": 0.0131,
+     "clv_ic90": null,
+     "unidades": -3.6
+    }
+   }
+  },
+  "AVG": {
+   "total": {
+    "picks": 0
+   },
+   "por_temporada": {},
+   "por_liga": {},
+   "por_mercado": {},
+   "por_rango": {}
+  }
+ },
+ "O": {
+  "partidos": 8274,
+  "B365": {
+   "total": {
+    "picks": 0
+   },
+   "por_temporada": {},
+   "por_liga": {},
+   "por_mercado": {},
+   "por_rango": {}
+  },
+  "AVG": {
+   "total": {
+    "picks": 13,
+    "acierto": 0.692,
+    "cuota_media": 1.98,
+    "roi": 0.3869,
+    "roi_ic90": null,
+    "clv": 0.0568,
+    "clv_ic90": null,
+    "unidades": 5.0
+   },
+   "por_temporada": {
+    "2021": {
+     "picks": 3,
+     "acierto": 1.0,
+     "cuota_media": 1.87,
+     "roi": 0.8733,
+     "roi_ic90": null,
+     "clv": 0.1156,
+     "clv_ic90": null,
+     "unidades": 2.6
+    },
+    "2022": {
+     "picks": 1,
+     "acierto": 1.0,
+     "cuota_media": 2.13,
+     "roi": 1.13,
+     "roi_ic90": null,
+     "clv": 0.015,
+     "clv_ic90": null,
+     "unidades": 1.1
+    },
+    "2023": {
+     "picks": 8,
+     "acierto": 0.5,
+     "cuota_media": 2.01,
+     "roi": 0.0387,
+     "roi_ic90": null,
+     "clv": 0.0435,
+     "clv_ic90": null,
+     "unidades": 0.3
+    },
+    "2024": {
+     "picks": 1,
+     "acierto": 1.0,
+     "cuota_media": 1.97,
+     "roi": 0.97,
+     "roi_ic90": null,
+     "clv": 0.0284,
+     "clv_ic90": null,
+     "unidades": 1.0
+    }
+   },
+   "por_liga": {
+    "brazil": {
+     "picks": 2,
+     "acierto": 0.5,
+     "cuota_media": 1.97,
+     "roi": 0.025,
+     "roi_ic90": null,
+     "clv": 0.0049,
+     "clv_ic90": null,
+     "unidades": 0.0,
+     "pct_partidos_con_pick": 0.001
+    },
+    "denmark": {
+     "picks": 2,
+     "acierto": 1.0,
+     "cuota_media": 2.19,
+     "roi": 1.195,
+     "roi_ic90": null,
+     "clv": 0.016,
+     "clv_ic90": null,
+     "unidades": 2.4,
+     "pct_partidos_con_pick": 0.003
+    },
+    "finland": {
+     "picks": 1,
+     "acierto": 1.0,
+     "cuota_media": 1.75,
+     "roi": 0.75,
+     "roi_ic90": null,
+     "clv": 0.3182,
+     "clv_ic90": null,
+     "unidades": 0.8,
+     "pct_partidos_con_pick": 0.001
+    },
+    "japan": {
+     "picks": 3,
+     "acierto": 0.333,
+     "cuota_media": 2.01,
+     "roi": -0.3167,
+     "roi_ic90": null,
+     "clv": 0.0102,
+     "clv_ic90": null,
+     "unidades": -1.0,
+     "pct_partidos_con_pick": 0.002
+    },
+    "norway": {
+     "picks": 1,
+     "acierto": 1.0,
+     "cuota_media": 1.86,
+     "roi": 0.86,
+     "roi_ic90": null,
+     "clv": 0.0074,
+     "clv_ic90": null,
+     "unidades": 0.9,
+     "pct_partidos_con_pick": 0.001
+    },
+    "sweden": {
+     "picks": 1,
+     "acierto": 1.0,
+     "cuota_media": 1.97,
+     "roi": 0.97,
+     "roi_ic90": null,
+     "clv": 0.0284,
+     "clv_ic90": null,
+     "unidades": 1.0,
+     "pct_partidos_con_pick": 0.001
+    },
+    "usa": {
+     "picks": 3,
+     "acierto": 0.667,
+     "cuota_media": 1.95,
+     "roi": 0.32,
+     "roi_ic90": null,
+     "clv": 0.104,
+     "clv_ic90": null,
+     "unidades": 1.0,
+     "pct_partidos_con_pick": 0.001
+    }
+   },
+   "por_mercado": {
+    "1X2-1": {
+     "picks": 11,
+     "acierto": 0.636,
+     "cuota_media": 1.98,
+     "roi": 0.2745,
+     "roi_ic90": null,
+     "clv": 0.0367,
+     "clv_ic90": null,
+     "unidades": 3.0
+    },
+    "1X2-2": {
+     "picks": 2,
+     "acierto": 1.0,
+     "cuota_media": 2.0,
+     "roi": 1.005,
+     "roi_ic90": null,
+     "clv": 0.1676,
+     "clv_ic90": null,
+     "unidades": 2.0
+    }
+   },
+   "por_rango": {
+    "1,50-1,79": {
+     "picks": 2,
+     "acierto": 1.0,
+     "cuota_media": 1.68,
+     "roi": 0.68,
+     "roi_ic90": null,
+     "clv": 0.165,
+     "clv_ic90": null,
+     "unidades": 1.4
+    },
+    "1,80-2,19": {
+     "picks": 9,
+     "acierto": 0.556,
+     "cuota_media": 1.98,
+     "roi": 0.1178,
+     "roi_ic90": null,
+     "clv": 0.0143,
+     "clv_ic90": null,
+     "unidades": 1.1
+    },
+    "2,20-3,00": {
+     "picks": 2,
+     "acierto": 1.0,
+     "cuota_media": 2.3,
+     "roi": 1.305,
+     "roi_ic90": null,
+     "clv": 0.1399,
+     "clv_ic90": null,
+     "unidades": 2.6
+    }
+   }
+  }
+ }
+}

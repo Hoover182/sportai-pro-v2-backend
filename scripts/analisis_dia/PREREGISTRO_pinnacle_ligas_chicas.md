@@ -59,3 +59,32 @@ Se propone cómo meterlo al sistema en una rama: por ejemplo, una marca "liga co
 
 - No se cambian ligas, temporadas, umbrales ni criterio después de ver resultados.
 - No se publica nada ni se recomienda apostar.
+
+## Datos bajados y verificados (27/12, antes de correr)
+
+- **S:**
+  - 36 archivos;
+  - control con la otra copia: 7.868 partidos cruzados y 41.510 valores de 2021-22 a 2025-26 comparados, **0 distintos**;
+  - Pinnacle previo en ~30 % de 2025-26 y en nada de 2026-27.
+- **O:**
+  - 7 países;
+  - resultados de Brasil 2025: 141 de 141 iguales a nuestro historial.
+  - Pinnacle al cierre: 100 % hasta 2024 y ~40-97 % en 2025.
+- **Hecho que limita a O:**
+  - Bet365 al cierre (B365C) solo existe desde 2025, así que la versión principal de O no tiene desarrollo y su prueba final es solo 2025 (donde hay Bet365 y Pinnacle).
+  - Se corre tal cual está escrito; el promedio al cierre (secundaria) se informa para todos los años.
+
+## Reporte de desarrollo (`resultados_pin_chicas_desarrollo.json`)
+
+- **S, versión B365:** 10.453 partidos y **125 picks** (1,2 %; las grandes daban 0,7 %).
+  - Acierto 41 %, cuota media 1,96.
+  - **CLV +1,3 %, IC 90 % [+0,4 %; +2,2 %]:** Bet365 pagó más que el cierre de Pinnacle.
+  - **ROI −21 %, IC 90 % [−36 %; −6 %]:** en plata perdió, con poco acierto.
+  - Por liga: E2 (47 picks, 2,1 % de los partidos) y E3 (44, 2,0 %) concentran casi todo; el resto tiene menos de 15 picks.
+- **S, versión AVG:** 0 picks. El promedio de mercado nunca pagó más que el Pinnacle justo; verificado a mano en E2 2023-24.
+- **O, versión B365:** sin filas, porque no hay Bet365 al cierre antes de 2025 (ver datos).
+- **O, versión AVG:** 8.274 partidos y 13 picks (0,2 %). ROI +39 %, sin IC.
+- **Lectura de desarrollo:**
+  - En las segundas inglesas la regla aparece el doble de seguido y le gana al cierre por poco.
+  - El resultado en plata fue malo y sale del IC esperado para ese CLV: puede ser mala suerte, o que la cuota previa de Bet365 de football-data no se podía cobrar.
+  - No decide nada: decide la prueba final.
