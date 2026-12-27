@@ -195,6 +195,23 @@ def desde_historial(desde):
     return h.rename(columns={"cuota": "cuota_tomada"})
 
 
+def desde_pinnacle(desde):
+    """Lista Pinnacle EN PRUEBA (Hoover 27/12, REVISION_FILTROS_2026-12-27.md): prueba_pinnacle.csv, 0,25 u, sin publicar."""
+    f = os.path.join(AQUI, "prueba_pinnacle.csv")
+    if not os.path.exists(f):
+        return pd.DataFrame()
+    p = pd.read_csv(f).drop_duplicates(["fixture_id", "mercado_api", "seleccion"], keep="first")
+    reg = pd.to_datetime(p.registrado, utc=True).dt.tz_convert("America/Bogota")
+    marcas = np.where(p.marca_ventaja2, "ventaja>=2%", "ventaja<2%") + np.where(p.marca_corner, ", corners", "")
+    out = pd.DataFrame(dict(
+        fecha=pd.to_datetime(p.fecha).dt.strftime("%Y-%m-%d"), hora_publicacion=reg.dt.strftime("%Y-%m-%d %H:%M"),
+        origen="lista_pinnacle", publicado=False, recomendada=False, partido=p.partido.str.replace(" - ", "-", regex=False),
+        fixture_id_prueba=p.fixture_id, mercado=p.mercado_api, mercado_api=p.mercado_api, seleccion=p.seleccion,
+        pick=p.apuesta, linea=np.nan, casa="Bet365", cuota_tomada=p.cuota_b365,
+        prob_modelo=(100 * p.PIN).round(1), stake_u=p.stake_u, resultado=np.nan, nota="prueba Pinnacle (sin publicar): " + marcas))
+    return out[out.fecha >= desde]
+
+
 def desde_pruebas(desde):
     f = os.path.join(AQUI, "prueba_8020.csv")
     if not os.path.exists(f):
@@ -218,7 +235,7 @@ def main():
     ap.add_argument("--desde", default="2026-12-14")
     a = ap.parse_args()
     P = cargar_partidos()
-    base = pd.concat([desde_historial(a.desde), desde_pruebas(a.desde)], ignore_index=True)
+    base = pd.concat([desde_historial(a.desde), desde_pruebas(a.desde), desde_pinnacle(a.desde)], ignore_index=True)
     filas = []
     for i, row in base.iterrows():
         fidp = row.get("fixture_id_prueba")

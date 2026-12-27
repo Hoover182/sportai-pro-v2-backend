@@ -97,6 +97,39 @@ def registrar_8020(b):
         t[cols].to_csv(reg, index=False)
 
 
+def lista_pinnacle(b):
+    """Lista aparte EN PRUEBA (Hoover 27/12, REVISION_FILTROS_2026-12-27.md): la casa paga mas que el justo de Pinnacle.
+    Cuota 1,50-3,00, sin copa, mercado usable, sin alerta de historial, Pinnacle >= 0,45 y cuota > 1/Pinnacle.
+    Ventaja >= 2 % y corners quedan como marcas para medir, no como regla."""
+    ven = b.cuota_b365 * b.PIN - 1
+    ok = (b.F1_cuota & b.F2_sin_copa & b.F3_mercado_usable & b.F7_historial & b.PIN.notna() & (b.PIN >= 0.45) & (ven > 0))
+    return b.assign(ventaja_pin=ven, lista_pinnacle=ok.fillna(False),
+                    marca_ventaja2=(ven >= 0.02).fillna(False), marca_corner=b.apuesta.str.contains("orner", case=False))
+
+
+def registrar_pinnacle(b):
+    """Registra la lista Pinnacle en prueba_pinnacle.csv desde el 27/12/2026 (stake chico 0,25 u, sin publicar)."""
+    ahora = pd.Timestamp.now(tz="UTC")
+    if os.environ.get("HIST_HASTA") or ahora < pd.Timestamp("2026-12-27", tz="UTC"):
+        return
+    t = b[b.lista_pinnacle].copy()
+    if t.empty:
+        return
+    pp = pd.read_csv(os.path.join(DIA, "dom_partidos.csv"))[["fixture_id", "fecha"]]
+    t = t.merge(pp, on="fixture_id", how="left")
+    t = t[pd.to_datetime(t.fecha, utc=True) > ahora]
+    t = t.assign(registrado=ahora.isoformat(), stake_u=0.25, nuestra=t.pasa)
+    cols = ["registrado", "fecha", "fixture_id", "partido", "liga", "apuesta", "clase", "HIS", "mercado_api", "seleccion",
+            "cuota_b365", "PIN", "ventaja_pin", "marca_ventaja2", "marca_corner", "stake_u", "nuestra"]
+    reg = os.path.join(AQUI, "prueba_pinnacle.csv")
+    if os.path.exists(reg):
+        viejo = pd.read_csv(reg)
+        t = t[~(t.fixture_id.astype(str) + "|" + t.apuesta).isin(viejo.fixture_id.astype(str) + "|" + viejo.apuesta)]
+        t[cols].to_csv(reg, mode="a", header=False, index=False)
+    else:
+        t[cols].to_csv(reg, index=False)
+
+
 def registrar_p10(b):
     """Registro de la prueba P10 (solo corridas reales desde el 22/12, partidos no empezados)."""
     import datetime as _d
@@ -288,19 +321,27 @@ def main():
     nv = ~b.modelo_vota.astype(bool)
     b.loc[nv, "F9_discrepancia"] = True
     b.loc[nv, "DIS_lectura"] = "modelo no vota (manda Pinnacle)"
-    fc = [c for c in b.columns if re.match(r"F\d", c)]
+    # Hoover 27/12 (REVISION_FILTROS_2026-12-27.md): F5, F8 y F9 salen de la lista; quedan como columnas informativas
+    fc = [c for c in b.columns if re.match(r"F\d", c) and c not in ("F5_prob", "F8_estilo", "F9_discrepancia")]
     b["pasa"] = b[fc].all(axis=1)
     b["n_filtros"] = b[fc].sum(axis=1)
     b = lista_8020(b)
+    b = lista_pinnacle(b)
     b.to_csv(os.path.join(DIA, "barrido.csv"), index=False)
     registrar_p10(b)
     registrar_8020(b)
+    registrar_pinnacle(b)
     print(f"{len(b)} cuotas en {b.fixture_id.nunique()} partidos")
     for k in [c for c in b.columns if c.startswith("F")]:
         print(f"  {k:18s} pasan {int(b[k].sum()):5d}")
     ok = b[b.pasa].sort_values(["ev_cons", "p_cons"], ascending=False)
     print(f"PASAN TODOS LOS FILTROS: {len(ok)}")
     print(H.estado_prueba()[2])
+    lp = b[b.lista_pinnacle].sort_values("ventaja_pin", ascending=False)
+    print(f"\nLISTA PINNACLE (EN PRUEBA desde 27/12, 0,25 u, sin publicar): {len(lp)} "
+          f"(ventaja >= 2 %: {int(lp.marca_ventaja2.sum())}, corners: {int(lp.marca_corner.sum())})")
+    if len(lp):
+        print(lp[["partido", "apuesta", "cuota_b365", "PIN", "ventaja_pin", "marca_ventaja2", "marca_corner", "pasa"]].head(25).to_string(index=False))
     cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "PIN", "cuota_b365", "cuota_justa_pin", "clv_pin", "P10_pinnacle_prueba", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil", "DIS_lectura", "DIS_detalle"]
     with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
         print(ok[cols].head(25).to_string(index=False))
