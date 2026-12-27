@@ -1,0 +1,30 @@
+{
+ "R1_reciente_remates": {
+  "partidos_eleccion": 685,
+  "partidos_evaluacion": 5306,
+  "parametro": 0.0013,
+  "estado": "cerrada sin evaluar (|theta| < 0,005)"
+ },
+ "R2_reciente_goles": {
+  "partidos_eleccion": 708,
+  "partidos_evaluacion": 5508,
+  "parametro": -0.0219,
+  "mejora": -1e-05,
+  "ic90": [
+   -0.00019,
+   0.00016
+  ],
+  "estado": "NO ENTRA"
+ },
+ "R3_reciente_corners": {
+  "partidos_eleccion": 681,
+  "partidos_evaluacion": 5264,
+  "parametro": 0.0817,
+  "mejora": -0.00241,
+  "ic90": [
+   -0.004,
+   -0.00085
+  ],
+  "estado": "NO ENTRA"
+ }
+}

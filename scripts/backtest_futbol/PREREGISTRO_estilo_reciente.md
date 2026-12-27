@@ -38,3 +38,17 @@ En cada una se estima un solo parámetro θ para R.
 - Se reportan las tres pruebas, sin corrección. Lo que no pase queda cerrado hasta un nuevo pre-registro.
 - Lo que entre va al análisis del día, en la rama. Nada a la app sin el sí de Hoover.
 - No se prueba la ventana de 3 aparte: si la de 5 no agrega nada, con 3 hay todavía más ruido. Se dice en el resultado.
+
+## Resultado (27/12/2026, `bt_estilo_reciente.py` → `resultados_estilo_reciente.json`)
+
+| Prueba | Partidos (ajuste / evaluación) | θ | Mejora de Brier [IC 90 %] | Estado |
+|---|---|---|---|---|
+| R1 remates | 685 / 5.306 | +0,0013 | — | cerrada sin evaluar (\|θ\| < 0,005) |
+| R2 goles | 708 / 5.508 | −0,0219 | −0,00001 [−0,00019; +0,00016] | NO ENTRA |
+| R3 córners | 681 / 5.264 | +0,0817 | −0,00241 [−0,00400; −0,00085] | NO ENTRA (empeora) |
+
+**Ninguna entra.**
+- El estilo de los últimos 5 partidos no agrega nada al de 10: en remates el parámetro sale prácticamente 0 y en goles la mejora es nula.
+- En córners hace las predicciones peor.
+- Queda como está: el ajuste por posesión del rival (ventana de 10) sigue siendo lo que cuenta cuando se enfrenta a un equipo de mucha posesión.
+- La ventana de 3 no se prueba, como dice el pre-registro.
