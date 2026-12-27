@@ -1,0 +1,129 @@
+{
+ "ajuste": 7271,
+ "validacion": 1589,
+ "M0": {
+  "brier": 0.17887,
+  "logloss": 0.54175,
+  "media_pred": 0.725
+ },
+ "M1": {
+  "brier": 0.17999,
+  "logloss": 0.54428,
+  "media_pred": 0.7083
+ },
+ "M2": {
+  "brier": 0.17996,
+  "logloss": 0.54399,
+  "media_pred": 0.7271
+ },
+ "M3": {
+  "brier": 0.17729,
+  "logloss": 0.5371,
+  "media_pred": 0.7329
+ },
+ "real": 0.7596,
+ "M2-M1_ic90": [
+  -0.00167,
+  0.00154
+ ],
+ "M2_entra": false,
+ "M3-M1_ic90": [
+  -0.00468,
+  -0.00075
+ ],
+ "M3_entra": true,
+ "por_rango_validacion": [
+  {
+   "rango": "60-70",
+   "n": 631,
+   "real": 0.683,
+   "M0": 0.657,
+   "M1": 0.638,
+   "M2": 0.667,
+   "M3": 0.659
+  },
+  {
+   "rango": "70-80",
+   "n": 710,
+   "real": 0.799,
+   "M0": 0.745,
+   "M1": 0.729,
+   "M2": 0.744,
+   "M3": 0.759
+  },
+  {
+   "rango": "80-90",
+   "n": 232,
+   "real": 0.845,
+   "M0": 0.837,
+   "M1": 0.825,
+   "M2": 0.825,
+   "M3": 0.841
+  },
+  {
+   "rango": ">=90",
+   "n": 16,
+   "real": 0.812,
+   "M0": 0.906,
+   "M1": 0.899,
+   "M2": 0.912,
+   "M3": 0.897
+  }
+ ],
+ "grupos_validacion": [
+  {
+   "grupo": "doble_oportunidad_1x|total|",
+   "n": 465,
+   "real": 0.748,
+   "brier_M0": 0.1843,
+   "brier_M1": 0.1851,
+   "brier_M2": 0.1857,
+   "brier_M3": 0.1858
+  },
+  {
+   "grupo": "doble_oportunidad_x2|total|",
+   "n": 282,
+   "real": 0.713,
+   "brier_M0": 0.2014,
+   "brier_M1": 0.2031,
+   "brier_M2": 0.2036,
+   "brier_M3": 0.2029
+  },
+  {
+   "grupo": "tiros_arco_ou|equipo|over",
+   "n": 304,
+   "real": 0.773,
+   "brier_M0": 0.1706,
+   "brier_M1": 0.1706,
+   "brier_M2": 0.17,
+   "brier_M3": 0.1678
+  },
+  {
+   "grupo": "tiros_arco_ou|equipo|under",
+   "n": 123,
+   "real": 0.78,
+   "brier_M0": 0.1718,
+   "brier_M1": 0.1804,
+   "brier_M2": 0.1815,
+   "brier_M3": 0.187
+  },
+  {
+   "grupo": "tiros_total_ou|equipo|over",
+   "n": 158,
+   "real": 0.81,
+   "brier_M0": 0.1601,
+   "brier_M1": 0.1601,
+   "brier_M2": 0.1528,
+   "brier_M3": 0.1525
+  },
+  {
+   "grupo": "tiros_total_ou|total|over",
+   "n": 156,
+   "real": 0.853,
+   "brier_M0": 0.1368,
+   "brier_M1": 0.1368,
+   "brier_M2": 0.14,
+   "brier_M3": 0.1201
+  }
+ ]
+}

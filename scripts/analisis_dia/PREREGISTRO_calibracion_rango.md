@@ -43,3 +43,30 @@ Se commitea ANTES de ajustar y de mirar la validación. Solo análisis y rama; n
 
 - No se cambian los grupos, rangos, encogimiento, partición ni criterio después de ver la validación.
 - No se toca el backend ni producción.
+
+
+## Resultado (27/12, `bt_calibracion_rango.py`, `resultados_calibracion_rango.json`)
+
+- Muestra: AJUSTE 7271 picks y VALIDACIÓN 1589 picks (sin los registrados con GAMMA 1,3, igual que TRK).
+- Brier en validación:
+  - M0 crudo 0.17887;
+  - M1 TRK actual 0.17999;
+  - M2 recta 0.17996;
+  - **M3 por rango 0.17729**.
+- En validación lo real fue 76.0%: el modelo crudo dijo 72.5%, TRK 70.8% y M3 73.3%.
+- **Diferencias de Brier contra M1:**
+  - M3 − M1: IC 90 % [-0.00468, -0.00075] → **M3 ENTRA**.
+  - M2 − M1: IC 90 % [-0.00167, 0.00154] → no entra.
+- **M3 también le gana al crudo.** TRK solo baja y en diciembre el modelo se quedó corto, por eso empeoraba.
+- **Dónde el modelo dice más de lo que pasa** (todo el historial, `calibracion_por_mercado_rango.csv`, bins con ≥ 80 picks):
+  - goles menos (70-80 %): dice 76 %, pasa 68 %;
+  - tarjetas más (80-90 %): dice 85 %, pasa 78 %;
+  - atajadas por equipo más (80-90 %): dice 84 %, pasa 78 %;
+  - doble oportunidad X2 (70-80 %): dice 74 %, pasa 69 %;
+  - tiros al arco por equipo menos (70-80 %): dice 75 %, pasa 71 %.
+  - **En general sobre 80 % promete de más:** 80-90 dice 84,3 % y pasa 81,3 %; ≥ 90 dice 90,8 % y pasa 84,6 %.
+- **Dónde dice menos:** tiros totales más (70-80 %, dice 75 % y pasa 90 %) y tiros al arco más.
+- **Aplicado en la rama:**
+  - `barrido.py` usa M3 en la columna TRK cuando existe `calibracion_rango.json`, reajustado con todo el historial (8.860 picks hasta el 27/12).
+  - Test: `tests/test_calibracion_rango.py`.
+  - En la semana 27/12-31/12 cambia 939 de 1.562 valores de TRK. La lista oficial sigue en 0.

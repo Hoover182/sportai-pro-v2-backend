@@ -170,6 +170,20 @@ def tabla_tracking():
     return t
 
 
+_CAL_RUTA = os.path.join(AQUI, "calibracion_rango.json")
+CAL = json.load(open(_CAL_RUTA)) if os.path.exists(_CAL_RUTA) else None
+RANGOS_CAL = [(0.6, "<60"), (0.7, "60-70"), (0.8, "70-80"), (0.9, "80-90"), (9, ">=90")]
+
+
+def calibrar_rango(p, grupo, cal=None):
+    """M3: logit(p) + corrimiento del (grupo, rango); si falta, el del grupo; si falta, el global."""
+    cal = cal or CAL
+    r = next(e for t, e in RANGOS_CAL if p < t)
+    o = cal["m3"].get(f"{grupo}#{r}", cal["m3_grupo"].get(grupo, cal["m3_global"]))
+    q = min(max(p, 0.02), 0.98)
+    return float(expit(np.log(q / (1 - q)) + o))
+
+
 def logit(p):
     p = min(max(p, 1e-4), 1 - 1e-4)
     return np.log(p / (1 - p))
@@ -280,10 +294,13 @@ def main():
         if kd is not None and (r.fixture_id, kd) in dos.index:
             d = dos.loc[(r.fixture_id, kd)]
             mcf, mcx = d.mcf, d.mcx
-        # TRK: corrimiento en logit del grupo (solo baja)
+        # TRK: calibracion por (grupo, rango de prob) si existe calibracion_rango.json
+        # (PREREGISTRO_calibracion_rango.md, M3: paso la validacion de dic-26). Si no, el corrimiento viejo del grupo (solo baja).
         tr = trk.get(gt)
         mod_c = mod
-        if tr and not np.isnan(mod):
+        if CAL is not None and gt and not np.isnan(mod):
+            mod_c = calibrar_rango(mod, gt)
+        elif tr and not np.isnan(mod):
             dl = logit(tr["corr"]) - logit(tr["modelo"])
             mod_c = min(mod, expit(logit(mod) + min(dl, 0)))
         niv = pinn.get(int(r.fixture_id), {}).get((r.mercado_api, str(r.seleccion)), {})
