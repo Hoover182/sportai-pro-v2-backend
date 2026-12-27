@@ -1,4 +1,4 @@
-# Bot de Telegram de SportAI (parte 1)
+# Bot de Telegram de SportAI (partes 1 y 2)
 
 Qué hace:
 - `/hoy` (o escribirle "¿qué hay para hoy?"): los 3 picks de fútbol con más probabilidad según el modelo, de los
@@ -12,7 +12,17 @@ Qué hace:
   `analista-futbol/picks_v2`), liquidados con los resultados de los datos del día.
 - `/start` o `/ayuda`: la lista de comandos.
 
-Todavía no tiene pagos ni códigos premium (son las partes 2 y 3 del plan).
+Parte 2 (25/12/2026):
+- `/activar CÓDIGO`: activa el acceso con un código manual (cada código sirve una vez y da N días; si ya tenía
+  acceso, se suman). **Nada se vende dentro del bot**: el cobro va a ir por Wompi en una página propia, más adelante.
+- `/estado`: hasta cuándo tiene acceso.
+- `/post`: el post del canal del día: UNA apuesta recomendada (cuota Betano, stake, % del modelo) y debajo los
+  resultados publicados, **fallos incluidos**. Si no hay pick: "Hoy no hay pick con valor".
+  Sale del registro único (`analisis_probabilidades/registro_picks.csv`; otra ruta con `REGISTRO_PICKS`).
+  Los picks marcados RETIRADO no salen.
+
+Por ahora el acceso no cambia lo que muestra el bot: qué queda para quien tiene código se decide después.
+
 
 ## 1. Crear el bot (una sola vez, lo hacés vos)
 
@@ -27,6 +37,17 @@ Todavía no tiene pagos ni códigos premium (son las partes 2 y 3 del plan).
    ayuda - Comandos
    ```
 
+   Para la parte 2 sumá también:
+   ```
+   post - Apuesta del día y resultados
+   activar - Activar acceso con un código
+   estado - Hasta cuándo tenés acceso
+   ```
+5. **Para que el bot publique en el canal** (opcional): en Telegram, agregá el bot como **administrador** del canal
+   privado con permiso de publicar. Mandá cualquier mensaje al canal y abrí en el navegador
+   `https://api.telegram.org/bot<TOKEN>/getUpdates` (en tu PC, no lo pegues en ningún chat): el número que empieza
+   con `-100...` en `"chat":{"id":...}` es el `CANAL_CHAT_ID`.
+
 ## 2. Correrlo en tu computadora
 
 En PowerShell, desde la carpeta de esta rama (`C:\Users\hoove\sportai-pro-v2\wt-telegram-bot`):
@@ -38,6 +59,24 @@ pip install -r bot_telegram/requirements.txt
 $env:TELEGRAM_BOT_TOKEN = Read-Host "Token del bot"
 
 python -m bot_telegram.bot
+```
+
+O con archivo: creá `bot_telegram\.env` (está en `.gitignore`, nunca va al repo) con estas líneas y el bot lo lee solo:
+```
+TELEGRAM_BOT_TOKEN=el-token-que-te-dio-BotFather
+CANAL_CHAT_ID=-100xxxxxxxxxx
+```
+
+Códigos de acceso (en tu PC; se muestran una sola vez y se guardan solo como hash en `bot_telegram\_estado\`):
+```powershell
+python -m bot_telegram.codigos nuevo --dias 30 --n 5
+python -m bot_telegram.codigos lista
+```
+
+Post del canal:
+```powershell
+python -m bot_telegram.canal 2026-12-28            # solo lo muestra
+python -m bot_telegram.canal 2026-12-28 --enviar   # lo publica en el canal (TELEGRAM_BOT_TOKEN y CANAL_CHAT_ID)
 ```
 
 No hace falta prender el backend: el bot baja solo los datos del día de `analista-futbol` (la descarga diaria de

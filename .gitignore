@@ -5,3 +5,6 @@ app/services/cache_jugadores/
 
 # Variables de entorno locales (keys): nunca al repo
 .env
+
+# Estado del bot (codigos canjeados, hashes): nunca al repo
+bot_telegram/_estado/
