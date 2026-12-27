@@ -1,0 +1,716 @@
+{
+ "archivos_barrido": 20,
+ "filas_unicas": 19143,
+ "sin_fecha": 0,
+ "dias": [
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-24",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28",
+  "2026-12-29"
+ ],
+ "variantes": {
+  "V0_actual": {
+   "picks": 8,
+   "dias": 5,
+   "picks_por_dia": 1.6,
+   "con_resultado": 8,
+   "acierto": 0.5,
+   "unidades": -1.32,
+   "roi": -0.165,
+   "roi_ic90": [
+    -0.666,
+    0.181
+   ],
+   "con_cierre": 8,
+   "clv_medio": -0.0087,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 4,
+     "dias": 3,
+     "picks_por_dia": 1.33,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": -0.78,
+     "roi": -0.195,
+     "roi_ic90": [
+      -0.613,
+      0.222
+     ],
+     "con_cierre": 4,
+     "clv_medio": -0.0293
+    },
+    "finde 19/12": {
+     "picks": 4,
+     "dias": 2,
+     "picks_por_dia": 2.0,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": -0.54,
+     "roi": -0.135,
+     "roi_ic90": [
+      -1.0,
+      0.153
+     ],
+     "con_cierre": 4,
+     "clv_medio": 0.0119
+    }
+   }
+  },
+  "D4_sin_acuerdo": {
+   "picks": 148,
+   "dias": 11,
+   "picks_por_dia": 13.45,
+   "con_resultado": 130,
+   "acierto": 0.469,
+   "unidades": -24.33,
+   "roi": -0.187,
+   "roi_ic90": [
+    -0.307,
+    -0.098
+   ],
+   "con_cierre": 36,
+   "clv_medio": -0.0884,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 37,
+     "dias": 5,
+     "picks_por_dia": 7.4,
+     "con_resultado": 37,
+     "acierto": 0.459,
+     "unidades": -9.08,
+     "roi": -0.245,
+     "roi_ic90": [
+      -0.381,
+      -0.094
+     ],
+     "con_cierre": 14,
+     "clv_medio": -0.0835
+    },
+    "finde 12/12": {
+     "picks": 7,
+     "dias": 1,
+     "picks_por_dia": 7.0,
+     "con_resultado": 7,
+     "acierto": 0.286,
+     "unidades": -4.0,
+     "roi": -0.571,
+     "con_cierre": 3,
+     "clv_medio": -0.103
+    },
+    "finde 19/12": {
+     "picks": 79,
+     "dias": 2,
+     "picks_por_dia": 39.5,
+     "con_resultado": 79,
+     "acierto": 0.494,
+     "unidades": -10.51,
+     "roi": -0.133,
+     "roi_ic90": [
+      -0.221,
+      -0.033
+     ],
+     "con_cierre": 17,
+     "clv_medio": -0.0704
+    },
+    "finde 26/12": {
+     "picks": 25,
+     "dias": 3,
+     "picks_por_dia": 8.33,
+     "con_resultado": 7,
+     "acierto": 0.429,
+     "unidades": -0.74,
+     "roi": -0.106,
+     "con_cierre": 2,
+     "clv_medio": -0.2524
+    }
+   }
+  },
+  "D5_sin_prob": {
+   "picks": 8,
+   "dias": 5,
+   "picks_por_dia": 1.6,
+   "con_resultado": 8,
+   "acierto": 0.5,
+   "unidades": -1.32,
+   "roi": -0.165,
+   "roi_ic90": [
+    -0.666,
+    0.181
+   ],
+   "con_cierre": 8,
+   "clv_medio": -0.0087,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 4,
+     "dias": 3,
+     "picks_por_dia": 1.33,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": -0.78,
+     "roi": -0.195,
+     "roi_ic90": [
+      -0.613,
+      0.222
+     ],
+     "con_cierre": 4,
+     "clv_medio": -0.0293
+    },
+    "finde 19/12": {
+     "picks": 4,
+     "dias": 2,
+     "picks_por_dia": 2.0,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": -0.54,
+     "roi": -0.135,
+     "roi_ic90": [
+      -1.0,
+      0.153
+     ],
+     "con_cierre": 4,
+     "clv_medio": 0.0119
+    }
+   }
+  },
+  "D6_sin_valor": {
+   "picks": 23,
+   "dias": 7,
+   "picks_por_dia": 3.29,
+   "con_resultado": 23,
+   "acierto": 0.478,
+   "unidades": -5.4,
+   "roi": -0.235,
+   "roi_ic90": [
+    -0.45,
+    -0.089
+   ],
+   "con_cierre": 23,
+   "clv_medio": -0.0325,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 12,
+     "dias": 4,
+     "picks_por_dia": 3.0,
+     "con_resultado": 12,
+     "acierto": 0.417,
+     "unidades": -4.0,
+     "roi": -0.333,
+     "roi_ic90": [
+      -0.601,
+      -0.134
+     ],
+     "con_cierre": 12,
+     "clv_medio": -0.042
+    },
+    "finde 12/12": {
+     "picks": 5,
+     "dias": 1,
+     "picks_por_dia": 5.0,
+     "con_resultado": 5,
+     "acierto": 0.6,
+     "unidades": -0.48,
+     "roi": -0.096,
+     "con_cierre": 5,
+     "clv_medio": -0.0642
+    },
+    "finde 19/12": {
+     "picks": 6,
+     "dias": 2,
+     "picks_por_dia": 3.0,
+     "con_resultado": 6,
+     "acierto": 0.5,
+     "unidades": -0.92,
+     "roi": -0.153,
+     "roi_ic90": [
+      -1.0,
+      0.016
+     ],
+     "con_cierre": 6,
+     "clv_medio": 0.013
+    }
+   }
+  },
+  "D7_sin_historial": {
+   "picks": 12,
+   "dias": 6,
+   "picks_por_dia": 2.0,
+   "con_resultado": 11,
+   "acierto": 0.364,
+   "unidades": -4.32,
+   "roi": -0.393,
+   "roi_ic90": [
+    -0.791,
+    -0.026
+   ],
+   "con_cierre": 11,
+   "clv_medio": -0.0072,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 5,
+     "dias": 3,
+     "picks_por_dia": 1.67,
+     "con_resultado": 5,
+     "acierto": 0.4,
+     "unidades": -1.78,
+     "roi": -0.356,
+     "roi_ic90": [
+      -0.613,
+      -0.185
+     ],
+     "con_cierre": 5,
+     "clv_medio": -0.0112
+    },
+    "finde 19/12": {
+     "picks": 6,
+     "dias": 2,
+     "picks_por_dia": 3.0,
+     "con_resultado": 6,
+     "acierto": 0.333,
+     "unidades": -2.54,
+     "roi": -0.423,
+     "roi_ic90": [
+      -1.0,
+      0.153
+     ],
+     "con_cierre": 6,
+     "clv_medio": -0.0039
+    },
+    "finde 26/12": {
+     "picks": 1,
+     "dias": 1,
+     "picks_por_dia": 1.0,
+     "con_resultado": 0,
+     "con_cierre": 0
+    }
+   }
+  },
+  "D8_sin_estilo": {
+   "picks": 8,
+   "dias": 5,
+   "picks_por_dia": 1.6,
+   "con_resultado": 8,
+   "acierto": 0.5,
+   "unidades": -1.32,
+   "roi": -0.165,
+   "roi_ic90": [
+    -0.666,
+    0.181
+   ],
+   "con_cierre": 8,
+   "clv_medio": -0.0087,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 4,
+     "dias": 3,
+     "picks_por_dia": 1.33,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": -0.78,
+     "roi": -0.195,
+     "roi_ic90": [
+      -0.613,
+      0.222
+     ],
+     "con_cierre": 4,
+     "clv_medio": -0.0293
+    },
+    "finde 19/12": {
+     "picks": 4,
+     "dias": 2,
+     "picks_por_dia": 2.0,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": -0.54,
+     "roi": -0.135,
+     "roi_ic90": [
+      -1.0,
+      0.153
+     ],
+     "con_cierre": 4,
+     "clv_medio": 0.0119
+    }
+   }
+  },
+  "D9_sin_discrepancia": {
+   "picks": 8,
+   "dias": 5,
+   "picks_por_dia": 1.6,
+   "con_resultado": 8,
+   "acierto": 0.5,
+   "unidades": -1.32,
+   "roi": -0.165,
+   "roi_ic90": [
+    -0.666,
+    0.181
+   ],
+   "con_cierre": 8,
+   "clv_medio": -0.0087,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 4,
+     "dias": 3,
+     "picks_por_dia": 1.33,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": -0.78,
+     "roi": -0.195,
+     "roi_ic90": [
+      -0.613,
+      0.222
+     ],
+     "con_cierre": 4,
+     "clv_medio": -0.0293
+    },
+    "finde 19/12": {
+     "picks": 4,
+     "dias": 2,
+     "picks_por_dia": 2.0,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": -0.54,
+     "roi": -0.135,
+     "roi_ic90": [
+      -1.0,
+      0.153
+     ],
+     "con_cierre": 4,
+     "clv_medio": 0.0119
+    }
+   }
+  },
+  "D10_sin_pinnacle": {
+   "picks": 26,
+   "dias": 11,
+   "picks_por_dia": 2.36,
+   "con_resultado": 22,
+   "acierto": 0.727,
+   "unidades": 4.27,
+   "roi": 0.194,
+   "roi_ic90": [
+    -0.004,
+    0.39
+   ],
+   "con_cierre": 17,
+   "clv_medio": -0.0219,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 8,
+     "dias": 5,
+     "picks_por_dia": 1.6,
+     "con_resultado": 8,
+     "acierto": 0.75,
+     "unidades": 1.51,
+     "roi": 0.189,
+     "roi_ic90": [
+      -0.211,
+      0.614
+     ],
+     "con_cierre": 8,
+     "clv_medio": -0.0332
+    },
+    "finde 12/12": {
+     "picks": 2,
+     "dias": 1,
+     "picks_por_dia": 2.0,
+     "con_resultado": 2,
+     "acierto": 1.0,
+     "unidades": 1.34,
+     "roi": 0.67,
+     "con_cierre": 2,
+     "clv_medio": -0.0269
+    },
+    "finde 19/12": {
+     "picks": 9,
+     "dias": 2,
+     "picks_por_dia": 4.5,
+     "con_resultado": 9,
+     "acierto": 0.667,
+     "unidades": 1.13,
+     "roi": 0.126,
+     "roi_ic90": [
+      0.016,
+      0.262
+     ],
+     "con_cierre": 7,
+     "clv_medio": -0.0076
+    },
+    "finde 26/12": {
+     "picks": 7,
+     "dias": 3,
+     "picks_por_dia": 2.33,
+     "con_resultado": 3,
+     "acierto": 0.667,
+     "unidades": 0.29,
+     "roi": 0.097,
+     "roi_ic90": [
+      -1.0,
+      0.645
+     ],
+     "con_cierre": 0
+    }
+   }
+  },
+  "A4_acuerdo_flojo": {
+   "picks": 69,
+   "dias": 11,
+   "picks_por_dia": 6.27,
+   "con_resultado": 63,
+   "acierto": 0.46,
+   "unidades": -14.44,
+   "roi": -0.229,
+   "roi_ic90": [
+    -0.346,
+    -0.134
+   ],
+   "con_cierre": 35,
+   "clv_medio": -0.0837,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 29,
+     "dias": 5,
+     "picks_por_dia": 5.8,
+     "con_resultado": 29,
+     "acierto": 0.483,
+     "unidades": -6.44,
+     "roi": -0.222,
+     "roi_ic90": [
+      -0.361,
+      -0.098
+     ],
+     "con_cierre": 14,
+     "clv_medio": -0.0835
+    },
+    "finde 12/12": {
+     "picks": 6,
+     "dias": 1,
+     "picks_por_dia": 6.0,
+     "con_resultado": 6,
+     "acierto": 0.333,
+     "unidades": -3.0,
+     "roi": -0.5,
+     "con_cierre": 3,
+     "clv_medio": -0.103
+    },
+    "finde 19/12": {
+     "picks": 26,
+     "dias": 2,
+     "picks_por_dia": 13.0,
+     "con_resultado": 26,
+     "acierto": 0.5,
+     "unidades": -4.0,
+     "roi": -0.154,
+     "roi_ic90": [
+      -0.298,
+      -0.03
+     ],
+     "con_cierre": 17,
+     "clv_medio": -0.0704
+    },
+    "finde 26/12": {
+     "picks": 8,
+     "dias": 3,
+     "picks_por_dia": 2.67,
+     "con_resultado": 2,
+     "acierto": 0.0,
+     "unidades": -1.0,
+     "roi": -0.5,
+     "con_cierre": 1,
+     "clv_medio": -0.255
+    }
+   }
+  },
+  "A6_valor_sin_casa": {
+   "picks": 6,
+   "dias": 5,
+   "picks_por_dia": 1.2,
+   "con_resultado": 6,
+   "acierto": 0.5,
+   "unidades": -1.05,
+   "roi": -0.175,
+   "roi_ic90": [
+    -0.666,
+    0.372
+   ],
+   "con_cierre": 6,
+   "clv_medio": -0.0185,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 4,
+     "dias": 3,
+     "picks_por_dia": 1.33,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": -0.78,
+     "roi": -0.195,
+     "roi_ic90": [
+      -0.613,
+      0.222
+     ],
+     "con_cierre": 4,
+     "clv_medio": -0.0293
+    },
+    "finde 19/12": {
+     "picks": 2,
+     "dias": 2,
+     "picks_por_dia": 1.0,
+     "con_resultado": 2,
+     "acierto": 0.5,
+     "unidades": -0.27,
+     "roi": -0.135,
+     "roi_ic90": [
+      -1.0,
+      0.73
+     ],
+     "con_cierre": 2,
+     "clv_medio": 0.0031
+    }
+   }
+  },
+  "P_pinnacle_principal": {
+   "picks": 145,
+   "dias": 11,
+   "picks_por_dia": 13.18,
+   "con_resultado": 134,
+   "acierto": 0.575,
+   "unidades": 6.0,
+   "roi": 0.045,
+   "roi_ic90": [
+    -0.116,
+    0.184
+   ],
+   "con_cierre": 94,
+   "clv_medio": 0.0079,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 49,
+     "dias": 5,
+     "picks_por_dia": 9.8,
+     "con_resultado": 49,
+     "acierto": 0.673,
+     "unidades": 10.8,
+     "roi": 0.22,
+     "roi_ic90": [
+      -0.037,
+      0.308
+     ],
+     "con_cierre": 34,
+     "clv_medio": -0.0039
+    },
+    "finde 12/12": {
+     "picks": 11,
+     "dias": 1,
+     "picks_por_dia": 11.0,
+     "con_resultado": 10,
+     "acierto": 0.3,
+     "unidades": -4.11,
+     "roi": -0.411,
+     "con_cierre": 4,
+     "clv_medio": -0.0598
+    },
+    "finde 19/12": {
+     "picks": 75,
+     "dias": 2,
+     "picks_por_dia": 37.5,
+     "con_resultado": 74,
+     "acierto": 0.554,
+     "unidades": 0.31,
+     "roi": 0.004,
+     "roi_ic90": [
+      -0.121,
+      0.122
+     ],
+     "con_cierre": 55,
+     "clv_medio": 0.0199
+    },
+    "finde 26/12": {
+     "picks": 10,
+     "dias": 3,
+     "picks_por_dia": 3.33,
+     "con_resultado": 1,
+     "acierto": 0.0,
+     "unidades": -1.0,
+     "roi": -1.0,
+     "con_cierre": 1,
+     "clv_medio": 0.0205
+    }
+   }
+  },
+  "C_propuesta": {
+   "picks": 112,
+   "dias": 11,
+   "picks_por_dia": 10.18,
+   "con_resultado": 102,
+   "acierto": 0.431,
+   "unidades": -26.82,
+   "roi": -0.263,
+   "roi_ic90": [
+    -0.364,
+    -0.171
+   ],
+   "con_cierre": 50,
+   "clv_medio": -0.1159,
+   "por_grupo": {
+    "entre semana": {
+     "picks": 43,
+     "dias": 5,
+     "picks_por_dia": 8.6,
+     "con_resultado": 42,
+     "acierto": 0.476,
+     "unidades": -9.17,
+     "roi": -0.218,
+     "roi_ic90": [
+      -0.349,
+      -0.001
+     ],
+     "con_cierre": 18,
+     "clv_medio": -0.0928
+    },
+    "finde 12/12": {
+     "picks": 9,
+     "dias": 1,
+     "picks_por_dia": 9.0,
+     "con_resultado": 9,
+     "acierto": 0.222,
+     "unidades": -6.0,
+     "roi": -0.667,
+     "con_cierre": 6,
+     "clv_medio": -0.1084
+    },
+    "finde 19/12": {
+     "picks": 47,
+     "dias": 2,
+     "picks_por_dia": 23.5,
+     "con_resultado": 47,
+     "acierto": 0.426,
+     "unidades": -11.9,
+     "roi": -0.253,
+     "roi_ic90": [
+      -0.3,
+      -0.208
+     ],
+     "con_cierre": 25,
+     "clv_medio": -0.1285
+    },
+    "finde 26/12": {
+     "picks": 13,
+     "dias": 3,
+     "picks_por_dia": 4.33,
+     "con_resultado": 4,
+     "acierto": 0.5,
+     "unidades": 0.25,
+     "roi": 0.062,
+     "con_cierre": 1,
+     "clv_medio": -0.2607
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "sistemas": 2592,
+ "elegibles": 898,
+ "dias_eleccion": 5,
+ "dias_prueba": 7,
+ "actual": {
+  "param": {
+   "herr_min": 3,
+   "prob_min": 0.55,
+   "dif_max": 0.12,
+   "valor": 0.97,
+   "F7": true,
+   "pinnacle": "hoy",
+   "ventaja_min": 0.0,
+   "corners": true
+  },
+  "eleccion": {
+   "picks": 4,
+   "picks_por_dia": 0.8,
+   "con_resultado": 4,
+   "acierto": 0.5,
+   "unidades": -0.78,
+   "roi": -0.195,
+   "clv": -0.0293,
+   "con_cierre": 4,
+   "brier": 0.2561
+  },
+  "prueba": {
+   "picks": 4,
+   "picks_por_dia": 0.57,
+   "con_resultado": 4,
+   "acierto": 0.5,
+   "unidades": -0.54,
+   "roi": -0.135,
+   "clv": 0.0119,
+   "con_cierre": 4,
+   "brier": 0.2699
+  }
+ },
+ "top5": [
+  {
+   "param": {
+    "herr_min": 3,
+    "prob_min": 0.5,
+    "dif_max": 9,
+    "valor": 0.97,
+    "F7": false,
+    "pinnacle": "no",
+    "ventaja_min": 0.0,
+    "corners": true
+   },
+   "eleccion": {
+    "picks": 19,
+    "picks_por_dia": 3.8,
+    "con_resultado": 19,
+    "acierto": 0.526,
+    "unidades": -2.78,
+    "roi": -0.146,
+    "clv": -0.0206,
+    "con_cierre": 19,
+    "brier": 0.232
+   },
+   "prueba": {
+    "picks": 33,
+    "picks_por_dia": 4.71,
+    "con_resultado": 25,
+    "acierto": 0.68,
+    "unidades": 4.35,
+    "roi": 0.174,
+    "clv": -0.0147,
+    "con_cierre": 18,
+    "brier": 0.2398
+   },
+   "dif_clv_vs_actual_ic90": [
+    -0.0585,
+    -0.0199
+   ],
+   "dif_roi_vs_actual_ic90": [
+    0.0768,
+    1.04
+   ]
+  },
+  {
+   "param": {
+    "herr_min": 3,
+    "prob_min": 0.5,
+    "dif_max": 9,
+    "valor": 0.97,
+    "F7": false,
+    "pinnacle": "no",
+    "ventaja_min": 0.02,
+    "corners": true
+   },
+   "eleccion": {
+    "picks": 19,
+    "picks_por_dia": 3.8,
+    "con_resultado": 19,
+    "acierto": 0.526,
+    "unidades": -2.78,
+    "roi": -0.146,
+    "clv": -0.0206,
+    "con_cierre": 19,
+    "brier": 0.232
+   },
+   "prueba": {
+    "picks": 33,
+    "picks_por_dia": 4.71,
+    "con_resultado": 25,
+    "acierto": 0.68,
+    "unidades": 4.35,
+    "roi": 0.174,
+    "clv": -0.0147,
+    "con_cierre": 18,
+    "brier": 0.2398
+   },
+   "dif_clv_vs_actual_ic90": [
+    -0.0585,
+    -0.0199
+   ],
+   "dif_roi_vs_actual_ic90": [
+    0.0594,
+    1.04
+   ]
+  },
+  {
+   "param": {
+    "herr_min": 3,
+    "prob_min": 0.5,
+    "dif_max": 0.2,
+    "valor": 0.97,
+    "F7": false,
+    "pinnacle": "no",
+    "ventaja_min": 0.0,
+    "corners": true
+   },
+   "eleccion": {
+    "picks": 18,
+    "picks_por_dia": 3.6,
+    "con_resultado": 18,
+    "acierto": 0.556,
+    "unidades": -1.78,
+    "roi": -0.099,
+    "clv": -0.0206,
+    "con_cierre": 18,
+    "brier": 0.2302
+   },
+   "prueba": {
+    "picks": 31,
+    "picks_por_dia": 4.43,
+    "con_resultado": 24,
+    "acierto": 0.667,
+    "unidades": 3.55,
+    "roi": 0.148,
+    "clv": -0.0142,
+    "con_cierre": 17,
+    "brier": 0.241
+   },
+   "dif_clv_vs_actual_ic90": [
+    -0.0585,
+    -0.0181
+   ],
+   "dif_roi_vs_actual_ic90": [
+    0.02,
+    1.0252
+   ]
+  },
+  {
+   "param": {
+    "herr_min": 3,
+    "prob_min": 0.5,
+    "dif_max": 0.2,
+    "valor": 0.97,
+    "F7": false,
+    "pinnacle": "no",
+    "ventaja_min": 0.02,
+    "corners": true
+   },
+   "eleccion": {
+    "picks": 18,
+    "picks_por_dia": 3.6,
+    "con_resultado": 18,
+    "acierto": 0.556,
+    "unidades": -1.78,
+    "roi": -0.099,
+    "clv": -0.0206,
+    "con_cierre": 18,
+    "brier": 0.2302
+   },
+   "prueba": {
+    "picks": 31,
+    "picks_por_dia": 4.43,
+    "con_resultado": 24,
+    "acierto": 0.667,
+    "unidades": 3.55,
+    "roi": 0.148,
+    "clv": -0.0142,
+    "con_cierre": 17,
+    "brier": 0.241
+   },
+   "dif_clv_vs_actual_ic90": [
+    -0.0585,
+    -0.0181
+   ],
+   "dif_roi_vs_actual_ic90": [
+    0.04,
+    1.0215
+   ]
+  },
+  {
+   "param": {
+    "herr_min": 3,
+    "prob_min": 0.5,
+    "dif_max": 0.12,
+    "valor": 0.97,
+    "F7": false,
+    "pinnacle": "no",
+    "ventaja_min": 0.0,
+    "corners": true
+   },
+   "eleccion": {
+    "picks": 15,
+    "picks_por_dia": 3.0,
+    "con_resultado": 15,
+    "acierto": 0.6,
+    "unidades": -0.28,
+    "roi": -0.019,
+    "clv": -0.0208,
+    "con_cierre": 15,
+    "brier": 0.2191
+   },
+   "prueba": {
+    "picks": 27,
+    "picks_por_dia": 3.86,
+    "con_resultado": 21,
+    "acierto": 0.619,
+    "unidades": 1.45,
+    "roi": 0.069,
+    "clv": -0.0122,
+    "con_cierre": 14,
+    "brier": 0.2499
+   },
+   "dif_clv_vs_actual_ic90": [
+    -0.0585,
+    -0.0121
+   ],
+   "dif_roi_vs_actual_ic90": [
+    -0.0092,
+    0.9817
+   ]
+  }
+ ]
+}

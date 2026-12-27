@@ -1,0 +1,574 @@
+variante,dia,partido,apuesta,cuota_b365,PIN,p_cons,p_sin,resultado,ganancia,clv,grupo
+V0_actual,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+V0_actual,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+V0_actual,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+V0_actual,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+V0_actual,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+V0_actual,2026-12-19,Barcelona - Real Sociedad,Goles de Real Sociedad: mas de 0.5,1.57,0.6329919943026643,0.633,0.6352,0.0,-1.0,-0.020196560196560243,finde 19/12
+V0_actual,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+V0_actual,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+D4_sin_acuerdo,2026-12-14,Gaziantep FK - Beşiktaş,Handicap: Gaziantep FK +1.5,1.67,0.6064323813300975,0.6064,0.7642,0.0,-1.0,,finde 12/12
+D4_sin_acuerdo,2026-12-14,Espanyol - Celta Vigo,Handicap: Espanyol +0.5,1.5,0.6682125245106878,0.6682,0.7482,1.0,0.5,-0.23745819397993317,finde 12/12
+D4_sin_acuerdo,2026-12-14,Atalanta - Genoa,Handicap: Genoa +1,1.6,0.6131012038478715,0.6131,0.6223,0.0,-1.0,,finde 12/12
+D4_sin_acuerdo,2026-12-14,Smouha SC - Zamalek SC,Empate no va: Zamalek SC,1.53,0.6404700281108582,0.6405,0.7172,0.0,-1.0,,finde 12/12
+D4_sin_acuerdo,2026-12-14,Gaziantep FK - Beşiktaş,Goles de Gaziantep FK: mas de 0.5,1.5,0.6508223655362573,0.6508,0.6565,1.0,0.5,-0.03571428571428559,finde 12/12
+D4_sin_acuerdo,2026-12-14,Gaziantep FK - Beşiktaş,Goles de Beşiktaş: menos de 2.5,1.55,0.6287910714571059,0.6288,0.7733485844626324,0.0,-1.0,-0.03597560975609759,finde 12/12
+D4_sin_acuerdo,2026-12-14,Al Ahly - Asyut Petrol,Handicap: Asyut Petrol +2,1.7,0.5730441661175342,0.573,0.6591,0.0,-1.0,,finde 12/12
+D4_sin_acuerdo,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Handicap: Al-Ettifaq +1.5,1.7,0.5902623930960018,0.5903,0.6632,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ahli Jeddah: menos de 2.5,1.55,0.6361853694922435,0.6362,0.638534876107611,0.0,-1.0,-0.028869778869778817,entre semana
+D4_sin_acuerdo,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+D4_sin_acuerdo,2026-12-15,Al-Hazm - Al-Qadisiyah FC,Handicap: Al-Hazm +1.5,1.78,0.5576400690232794,0.5523,0.5523,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+D4_sin_acuerdo,2026-12-15,Wadi Degla - Ceramica Cleopatra,Handicap: Wadi Degla +0.5,1.55,0.6260156935059379,0.626,0.7104,1.0,0.55,-0.2644067796610169,entre semana
+D4_sin_acuerdo,2026-12-16,Al Okhdood - Al Jeel,Handicap: Al Jeel +1,1.65,0.7117574137176838,0.7118,0.7421,1.0,0.6499999999999999,,entre semana
+D4_sin_acuerdo,2026-12-16,Al-Fateh - Al Kholood,Goles de Al-Fateh: menos de 1.5,1.73,0.5966415275161098,0.5828253275213987,0.5828253275213987,1.0,0.73,0.019464285714285712,entre semana
+D4_sin_acuerdo,2026-12-16,Al-Fayha - Al-Nassr,Corners de Al-Fayha: mas de 2.5,1.62,,0.603630951595707,0.603630951595707,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-16,El Mokawloon - Future FC,Handicap: El Mokawloon +0,1.7,0.5826297320524941,0.5826,0.6608,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-16,El Mokawloon - Future FC,Empate no va: El Mokawloon,1.73,0.5701384029171411,0.5701,0.6608,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-17,FC Nordsjaelland - KuPS,Corners de KuPS: mas de 1.5,1.62,,0.6423342399017897,0.6423342399017897,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-17,Gent - Brann,Handicap: Brann +0.5,1.83,0.5558488394148379,0.5558,0.641,0.0,-1.0,-0.20048543689320386,entre semana
+D4_sin_acuerdo,2026-12-17,Twente - Kairat Almaty,Ambos marcan: no,1.83,0.5501994153632325,0.5502,,1.0,0.8300000000000001,,entre semana
+D4_sin_acuerdo,2026-12-17,Atalanta - Mjallby AIF,Corners de Atalanta: mas de 5.5,1.67,,0.5987,0.6250234742917281,1.0,0.6699999999999999,,entre semana
+D4_sin_acuerdo,2026-12-17,FK Crvena Zvezda - Trabzonspor,Handicap: Trabzonspor +0.5,1.8,0.5519782012814124,0.552,0.6532,0.0,-1.0,-0.22272727272727266,entre semana
+D4_sin_acuerdo,2026-12-17,Twente - Kairat Almaty,Goles de Twente: menos de 3.5,1.5,0.6587190787250193,0.6587,0.6915018853049052,1.0,0.5,-0.03284671532846717,entre semana
+D4_sin_acuerdo,2026-12-17,Al Riyadh - Al-Ittihad FC,Corners del partido: menos de 11.5,1.73,0.5780681377196628,0.5705,0.5705,1.0,0.73,-0.011428571428571344,entre semana
+D4_sin_acuerdo,2026-12-17,Al Riyadh - Al-Ittihad FC,Handicap: Al Riyadh +1.5,1.58,0.6245901823054936,0.6246,0.663,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+D4_sin_acuerdo,2026-12-17,Inter Club d'Escaldes - Aarhus,Handicap: Inter Club d'Escaldes +2,1.52,0.6407781248562368,0.6408,0.7435,1.0,0.52,,entre semana
+D4_sin_acuerdo,2026-12-17,SC Braga - Egnatia Rrogozhinë,Handicap: Egnatia Rrogozhinë +2.5,1.52,0.6388438330366908,0.6388,0.7477,1.0,0.52,,entre semana
+D4_sin_acuerdo,2026-12-17,Monaco - Lincoln Red Imps FC,Corners de Monaco: menos de 8.5,1.73,,0.5611,0.637054499163633,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-18,Frosinone - Lazio,Remates del partido: menos de 35.5,1.91,,0.6605723530469173,0.6605723530469173,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-18,Frosinone - Lazio,Remates del partido: menos de 34.5,1.8,,0.621238341968912,0.621238341968912,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-19,68 Aksaray Belediyespor - Menemen FK,Handicap: Menemen FK +1,1.92,0.5962119000348176,0.5962,0.6526,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-18,Frosinone - Lazio,Remates del partido: menos de 33.5,1.8,,0.5800049141436965,0.5800049141436965,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-18,Frosinone - Lazio,Remates de Lazio: mas de 14.5,1.73,,0.6280999999999999,0.6280999999999999,1.0,0.73,,entre semana
+D4_sin_acuerdo,2026-12-18,Lecce - Inter,Corners de Lecce: mas de 2.5,1.62,,0.6493,0.6946543824210475,1.0,0.6200000000000001,,entre semana
+D4_sin_acuerdo,2026-12-18,Lecce - Inter,Tiros al arco del partido: menos de 10.5,1.67,,0.6183658496307651,0.6183658496307651,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-18,Frosinone - Lazio,Tiros al arco del partido: menos de 11.5,1.73,,0.5910896956269344,0.5910896956269344,0.0,-1.0,,entre semana
+D4_sin_acuerdo,2026-12-18,Frosinone - Lazio,Remates de Lazio: mas de 15.5,1.8,,0.5685,0.5685,1.0,0.8,,entre semana
+D4_sin_acuerdo,2026-12-18,Amed - Göztepe,Handicap: Amed +0,1.68,0.6006156016352759,0.6006,0.6247,1.0,0.6799999999999999,,entre semana
+D4_sin_acuerdo,2026-12-18,Al Khaleej Saihat - Al Diriyah,Corners de Al Khaleej Saihat: mas de 4.5,1.8,0.554107007628927,0.5541,0.6217146384751909,0.0,-1.0,-0.013368983957219305,entre semana
+D4_sin_acuerdo,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+D4_sin_acuerdo,2026-12-18,Telstar - Willem II,Goles de Willem II: mas de 0.5,1.5,0.6557811563366729,0.6558,0.6938639005255468,0.0,-1.0,-0.028368794326241176,entre semana
+D4_sin_acuerdo,2026-12-19,Konyaspor - Eyüpspor,Handicap: Eyüpspor +2,1.5,0.6537231647740015,0.6537,0.809,1.0,0.5,,finde 19/12
+D4_sin_acuerdo,2026-12-18,Amed - Göztepe,Empate no va: Amed,1.62,0.5997356068306607,0.5997,0.6247,1.0,0.6200000000000001,,entre semana
+D4_sin_acuerdo,2026-12-19,Konyaspor - Eyüpspor,Ambos marcan: no,1.53,0.662272769273994,0.6623,,1.0,0.53,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Manchester City - Hull City,Remates del partido: menos de 28.5,1.83,,0.6338067114749297,0.6338067114749297,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,FC Augsburg - SC Paderborn 07,Remates del partido: menos de 31.5,1.91,,0.5690847027549543,0.5690847027549543,1.0,0.9099999999999999,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Barcelona - Real Sociedad,Tiros al arco del partido: menos de 12.5,1.83,,0.6255193403557245,0.6255193403557245,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Manchester City - Hull City,Remates del partido: menos de 27.5,1.83,,0.586512948094538,0.586512948094538,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Brentford - Newcastle,Remates de Newcastle: menos de 13.5,1.8,,0.5915316620779597,0.5915316620779597,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Valencia - Espanyol,Remates de Espanyol: mas de 10.5,1.73,,0.6497,0.6497,1.0,0.73,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Liverpool - Tottenham,Tiros al arco del partido: menos de 9.5,1.73,,0.6418528163078899,0.6418528163078899,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Osasuna - Villarreal,Tiros al arco del partido: menos de 9.5,1.73,,0.6394320388349516,0.6394320388349516,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Valencia - Espanyol,Remates del partido: mas de 24.5,1.83,,0.6099,0.6099,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Brentford - Newcastle,Tiros al arco del partido: menos de 9.5,1.8,,0.603665434672021,0.603665434672021,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Brentford - Newcastle,Remates del partido: menos de 29.5,1.83,,0.5609702810986502,0.5609702810986502,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Osasuna - Villarreal,Remates de Villarreal: menos de 13.5,1.83,,0.5586672646889216,0.5586672646889216,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Sevilla - Racing Santander,Tiros al arco del partido: menos de 10.5,1.8,,0.5968230625548547,0.5968230625548547,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Sassuolo - Parma,Tiros al arco del partido: menos de 9.5,1.67,,0.6418528163078899,0.6418528163078899,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Sevilla - Racing Santander,Remates de Racing Santander: menos de 10.5,1.73,,0.5862548262548262,0.5862548262548262,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Bournemouth - Coventry,Tiros al arco del partido: menos de 9.5,1.8,,0.5895812407470463,0.5895812407470463,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,SV Elversberg - Hamburger SV,Remates de Hamburger SV: mas de 12.5,1.8,,0.5916,0.5916,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,SV Elversberg - Hamburger SV,Remates del partido: mas de 28.5,1.8,,0.5901,0.5901,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,AS Roma - Juventus,Remates del partido: mas de 25.5,1.8,,0.5884,0.5884,1.0,0.8,,finde 19/12
+D4_sin_acuerdo,2026-12-19,AS Roma - Juventus,Tiros al arco del partido: mas de 8.5,1.73,,0.612,0.612,1.0,0.73,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Barcelona - Real Sociedad,Remates de Real Sociedad: menos de 8.5,1.73,,0.571402157164869,0.571402157164869,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,AC Milan - Como,Tiros al arco del partido: mas de 8.5,1.8,,0.5783,0.5783,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Trofense - Guimaraes B,Handicap: Trofense +0.5,1.85,0.5541130554219893,0.5541,0.6347,1.0,0.8500000000000001,-0.20714285714285707,finde 19/12
+D4_sin_acuerdo,2026-12-20,Adana Demirspor - Arnavutköy Belediyespor,Handicap: Arnavutköy Belediyespor +0.5,1.85,0.5514627627080394,0.5515,0.5552,1.0,0.8500000000000001,-0.16070287539936112,finde 19/12
+D4_sin_acuerdo,2026-12-19,AD Marco 09 - São João Ver,Goles del partido: menos de 2.5,1.65,0.6097584332784995,0.5986663996408059,0.5986663996408059,1.0,0.6499999999999999,-0.011696658097686607,finde 19/12
+D4_sin_acuerdo,2026-12-19,Valencia - Espanyol,Remates del partido: mas de 25.5,1.8,,0.5584,0.5584,1.0,0.8,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+D4_sin_acuerdo,2026-12-19,Valencia - Espanyol,Remates de Espanyol: mas de 11.5,1.73,,0.5772,0.5772,1.0,0.73,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Barcelona - Real Sociedad,Goles de Real Sociedad: mas de 0.5,1.57,0.6329919943026643,0.633,0.6352,0.0,-1.0,-0.020196560196560243,finde 19/12
+D4_sin_acuerdo,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+D4_sin_acuerdo,2026-12-19,Brentford - Newcastle,Corners del partido: menos de 10.5,1.8,0.5504946197300834,0.5505,0.6099,0.0,-1.0,-0.015625000000000222,finde 19/12
+D4_sin_acuerdo,2026-12-19,RB Leipzig - Borussia Dortmund,Goles de RB Leipzig: menos de 2.5,1.67,0.5928310130693394,0.5928,0.6317469446772233,1.0,0.6699999999999999,-0.018140703517588008,finde 19/12
+D4_sin_acuerdo,2026-12-19,Arouca - Casa Pia,Handicap: Casa Pia +0.5,1.72,0.5711438967281031,0.5711,0.6142,1.0,0.72,-0.24432786885245894,finde 19/12
+D4_sin_acuerdo,2026-12-19,Sassuolo - Parma,Goles de Parma: mas de 0.5,1.5,0.6546293933102065,0.6546,0.6931,1.0,0.5,-0.030878859857482066,finde 19/12
+D4_sin_acuerdo,2026-12-19,AS Roma - Juventus,Handicap: AS Roma +0,1.52,0.6426182318785888,0.6426,0.7092,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Gençlerbirliği S.K. - Çorum FK,Handicap: Gençlerbirliği S.K. +0.5,1.5,0.6494159208086738,0.6494,0.7117,1.0,0.5,-0.2575250836120402,finde 19/12
+D4_sin_acuerdo,2026-12-19,Sevilla - Racing Santander,Handicap: Racing Santander +1.5,1.75,0.556426490518284,0.5564,0.6713,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Manchester City - Hull City,Corners del partido: menos de 11.5,1.73,0.5948933537101792,0.5624,0.5624,1.0,0.73,0.01582051282051289,finde 19/12
+D4_sin_acuerdo,2026-12-19,Brentford - Newcastle,Handicap: Brentford +0,1.5,0.6474689307782497,0.6475,0.6885,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-19,SV Elversberg - Hamburger SV,Tiros al arco del partido: mas de 9.5,1.73,,0.5608,0.5608,1.0,0.73,,finde 19/12
+D4_sin_acuerdo,2026-12-19,Galatasaray - Alanyaspor,Ambos marcan: no,1.83,0.5940640394848462,0.5941,,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Deportivo La Coruna - Real Madrid,Remates del partido: menos de 30.5,1.83,,0.6404247768148053,0.6404247768148053,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Brighton - Ipswich,Tiros al arco del partido: menos de 9.5,1.73,,0.6787118847484853,0.6787118847484853,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Atalanta - Napoli,Remates del partido: menos de 31.5,1.83,,0.605076528628366,0.605076528628366,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Atalanta - Napoli,Remates del partido: menos de 30.5,1.91,,0.5585092242613354,0.5585092242613354,1.0,0.9099999999999999,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Sunderland - Crystal Palace,Remates de Crystal Palace: menos de 11.5,1.83,,0.5780032867707476,0.5780032867707476,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Venezia - Monza,Remates del partido: menos de 28.5,1.8,,0.5851689359434055,0.5851689359434055,1.0,0.8,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Arsenal - Manchester United,Remates de Manchester United: menos de 11.5,1.83,,0.569642545771578,0.569642545771578,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Celta Vigo - Atletico Madrid,Remates de Atletico Madrid: menos de 14.5,1.83,,0.5695394714349208,0.5695394714349208,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Nottingham Forest - Everton,Tiros al arco del partido: menos de 8.5,1.91,,0.5762122101522617,0.5762122101522617,1.0,0.9099999999999999,,finde 19/12
+D4_sin_acuerdo,2026-12-20,FC Schalke 04 - Borussia Mönchengladbach,Remates del partido: mas de 27.5,1.83,,0.6052,0.6052,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Deportivo La Coruna - Real Madrid,Tiros al arco del partido: menos de 11.5,1.83,,0.5931011800020703,0.5931011800020703,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Fiorentina - Bologna,Remates de Bologna: mas de 11.5,1.8,,0.6101,0.6101,1.0,0.8,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Venezia - Monza,Remates de Monza: menos de 12.5,1.8,,0.5693333333333332,0.5693333333333332,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Union Berlin - 1899 Hoffenheim,Tiros al arco del partido: menos de 10.5,1.83,,0.5814379297313754,0.5814379297313754,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Torino - Cagliari,Tiros al arco del partido: mas de 8.5,1.91,,0.5597,0.5597,1.0,0.9099999999999999,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Torino - Cagliari,Remates del partido: mas de 26.5,1.91,,0.5595,0.5595,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Brighton - Ipswich,Remates del partido: menos de 27.5,1.8,,0.5540022180433002,0.5540022180433002,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Fiorentina - Bologna,Remates del partido: mas de 26.5,1.91,,0.5565,0.5565,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,FC Schalke 04 - Borussia Mönchengladbach,Remates de Borussia Mönchengladbach: mas de 13.5,1.83,,0.5785,0.5785,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Venezia - Monza,Tiros al arco del partido: menos de 9.5,1.73,,0.5989358500389353,0.5989358500389353,1.0,0.73,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Atalanta - Napoli,Tiros al arco del partido: menos de 10.5,1.83,,0.5651631717790954,0.5651631717790954,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-20,FC Schalke 04 - Borussia Mönchengladbach,Tiros al arco del partido: mas de 9.5,1.83,,0.572,0.572,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-20,FC Schalke 04 - Borussia Mönchengladbach,Remates del partido: mas de 28.5,1.83,,0.5594,0.5594,1.0,0.8300000000000001,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+D4_sin_acuerdo,2026-12-20,Union Berlin - 1899 Hoffenheim,Corners de Union Berlin: mas de 3.5,1.67,,0.6071,0.6125937781454683,1.0,0.6699999999999999,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Fiorentina - Bologna,Tiros al arco del partido: menos de 9.5,1.73,,0.5776189743251411,0.5776189743251411,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Pacos Ferreira - Vianense,Handicap: Vianense +0.5,1.6,0.6243166369445395,0.6243,0.6577,0.0,-1.0,-0.23549488054607504,finde 19/12
+D4_sin_acuerdo,2026-12-20,Genoa - Udinese,Tiros al arco del partido: mas de 7.5,1.67,,0.5961,0.5961,1.0,0.6699999999999999,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Venezia - Monza,Handicap: Venezia +0,1.78,0.5591523099899881,0.5592,0.6383,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Atalanta - Napoli,Corners de Napoli: menos de 5.5,1.67,,0.5957,0.6291793182313222,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,St. Truiden - Kortrijk,Corners de Kortrijk: menos de 3.5,1.8,0.5517485216704144,0.5517,0.6259497231921427,0.0,-1.0,-0.01774193548387104,finde 19/12
+D4_sin_acuerdo,2026-12-20,Getafe - Levante,Empate no va: Getafe,1.73,0.5708103763251806,0.5708,0.5712,1.0,0.73,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Deportivo La Coruna - Real Madrid,Handicap: Deportivo La Coruna +2.5,1.6,0.6071984802763677,0.6072,0.7415,0.0,-1.0,,finde 19/12
+D4_sin_acuerdo,2026-12-20,Fiorentina - Bologna,Corners de Fiorentina: menos de 5.5,1.67,0.5812599916802498,0.5813,0.5974195650571842,1.0,0.6699999999999999,-0.04259162303664932,finde 19/12
+D4_sin_acuerdo,2026-12-20,Sakaryaspor - Fethiyespor,Goles del partido: mas de 2.5,1.57,0.6391822578485703,0.6392,0.6611549331389558,0.0,-1.0,-0.01924433249370272,finde 19/12
+D4_sin_acuerdo,2026-12-27,Coventry - Chelsea,Handicap: Coventry +1.5,1.52,0.6557811563366729,0.6558,0.6734,,,,finde 26/12
+D4_sin_acuerdo,2026-12-26,Newcastle - Manchester City,Handicap: Newcastle +1,1.57,0.6277726872112473,0.6278,0.6787,0.5,0.0,,finde 26/12
+D4_sin_acuerdo,2026-12-26,RAAL La Louvière - SK Beveren,Handicap: RAAL La Louvière +0.5,1.6,0.6062795000109508,0.6063,0.768,0.0,-1.0,-0.24983606557377047,finde 26/12
+D4_sin_acuerdo,2026-12-24,Al Ittihad - Masr,Handicap: Al Ittihad +0.5,1.55,0.6260156935059379,0.626,0.701,1.0,0.55,-0.2689716312056737,entre semana
+D4_sin_acuerdo,2026-12-26,Tottenham - Bournemouth,Tiros al arco del partido: menos de 9.5,1.73,,0.641953689612538,0.641953689612538,1.0,0.73,,finde 26/12
+D4_sin_acuerdo,2026-12-26,Aston Villa - Leeds,Remates de Leeds: menos de 12.5,1.8,,0.5804339642807635,0.5804339642807635,1.0,0.8,,finde 26/12
+D4_sin_acuerdo,2026-12-26,Everton - Sunderland,Remates del partido: mas de 25.5,1.73,,0.5922999999999999,0.5922999999999999,1.0,0.73,,finde 26/12
+D4_sin_acuerdo,2026-12-26,Tottenham - Bournemouth,Remates del partido: mas de 25.5,1.73,,0.579,0.579,0.0,-1.0,,finde 26/12
+D4_sin_acuerdo,2026-12-26,Kortrijk - Cercle Brugge,Handicap: Kortrijk +0.5,1.52,0.6382785007877807,0.6383,0.6507,0.0,-1.0,-0.255,finde 26/12
+D4_sin_acuerdo,2026-12-27,Crystal Palace - Arsenal,Remates de Arsenal: menos de 19.5,1.73,,0.7308268199009059,0.7308268199009059,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Crystal Palace - Arsenal,Remates de Arsenal: menos de 18.5,1.83,,0.6819055185774268,0.6819055185774268,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Crystal Palace - Arsenal,Remates de Arsenal: menos de 16.5,2.0,,0.5738077159276967,0.5738077159276967,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Crystal Palace - Arsenal,Remates del partido: menos de 29.5,1.73,,0.6492700244698206,0.6492700244698206,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Crystal Palace - Arsenal,Remates del partido: menos de 27.5,2.0,,0.5509329124295148,0.5509329124295148,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Crystal Palace - Arsenal,Remates de Arsenal: menos de 17.5,1.73,,0.6304104904174073,0.6304104904174073,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Crystal Palace - Arsenal,Remates del partido: menos de 28.5,1.8,,0.6018539018347288,0.6018539018347288,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Manchester United - Nottingham Forest,Remates del partido: mas de 28.5,1.73,,0.6329,0.6329,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Manchester United - Nottingham Forest,Remates del partido: mas de 29.5,1.83,,0.5866,0.5866,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,KV Mechelen - Zulte Waregem,Handicap: Zulte Waregem -0,1.72,0.5674190136701731,0.5674,0.5878,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Enppi - National Bank of Egypt,Handicap: Enppi +0.5,1.55,0.6394941339896194,0.6395,0.6918,,,,finde 26/12
+D4_sin_acuerdo,2026-12-27,Genk - Lommel United,Handicap: Lommel United +2,1.52,0.6488292847866596,0.6488,0.8365,,,,finde 26/12
+D4_sin_acuerdo,2026-12-28,FC Porto - Nacional,Ambos marcan: no,1.62,0.6488644059203457,0.6489,,,,,finde 26/12
+D4_sin_acuerdo,2026-12-28,Maritimo - SC Braga,Handicap: Maritimo +1,1.82,0.5625257975635176,0.5625,0.6749,,,,finde 26/12
+D4_sin_acuerdo,2026-12-28,Maritimo - SC Braga,Handicap: Maritimo +1.5,1.5,0.6806496545369675,0.6806,0.7441,,,,finde 26/12
+D4_sin_acuerdo,2026-12-28,FC Porto - Nacional,Handicap: Nacional +3,1.52,0.6549634272198099,0.655,0.925,,,,finde 26/12
+D4_sin_acuerdo,2026-12-28,El Gouna FC - Ghazl El Mehalla,Handicap: El Gouna FC +0.5,1.5,0.6577137693451804,0.6577,0.7233,,,,finde 26/12
+D5_sin_prob,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+D5_sin_prob,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+D5_sin_prob,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+D5_sin_prob,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+D5_sin_prob,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+D5_sin_prob,2026-12-19,Barcelona - Real Sociedad,Goles de Real Sociedad: mas de 0.5,1.57,0.6329919943026643,0.633,0.6352,0.0,-1.0,-0.020196560196560243,finde 19/12
+D5_sin_prob,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+D5_sin_prob,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+D6_sin_valor,2026-12-14,Benfica - SC Braga,Corners del partido: mas de 8.5,1.52,0.6440259909142126,0.5884,0.5884,1.0,0.52,-0.043809523809523965,finde 12/12
+D6_sin_valor,2026-12-14,Al Taee - Al Najma,Goles de Al Taee: mas de 0.5,1.5,0.6169942903879658,0.6069633716200495,0.6069633716200495,1.0,0.5,-0.0879396984924623,finde 12/12
+D6_sin_valor,2026-12-14,Masr - Petrojet,Goles de Petrojet: mas de 0.5,1.5,0.6302056146445001,0.5612075285859733,0.5612075285859733,1.0,0.5,-0.0694789081885856,finde 12/12
+D6_sin_valor,2026-12-14,Masr - Petrojet,Corners del partido: mas de 8.5,1.5,0.6245330328408655,0.5511,0.5511,0.0,-1.0,-0.08312020460358038,finde 12/12
+D6_sin_valor,2026-12-14,Atalanta - Genoa,Corners del partido: mas de 8.5,1.52,0.6460114331459027,0.56,0.56,0.0,-1.0,-0.03646191646191643,finde 12/12
+D6_sin_valor,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+D6_sin_valor,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+D6_sin_valor,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Corners del partido: mas de 8.5,1.5,0.6233465680729313,0.5918,0.5918,0.0,-1.0,-0.08040201005025127,entre semana
+D6_sin_valor,2026-12-15,Al-Hazm - Al-Qadisiyah FC,Corners del partido: mas de 9.5,1.55,0.5820657667470798,0.5676,0.5676,1.0,0.55,-0.10854922279792734,entre semana
+D6_sin_valor,2026-12-16,Enppi - El Geish,Goles de El Geish: mas de 0.5,1.53,0.5858037982173862,0.5858,0.6074268014453514,0.0,-1.0,-0.1133846153846153,entre semana
+D6_sin_valor,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+D6_sin_valor,2026-12-17,Inter Club d'Escaldes - Aarhus,Goles de Inter Club d'Escaldes: mas de 0.5,1.73,0.5643713211286336,0.5564,0.5564,0.0,-1.0,-0.03048843187660677,entre semana
+D6_sin_valor,2026-12-17,CSKA Sofia - FC Thun,Goles de CSKA Sofia: mas de 1.5,1.5,0.6708817846626007,0.5549,0.5549,1.0,0.5,-0.014285714285714235,entre semana
+D6_sin_valor,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+D6_sin_valor,2026-12-18,Al Khaleej Saihat - Al Diriyah,Goles del partido: menos de 3.5,1.53,0.666287020671422,0.5530670263706869,0.5530670263706869,0.0,-1.0,-0.0007416267942583765,entre semana
+D6_sin_valor,2026-12-18,Al Khaleej Saihat - Al Diriyah,Corners del partido: mas de 9.5,1.73,0.5680626780812917,0.551,0.551,1.0,0.73,-0.026874999999999982,entre semana
+D6_sin_valor,2026-12-18,Kasımpaşa - Fenerbahçe,Goles del partido: mas de 2.5,1.5,0.6683779715990863,0.5994526722697753,0.5994526722697753,0.0,-1.0,-0.011682242990654235,entre semana
+D6_sin_valor,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+D6_sin_valor,2026-12-19,Barcelona - Real Sociedad,Goles de Real Sociedad: mas de 0.5,1.57,0.6329919943026643,0.633,0.6352,0.0,-1.0,-0.020196560196560243,finde 19/12
+D6_sin_valor,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+D6_sin_valor,2026-12-19,Başakşehir - Erzurumspor FK,Corners del partido: mas de 8.5,1.73,0.6073933721030844,0.557,0.557,0.0,-1.0,0.03356410256410225,finde 19/12
+D6_sin_valor,2026-12-19,Başakşehir - Erzurumspor FK,Goles del partido: menos de 3.5,1.62,0.6213004247339081,0.5605958045701099,0.5605958045701099,1.0,0.6200000000000001,-0.003382352941176392,finde 19/12
+D6_sin_valor,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+D7_sin_historial,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+D7_sin_historial,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+D7_sin_historial,2026-12-17,Gent - Brann,Doble oportunidad: empate o Brann,1.91,0.5516430980364886,0.5516,0.6478343490123614,0.0,-1.0,0.060902721846486596,entre semana
+D7_sin_historial,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+D7_sin_historial,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+D7_sin_historial,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+D7_sin_historial,2026-12-19,Barcelona - Real Sociedad,Goles de Real Sociedad: mas de 0.5,1.57,0.6329919943026643,0.633,0.6352,0.0,-1.0,-0.020196560196560243,finde 19/12
+D7_sin_historial,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+D7_sin_historial,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+D7_sin_historial,2026-12-20,Torino - Cagliari,Goles de Cagliari: mas de 0.5,1.5,0.6508223655362573,0.6508,0.7004160333850079,0.0,-1.0,-0.03571428571428559,finde 19/12
+D7_sin_historial,2026-12-20,Celta Vigo - Atletico Madrid,Goles de Celta Vigo: mas de 0.5,1.53,0.6376374716576035,0.6376,0.6384,0.0,-1.0,-0.03543478260869559,finde 19/12
+D7_sin_historial,2026-12-27,Gent - Antwerp,Corners del partido: mas de 8.5,1.52,0.6674899381774676,0.6392873381294963,0.6392873381294963,,,,finde 26/12
+D8_sin_estilo,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+D8_sin_estilo,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+D8_sin_estilo,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+D8_sin_estilo,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+D8_sin_estilo,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+D8_sin_estilo,2026-12-19,Barcelona - Real Sociedad,Goles de Real Sociedad: mas de 0.5,1.57,0.6329919943026643,0.633,0.6352,0.0,-1.0,-0.020196560196560243,finde 19/12
+D8_sin_estilo,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+D8_sin_estilo,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+D9_sin_discrepancia,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+D9_sin_discrepancia,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+D9_sin_discrepancia,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+D9_sin_discrepancia,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+D9_sin_discrepancia,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+D9_sin_discrepancia,2026-12-19,Barcelona - Real Sociedad,Goles de Real Sociedad: mas de 0.5,1.57,0.6329919943026643,0.633,0.6352,0.0,-1.0,-0.020196560196560243,finde 19/12
+D9_sin_discrepancia,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+D9_sin_discrepancia,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+D10_sin_pinnacle,2026-12-14,Juventus - Monza,Goles del partido: mas de 2.5,1.67,0.5850688992413472,0.5851,0.5929753227886668,1.0,0.6699999999999999,-0.028972431077694316,finde 12/12
+D10_sin_pinnacle,2026-12-14,Atalanta - Genoa,Goles del partido: mas de 2.5,1.67,0.5879133140290591,0.5879,0.6179046083776536,1.0,0.6699999999999999,-0.02478696741854658,finde 12/12
+D10_sin_pinnacle,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+D10_sin_pinnacle,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+D10_sin_pinnacle,2026-12-15,Olympic El Qanah - Al Ittihad,Goles del partido: mas de 1.5,1.52,0.6510594358114825,0.6511,0.652704023410173,1.0,0.52,-0.02573493975903607,entre semana
+D10_sin_pinnacle,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles del partido: mas de 2.5,1.57,0.6270182629564999,0.627,0.6398420019943021,1.0,0.5700000000000001,-0.02995037220843655,entre semana
+D10_sin_pinnacle,2026-12-16,AL Masry - Ghazl El Mehalla,Goles del partido: mas de 1.5,1.67,0.5837432498714548,0.5837,0.6239081283646551,1.0,0.6699999999999999,-0.03473145780051168,entre semana
+D10_sin_pinnacle,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+D10_sin_pinnacle,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+D10_sin_pinnacle,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+D10_sin_pinnacle,2026-12-19,Cercle Brugge - Zulte Waregem,Ambos marcan: si,1.62,0.6146462985356405,0.604440873440845,0.604440873440845,1.0,0.6200000000000001,,finde 19/12
+D10_sin_pinnacle,2026-12-19,Barcelona - Real Sociedad,Goles de Real Sociedad: mas de 0.5,1.57,0.6329919943026643,0.633,0.6352,0.0,-1.0,-0.020196560196560243,finde 19/12
+D10_sin_pinnacle,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+D10_sin_pinnacle,2026-12-19,SV Elversberg - Hamburger SV,Goles del partido: mas de 2.5,1.53,0.6395443914108927,0.6395,0.6505310640293854,0.0,-1.0,-0.03136690647481999,finde 19/12
+D10_sin_pinnacle,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+D10_sin_pinnacle,2026-12-20,Santa Clara - Vitória SC,Goles del partido: menos de 2.5,1.65,0.5879133140290591,0.5879,0.5986663996408059,1.0,0.6499999999999999,-0.03646616541353398,finde 19/12
+D10_sin_pinnacle,2026-12-20,Arsenal - Manchester United,Ambos marcan: si,1.7,0.5865182036033068,0.5865,0.6438462109132146,1.0,0.7,,finde 19/12
+D10_sin_pinnacle,2026-12-20,Union Berlin - 1899 Hoffenheim,Resultado: 1899 Hoffenheim,1.7,0.5757965367842158,0.5758,0.5841442817778839,1.0,0.7,-0.03281827089771616,finde 19/12
+D10_sin_pinnacle,2026-12-26,Newcastle - Manchester City,Goles del partido: menos de 3.5,1.67,0.5890738908740804,0.5891,0.6351681974260047,1.0,0.6699999999999999,,finde 26/12
+D10_sin_pinnacle,2026-12-27,Coventry - Chelsea,Goles del partido: mas de 2.5,1.55,0.6332221023848723,0.6288179838274291,0.6288179838274291,,,,finde 26/12
+D10_sin_pinnacle,2026-12-27,Anderlecht - St. Truiden,Goles del partido: menos de 3.5,1.62,0.5991983592240308,0.5992,0.609745094444575,0.0,-1.0,,finde 26/12
+D10_sin_pinnacle,2026-12-24,Al Ittihad - Masr,Goles del partido: mas de 1.5,1.53,0.6375262192675435,0.6375,0.667146046469734,1.0,0.53,-0.05846153846153834,entre semana
+D10_sin_pinnacle,2026-12-26,Hull City - Liverpool,Goles del partido: menos de 3.5,1.62,0.6048784087668216,0.6049,0.6227353728584587,1.0,0.6200000000000001,,finde 26/12
+D10_sin_pinnacle,2026-12-27,Enppi - National Bank of Egypt,Goles del partido: mas de 1.5,1.57,0.6368587412385397,0.6369,0.6851225089816078,,,,finde 26/12
+D10_sin_pinnacle,2026-12-27,Manchester United - Nottingham Forest,Goles del partido: mas de 2.5,1.65,0.5890738908740804,0.5891,0.5939763163160012,,,,finde 26/12
+D10_sin_pinnacle,2026-12-28,GIL Vicente - Arouca,Goles del partido: menos de 2.5,1.75,0.5548021226435809,0.5548,0.5687846475582872,,,,finde 26/12
+A4_acuerdo_flojo,2026-12-14,Espanyol - Celta Vigo,Handicap: Espanyol +0.5,1.5,0.6682125245106878,0.6682,0.7482,1.0,0.5,-0.23745819397993317,finde 12/12
+A4_acuerdo_flojo,2026-12-14,Atalanta - Genoa,Handicap: Genoa +1,1.6,0.6131012038478715,0.6131,0.6223,0.0,-1.0,,finde 12/12
+A4_acuerdo_flojo,2026-12-14,Smouha SC - Zamalek SC,Empate no va: Zamalek SC,1.53,0.6404700281108582,0.6405,0.7172,0.0,-1.0,,finde 12/12
+A4_acuerdo_flojo,2026-12-14,Gaziantep FK - Beşiktaş,Goles de Gaziantep FK: mas de 0.5,1.5,0.6508223655362573,0.6508,0.6565,1.0,0.5,-0.03571428571428559,finde 12/12
+A4_acuerdo_flojo,2026-12-14,Gaziantep FK - Beşiktaş,Goles de Beşiktaş: menos de 2.5,1.55,0.6287910714571059,0.6288,0.7733485844626324,0.0,-1.0,-0.03597560975609759,finde 12/12
+A4_acuerdo_flojo,2026-12-14,Al Ahly - Asyut Petrol,Handicap: Asyut Petrol +2,1.7,0.5730441661175342,0.573,0.6591,0.0,-1.0,,finde 12/12
+A4_acuerdo_flojo,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Handicap: Al-Ettifaq +1.5,1.7,0.5902623930960018,0.5903,0.6632,0.0,-1.0,,entre semana
+A4_acuerdo_flojo,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ahli Jeddah: menos de 2.5,1.55,0.6361853694922435,0.6362,0.638534876107611,0.0,-1.0,-0.028869778869778817,entre semana
+A4_acuerdo_flojo,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+A4_acuerdo_flojo,2026-12-15,Al-Hazm - Al-Qadisiyah FC,Handicap: Al-Hazm +1.5,1.78,0.5576400690232794,0.5523,0.5523,0.0,-1.0,,entre semana
+A4_acuerdo_flojo,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+A4_acuerdo_flojo,2026-12-15,Wadi Degla - Ceramica Cleopatra,Handicap: Wadi Degla +0.5,1.55,0.6260156935059379,0.626,0.7104,1.0,0.55,-0.2644067796610169,entre semana
+A4_acuerdo_flojo,2026-12-16,Al Okhdood - Al Jeel,Handicap: Al Jeel +1,1.65,0.7117574137176838,0.7118,0.7421,1.0,0.6499999999999999,,entre semana
+A4_acuerdo_flojo,2026-12-16,Al-Fateh - Al Kholood,Goles de Al-Fateh: menos de 1.5,1.73,0.5966415275161098,0.5828253275213987,0.5828253275213987,1.0,0.73,0.019464285714285712,entre semana
+A4_acuerdo_flojo,2026-12-16,Al-Fayha - Al-Nassr,Corners de Al-Fayha: mas de 2.5,1.62,,0.603630951595707,0.603630951595707,0.0,-1.0,,entre semana
+A4_acuerdo_flojo,2026-12-16,El Mokawloon - Future FC,Handicap: El Mokawloon +0,1.7,0.5826297320524941,0.5826,0.6608,0.0,-1.0,,entre semana
+A4_acuerdo_flojo,2026-12-16,El Mokawloon - Future FC,Empate no va: El Mokawloon,1.73,0.5701384029171411,0.5701,0.6608,0.0,-1.0,,entre semana
+A4_acuerdo_flojo,2026-12-17,FC Nordsjaelland - KuPS,Corners de KuPS: mas de 1.5,1.62,,0.6423342399017897,0.6423342399017897,0.0,-1.0,,entre semana
+A4_acuerdo_flojo,2026-12-17,Gent - Brann,Handicap: Brann +0.5,1.83,0.5558488394148379,0.5558,0.641,0.0,-1.0,-0.20048543689320386,entre semana
+A4_acuerdo_flojo,2026-12-17,Atalanta - Mjallby AIF,Corners de Atalanta: mas de 5.5,1.67,,0.5987,0.6250234742917281,1.0,0.6699999999999999,,entre semana
+A4_acuerdo_flojo,2026-12-17,FK Crvena Zvezda - Trabzonspor,Handicap: Trabzonspor +0.5,1.8,0.5519782012814124,0.552,0.6532,0.0,-1.0,-0.22272727272727266,entre semana
+A4_acuerdo_flojo,2026-12-17,Twente - Kairat Almaty,Goles de Twente: menos de 3.5,1.5,0.6587190787250193,0.6587,0.6915018853049052,1.0,0.5,-0.03284671532846717,entre semana
+A4_acuerdo_flojo,2026-12-17,Al Riyadh - Al-Ittihad FC,Corners del partido: menos de 11.5,1.73,0.5780681377196628,0.5705,0.5705,1.0,0.73,-0.011428571428571344,entre semana
+A4_acuerdo_flojo,2026-12-17,Al Riyadh - Al-Ittihad FC,Handicap: Al Riyadh +1.5,1.58,0.6245901823054936,0.6246,0.663,0.0,-1.0,,entre semana
+A4_acuerdo_flojo,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+A4_acuerdo_flojo,2026-12-17,Inter Club d'Escaldes - Aarhus,Handicap: Inter Club d'Escaldes +2,1.52,0.6407781248562368,0.6408,0.7435,1.0,0.52,,entre semana
+A4_acuerdo_flojo,2026-12-17,SC Braga - Egnatia Rrogozhinë,Handicap: Egnatia Rrogozhinë +2.5,1.52,0.6388438330366908,0.6388,0.7477,1.0,0.52,,entre semana
+A4_acuerdo_flojo,2026-12-17,Monaco - Lincoln Red Imps FC,Corners de Monaco: menos de 8.5,1.73,,0.5611,0.637054499163633,0.0,-1.0,,entre semana
+A4_acuerdo_flojo,2026-12-19,68 Aksaray Belediyespor - Menemen FK,Handicap: Menemen FK +1,1.92,0.5962119000348176,0.5962,0.6526,0.0,-1.0,,finde 19/12
+A4_acuerdo_flojo,2026-12-18,Lecce - Inter,Corners de Lecce: mas de 2.5,1.62,,0.6493,0.6946543824210475,1.0,0.6200000000000001,,entre semana
+A4_acuerdo_flojo,2026-12-18,Amed - Göztepe,Handicap: Amed +0,1.68,0.6006156016352759,0.6006,0.6247,1.0,0.6799999999999999,,entre semana
+A4_acuerdo_flojo,2026-12-18,Al Khaleej Saihat - Al Diriyah,Corners de Al Khaleej Saihat: mas de 4.5,1.8,0.554107007628927,0.5541,0.6217146384751909,0.0,-1.0,-0.013368983957219305,entre semana
+A4_acuerdo_flojo,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+A4_acuerdo_flojo,2026-12-18,Telstar - Willem II,Goles de Willem II: mas de 0.5,1.5,0.6557811563366729,0.6558,0.6938639005255468,0.0,-1.0,-0.028368794326241176,entre semana
+A4_acuerdo_flojo,2026-12-18,Amed - Göztepe,Empate no va: Amed,1.62,0.5997356068306607,0.5997,0.6247,1.0,0.6200000000000001,,entre semana
+A4_acuerdo_flojo,2026-12-19,Trofense - Guimaraes B,Handicap: Trofense +0.5,1.85,0.5541130554219893,0.5541,0.6347,1.0,0.8500000000000001,-0.20714285714285707,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Adana Demirspor - Arnavutköy Belediyespor,Handicap: Arnavutköy Belediyespor +0.5,1.85,0.5514627627080394,0.5515,0.5552,1.0,0.8500000000000001,-0.16070287539936112,finde 19/12
+A4_acuerdo_flojo,2026-12-19,AD Marco 09 - São João Ver,Goles del partido: menos de 2.5,1.65,0.6097584332784995,0.5986663996408059,0.5986663996408059,1.0,0.6499999999999999,-0.011696658097686607,finde 19/12
+A4_acuerdo_flojo,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+A4_acuerdo_flojo,2026-12-19,Barcelona - Real Sociedad,Goles de Real Sociedad: mas de 0.5,1.57,0.6329919943026643,0.633,0.6352,0.0,-1.0,-0.020196560196560243,finde 19/12
+A4_acuerdo_flojo,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+A4_acuerdo_flojo,2026-12-19,Brentford - Newcastle,Corners del partido: menos de 10.5,1.8,0.5504946197300834,0.5505,0.6099,0.0,-1.0,-0.015625000000000222,finde 19/12
+A4_acuerdo_flojo,2026-12-19,RB Leipzig - Borussia Dortmund,Goles de RB Leipzig: menos de 2.5,1.67,0.5928310130693394,0.5928,0.6317469446772233,1.0,0.6699999999999999,-0.018140703517588008,finde 19/12
+A4_acuerdo_flojo,2026-12-19,Arouca - Casa Pia,Handicap: Casa Pia +0.5,1.72,0.5711438967281031,0.5711,0.6142,1.0,0.72,-0.24432786885245894,finde 19/12
+A4_acuerdo_flojo,2026-12-19,Sassuolo - Parma,Goles de Parma: mas de 0.5,1.5,0.6546293933102065,0.6546,0.6931,1.0,0.5,-0.030878859857482066,finde 19/12
+A4_acuerdo_flojo,2026-12-19,AS Roma - Juventus,Handicap: AS Roma +0,1.52,0.6426182318785888,0.6426,0.7092,0.0,-1.0,,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Gençlerbirliği S.K. - Çorum FK,Handicap: Gençlerbirliği S.K. +0.5,1.5,0.6494159208086738,0.6494,0.7117,1.0,0.5,-0.2575250836120402,finde 19/12
+A4_acuerdo_flojo,2026-12-19,Sevilla - Racing Santander,Handicap: Racing Santander +1.5,1.75,0.556426490518284,0.5564,0.6713,0.0,-1.0,,finde 19/12
+A4_acuerdo_flojo,2026-12-19,Manchester City - Hull City,Corners del partido: menos de 11.5,1.73,0.5948933537101792,0.5624,0.5624,1.0,0.73,0.01582051282051289,finde 19/12
+A4_acuerdo_flojo,2026-12-19,Brentford - Newcastle,Handicap: Brentford +0,1.5,0.6474689307782497,0.6475,0.6885,0.0,-1.0,,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Union Berlin - 1899 Hoffenheim,Corners de Union Berlin: mas de 3.5,1.67,,0.6071,0.6125937781454683,1.0,0.6699999999999999,,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Pacos Ferreira - Vianense,Handicap: Vianense +0.5,1.6,0.6243166369445395,0.6243,0.6577,0.0,-1.0,-0.23549488054607504,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Venezia - Monza,Handicap: Venezia +0,1.78,0.5591523099899881,0.5592,0.6383,0.0,-1.0,,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Atalanta - Napoli,Corners de Napoli: menos de 5.5,1.67,,0.5957,0.6291793182313222,0.0,-1.0,,finde 19/12
+A4_acuerdo_flojo,2026-12-20,St. Truiden - Kortrijk,Corners de Kortrijk: menos de 3.5,1.8,0.5517485216704144,0.5517,0.6259497231921427,0.0,-1.0,-0.01774193548387104,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Getafe - Levante,Empate no va: Getafe,1.73,0.5708103763251806,0.5708,0.5712,1.0,0.73,,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Deportivo La Coruna - Real Madrid,Handicap: Deportivo La Coruna +2.5,1.6,0.6071984802763677,0.6072,0.7415,0.0,-1.0,,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Fiorentina - Bologna,Corners de Fiorentina: menos de 5.5,1.67,0.5812599916802498,0.5813,0.5974195650571842,1.0,0.6699999999999999,-0.04259162303664932,finde 19/12
+A4_acuerdo_flojo,2026-12-20,Sakaryaspor - Fethiyespor,Goles del partido: mas de 2.5,1.57,0.6391822578485703,0.6392,0.6611549331389558,0.0,-1.0,-0.01924433249370272,finde 19/12
+A4_acuerdo_flojo,2026-12-27,Coventry - Chelsea,Handicap: Coventry +1.5,1.52,0.6557811563366729,0.6558,0.6734,,,,finde 26/12
+A4_acuerdo_flojo,2026-12-26,Newcastle - Manchester City,Handicap: Newcastle +1,1.57,0.6277726872112473,0.6278,0.6787,0.5,0.0,,finde 26/12
+A4_acuerdo_flojo,2026-12-24,Al Ittihad - Masr,Handicap: Al Ittihad +0.5,1.55,0.6260156935059379,0.626,0.701,1.0,0.55,-0.2689716312056737,entre semana
+A4_acuerdo_flojo,2026-12-26,Kortrijk - Cercle Brugge,Handicap: Kortrijk +0.5,1.52,0.6382785007877807,0.6383,0.6507,0.0,-1.0,-0.255,finde 26/12
+A4_acuerdo_flojo,2026-12-27,KV Mechelen - Zulte Waregem,Handicap: Zulte Waregem -0,1.72,0.5674190136701731,0.5674,0.5878,,,,finde 26/12
+A4_acuerdo_flojo,2026-12-27,Enppi - National Bank of Egypt,Handicap: Enppi +0.5,1.55,0.6394941339896194,0.6395,0.6918,,,,finde 26/12
+A4_acuerdo_flojo,2026-12-28,Maritimo - SC Braga,Handicap: Maritimo +1,1.82,0.5625257975635176,0.5625,0.6749,,,,finde 26/12
+A4_acuerdo_flojo,2026-12-28,Maritimo - SC Braga,Handicap: Maritimo +1.5,1.5,0.6806496545369675,0.6806,0.7441,,,,finde 26/12
+A4_acuerdo_flojo,2026-12-28,El Gouna FC - Ghazl El Mehalla,Handicap: El Gouna FC +0.5,1.5,0.6577137693451804,0.6577,0.7233,,,,finde 26/12
+A6_valor_sin_casa,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+A6_valor_sin_casa,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+A6_valor_sin_casa,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+A6_valor_sin_casa,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+A6_valor_sin_casa,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+A6_valor_sin_casa,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+P_pinnacle_principal,2026-12-14,Gaziantep FK - Beşiktaş,Handicap: Gaziantep FK +1.5,1.67,0.6064323813300975,0.6064,0.7642,0.0,-1.0,,finde 12/12
+P_pinnacle_principal,2026-12-14,Hull City - Tottenham,Resultado: Tottenham,1.98,0.5113195144133282,0.4297180423590419,0.4297180423590419,0.0,-1.0,0.002443959877889146,finde 12/12
+P_pinnacle_principal,2026-12-14,Benfica - SC Braga,Corners del partido: mas de 9.5,1.87,0.5401284078811924,0.487225,0.487225,1.0,0.8700000000000001,0.003894736842105617,finde 12/12
+P_pinnacle_principal,2026-12-14,Espanyol - Celta Vigo,Handicap: Espanyol +0.5,1.5,0.6682125245106878,0.6682,0.7482,1.0,0.5,-0.23745819397993317,finde 12/12
+P_pinnacle_principal,2026-12-14,Masr - Petrojet,Empate no va: Masr,1.52,0.6621673179203366,0.6351,0.6351,1.0,0.52,,finde 12/12
+P_pinnacle_principal,2026-12-14,Juventus - Monza,Goles de Juventus: mas de 1.5,1.5,0.6735866678731217,0.5191954171372629,0.5191954171372629,0.0,-1.0,-0.008235294117647118,finde 12/12
+P_pinnacle_principal,2026-12-14,Juventus - Monza,Resultado 1er tiempo: Juventus,1.93,0.5247327289629501,0.4913,0.4913,,,,finde 12/12
+P_pinnacle_principal,2026-12-14,Juventus - Monza,Handicap: Juventus -1.5,2.18,0.4591509068760691,0.428,0.428,0.0,-1.0,,finde 12/12
+P_pinnacle_principal,2026-12-14,Juventus - Monza,Handicap: Juventus -1,1.67,0.6094545584171586,0.5497,0.5497,0.0,-1.0,,finde 12/12
+P_pinnacle_principal,2026-12-14,Al Taee - Al Najma,Handicap: Al Najma -0.5,1.67,0.6036331736658794,0.4706,0.4706,0.0,-1.0,,finde 12/12
+P_pinnacle_principal,2026-12-14,Benfica - SC Braga,Handicap: Benfica -1,1.57,0.640169402532373,0.3742,0.3742,0.5,0.0,,finde 12/12
+P_pinnacle_principal,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Handicap: Al-Ettifaq +1.5,1.7,0.5902623930960018,0.5903,0.6632,0.0,-1.0,,entre semana
+P_pinnacle_principal,2026-12-16,Al Okhdood - Al Jeel,Handicap: Al Jeel +1,1.65,0.7117574137176838,0.7118,0.7421,1.0,0.6499999999999999,,entre semana
+P_pinnacle_principal,2026-12-16,Al Okhdood - Al Jeel,Handicap: Al Jeel +0.5,2.08,0.5458767458003576,0.5459,0.5918,1.0,1.08,-0.10090322580645161,entre semana
+P_pinnacle_principal,2026-12-16,Al-Fateh - Al Kholood,Goles de Al-Fateh: menos de 1.5,1.73,0.5966415275161098,0.5828253275213987,0.5828253275213987,1.0,0.73,0.019464285714285712,entre semana
+P_pinnacle_principal,2026-12-16,Al-Adalah - Hajer,Goles del partido: menos de 2.5,2.0,0.511375410436775,0.3819659791297307,0.3819659791297307,0.0,-1.0,0.021052631578947434,entre semana
+P_pinnacle_principal,2026-12-16,Al Wehda Club - Al Ula,Handicap: Al Ula -0.5,1.92,0.5293843682588072,0.5238,0.5238,1.0,0.9199999999999999,,entre semana
+P_pinnacle_principal,2026-12-16,El Mokawloon - Future FC,Goles de El Mokawloon: mas de 0.5,1.5,0.6696116173441523,0.623032807047618,0.623032807047618,1.0,0.5,-0.012971698113207641,entre semana
+P_pinnacle_principal,2026-12-16,AL Masry - Ghazl El Mehalla,Goles de Ghazl El Mehalla: mas de 0.5,2.2,0.4563817254732825,0.4564,0.5854737249768334,1.0,1.2000000000000002,0.01096605744125334,entre semana
+P_pinnacle_principal,2026-12-16,Al-Fayha - Al-Nassr,Corners del partido: mas de 9.5,1.73,0.6050717850023564,0.5488,0.5488,1.0,0.73,0.030920716112531776,entre semana
+P_pinnacle_principal,2026-12-16,Al Jandal - Al Orubah,Empate no va: Al Orubah,1.8,0.5613081447921764,0.5063,0.5063,0.0,-1.0,,entre semana
+P_pinnacle_principal,2026-12-16,Al-Fateh - Al Kholood,Corners de Al-Fateh: mas de 4.5,1.73,0.5825852532920289,0.4457047953355408,0.4457047953355408,1.0,0.73,-0.008806366047745318,entre semana
+P_pinnacle_principal,2026-12-16,Al Jandal - Al Orubah,Handicap: Al Orubah -0,1.78,0.5633613297322011,0.5063,0.5063,0.0,-1.0,,entre semana
+P_pinnacle_principal,2026-12-17,FC Midtjylland - HNK Hajduk Split,Corners del partido: menos de 9.5,2.0,0.5330949412265037,0.5331,0.5968,1.0,1.0,0.06068601583113464,entre semana
+P_pinnacle_principal,2026-12-17,Universitatea Craiova - FC Copenhagen,Corners del partido: menos de 8.5,2.1,0.4871135160456362,0.4871,0.5686,1.0,1.1,0.025065963060686203,entre semana
+P_pinnacle_principal,2026-12-17,FC Midtjylland - HNK Hajduk Split,Corners de FC Midtjylland: menos de 5.5,2.0,0.5090113925122511,0.509,0.7929172593621149,0.0,-1.0,0.016129032258064502,entre semana
+P_pinnacle_principal,2026-12-17,Gent - Brann,Handicap: Brann +0.5,1.83,0.5558488394148379,0.5558,0.641,0.0,-1.0,-0.20048543689320386,entre semana
+P_pinnacle_principal,2026-12-17,Inter Club d'Escaldes - Aarhus,Corners de Aarhus: mas de 5.5,1.91,0.5301670895720811,0.4547414415632945,0.4547414415632945,1.0,0.9099999999999999,0.00634408602150538,entre semana
+P_pinnacle_principal,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners de SC Braga: mas de 5.5,1.8,0.5614643866625261,0.5615,0.5954748186290462,1.0,0.8,-0.0015999999999998238,entre semana
+P_pinnacle_principal,2026-12-17,Twente - Kairat Almaty,Ambos marcan: no,1.83,0.5501994153632325,0.5502,,1.0,0.8300000000000001,,entre semana
+P_pinnacle_principal,2026-12-17,Atalanta - Mjallby AIF,Corners de Mjallby AIF: mas de 2.5,1.73,0.5804013403853556,0.5206958547931841,0.5206958547931841,1.0,0.73,-0.011428571428571455,entre semana
+P_pinnacle_principal,2026-12-17,Al Riyadh - Al-Ittihad FC,Corners del partido: menos de 11.5,1.73,0.5780681377196628,0.5705,0.5705,1.0,0.73,-0.011428571428571344,entre semana
+P_pinnacle_principal,2026-12-17,Al Riyadh - Al-Ittihad FC,Corners de Al Riyadh: menos de 4.5,1.73,0.5783441577611294,0.534210512770234,0.534210512770234,1.0,0.73,-0.015372340425531927,entre semana
+P_pinnacle_principal,2026-12-17,FC Lugano - St. Truiden,Corners de FC Lugano: mas de 4.5,1.73,0.5855815713949662,0.4479839862739491,0.4479839862739491,1.0,0.73,-0.0029736842105264616,entre semana
+P_pinnacle_principal,2026-12-17,Al-Hilal Saudi FC - Abha,Corners del partido: mas de 9.5,1.73,0.6138568134680212,0.5093,0.5093,0.0,-1.0,0.04502538071065976,entre semana
+P_pinnacle_principal,2026-12-17,Panathinaikos - Brighton,Corners de Brighton: menos de 5.5,1.8,0.5698976352331766,0.4733758621774043,0.4733758621774043,0.0,-1.0,0.012201591511936227,entre semana
+P_pinnacle_principal,2026-12-17,FC Nordsjaelland - KuPS,Goles de KuPS: menos de 0.5,1.67,0.6013960028458348,0.4711450484505691,0.4711450484505691,0.0,-1.0,-0.008172588832487393,entre semana
+P_pinnacle_principal,2026-12-17,CSKA Sofia - FC Thun,Goles de CSKA Sofia: mas de 1.5,1.5,0.6708817846626007,0.5549,0.5549,1.0,0.5,-0.014285714285714235,entre semana
+P_pinnacle_principal,2026-12-17,SC Braga - Egnatia Rrogozhinë,Goles del partido: mas de 2.5,1.5,0.6765518002721008,0.5038533394838915,0.5038533394838915,1.0,0.5,-0.00589622641509413,entre semana
+P_pinnacle_principal,2026-12-17,SC Braga - Egnatia Rrogozhinë,Goles del partido: mas de 3.5,2.2,0.4552458576733914,0.3005498461007156,0.3005498461007156,1.0,1.2000000000000002,0.008333333333333304,entre semana
+P_pinnacle_principal,2026-12-17,Kauno Žalgiris - SC Freiburg,Handicap: SC Freiburg -1.5,1.62,0.6262974411384459,0.4554,0.4554,1.0,0.6200000000000001,,entre semana
+P_pinnacle_principal,2026-12-17,Panathinaikos - Brighton,Corners del partido: menos de 9.5,1.88,0.5389367671769474,0.3697,0.3697,0.0,-1.0,0.0069656992084432545,entre semana
+P_pinnacle_principal,2026-12-17,Kauno Žalgiris - SC Freiburg,Handicap: SC Freiburg -2,2.05,0.4959296585935331,0.339,0.339,1.0,1.0499999999999998,,entre semana
+P_pinnacle_principal,2026-12-17,FC Nordsjaelland - KuPS,Handicap: FC Nordsjaelland -2.5,1.78,0.566246338610746,0.3753,0.3753,1.0,0.78,,entre semana
+P_pinnacle_principal,2026-12-17,Monaco - Lincoln Red Imps FC,Goles del partido: mas de 4.5,1.83,0.5512838333563526,0.5513,,1.0,0.8300000000000001,-0.003170731707317076,entre semana
+P_pinnacle_principal,2026-12-17,Monaco - Lincoln Red Imps FC,Goles de Monaco: mas de 3.5,1.62,0.644622365607193,0.2432,0.2432,1.0,0.6200000000000001,0.009870129870129807,entre semana
+P_pinnacle_principal,2026-12-17,Monaco - Lincoln Red Imps FC,Handicap: Monaco -3,1.6,0.6859045282817097,0.1826,0.1826,1.0,0.6000000000000001,,entre semana
+P_pinnacle_principal,2026-12-18,Lecce - Inter,Corners de Inter: mas de 5.5,2.1,0.5514627627080394,0.5515,0.5968857158245612,0.0,-1.0,0.14748010610079576,entre semana
+P_pinnacle_principal,2026-12-19,68 Aksaray Belediyespor - Menemen FK,Handicap: Menemen FK +1,1.92,0.5962119000348176,0.5962,0.6526,0.0,-1.0,,finde 19/12
+P_pinnacle_principal,2026-12-18,Bayern München - Werder Bremen,Corners de Bayern München: mas de 7.5,2.1,0.4913547628952839,0.4914,0.6368778590175092,1.0,1.1,0.033333333333333215,entre semana
+P_pinnacle_principal,2026-12-18,Amed - Göztepe,Handicap: Amed +0,1.68,0.6006156016352759,0.6006,0.6247,1.0,0.6799999999999999,,entre semana
+P_pinnacle_principal,2026-12-18,Telstar - Willem II,Corners de Willem II: menos de 3.5,2.2,0.4545557827738103,0.4546,0.4833637947667551,1.0,1.2000000000000002,0.009549071618037086,entre semana
+P_pinnacle_principal,2026-12-18,Al Khaleej Saihat - Al Diriyah,Goles del partido: menos de 3.5,1.53,0.666287020671422,0.5530670263706869,0.5530670263706869,0.0,-1.0,-0.0007416267942583765,entre semana
+P_pinnacle_principal,2026-12-18,Telstar - Willem II,Corners del partido: menos de 10.5,1.83,0.5530063877068035,0.5378,0.5378,1.0,0.8300000000000001,0.003858267716535524,entre semana
+P_pinnacle_principal,2026-12-18,Al Taawon - Al-Faisaly FC,Handicap: Al-Faisaly FC +0.5,1.8,0.5604928589639457,0.5441,0.5441,0.0,-1.0,-0.21176470588235297,entre semana
+P_pinnacle_principal,2026-12-18,Al Khaleej Saihat - Al Diriyah,Goles de Al Khaleej Saihat: menos de 1.5,1.67,0.6216596202459688,0.5249776661679846,0.5249776661679846,1.0,0.6699999999999999,0.02287499999999998,entre semana
+P_pinnacle_principal,2026-12-18,Al Khaleej Saihat - Al Diriyah,Empate no va: Al Diriyah,1.8,0.5796130661593987,0.5244,0.5244,1.0,0.8,,entre semana
+P_pinnacle_principal,2026-12-18,Al Khaleej Saihat - Al Diriyah,Handicap: Al Diriyah -0,1.72,0.5855566530859923,0.5244,0.5244,1.0,0.72,,entre semana
+P_pinnacle_principal,2026-12-18,Kasımpaşa - Fenerbahçe,Goles del partido: mas de 2.5,1.5,0.6683779715990863,0.5994526722697753,0.5994526722697753,0.0,-1.0,-0.011682242990654235,entre semana
+P_pinnacle_principal,2026-12-19,Konyaspor - Eyüpspor,Ambos marcan: no,1.53,0.662272769273994,0.6623,,1.0,0.53,,finde 19/12
+P_pinnacle_principal,2026-12-18,Kasımpaşa - Fenerbahçe,Handicap: Fenerbahçe -1,1.62,0.6175719468281504,0.3114,0.3114,0.0,-1.0,,entre semana
+P_pinnacle_principal,2026-12-19,Liverpool - Tottenham,Corners de Tottenham: mas de 4.5,2.1,0.4985498292221972,0.4521543529153056,0.4521543529153056,1.0,1.1,0.04721485411140591,finde 19/12
+P_pinnacle_principal,2026-12-19,Barcelona - Real Sociedad,Corners del partido: mas de 10.5,1.88,0.5533843798902185,0.48885,0.48885,0.0,-1.0,0.0330208333333335,finde 19/12
+P_pinnacle_principal,2026-12-19,Başakşehir - Erzurumspor FK,Corners de Başakşehir: mas de 5.5,1.83,0.5638728377479738,0.5288050329215452,0.5288050329215452,0.0,-1.0,0.020947368421052603,finde 19/12
+P_pinnacle_principal,2026-12-19,Trofense - Guimaraes B,Handicap: Trofense +0.5,1.85,0.5541130554219893,0.5541,0.6347,1.0,0.8500000000000001,-0.20714285714285707,finde 19/12
+P_pinnacle_principal,2026-12-19,Liverpool - Tottenham,Corners del partido: mas de 10.5,1.95,0.5234364403255362,0.5234,0.579725,1.0,0.95,0.018051948051947875,finde 19/12
+P_pinnacle_principal,2026-12-20,Adana Demirspor - Arnavutköy Belediyespor,Handicap: Arnavutköy Belediyespor +0.5,1.85,0.5514627627080394,0.5515,0.5552,1.0,0.8500000000000001,-0.16070287539936112,finde 19/12
+P_pinnacle_principal,2026-12-19,Lommel United - RAAL La Louvière,Corners de Lommel United: mas de 4.5,1.73,0.5868143579570474,0.5293262182607165,0.5293262182607165,1.0,0.73,-0.002275132275132208,finde 19/12
+P_pinnacle_principal,2026-12-19,AD Marco 09 - São João Ver,Goles del partido: menos de 2.5,1.65,0.6097584332784995,0.5986663996408059,0.5986663996408059,1.0,0.6499999999999999,-0.011696658097686607,finde 19/12
+P_pinnacle_principal,2026-12-19,AD Marco 09 - São João Ver,Handicap: São João Ver +1,1.88,0.5350499178127338,0.535,0.7861,0.0,-1.0,,finde 19/12
+P_pinnacle_principal,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+P_pinnacle_principal,2026-12-19,Barcelona - Real Sociedad,Corners de Barcelona: mas de 7.5,2.1,0.478192875367345,0.4782,0.5091215330190053,0.0,-1.0,0.008222811671087626,finde 19/12
+P_pinnacle_principal,2026-12-19,SK Beveren - KV Mechelen,Ambos marcan: si,1.67,0.6242032155094617,0.5116838020869737,0.5116838020869737,1.0,0.6699999999999999,,finde 19/12
+P_pinnacle_principal,2026-12-19,Valencia - Espanyol,Corners del partido: menos de 9.5,1.95,0.5151383568949364,0.5095,0.5095,0.0,-1.0,0.0028571428571424473,finde 19/12
+P_pinnacle_principal,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 9.5,1.73,0.6250771432681094,0.5728,0.5728,1.0,0.73,0.06159090909090903,finde 19/12
+P_pinnacle_principal,2026-12-19,Başakşehir - Erzurumspor FK,Corners de Erzurumspor FK: menos de 3.5,1.8,0.5720368772608848,0.5410304972015776,0.5410304972015776,1.0,0.8,0.017801047120418856,finde 19/12
+P_pinnacle_principal,2026-12-19,SK Beveren - KV Mechelen,Goles del partido: mas de 2.5,1.67,0.6205876633644741,0.4828165959973058,0.4828165959973058,0.0,-1.0,0.025798525798525818,finde 19/12
+P_pinnacle_principal,2026-12-20,Ankara Demirspor - İnegölspor,Goles del partido: mas de 2.5,1.57,0.6433299870786287,0.4898093273041936,0.4898093273041936,1.0,0.5700000000000001,-0.013819095477387022,finde 19/12
+P_pinnacle_principal,2026-12-19,RB Leipzig - Borussia Dortmund,Corners del partido: mas de 10.5,2.0,0.5097542583569277,0.4868,0.4868,0.0,-1.0,0.018276762402088753,finde 19/12
+P_pinnacle_principal,2026-12-19,Manchester City - Hull City,Corners del partido: menos de 11.5,1.73,0.5948933537101792,0.5624,0.5624,1.0,0.73,0.01582051282051289,finde 19/12
+P_pinnacle_principal,2026-12-19,Başakşehir - Erzurumspor FK,Corners del partido: mas de 8.5,1.73,0.6073933721030844,0.557,0.557,0.0,-1.0,0.03356410256410225,finde 19/12
+P_pinnacle_principal,2026-12-19,Sevilla - Racing Santander,Corners del partido: mas de 9.5,1.73,0.615440657186485,0.543125,0.543125,0.0,-1.0,0.04848484848484835,finde 19/12
+P_pinnacle_principal,2026-12-19,SK Beveren - KV Mechelen,Corners del partido: mas de 9.5,1.73,0.5970980969907502,0.5471,0.5471,0.0,-1.0,0.018431876606683772,finde 19/12
+P_pinnacle_principal,2026-12-19,Başakşehir - Erzurumspor FK,Goles del partido: menos de 3.5,1.62,0.6213004247339081,0.5605958045701099,0.5605958045701099,1.0,0.6200000000000001,-0.003382352941176392,finde 19/12
+P_pinnacle_principal,2026-12-19,Sevilla - Racing Santander,Corners de Racing Santander: mas de 3.5,1.91,0.527664556734045,0.4102538306326266,0.4102538306326266,0.0,-1.0,0.003129973474800929,finde 19/12
+P_pinnacle_principal,2026-12-19,SK Beveren - KV Mechelen,Goles de SK Beveren: mas de 1.5,1.8,0.5596972839682111,0.4083635864706602,0.4083635864706602,0.0,-1.0,0.0015384615384614886,finde 19/12
+P_pinnacle_principal,2026-12-19,Alverca - GIL Vicente,Handicap: Alverca +0,1.78,0.5859285460333838,0.5148,0.5148,0.0,-1.0,,finde 19/12
+P_pinnacle_principal,2026-12-19,Başakşehir - Erzurumspor FK,Handicap: Erzurumspor FK +1.5,1.58,0.6494159208086738,0.5789,0.5789,1.0,0.5800000000000001,,finde 19/12
+P_pinnacle_principal,2026-12-19,Bournemouth - Coventry,Corners del partido: mas de 9.5,1.82,0.5562882720990419,0.480625,0.480625,1.0,0.8200000000000001,0.0047916666666667496,finde 19/12
+P_pinnacle_principal,2026-12-19,Galatasaray - Alanyaspor,Goles de Alanyaspor: menos de 0.5,2.0,0.531787445685189,0.3746321348283486,0.3746321348283486,0.0,-1.0,0.05974025974025987,finde 19/12
+P_pinnacle_principal,2026-12-19,Galatasaray - Alanyaspor,Ambos marcan: no,1.83,0.5940640394848462,0.5941,,0.0,-1.0,,finde 19/12
+P_pinnacle_principal,2026-12-19,AD Marco 09 - São João Ver,Handicap: AD Marco 09 -0.5,1.8,0.6440265182803062,0.386,0.386,1.0,0.8,0.26360000000000006,finde 19/12
+P_pinnacle_principal,2026-12-19,Caldas - União Santarém,Goles del partido: mas de 2.5,1.9,0.5389367671769474,0.5389,0.6286286687210937,1.0,0.8999999999999999,0.017678100263852192,finde 19/12
+P_pinnacle_principal,2026-12-19,AD Marco 09 - São João Ver,Resultado: AD Marco 09,1.57,0.6408312497308314,0.300916222159261,0.300916222159261,1.0,0.5700000000000001,-0.02739965453358406,finde 19/12
+P_pinnacle_principal,2026-12-19,Aliağa FAŞ - Hatayspor,Handicap: Aliağa FAŞ -2.5,1.85,0.6481819228068528,0.2875,0.2875,0.0,-1.0,,finde 19/12
+P_pinnacle_principal,2026-12-19,Somaspor - Kastamonuspor,Handicap: Somaspor -2,1.9,0.6419186491803853,0.2103,0.2103,1.0,0.8999999999999999,,finde 19/12
+P_pinnacle_principal,2026-12-19,Aliağa FAŞ - Hatayspor,Handicap: Aliağa FAŞ -3,1.88,0.636765202055859,0.1745,0.1745,0.0,-1.0,,finde 19/12
+P_pinnacle_principal,2026-12-20,Fiorentina - Bologna,Corners de Fiorentina: mas de 4.5,2.1,0.5791551507382384,0.4567343446415423,0.4567343446415423,1.0,1.1,0.20078328981723237,finde 19/12
+P_pinnacle_principal,2026-12-20,PSV Eindhoven - PEC Zwolle,Corners del partido: mas de 10.5,1.73,0.6065471749420199,0.4073,0.4073,1.0,0.73,0.031773778920308526,finde 19/12
+P_pinnacle_principal,2026-12-20,KVC Westerlo - Gent,Corners de KVC Westerlo: mas de 4.5,1.83,0.5572130554486816,0.4799325814400261,0.4799325814400261,0.0,-1.0,0.007967914438502977,finde 19/12
+P_pinnacle_principal,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+P_pinnacle_principal,2026-12-20,Union Berlin - 1899 Hoffenheim,Corners de Union Berlin: mas de 4.5,2.2,0.4622695349663676,0.4518561103622665,0.4518561103622665,1.0,1.2000000000000002,0.024338624338624326,finde 19/12
+P_pinnacle_principal,2026-12-20,Atalanta - Napoli,Goles del partido: menos de 3.5,1.91,0.531708511637306,0.5317,0.5348716103053798,0.0,-1.0,0.01346938775510198,finde 19/12
+P_pinnacle_principal,2026-12-20,Sakaryaspor - Fethiyespor,Handicap: Fethiyespor +1,2.0,0.5071547675625715,0.5072,0.5326,1.0,1.0,,finde 19/12
+P_pinnacle_principal,2026-12-20,SC Freiburg - VfB Stuttgart,Corners de SC Freiburg: mas de 4.5,1.73,0.5832083963312686,0.5079891681775598,0.5079891681775598,1.0,0.73,-0.004348958333333264,finde 19/12
+P_pinnacle_principal,2026-12-20,Union Berlin - 1899 Hoffenheim,Corners del partido: mas de 9.5,1.8,0.5970980969907502,0.4884,0.4884,0.0,-1.0,0.05964010282776333,finde 19/12
+P_pinnacle_principal,2026-12-20,Celta Vigo - Atletico Madrid,Corners del partido: mas de 8.5,1.98,0.5166277877746572,0.4838,0.4838,1.0,0.98,0.02093749999999983,finde 19/12
+P_pinnacle_principal,2026-12-20,Deportivo La Coruna - Real Madrid,Corners del partido: mas de 9.5,1.73,0.6312992117398856,0.5535,0.5535,1.0,0.73,0.0726,finde 19/12
+P_pinnacle_principal,2026-12-20,PSV Eindhoven - PEC Zwolle,Goles de PSV Eindhoven: mas de 3.5,2.0,0.5142248202704882,0.4688999999999999,0.4688999999999999,0.0,-1.0,0.02631578947368407,finde 19/12
+P_pinnacle_principal,2026-12-20,İnegöl Kafkas Gençlik - Erbaaspor,Handicap: İnegöl Kafkas Gençlik +0,1.78,0.584379967030408,0.5234,0.5234,1.0,0.78,,finde 19/12
+P_pinnacle_principal,2026-12-20,PSV Eindhoven - PEC Zwolle,Goles de PEC Zwolle: menos de 0.5,2.1,0.4857751797295118,0.3906505299420744,0.3906505299420744,1.0,1.1,0.022368421052631815,finde 19/12
+P_pinnacle_principal,2026-12-20,Genoa - Udinese,Corners de Genoa: mas de 4.5,1.73,0.580135924705311,0.4501671138296995,0.4501671138296995,0.0,-1.0,-0.008854166666666496,finde 19/12
+P_pinnacle_principal,2026-12-20,Deportivo La Coruna - Real Madrid,Corners del partido: mas de 10.5,1.98,0.5138501179572498,0.459,0.459,0.0,-1.0,0.015781249999999858,finde 19/12
+P_pinnacle_principal,2026-12-20,Atalanta - Napoli,Corners de Atalanta: mas de 4.5,1.73,0.580135924705311,0.4412548539755229,0.4412548539755229,0.0,-1.0,-0.008854166666666496,finde 19/12
+P_pinnacle_principal,2026-12-20,St. Truiden - Kortrijk,Ambos marcan: no,2.2,0.462015817476076,0.462,,0.0,-1.0,,finde 19/12
+P_pinnacle_principal,2026-12-20,Santa Clara - Vitória SC,Corners del partido: mas de 8.5,1.73,0.6016282931494163,0.5138999999999999,0.5138999999999999,1.0,0.73,0.023695090439276534,finde 19/12
+P_pinnacle_principal,2026-12-20,Celta Vigo - Atletico Madrid,Corners de Celta Vigo: mas de 3.5,1.83,0.5578476444686542,0.3965606390246701,0.3965606390246701,1.0,0.8300000000000001,0.01131578947368439,finde 19/12
+P_pinnacle_principal,2026-12-20,Beşiktaş - Rizespor,Corners de Beşiktaş: mas de 6.5,2.1,0.4898433632609308,0.3382248186020202,0.3382248186020202,1.0,1.1,0.0305039787798409,finde 19/12
+P_pinnacle_principal,2026-12-20,Genoa - Udinese,Corners del partido: mas de 8.5,1.73,0.5789214861159214,0.4967,0.4967,0.0,-1.0,-0.008251928020565513,finde 19/12
+P_pinnacle_principal,2026-12-20,Sakaryaspor - Fethiyespor,Goles del partido: mas de 2.5,1.57,0.6391822578485703,0.6392,0.6611549331389558,0.0,-1.0,-0.01924433249370272,finde 19/12
+P_pinnacle_principal,2026-12-20,Fiorentina - Bologna,Corners de Bologna: menos de 4.5,1.8,0.5556246584483886,0.4487355546168322,0.4487355546168322,0.0,-1.0,-0.009523809523809379,finde 19/12
+P_pinnacle_principal,2026-12-20,KVC Westerlo - Gent,Goles de Gent: menos de 1.5,1.8,0.5596972839682111,0.4031667362880655,0.4031667362880655,0.0,-1.0,0.0015384615384614886,finde 19/12
+P_pinnacle_principal,2026-12-20,İnegöl Kafkas Gençlik - Erbaaspor,Goles del partido: menos de 2.5,1.95,0.5146177711287625,0.4301396412320957,0.4301396412320957,0.0,-1.0,0.0009308510638295076,finde 19/12
+P_pinnacle_principal,2026-12-20,St. Truiden - Kortrijk,Resultado 1er tiempo: St. Truiden,1.91,0.531298404300648,0.382,0.382,,,,finde 19/12
+P_pinnacle_principal,2026-12-20,Union St. Gilloise - Club Brugge KV,Goles de Union St. Gilloise: mas de 1.5,1.8,0.5579076382535937,0.3967,0.3967,1.0,0.8,-0.001023017902813228,finde 19/12
+P_pinnacle_principal,2026-12-20,Beşiktaş - Rizespor,Handicap: Beşiktaş -1,1.52,0.6676977370110504,0.4408,0.4408,1.0,0.52,,finde 19/12
+P_pinnacle_principal,2026-12-20,Oliveirense - Atlético CP,Handicap: Oliveirense +0,1.8,0.5610867085703115,0.3622,0.3622,0.0,-1.0,,finde 19/12
+P_pinnacle_principal,2026-12-20,St. Truiden - Kortrijk,Handicap: St. Truiden -1,1.65,0.6123709550345852,0.3851,0.3851,1.0,0.6499999999999999,,finde 19/12
+P_pinnacle_principal,2026-12-20,Standard Liege - Anderlecht,Empate no va: Anderlecht,1.53,0.6548987632920372,0.389,0.389,1.0,0.53,,finde 19/12
+P_pinnacle_principal,2026-12-20,Arsenal - Manchester United,Goles del partido: mas de 3.5,2.2,0.4651701700842603,0.4652,0.4757192924777288,1.0,1.2000000000000002,0.02666666666666684,finde 19/12
+P_pinnacle_principal,2026-12-20,Union Berlin - 1899 Hoffenheim,Handicap: 1899 Hoffenheim -0.5,1.75,0.5748554509775182,0.339,0.339,1.0,0.75,0.24318568994889267,finde 19/12
+P_pinnacle_principal,2026-12-20,Standard Liege - Anderlecht,Handicap: Anderlecht -0,1.52,0.6580303429361568,0.389,0.389,1.0,0.52,,finde 19/12
+P_pinnacle_principal,2026-12-20,Beşiktaş - Rizespor,Goles de Beşiktaş: mas de 2.5,2.0,0.5096263251296747,0.2925,0.2925,1.0,1.0,0.0181818181818183,finde 19/12
+P_pinnacle_principal,2026-12-20,Union Berlin - 1899 Hoffenheim,Handicap: 1899 Hoffenheim -1,2.25,0.4510494769042855,0.2098,0.2098,1.0,1.25,,finde 19/12
+P_pinnacle_principal,2026-12-24,Al Ittihad - Masr,Handicap: Masr -0,1.68,0.6024912660405541,0.4541,0.4541,0.0,-1.0,,entre semana
+P_pinnacle_principal,2026-12-26,Hull City - Liverpool,Goles de Liverpool: mas de 1.5,1.5,0.6719765456707721,0.3687948006209423,0.3687948006209423,0.0,-1.0,0.020547945205479312,finde 26/12
+P_pinnacle_principal,2026-12-26,Ipswich - Brentford,Resultado 1er tiempo: Brentford,2.2,0.4556058040170547,0.3944,0.3944,,,,finde 26/12
+P_pinnacle_principal,2026-12-27,Enppi - National Bank of Egypt,Handicap: National Bank of Egypt -0,1.75,0.5749623666879922,0.4554,0.4554,,,,finde 26/12
+P_pinnacle_principal,2026-12-27,Gent - Antwerp,Resultado: Gent,1.7,0.5918911068605571,0.3948490569685762,0.3948490569685762,,,,finde 26/12
+P_pinnacle_principal,2026-12-27,Crystal Palace - Arsenal,Resultado 1er tiempo: Arsenal,1.93,0.5256538554503268,0.3991,0.3991,,,,finde 26/12
+P_pinnacle_principal,2026-12-27,KV Mechelen - Zulte Waregem,Goles del partido: menos de 2.5,2.07,0.4906208581506222,0.280582024977374,0.280582024977374,,,,finde 26/12
+P_pinnacle_principal,2026-12-27,Crystal Palace - Arsenal,Handicap: Arsenal -1,1.7,0.5998248559178359,0.3945,0.3945,,,,finde 26/12
+P_pinnacle_principal,2026-12-28,FC Porto - Nacional,Ambos marcan: no,1.62,0.6488644059203457,0.6489,,,,,finde 26/12
+P_pinnacle_principal,2026-12-28,Maritimo - SC Braga,Handicap: Maritimo +1,1.82,0.5625257975635176,0.5625,0.6749,,,,finde 26/12
+P_pinnacle_principal,2026-12-28,Maritimo - SC Braga,Handicap: Maritimo +1.5,1.5,0.6806496545369675,0.6806,0.7441,,,,finde 26/12
+C_propuesta,2026-12-14,Espanyol - Celta Vigo,Handicap: Espanyol +0.5,1.5,0.6682125245106878,0.6682,0.7482,1.0,0.5,-0.23745819397993317,finde 12/12
+C_propuesta,2026-12-14,Smouha SC - Zamalek SC,Empate no va: Zamalek SC,1.53,0.6404700281108582,0.6405,0.7172,0.0,-1.0,,finde 12/12
+C_propuesta,2026-12-14,Gaziantep FK - Beşiktaş,Goles de Beşiktaş: menos de 2.5,1.55,0.6287910714571059,0.6288,0.7733485844626324,0.0,-1.0,-0.03597560975609759,finde 12/12
+C_propuesta,2026-12-14,Al Ahly - Asyut Petrol,Handicap: Asyut Petrol +2,1.7,0.5730441661175342,0.573,0.6591,0.0,-1.0,,finde 12/12
+C_propuesta,2026-12-14,Pyramids FC - National Bank of Egypt,Handicap: National Bank of Egypt +1.5,1.53,0.6329919943026643,0.633,0.7231,0.0,-1.0,,finde 12/12
+C_propuesta,2026-12-14,Espanyol - Celta Vigo,Corners de Celta Vigo: menos de 4.5,1.65,0.5771609197700308,0.5772,0.6367515277597193,0.0,-1.0,-0.06023622047244093,finde 12/12
+C_propuesta,2026-12-14,Espanyol - Celta Vigo,Corners del partido: menos de 9.5,1.55,0.5997028604176263,0.5997,0.6575,0.0,-1.0,-0.08265306122448979,finde 12/12
+C_propuesta,2026-12-14,Hull City - Tottenham,Corners del partido: menos de 10.5,1.55,0.5858037982173862,0.5858,0.6723,0.0,-1.0,-0.10179487179487168,finde 12/12
+C_propuesta,2026-12-14,Smouha SC - Zamalek SC,Corners del partido: menos de 9.5,1.5,0.5875246151795,0.5875,0.6678,1.0,0.5,-0.13219895287958128,finde 12/12
+C_propuesta,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Handicap: Al-Ettifaq +1.5,1.7,0.5902623930960018,0.5903,0.6632,0.0,-1.0,,entre semana
+C_propuesta,2026-12-15,Al Bukayriyah - Jeddah Club,Goles de Jeddah Club: mas de 0.5,1.57,0.6270182629564999,0.627,0.6657,0.0,-1.0,-0.02995037220843655,entre semana
+C_propuesta,2026-12-15,Al-Ahli Jeddah - Al-Ettifaq,Goles de Al-Ettifaq: mas de 0.5,1.55,0.6309116457524845,0.6309,0.6705999999999999,1.0,0.55,-0.03700495049504948,entre semana
+C_propuesta,2026-12-15,Wadi Degla - Ceramica Cleopatra,Handicap: Wadi Degla +0.5,1.55,0.6260156935059379,0.626,0.7104,1.0,0.55,-0.2644067796610169,entre semana
+C_propuesta,2026-12-15,Wadi Degla - Ceramica Cleopatra,Corners del partido: menos de 9.5,1.53,0.6219908513638188,0.622,0.7125,1.0,0.53,-0.06716836734693865,entre semana
+C_propuesta,2026-12-16,Al Okhdood - Al Jeel,Handicap: Al Jeel +1,1.65,0.7117574137176838,0.7118,0.7421,1.0,0.6499999999999999,,entre semana
+C_propuesta,2026-12-16,Al-Fateh - Al Kholood,Goles de Al-Fateh: menos de 1.5,1.73,0.5966415275161098,0.5828253275213987,0.5828253275213987,1.0,0.73,0.019464285714285712,entre semana
+C_propuesta,2026-12-16,El Mokawloon - Future FC,Handicap: El Mokawloon +0,1.7,0.5826297320524941,0.5826,0.6608,0.0,-1.0,,entre semana
+C_propuesta,2026-12-16,El Mokawloon - Future FC,Empate no va: El Mokawloon,1.73,0.5701384029171411,0.5701,0.6608,0.0,-1.0,,entre semana
+C_propuesta,2026-12-16,Al-Fayha - Al-Nassr,Handicap: Al-Fayha +2,1.55,0.6245901823054936,0.6246,0.7693,0.5,0.0,,entre semana
+C_propuesta,2026-12-16,AL Masry - Ghazl El Mehalla,Handicap: Ghazl El Mehalla +1,1.55,0.6214831778945236,0.6215,0.7435,1.0,0.55,,entre semana
+C_propuesta,2026-12-17,FC Nordsjaelland - KuPS,Corners de KuPS: mas de 1.5,1.62,,0.6423342399017897,0.6423342399017897,0.0,-1.0,,entre semana
+C_propuesta,2026-12-17,Gent - Brann,Handicap: Brann +0.5,1.83,0.5558488394148379,0.5558,0.641,0.0,-1.0,-0.20048543689320386,entre semana
+C_propuesta,2026-12-17,Atalanta - Mjallby AIF,Corners de Atalanta: mas de 5.5,1.67,,0.5987,0.6250234742917281,1.0,0.6699999999999999,,entre semana
+C_propuesta,2026-12-17,FK Crvena Zvezda - Trabzonspor,Handicap: Trabzonspor +0.5,1.8,0.5519782012814124,0.552,0.6532,0.0,-1.0,-0.22272727272727266,entre semana
+C_propuesta,2026-12-17,Twente - Kairat Almaty,Goles de Twente: menos de 3.5,1.5,0.6587190787250193,0.6587,0.6915018853049052,1.0,0.5,-0.03284671532846717,entre semana
+C_propuesta,2026-12-17,Al Riyadh - Al-Ittihad FC,Handicap: Al Riyadh +1.5,1.58,0.6245901823054936,0.6246,0.663,0.0,-1.0,,entre semana
+C_propuesta,2026-12-17,SC Braga - Egnatia Rrogozhinë,Corners del partido: mas de 8.5,1.67,0.5891152379885477,0.5891,0.617575,1.0,0.6699999999999999,-0.029069767441860406,entre semana
+C_propuesta,2026-12-17,Inter Club d'Escaldes - Aarhus,Handicap: Inter Club d'Escaldes +2,1.52,0.6407781248562368,0.6408,0.7435,1.0,0.52,,entre semana
+C_propuesta,2026-12-17,SC Braga - Egnatia Rrogozhinë,Handicap: Egnatia Rrogozhinë +2.5,1.52,0.6388438330366908,0.6388,0.7477,1.0,0.52,,entre semana
+C_propuesta,2026-12-17,Monaco - Lincoln Red Imps FC,Corners de Monaco: menos de 8.5,1.73,,0.5611,0.637054499163633,0.0,-1.0,,entre semana
+C_propuesta,2026-12-17,FK Jablonec - FC Iberia 1999,Handicap: FC Iberia 1999 +2,1.5,0.6420404838728335,0.642,0.7892,1.0,0.5,,entre semana
+C_propuesta,2026-12-17,Panathinaikos - Brighton,Handicap: Panathinaikos +1,1.55,0.619142626360905,0.6191,0.7181,1.0,0.55,,entre semana
+C_propuesta,2026-12-17,FC Lugano - St. Truiden,Handicap: St. Truiden +0.5,1.62,0.5919833402007065,0.592,0.6202,0.0,-1.0,-0.2482352941176471,entre semana
+C_propuesta,2026-12-17,Borac Banja Luka - Riga,Goles de Riga: menos de 1.5,1.5,0.6388438330366908,0.6388,0.6713314906883816,0.0,-1.0,-0.054744525547445466,entre semana
+C_propuesta,2026-12-17,FK Jablonec - FC Iberia 1999,Goles de FK Jablonec: menos de 2.5,1.57,0.6062795000109508,0.6063,0.6973540160298047,1.0,0.5700000000000001,-0.05800000000000005,entre semana
+C_propuesta,2026-12-17,Universitatea Craiova - FC Copenhagen,Handicap: Universitatea Craiova +0,1.7,0.5579076382535937,0.5579,0.628,0.0,-1.0,,entre semana
+C_propuesta,2026-12-17,Twente - Kairat Almaty,Handicap: Kairat Almaty +2.5,1.7,0.5576400690232794,0.5576,0.6638,1.0,0.7,,entre semana
+C_propuesta,2026-12-17,Ajax - Getafe,Handicap: Getafe +1.5,1.6,0.5919833402007065,0.592,0.6754,1.0,0.6000000000000001,,entre semana
+C_propuesta,2026-12-17,CSKA Sofia - FC Thun,Handicap: FC Thun +1.5,1.52,0.6229250249294243,0.6229,0.76,0.0,-1.0,,entre semana
+C_propuesta,2026-12-17,Universitatea Craiova - FC Copenhagen,Empate no va: Universitatea Craiova,1.67,0.558652103306051,0.5587,0.628,0.0,-1.0,,entre semana
+C_propuesta,2026-12-19,68 Aksaray Belediyespor - Menemen FK,Handicap: Menemen FK +1,1.92,0.5962119000348176,0.5962,0.6526,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-18,Lecce - Inter,Corners de Lecce: mas de 2.5,1.62,,0.6493,0.6946543824210475,1.0,0.6200000000000001,,entre semana
+C_propuesta,2026-12-18,Amed - Göztepe,Handicap: Amed +0,1.68,0.6006156016352759,0.6006,0.6247,1.0,0.6799999999999999,,entre semana
+C_propuesta,2026-12-18,Al Khaleej Saihat - Al Diriyah,Corners de Al Khaleej Saihat: mas de 4.5,1.8,0.554107007628927,0.5541,0.6217146384751909,0.0,-1.0,-0.013368983957219305,entre semana
+C_propuesta,2026-12-18,Frosinone - Lazio,Corners del partido: mas de 10.5,1.73,0.5710842272467576,0.5711,0.5808,0.0,-1.0,-0.021007751937984542,entre semana
+C_propuesta,2026-12-18,Telstar - Willem II,Goles de Willem II: mas de 0.5,1.5,0.6557811563366729,0.6558,0.6938639005255468,0.0,-1.0,-0.028368794326241176,entre semana
+C_propuesta,2026-12-18,Amed - Göztepe,Empate no va: Amed,1.62,0.5997356068306607,0.5997,0.6247,1.0,0.6200000000000001,,entre semana
+C_propuesta,2026-12-18,Telstar - Willem II,Handicap: Willem II +1,1.7,0.5674190136701731,0.5674,0.6033,0.0,-1.0,,entre semana
+C_propuesta,2026-12-18,Al Taawon - Al-Faisaly FC,Corners de Al-Faisaly FC: menos de 4.5,1.67,0.5772315891322957,0.5772,0.6228217453153265,0.0,-1.0,-0.05013227513227514,entre semana
+C_propuesta,2026-12-18,Lecce - Inter,Handicap: Lecce +2,1.62,0.5904385327151415,0.5904,0.7128,0.0,-1.0,,entre semana
+C_propuesta,2026-12-18,Al Khaleej Saihat - Al Diriyah,Corners de Al Diriyah: menos de 5.5,1.67,0.5688231453873898,0.5688,0.6330154056162248,0.0,-1.0,-0.06284574468085102,entre semana
+C_propuesta,2026-12-18,Bayern München - Werder Bremen,Resultado 1er tiempo: Bayern München,1.67,0.5657819648487517,0.5658,0.6114,,,,entre semana
+C_propuesta,2026-12-19,Konyaspor - Eyüpspor,Corners de Eyüpspor: mas de 2.5,1.67,0.5627951323199031,0.5628,0.6591468528740564,0.0,-1.0,-0.07026385224274412,finde 19/12
+C_propuesta,2026-12-19,Trofense - Guimaraes B,Handicap: Trofense +0.5,1.85,0.5541130554219893,0.5541,0.6347,1.0,0.8500000000000001,-0.20714285714285707,finde 19/12
+C_propuesta,2026-12-20,Adana Demirspor - Arnavutköy Belediyespor,Handicap: Arnavutköy Belediyespor +0.5,1.85,0.5514627627080394,0.5515,0.5552,1.0,0.8500000000000001,-0.16070287539936112,finde 19/12
+C_propuesta,2026-12-19,Cercle Brugge - Zulte Waregem,Goles del partido: mas de 2.5,1.73,0.5804807958918111,0.5805,0.6054159033215133,1.0,0.73,-0.0020906801007557485,finde 19/12
+C_propuesta,2026-12-19,Brentford - Newcastle,Corners del partido: menos de 10.5,1.8,0.5504946197300834,0.5505,0.6099,0.0,-1.0,-0.015625000000000222,finde 19/12
+C_propuesta,2026-12-19,RB Leipzig - Borussia Dortmund,Goles de RB Leipzig: menos de 2.5,1.67,0.5928310130693394,0.5928,0.6317469446772233,1.0,0.6699999999999999,-0.018140703517588008,finde 19/12
+C_propuesta,2026-12-19,Arouca - Casa Pia,Handicap: Casa Pia +0.5,1.72,0.5711438967281031,0.5711,0.6142,1.0,0.72,-0.24432786885245894,finde 19/12
+C_propuesta,2026-12-19,Sassuolo - Parma,Goles de Parma: mas de 0.5,1.5,0.6546293933102065,0.6546,0.6931,1.0,0.5,-0.030878859857482066,finde 19/12
+C_propuesta,2026-12-19,AS Roma - Juventus,Handicap: AS Roma +0,1.52,0.6426182318785888,0.6426,0.7092,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-20,Gençlerbirliği S.K. - Çorum FK,Handicap: Gençlerbirliği S.K. +0.5,1.5,0.6494159208086738,0.6494,0.7117,1.0,0.5,-0.2575250836120402,finde 19/12
+C_propuesta,2026-12-19,Sevilla - Racing Santander,Handicap: Racing Santander +1.5,1.75,0.556426490518284,0.5564,0.6713,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-19,Brentford - Newcastle,Handicap: Brentford +0,1.5,0.6474689307782497,0.6475,0.6885,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-19,AC Milan - Como,Handicap: AC Milan +0.5,1.5,0.6457036421746616,0.6457,0.7076,1.0,0.5,-0.24754098360655719,finde 19/12
+C_propuesta,2026-12-19,Lommel United - RAAL La Louvière,Goles de RAAL La Louvière: menos de 1.5,1.57,0.6153697945657672,0.6154,0.6749878773379943,0.0,-1.0,-0.04400990099009916,finde 19/12
+C_propuesta,2026-12-19,Charleroi - Genk,Handicap: Charleroi +0,1.7,0.5674190136701731,0.5674,0.676,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-19,Manchester City - Hull City,Handicap: Hull City +2.5,1.52,0.6343483589381569,0.6343,0.6685,1.0,0.52,,finde 19/12
+C_propuesta,2026-12-19,AS Roma - Juventus,Empate no va: AS Roma,1.5,0.6400247284049158,0.64,0.7092,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-19,Alverca - GIL Vicente,Handicap: GIL Vicente +0.5,1.6,0.5998248559178359,0.5998,0.6326,1.0,0.6000000000000001,-0.27224080267558526,finde 19/12
+C_propuesta,2026-12-19,Sassuolo - Parma,Handicap: Parma +1,1.55,0.6174640077113115,0.6175,0.7488,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-19,Barcelona - Real Sociedad,Corners de Real Sociedad: mas de 2.5,1.62,0.5903613037699706,0.5904,0.6598228111717239,1.0,0.6200000000000001,-0.057454545454545425,finde 19/12
+C_propuesta,2026-12-19,Valencia - Espanyol,Handicap: Espanyol +0.5,1.68,0.56930461054552,0.5693,0.6523,1.0,0.6799999999999999,-0.26431372549019616,finde 19/12
+C_propuesta,2026-12-19,Charleroi - Genk,Empate no va: Charleroi,1.67,0.5680887906792333,0.5681,0.676,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-19,Sevilla - Racing Santander,Goles de Sevilla: menos de 2.5,1.67,0.5673360537405466,0.5673,0.6464044640125115,0.0,-1.0,-0.05849489795918361,finde 19/12
+C_propuesta,2026-12-19,FC Augsburg - SC Paderborn 07,Handicap: SC Paderborn 07 +1.5,1.62,0.5748554509775182,0.5749,0.6834,1.0,0.6200000000000001,,finde 19/12
+C_propuesta,2026-12-19,Beyoğlu Yeni Çarşı - Adana 01 FK,Empate no va: Beyoğlu Yeni Çarşı,1.53,0.6000365424972501,0.6,0.7236,0.5,0.0,,finde 19/12
+C_propuesta,2026-12-20,Estrela - Maritimo,Corners del partido: mas de 8.5,1.8,0.5659914967294862,0.566,0.5846,0.0,-1.0,0.008376963350785305,finde 19/12
+C_propuesta,2026-12-20,Union Berlin - 1899 Hoffenheim,Corners de Union Berlin: mas de 3.5,1.67,,0.6071,0.6125937781454683,1.0,0.6699999999999999,,finde 19/12
+C_propuesta,2026-12-20,Pacos Ferreira - Vianense,Handicap: Vianense +0.5,1.6,0.6243166369445395,0.6243,0.6577,0.0,-1.0,-0.23549488054607504,finde 19/12
+C_propuesta,2026-12-20,Venezia - Monza,Handicap: Venezia +0,1.78,0.5591523099899881,0.5592,0.6383,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-20,Atalanta - Napoli,Corners de Napoli: menos de 5.5,1.67,,0.5957,0.6291793182313222,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-20,St. Truiden - Kortrijk,Corners de Kortrijk: menos de 3.5,1.8,0.5517485216704144,0.5517,0.6259497231921427,0.0,-1.0,-0.01774193548387104,finde 19/12
+C_propuesta,2026-12-20,Deportivo La Coruna - Real Madrid,Handicap: Deportivo La Coruna +2.5,1.6,0.6071984802763677,0.6072,0.7415,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-20,Fiorentina - Bologna,Handicap: Bologna +0.5,1.75,0.5533842967821847,0.5534,0.6966,1.0,0.75,-0.2499999999999999,finde 19/12
+C_propuesta,2026-12-20,NEC Nijmegen - ADO Den Haag,Handicap: ADO Den Haag +1.5,1.68,0.5748554509775182,0.5749,0.6928,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-20,Atalanta - Napoli,Corners de Atalanta: menos de 5.5,1.67,,0.5782,0.6202996786429249,1.0,0.6699999999999999,,finde 19/12
+C_propuesta,2026-12-20,Alaves - Elche,Handicap: Elche +1,1.55,0.6211119675346252,0.6211,0.6879,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-20,Brighton - Ipswich,Handicap: Ipswich +2,1.58,0.6050526745474969,0.6051,0.7429,0.0,-1.0,,finde 19/12
+C_propuesta,2026-12-20,Samsunspor - Gaziantep FK,Handicap: Samsunspor +0,1.52,0.6277726872112473,0.6278,0.659,0.5,0.0,,finde 19/12
+C_propuesta,2026-12-20,Nacional - Moreirense,Corners del partido: menos de 9.5,1.73,0.5507536759128064,0.5508,0.6185,1.0,0.73,-0.055118733509234796,finde 19/12
+C_propuesta,2026-12-20,Rayo Vallecano - Malaga,Handicap: Malaga +1.5,1.6,0.5940935281599616,0.5941,0.678,1.0,0.6000000000000001,,finde 19/12
+C_propuesta,2026-12-20,Union St. Gilloise - Club Brugge KV,Handicap: Club Brugge KV +0.5,1.7,0.5581608177512294,0.5582,0.608,1.0,0.7,-0.24444444444444446,finde 19/12
+C_propuesta,2026-12-20,GO Ahead Eagles - Ajax,Handicap: GO Ahead Eagles +1.5,1.62,0.5804807958918111,0.5805,0.7103,1.0,0.6200000000000001,,finde 19/12
+C_propuesta,2026-12-20,Nottingham Forest - Everton,Handicap: Everton +0.5,1.6,0.5831153137388781,0.5831,0.6381,0.0,-1.0,-0.28421052631578947,finde 19/12
+C_propuesta,2026-12-20,Arsenal - Manchester United,Goles de Arsenal: menos de 2.5,1.67,0.5540849583117419,0.5541,0.7016969239826331,0.0,-1.0,-0.07935897435897432,finde 19/12
+C_propuesta,2026-12-20,Brighton - Ipswich,Goles de Brighton: menos de 2.5,1.67,0.5502395499815795,0.5502,0.631852876636682,0.0,-1.0,-0.08557840616966594,finde 19/12
+C_propuesta,2026-12-20,Sakaryaspor - Fethiyespor,Goles del partido: mas de 2.5,1.57,0.6391822578485703,0.6392,0.6611549331389558,0.0,-1.0,-0.01924433249370272,finde 19/12
+C_propuesta,2026-12-27,Coventry - Chelsea,Handicap: Coventry +1.5,1.52,0.6557811563366729,0.6558,0.6734,,,,finde 26/12
+C_propuesta,2026-12-26,Newcastle - Manchester City,Handicap: Newcastle +1,1.57,0.6277726872112473,0.6278,0.6787,0.5,0.0,,finde 26/12
+C_propuesta,2026-12-24,Al Ittihad - Masr,Handicap: Al Ittihad +0.5,1.55,0.6260156935059379,0.626,0.701,1.0,0.55,-0.2689716312056737,entre semana
+C_propuesta,2026-12-26,Ipswich - Brentford,Handicap: Ipswich +1,1.7,0.5544094775275803,0.5544,0.6217,1.0,0.7,,finde 26/12
+C_propuesta,2026-12-26,Tottenham - Bournemouth,Handicap: Bournemouth +0.5,1.65,0.5711438967281031,0.5711,0.6334,0.0,-1.0,-0.2607142857142859,finde 26/12
+C_propuesta,2026-12-26,Hull City - Liverpool,Handicap: Hull City +1.5,1.55,0.6019391297060434,0.6019,0.6751,1.0,0.55,,finde 26/12
+C_propuesta,2026-12-27,KV Mechelen - Zulte Waregem,Handicap: Zulte Waregem -0,1.72,0.5674190136701731,0.5674,0.5878,,,,finde 26/12
+C_propuesta,2026-12-27,Enppi - National Bank of Egypt,Handicap: Enppi +0.5,1.55,0.6394941339896194,0.6395,0.6918,,,,finde 26/12
+C_propuesta,2026-12-27,Crystal Palace - Arsenal,Goles de Arsenal: menos de 2.5,1.53,0.6222073841057114,0.6222,0.6991989192210938,,,,finde 26/12
+C_propuesta,2026-12-27,Crystal Palace - Arsenal,Handicap: Crystal Palace +1.5,1.72,0.5533842967821847,0.5534,0.6902,,,,finde 26/12
+C_propuesta,2026-12-28,Maritimo - SC Braga,Handicap: Maritimo +1,1.82,0.5625257975635176,0.5625,0.6749,,,,finde 26/12
+C_propuesta,2026-12-28,Maritimo - SC Braga,Handicap: Maritimo +1.5,1.5,0.6806496545369675,0.6806,0.7441,,,,finde 26/12
+C_propuesta,2026-12-28,El Gouna FC - Ghazl El Mehalla,Handicap: El Gouna FC +0.5,1.5,0.6577137693451804,0.6577,0.7233,,,,finde 26/12
+C_propuesta,2026-12-28,GIL Vicente - Arouca,Goles de GIL Vicente: menos de 1.5,1.65,0.5837432498714548,0.5837,0.6330183991860266,,,,finde 26/12

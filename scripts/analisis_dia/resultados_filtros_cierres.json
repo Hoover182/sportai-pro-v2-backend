@@ -1,0 +1,123 @@
+{
+ "todo": {
+  "picks": 115,
+  "dias": 19,
+  "picks_por_dia": 6.1,
+  "acierto": 0.47,
+  "unidades": -9.16,
+  "roi": -0.08,
+  "roi_ic90": [
+   -0.216,
+   0.043
+  ],
+  "ventaja_media_vs_pinnacle": 0.034
+ },
+ "por_mercado": {
+  "Double Chance": {
+   "picks": 14,
+   "dias": 9,
+   "picks_por_dia": 1.6,
+   "acierto": 0.429,
+   "unidades": -2.61,
+   "roi": -0.186,
+   "roi_ic90": [
+    -0.572,
+    0.222
+   ],
+   "ventaja_media_vs_pinnacle": 0.0487
+  },
+  "Goals Over/Under": {
+   "picks": 73,
+   "dias": 18,
+   "picks_por_dia": 4.1,
+   "acierto": 0.466,
+   "unidades": -3.32,
+   "roi": -0.045,
+   "roi_ic90": [
+    -0.287,
+    0.165
+   ],
+   "ventaja_media_vs_pinnacle": 0.0359
+  },
+  "Match Winner": {
+   "picks": 28,
+   "dias": 13,
+   "picks_por_dia": 2.2,
+   "acierto": 0.5,
+   "unidades": -3.23,
+   "roi": -0.115,
+   "roi_ic90": [
+    -0.356,
+    0.18
+   ],
+   "ventaja_media_vs_pinnacle": 0.0219
+  }
+ },
+ "por_semana": {
+  "2026-11-23": {
+   "picks": 8,
+   "dias": 1,
+   "picks_por_dia": 8.0,
+   "acierto": 0.5,
+   "unidades": -0.1,
+   "roi": -0.012,
+   "roi_ic90": [
+    -0.012,
+    -0.012
+   ],
+   "ventaja_media_vs_pinnacle": 0.0178
+  },
+  "2026-11-30": {
+   "picks": 53,
+   "dias": 7,
+   "picks_por_dia": 7.6,
+   "acierto": 0.415,
+   "unidades": -9.77,
+   "roi": -0.184,
+   "roi_ic90": [
+    -0.458,
+    -0.002
+   ],
+   "ventaja_media_vs_pinnacle": 0.0499
+  },
+  "2026-12-07": {
+   "picks": 44,
+   "dias": 7,
+   "picks_por_dia": 6.3,
+   "acierto": 0.5,
+   "unidades": -1.01,
+   "roi": -0.023,
+   "roi_ic90": [
+    -0.235,
+    0.095
+   ],
+   "ventaja_media_vs_pinnacle": 0.0205
+  },
+  "2026-12-14": {
+   "picks": 4,
+   "dias": 2,
+   "picks_por_dia": 2.0,
+   "acierto": 0.0,
+   "unidades": -3.0,
+   "roi": -0.75,
+   "roi_ic90": [
+    -1.0,
+    -0.5
+   ],
+   "ventaja_media_vs_pinnacle": 0.0047
+  },
+  "2026-12-21": {
+   "picks": 6,
+   "dias": 2,
+   "picks_por_dia": 3.0,
+   "acierto": 1.0,
+   "unidades": 4.72,
+   "roi": 0.787,
+   "roi_ic90": [
+    0.763,
+    0.835
+   ],
+   "ventaja_media_vs_pinnacle": 0.0342
+  }
+ }
+}
