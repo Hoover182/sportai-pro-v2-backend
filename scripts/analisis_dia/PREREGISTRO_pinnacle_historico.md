@@ -65,3 +65,26 @@ Se commitea ANTES de bajar los datos y de mirar un solo resultado. Solo análisi
 
 - No se cambian ligas, temporadas, rangos ni umbrales después de ver resultados.
 - No se publica nada ni se recomienda apostar.
+
+## Datos usados (27/12, antes de correr)
+
+- football-data.co.uk está bloqueado por el proveedor de internet ("CONTENIDO BLOQUEADO"). Hoover eligió una copia de GitHub.
+- **Copia principal:** Char2mant/futbol-veri-aynasi, 72 archivos.
+- **Control:** oguzkazankaya/mactahmin-data, 42 archivos en común. 14.440 partidos cruzados y 140.422 valores comparados.
+  - 2021-22 a 2025-26: 0 diferencias.
+  - Las 1.074 diferencias son todas de 2026-27, en cuotas previas que se vuelven a bajar. Esa temporada no tiene Pinnacle.
+- **Resultados:** Premier 2025-26, 334 de 334 iguales a nuestro historial.
+- **Pinnacle no está en todas las temporadas:**
+  - 2025-26 trae Pinnacle en ~1.800 de 3.997 partidos;
+  - 2026-27 no trae ninguno, así que no aporta filas (se descarta por falta de cuota, como dice el pre-registro).
+
+## Reporte de desarrollo (2021-22 a 2024-25, `resultados_pin_hist_desarrollo.json`)
+
+- **B365:** 16.357 partidos y solo **116 picks** (0,7 % de los partidos). Bet365 casi nunca paga más que el Pinnacle justo previo en estas ligas.
+  - Acierto 50 %, cuota media 1,95.
+  - **ROI −3,0 %**, IC 90 % [−19,3 %; +12,4 %].
+  - **CLV −0,1 %**, IC 90 % [−1,2 %; +1,1 %].
+  - Por temporada: 60, 42, 13 y 1 picks; cada vez hay menos.
+  - Por mercado: menos 2,5 (63 picks) ROI −14,8 %; más 2,5 (42 picks) +3,4 %; 1 y 2 suman 11 picks.
+- **AVG** (promedio de mercado): 13 picks, CLV −7,1 %.
+- **Lectura de desarrollo:** sin ventaja medible. El CLV queda centrado en 0.
