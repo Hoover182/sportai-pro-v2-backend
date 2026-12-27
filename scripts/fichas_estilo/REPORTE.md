@@ -1,5 +1,16 @@
 # Fichas de estilo de juego por equipo (27/12/2026, rama feat/fichas-estilo)
 
+**Actualización 27/12, cruce de estilos y últimos 5 partidos:**
+- Cada ficha suma ahora cómo jugó el equipo en sus últimos 5 partidos: posesión, pases, remates y goles.
+- **Probé con backtest si ese estilo reciente mejora las probabilidades. No mejora.**
+  - Pre-registro `PREREGISTRO_estilo_reciente.md` en feat/tiros-prereg (3e34d5e), resultado en bbad2dd.
+  - Muestra: más de 5.000 partidos de 2026.
+  - Remates: sin efecto. Goles: sin efecto. Córners: empeora.
+- **Cruce contra un rival de mucha posesión:**
+  - El ajuste que ya pasó su backtest (posesión del rival en sus últimos 10 partidos) ya hace que un rival que tiene la pelota baje los remates, goles y córners del otro equipo.
+  - El choque de los dos estilos (uno domina y el otro cede) se probó el 20/12 y tampoco mejoró.
+- Ningún pick cambia.
+
 **Resultado:**
 - **1.050 equipos tienen ficha** de estilo. **545 son completas**: tienen remates, córners, tarjetas y posesión.
 - **505 tienen ficha incompleta**, casi todos de ligas chicas donde api-football no trae estadísticas.
@@ -21,7 +32,7 @@ No va a la app ni a main sin el sí de Hoover.
   - formación más usada;
   - goles por tiempo;
   - local y visitante por separado (puntos por partido, goles, remates, posesión);
-  - forma de los últimos 5.
+  - forma de los últimos 5, con su posesión, pases, remates y goles.
 - **Etiquetas:** las pone el sistema comparando al equipo con la media de **su liga**.
   - Un rasgo cuenta si se aparta un 15 % o más; en posesión, si está en 55 % o más, o en 45 % o menos.
   - Ejemplos: "tiene la pelota", "remata mucho", "defensa sólida", "juega duro", "remata mucho de afuera", "mete más en el 2.º tiempo".

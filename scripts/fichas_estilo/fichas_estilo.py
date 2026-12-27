@@ -99,6 +99,9 @@ def ficha_equipo(g: pd.DataFrame) -> dict:
         r[f"{cond}_remates_fav"], _ = media(c.remates_fav) if len(c) >= MIN_STAT else (None, 0)
         r[f"{cond}_posesion"], _ = media(c.posesion_fav) if len(c) >= MIN_STAT else (None, 0)
     f5 = u.tail(5)
+    for k in ("posesion", "pases", "remates", "goles"):  # como jugo en los ultimos 5 (minimo 3 con dato)
+        x = f5[f"{k}_fav"].dropna()
+        r[f"{k}_ult5"] = round(float(x.mean()), 1) if len(x) >= 3 else None
     r["forma_5"] = "".join(f5.resultado)
     r["forma_5_goles"] = f"{int(f5.goles_fav.sum())}-{int(f5.goles_con.sum())}"
     fo = u.formacion.dropna()
@@ -117,7 +120,8 @@ def texto(r: dict) -> str:
            f"Córners {v('corners_fav')} / {v('corners_con')} · tarjetas {v('tarjetas_fav')} · posesión {v('posesion_fav', ' %')} · "
            f"formación {r['formacion'] or 's/d'} {('(' + r['formacion_veces'] + ')') if r['formacion_veces'] else ''}",
            f"Local: {r['local_partidos']} PJ, {v('local_puntos_pp')} pts/PJ · Visitante: {r['visitante_partidos']} PJ, "
-           f"{v('visitante_puntos_pp')} pts/PJ · Forma (últ. 5): {r['forma_5']} ({r['forma_5_goles']})"]
+           f"{v('visitante_puntos_pp')} pts/PJ · Forma (últ. 5): {r['forma_5']} ({r['forma_5_goles']})",
+           f"Últimos 5: posesión {v('posesion_ult5', ' %')} · pases {v('pases_ult5')} · remates {v('remates_ult5')} · goles {v('goles_ult5')}"]
     if r["faltan"]:
         lin.append(f"Faltan datos de: {', '.join(r['faltan'])}")
     return "\n".join(lin)
