@@ -89,3 +89,24 @@ Todo de copias de GitHub de football-data.co.uk (bloqueado por el proveedor), ar
   - menor que 0: Argentina −5,2 % (284), Finlandia −1,3 %, Noruega −0,8 %, Suecia −0,4 %.
 - **BFE y B365:** sin filas en desarrollo.
 - Por criterio, pueden pasar en la prueba final solo las ligas con ROI de desarrollo > 0 y ≥ 30 picks: **MEX, DNK, USA, JPN, BRA**.
+
+## Prueba final (2024-2025, `resultados_pin_ligas_v2_final.json`), mirada una sola vez
+
+| Liga | Picks | ROI | IC 90 % | Veredicto |
+|---|---|---|---|---|
+| México | 47 | +0,6 % | [−22 %; +26 %] | no se demuestra |
+| Dinamarca | 30 | +24 % | [−5 %; +51 %] | no se demuestra |
+| MLS | 115 | −9,0 % | [−22 %; +4 %] | no se demuestra |
+| Japón | 59 | −12,4 % | [−32 %; +5 %] | no se demuestra |
+| Brasil | 72 | +8,6 % | [−12 %; +30 %] | no se demuestra |
+| Argentina | 167 | +3,0 % | [−10 %; +16 %] | no elegible (desarrollo < 0) |
+| Suecia | 53 | +28,7 % | [+7 %; +49 %] | no elegible (desarrollo −0,4 %): no replica |
+| Noruega | 36 | −4,9 % | [−31 %; +23 %] | no elegible |
+| Finlandia | 18 | +50 % | — | menos de 30 picks |
+| **Total MAX** | **597** | **+3,9 %** | **[−2,6 %; +10,4 %]** | informativo |
+
+- **Ninguna liga pasa.** Suecia es la única con IC > 0 en la prueba final, pero no replica: en desarrollo dio −0,4 % con 345 picks. Es el tipo de resultado que el criterio frena.
+- **El total de las 9 ligas con la mejor cuota da lo mismo en desarrollo y en final:** +3,2 % [+0,5; +5,9] y +3,9 % [−2,6; +10,4]. Cuando alguna casa paga más que el Pinnacle justo, se gana más o menos lo que dice la ventaja (~3 %). Pero es la mejor cuota de muchas casas, no Betano.
+- **Betfair Exchange (con 2 % de comisión) pierde:** 388 picks, ROI −10 %, IC [−19 %; −2,5 %]. Es secundario. Una sola casa "más dura" con ventaja chica no alcanza.
+- **Bet365 (2025):** 41 picks, ROI 0 %. No alcanza.
+- **Qué falta para usarlo:** ver si Betano en estas ligas se parece a MAX (paga sobre Pinnacle ~18 % de las veces) o a Bet365/Betfair (2-10 %). Eso solo sale de nuestros datos desde el 14/12. No se mete nada al sistema.
