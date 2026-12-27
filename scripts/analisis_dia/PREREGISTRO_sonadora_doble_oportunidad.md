@@ -65,9 +65,9 @@ Muestra: 555 partidos con Betano y Pinnacle, 21 días (del 29/11 al 24/12). 18 d
 
 - **Criterio:** EV(DO) − EV(MIX) pareado por día = −5,0 %, IC 90 % [−10,6 %; −0,7 %]. **DO NO es mejor que MIX. Es peor, y el intervalo no cruza el 0.**
 - **Los dos tipos tienen EV negativo:** la soñadora pierde plata en promedio. La de DO pierde más (~17 % de lo apostado contra ~12 %).
-- **Por qué:** al elegir las dobles más probables, las piernas quedan en 1,20-1,37. Ahí el margen de Betano pesa más por pierna, y en 6 piernas se multiplica.
+- **Por qué:** al elegir las dobles más probables, las piernas quedan en 1,20-1,37. Contra Pinnacle, cada una de esas piernas cuesta ~3,0 %; las piernas elegidas en MIX (≥ 1,50) cuestan ~2,1 %. En 6 piernas eso se multiplica: 0,970⁶ ≈ 0,83 contra 0,979⁶ ≈ 0,88.
 - **El ROI observado de DO (+59 %) es suerte:** acertó 7 de 18 con 3,5 esperadas. Con 18 soñadoras, el ROI observado no dice nada (ver criterio).
-- **Margen medio de Betano por pierna:** DO 4,9 %, 1X2 5,9 %, goles 6,1 %.
+- **Costo medio contra Pinnacle de todas las piernas candidatas** (1 − p·cuota): DO 4,9 %, 1X2 5,9 %, goles 6,1 %. Las elegidas cuestan menos que el promedio.
 - **Historial por mercado (F7):** doble oportunidad en **ALERTA**. Lleva 7 picks, 3 acertados (43 %) contra 70 % prometido; −2,30 u.
 - **MIX+F10** (todas las piernas con valor contra Pinnacle) es el único con EV positivo, pero sale pocas veces (6 de 21 días) y con cuotas muy altas. Con 6 soñadoras no se concluye nada.
 - **Limitación:** sin córners, tiros, jugadores ni ambos marcan (no hay Pinnacle directo ni corridas históricas del modelo).
