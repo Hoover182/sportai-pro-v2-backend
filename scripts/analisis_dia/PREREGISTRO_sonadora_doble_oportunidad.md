@@ -50,3 +50,24 @@ Este documento se commitea ANTES de escribir el script y de mirar un solo result
 
 - No se cambian tipos, rangos de cuota, la cantidad de piernas (6) ni la regla de armado después de ver resultados.
 - No se publica nada ni se recomienda apostar.
+
+## Resultado (27/12/2026, `bt_sonadora_do.py`; datos en `resultados_sonadora_do.json`)
+
+Muestra: 555 partidos con Betano y Pinnacle, 21 días (del 29/11 al 24/12). 18 días juntaron 6 piernas.
+
+| Tipo | Soñadoras | Acierto (esperado) | Cuota media (mediana) | Acierto por pierna (esperado) | Unidades a 0,1 u | ROI | EV medio [IC 90 %] |
+|---|---|---|---|---|---|---|---|
+| DO (1,20-4,00) | 18 | 7 = 38,9 % (19,3 %) | 8,77 (4,36) | 78,7 % (74,8 %) | +1,06 | +59 % | −16,9 % [−19,1; −14,8] |
+| MIX (1,50-4,00) | 18 | 1 = 5,6 % (6,8 %) | 13,08 (12,33) | 68,5 % (63,8 %) | −0,57 | −32 % | −11,9 % [−16,4; −6,0] |
+| DO-150 | 18 | 2 = 11,1 % (4,4 %) | 25,46 (17,61) | 61,1 % (58,6 %) | +1,46 | +81 % | −18,4 % [−23,0; −12,5] |
+| MIX+F10 | 6 | 0 (3,4 %) | 83,56 (31,77) | 44,4 % (55,4 %) | −0,60 | −100 % | +16,3 % [+6,0; +32,3] |
+| DO+F10 | 0 | — | — | — | — | — | Betano nunca pagó más que Pinnacle justo en 6 dobles de un mismo día |
+
+- **Criterio:** EV(DO) − EV(MIX) pareado por día = −5,0 %, IC 90 % [−10,6 %; −0,7 %]. **DO NO es mejor que MIX. Es peor, y el intervalo no cruza el 0.**
+- **Los dos tipos tienen EV negativo:** la soñadora pierde plata en promedio. La de DO pierde más (~17 % de lo apostado contra ~12 %).
+- **Por qué:** al elegir las dobles más probables, las piernas quedan en 1,20-1,37. Ahí el margen de Betano pesa más por pierna, y en 6 piernas se multiplica.
+- **El ROI observado de DO (+59 %) es suerte:** acertó 7 de 18 con 3,5 esperadas. Con 18 soñadoras, el ROI observado no dice nada (ver criterio).
+- **Margen medio de Betano por pierna:** DO 4,9 %, 1X2 5,9 %, goles 6,1 %.
+- **Historial por mercado (F7):** doble oportunidad en **ALERTA**. Lleva 7 picks, 3 acertados (43 %) contra 70 % prometido; −2,30 u.
+- **MIX+F10** (todas las piernas con valor contra Pinnacle) es el único con EV positivo, pero sale pocas veces (6 de 21 días) y con cuotas muy altas. Con 6 soñadoras no se concluye nada.
+- **Limitación:** sin córners, tiros, jugadores ni ambos marcan (no hay Pinnacle directo ni corridas históricas del modelo).

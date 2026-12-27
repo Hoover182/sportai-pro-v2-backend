@@ -1,0 +1,83 @@
+{
+ "partidos_con_piernas": 555,
+ "dias": 21,
+ "resultados_bajados_de_la_api": 4,
+ "margen_medio_betano_por_pierna": {
+  "1X2": 0.0591,
+  "DO": 0.0485,
+  "OU": 0.0609
+ },
+ "DO": {
+  "sonadoras": 18,
+  "acierto": 0.389,
+  "acierto_esperado": 0.193,
+  "cuota_media": 8.77,
+  "cuota_mediana": 4.36,
+  "acierto_pierna": 0.787,
+  "acierto_pierna_esperado": 0.748,
+  "unidades": 1.06,
+  "roi": 0.588,
+  "ev_medio": -0.1688,
+  "ev_ic90": [
+   -0.1914,
+   -0.1477
+  ]
+ },
+ "MIX": {
+  "sonadoras": 18,
+  "acierto": 0.056,
+  "acierto_esperado": 0.068,
+  "cuota_media": 13.08,
+  "cuota_mediana": 12.33,
+  "acierto_pierna": 0.685,
+  "acierto_pierna_esperado": 0.638,
+  "unidades": -0.57,
+  "roi": -0.319,
+  "ev_medio": -0.1185,
+  "ev_ic90": [
+   -0.1643,
+   -0.0598
+  ]
+ },
+ "DO-150": {
+  "sonadoras": 18,
+  "acierto": 0.111,
+  "acierto_esperado": 0.044,
+  "cuota_media": 25.46,
+  "cuota_mediana": 17.61,
+  "acierto_pierna": 0.611,
+  "acierto_pierna_esperado": 0.586,
+  "unidades": 1.46,
+  "roi": 0.814,
+  "ev_medio": -0.184,
+  "ev_ic90": [
+   -0.2296,
+   -0.1245
+  ]
+ },
+ "MIX+F10": {
+  "sonadoras": 6,
+  "acierto": 0.0,
+  "acierto_esperado": 0.034,
+  "cuota_media": 83.56,
+  "cuota_mediana": 31.77,
+  "acierto_pierna": 0.444,
+  "acierto_pierna_esperado": 0.554,
+  "unidades": -0.6,
+  "roi": -1.0,
+  "ev_medio": 0.1632,
+  "ev_ic90": [
+   0.06,
+   0.3232
+  ]
+ },
+ "DO_menos_MIX": {
+  "dias_pareados": 18,
+  "dif_ev_media": -0.0503,
+  "ic90": [
+   -0.1057,
+   -0.0069
+  ]
+ },
+ "DO_mejor_que_MIX": false
+}
