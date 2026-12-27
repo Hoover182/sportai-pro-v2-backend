@@ -1,0 +1,239 @@
+{
+ "fase": "desarrollo",
+ "anios": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "MAX": {
+  "ARG": {
+   "partidos": 1662,
+   "picks": 284,
+   "pct": 0.171,
+   "acierto": 0.479,
+   "cuota": 1.99,
+   "ventaja": 0.0335,
+   "roi": -0.0518,
+   "roi_ic90": [
+    -0.1497,
+    0.0465
+   ],
+   "u": -14.7
+  },
+  "MEX": {
+   "partidos": 1019,
+   "picks": 165,
+   "pct": 0.162,
+   "acierto": 0.57,
+   "cuota": 1.95,
+   "ventaja": 0.0326,
+   "roi": 0.0966,
+   "roi_ic90": [
+    -0.0258,
+    0.2165
+   ],
+   "u": 15.9
+  },
+  "BRA": {
+   "partidos": 3038,
+   "picks": 563,
+   "pct": 0.185,
+   "acierto": 0.545,
+   "cuota": 1.91,
+   "ventaja": 0.0268,
+   "roi": 0.0305,
+   "roi_ic90": [
+    -0.0377,
+    0.0983
+   ],
+   "u": 17.2
+  },
+  "DNK": {
+   "partidos": 1772,
+   "picks": 329,
+   "pct": 0.186,
+   "acierto": 0.571,
+   "cuota": 1.95,
+   "ventaja": 0.0246,
+   "roi": 0.0934,
+   "roi_ic90": [
+    0.0082,
+    0.1802
+   ],
+   "u": 30.7
+  },
+  "FIN": {
+   "partidos": 1402,
+   "picks": 185,
+   "pct": 0.132,
+   "acierto": 0.524,
+   "cuota": 1.93,
+   "ventaja": 0.0261,
+   "roi": -0.0125,
+   "roi_ic90": [
+    -0.1196,
+    0.1008
+   ],
+   "u": -2.3
+  },
+  "JPN": {
+   "partidos": 2533,
+   "picks": 445,
+   "pct": 0.176,
+   "acierto": 0.542,
+   "cuota": 1.97,
+   "ventaja": 0.027,
+   "roi": 0.0506,
+   "roi_ic90": [
+    -0.0267,
+    0.1251
+   ],
+   "u": 22.5
+  },
+  "NOR": {
+   "partidos": 1931,
+   "picks": 364,
+   "pct": 0.189,
+   "acierto": 0.522,
+   "cuota": 1.94,
+   "ventaja": 0.0251,
+   "roi": -0.0081,
+   "roi_ic90": [
+    -0.0955,
+    0.075
+   ],
+   "u": -3.0
+  },
+  "SWE": {
+   "partidos": 1934,
+   "picks": 345,
+   "pct": 0.178,
+   "acierto": 0.528,
+   "cuota": 1.91,
+   "ventaja": 0.0241,
+   "roi": -0.0042,
+   "roi_ic90": [
+    -0.0887,
+    0.0796
+   ],
+   "u": -1.4
+  },
+  "USA": {
+   "partidos": 3382,
+   "picks": 777,
+   "pct": 0.23,
+   "acierto": 0.559,
+   "cuota": 1.91,
+   "ventaja": 0.0339,
+   "roi": 0.0579,
+   "roi_ic90": [
+    -0.0022,
+    0.1154
+   ],
+   "u": 45.0
+  },
+  "TOTAL": {
+   "partidos": 18673,
+   "picks": 3457,
+   "pct": 0.185,
+   "acierto": 0.541,
+   "cuota": 1.93,
+   "ventaja": 0.0286,
+   "roi": 0.0318,
+   "roi_ic90": [
+    0.0049,
+    0.0592
+   ],
+   "u": 110.0
+  }
+ },
+ "BFE": {
+  "ARG": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "MEX": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "BRA": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "DNK": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "FIN": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "JPN": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "NOR": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "SWE": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "USA": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "TOTAL": {
+   "partidos": 0,
+   "picks": 0
+  }
+ },
+ "B365": {
+  "ARG": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "MEX": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "BRA": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "DNK": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "FIN": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "JPN": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "NOR": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "SWE": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "USA": {
+   "partidos": 0,
+   "picks": 0
+  },
+  "TOTAL": {
+   "partidos": 0,
+   "picks": 0
+  }
+ }
+}

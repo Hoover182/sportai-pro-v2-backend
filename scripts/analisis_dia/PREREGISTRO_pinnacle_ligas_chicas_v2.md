@@ -60,3 +60,32 @@ Todo de copias de GitHub de football-data.co.uk (bloqueado por el proveedor), ar
 
 - No se cambian ligas, temporadas, umbrales ni criterio después de ver resultados.
 - No se publica nada ni se recomienda apostar.
+
+## Datos conseguidos y verificados (27/12, antes de correr)
+
+| Liga | Temporadas con Pinnacle al cierre | Fuente | Control |
+|---|---|---|---|
+| Argentina (Liga Profesional + Copa de la Liga) | 2021-2025 (2026 sin Pinnacle) | Patzaza81 | 1.328 + 426 partidos cruzados, 0 valores distintos |
+| México (Liga MX) | 2021-2025 (2026 sin Pinnacle) | Patzaza81 | 843 + 80 cruzados, 0 distintos |
+| Brasil, Noruega, Suecia, Japón | 2016-2025 | huhao | ramazanardic y emoore0, 0 distintos |
+| MLS, Finlandia | 2016-2025 | huhao | ramazanardic, 0 distintos |
+| Dinamarca | 2016-2025 | huhao | ramazanardic y emoore0, 0 distintos |
+
+- **Resultados contra nuestro historial (2025):** Argentina 271 de 271 iguales; México 34 de 34 iguales.
+- **Lo que no se consiguió:**
+  - Argentina y México antes de 2021: ninguna copia lo trae.
+  - Cualquier liga con Pinnacle en 2026: football-data dejó de traerlo.
+  - Goles y hándicaps: estos archivos no los traen.
+  - Colombia, Chile y Perú: football-data no los cubre.
+- **Betfair al cierre** solo existe desde 2024, así que BFE no tiene desarrollo. **Bet365 al cierre** solo existe en 2025.
+
+## Reporte de desarrollo (2016-2023; Argentina y México 2021-2023; `resultados_pin_ligas_v2_desarrollo.json`)
+
+- **MAX, total 9 ligas:** 18.673 partidos y **3.457 picks** (18,5 % de los partidos).
+  - Ventaja media 2,9 %.
+  - **ROI +3,2 %, IC 90 % [+0,5 %; +5,9 %]:** coincide con la ventaja esperada.
+- **Por liga** (ROI de desarrollo):
+  - mayor que 0: México +9,7 % (165 picks), Dinamarca +9,3 % (329), MLS +5,8 % (777), Japón +5,1 % (445), Brasil +3,1 % (563);
+  - menor que 0: Argentina −5,2 % (284), Finlandia −1,3 %, Noruega −0,8 %, Suecia −0,4 %.
+- **BFE y B365:** sin filas en desarrollo.
+- Por criterio, pueden pasar en la prueba final solo las ligas con ROI de desarrollo > 0 y ≥ 30 picks: **MEX, DNK, USA, JPN, BRA**.
