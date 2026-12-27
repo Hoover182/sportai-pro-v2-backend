@@ -1,0 +1,43 @@
+{
+ "datos_hasta": "2026-12-24",
+ "equipos_en_ventana": 2346,
+ "con_ficha": 1050,
+ "completas": 545,
+ "sin_ficha_menos_de_5_partidos": 1296,
+ "falta_por_dato": {
+  "xG": 536,
+  "posesión": 503,
+  "pases": 447,
+  "remates": 416,
+  "corners": 409,
+  "tarjetas": 402,
+  "formación": 274
+ },
+ "ligas_con_fichas_incompletas": {
+  "Serie D Brasil": 96,
+  "2. Lig Turquia": 46,
+  "Primera Nacional Argentina": 36,
+  "Primera C Argentina": 28,
+  "FA Cup": 22,
+  "Liga 3 Portugal": 21,
+  "Division 1 Arabia Saudita": 18,
+  "Copa Chile": 16,
+  "Liga de Expansion MX": 14,
+  "Primera Division Venezuela": 14,
+  "Mundial 2026": 14,
+  "Segunda Division Espana": 12,
+  "League Two": 11,
+  "Division Profesional - Clausura": 9,
+  "Copa Belgica": 9,
+  "Conference League": 8,
+  "League One": 7,
+  "Ligue 2": 6,
+  "Eerste Divisie": 5,
+  "Champions League": 5,
+  "Segunda Liga": 5,
+  "3. Liga": 5,
+  "National League - South": 4,
+  "Premier League Egipto": 4,
+  "2. Bundesliga": 4
+ }
+}
