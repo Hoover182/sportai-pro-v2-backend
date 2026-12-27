@@ -92,3 +92,13 @@ Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`
 - **Paso 5: pre-registro `PREREGISTRO_min_vivo_lineas.md`** (antes de mirar resultados de Navidad). H1: MIN-vivo vs CAL contra líneas reales (formal con ≥15 fechas y ≥1.500 líneas; C1 Brier con IC, C2 ROI de overs ≥ CAL). H2: "solo unders" con CAL (formal con ≥200 picks). Solo líneas desde el 25/12.
 - Requisito diario nuevo: `parte_lesiones_nba.py` + `min_en_vivo.py armar <fecha>` antes del primer partido.
 - Siguiente: 26/12 sync de Navidad, `min_en_vivo.py medir 2026-12-25` y escribir el evaluador de H1/H2 (`bt_min_vivo_lineas.py`).
+
+## Vuelta del 27/12 (relevo; la del 26/12 se perdió: la sesión estuvo frenada ~38 h)
+- Sync: 13 partidos nuevos (Navidad + 26/12). Líneas 27/12: 5 partidos jugador + 12 equipo. **Quedan 77 créditos.**
+- Parte de lesiones 27/12 09:00 ET y MIN en vivo armado (180 regulares, 20 fuera). El 26/12 no se armó: esos partidos no entran en H1 (como dice el pre-registro).
+- MIN en vivo medido en Navidad: acierta quién juega 95,9 %, 0 "Out" que jugaron, corr Δ 0,84.
+- Jugador vs líneas (9 fechas, 1.284 líneas principales): Brier modelo 0,2530 vs mercado 0,2491; 429 picks 49 %, ROI −7,9 %. **Empeora.**
+- Mezcla provisional cae a w 0,12 (antes 0,40-0,47): el mercado se come al modelo. Congelar antes del 11/01/2027.
+- Equipo (8 fechas): ganador, hándicap y total pierden contra el mercado. Elo ganador 96 evaluables, 62,5 %.
+- Sueltos: Platt pasa C0-C4 como avance en PTS y AST. MIN (box) mejora a CAL en 6 de 7 mercados con 160 casos.
+- **Paso 5: `bt_min_vivo_lineas.py`** (evaluador de PREREGISTRO_min_vivo_lineas.md). Navidad (1 fecha, 409 líneas): MIN-vivo 0,2810 vs CAL 0,2594 vs mercado 0,2443; solo unders 96 picks 41,7 %. Una fecha: no decide.

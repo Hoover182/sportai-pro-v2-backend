@@ -1,0 +1,49 @@
+{
+  "descartadas": {
+    "antes_del_25": 4234,
+    "sin_parte": 0,
+    "empezo_antes_del_parte": 110,
+    "sin_nombre_o_ambiguo": 0,
+    "no_jugo": 506
+  },
+  "lineas": 409,
+  "H1_min_vivo": {
+    "fechas": 1,
+    "brier_min_vivo": 0.28097,
+    "brier_cal": 0.25942,
+    "brier_mercado": 0.24432,
+    "mejora": -0.02154,
+    "mejora_ic90": [
+      -0.02154,
+      -0.02154
+    ],
+    "overs_min": {
+      "n": 41,
+      "roi": -0.2321
+    },
+    "overs_cal": {
+      "n": 38,
+      "roi": -0.1233
+    },
+    "picks_min": {
+      "n": 195,
+      "roi": -0.3185
+    },
+    "informativo_delta_no_cero": {
+      "n": 396,
+      "brier_min": 0.27771,
+      "brier_cal": 0.25546
+    },
+    "evaluacion_formal": false
+  },
+  "H2_solo_unders": {
+    "picks": 96,
+    "acierto": 0.4167,
+    "roi": -0.2241,
+    "roi_ic90": [
+      -0.22406,
+      -0.22406
+    ],
+    "evaluacion_formal": false
+  }
+}
