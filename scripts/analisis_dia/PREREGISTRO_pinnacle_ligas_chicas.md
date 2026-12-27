@@ -88,3 +88,19 @@ Se propone cómo meterlo al sistema en una rama: por ejemplo, una marca "liga co
   - En las segundas inglesas la regla aparece el doble de seguido y le gana al cierre por poco.
   - El resultado en plata fue malo y sale del IC esperado para ese CLV: puede ser mala suerte, o que la cuota previa de Bet365 de football-data no se podía cobrar.
   - No decide nada: decide la prueba final.
+
+## Prueba final (`resultados_pin_chicas_final.json`), mirada una sola vez
+
+- **S, versión B365:** 3.695 partidos y 13 picks.
+  - CLV +1,0 %, ROI −23 %.
+  - Menos de 30 picks: **NO SE DEMUESTRA**.
+- **O, versión B365 al cierre (solo 2025):** 4.027 partidos y **30 picks**.
+  - Acierto 57 %, cuota 1,93.
+  - **ROI +10 %, IC 90 % [−23 %; +39 %]: NO SE DEMUESTRA.** El intervalo incluye el 0.
+  - Noruega (11,9 % de partidos con pick) y Suecia (11,1 %) son donde Bet365 al cierre supera más seguido al Pinnacle justo, pero con 8 picks cada una no se puede concluir.
+- **Ninguna liga pasa la réplica:** ninguna llega a 30 picks en desarrollo y final.
+- **Grupo N** (nuestros 249 picks de la regla P, del 29/11 al 26/12, por liga): ninguna liga pasa de 21 picks. Es informativo y no decide.
+- **Conclusión:**
+  - En los datos públicos la regla aparece poco en todos lados: 0,2 % a 2 % de los partidos.
+  - Donde aparece más seguido, en las segundas inglesas y en Escandinavia al cierre, hay indicios de CLV positivo, pero el ROI no lo acompaña o la muestra no alcanza.
+  - Nada para meter al sistema. La lista en prueba sigue siendo la única forma de medirlo.
