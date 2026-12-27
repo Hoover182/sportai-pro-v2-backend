@@ -102,3 +102,8 @@ Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`
 - Equipo (8 fechas): ganador, hándicap y total pierden contra el mercado. Elo ganador 96 evaluables, 62,5 %.
 - Sueltos: Platt pasa C0-C4 como avance en PTS y AST. MIN (box) mejora a CAL en 6 de 7 mercados con 160 casos.
 - **Paso 5: `bt_min_vivo_lineas.py`** (evaluador de PREREGISTRO_min_vivo_lineas.md). Navidad (1 fecha, 409 líneas): MIN-vivo 0,2810 vs CAL 0,2594 vs mercado 0,2443; solo unders 96 picks 41,7 %. Una fecha: no decide.
+
+## Vuelta del 27/12 12:47 (relevo, segunda pasada)
+- Sync: 0 partidos nuevos; las líneas de hoy ya estaban bajadas a la mañana (no se gastó nada). **Quedan 77 créditos.**
+- Parte de lesiones 13:15 ET y MIN en vivo re-armado antes del primer partido (15:40 ET): 180 regulares, **32 fuera** (a la mañana 20).
+- Evaluaciones no se re-corrieron: sin partidos nuevos dan lo mismo que a la mañana.
