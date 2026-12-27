@@ -88,3 +88,15 @@ Se commitea ANTES de bajar los datos y de mirar un solo resultado. Solo análisi
   - Por mercado: menos 2,5 (63 picks) ROI −14,8 %; más 2,5 (42 picks) +3,4 %; 1 y 2 suman 11 picks.
 - **AVG** (promedio de mercado): 13 picks, CLV −7,1 %.
 - **Lectura de desarrollo:** sin ventaja medible. El CLV queda centrado en 0.
+
+## Prueba final (2025-26 y 2026-27, `resultados_pin_hist_final.json`), mirada una sola vez
+
+- **B365:** 5.785 partidos y **11 picks**.
+  - Acierto 55 %, ROI −2,6 %, CLV +2,1 %.
+  - Con menos de 30 picks no hay IC.
+- **AVG:** 4 picks.
+- **Criterio: NO SE DEMUESTRA.** No hay muestra para el IC del CLV, así que no se puede decir que gana ni que pierde.
+- **Conclusión del conjunto:**
+  - En ligas grandes de Europa, la regla casi nunca se activa: 127 picks en 22.000 partidos.
+  - Cuando se activa, no le gana al cierre de Pinnacle (desarrollo: CLV −0,1 % [−1,2; +1,1]).
+  - El historial europeo no sirve para adelantar el veredicto de la lista. Si la lista tiene valor, viene de ligas y mercados menos eficientes (córners, hándicaps, ligas chicas), y eso solo lo mide la prueba en curso.
