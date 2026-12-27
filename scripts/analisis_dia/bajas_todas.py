@@ -6,8 +6,7 @@ p = pd.read_csv(os.path.join(D, "dom_partidos.csv"))
 out = {}
 import time, apif
 for fid in p.fixture_id.astype(int):
-    time.sleep(7)  # plan Free (desde 25/12): 10 pedidos por minuto
-    j = apif.get("/injuries", pausa=0, fixture=fid)  # curl; corta con error en vez de anotar 0 bajas en silencio
+    j = apif.get("/injuries", fixture=fid)  # curl; corta con error en vez de anotar 0 bajas en silencio
     r = j["response"]
     d = {}
     for i in r:

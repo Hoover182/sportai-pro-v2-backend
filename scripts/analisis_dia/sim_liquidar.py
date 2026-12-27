@@ -48,9 +48,8 @@ def faltantes(ids):
         if fid in cache.index:  # ya bajado antes: no gastar pedidos (plan Free, 100/dia)
             out[fid] = {k: v for k, v in cache.loc[fid].to_dict().items() if v == v} | {"fixture_id": fid}
             continue
-        time.sleep(7)  # plan Free: 10 pedidos por minuto
         try:
-            r = apif.get("/fixtures", pausa=0, id=fid)  # curl (ver apif.py)
+            r = apif.get("/fixtures", id=fid)  # curl (ver apif.py)
         except RuntimeError as e:
             print("api-football:", e)
             break

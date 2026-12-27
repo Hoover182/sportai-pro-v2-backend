@@ -24,8 +24,8 @@ p = d[(f >= DESDE) & (f < HASTA) & (d.estado == "NS")].copy()  # jueves y vierne
 p[["fixture_id", "fecha", "liga", "equipo_local", "equipo_visitante"]].to_csv(os.path.join(SAL, "dom_partidos.csv"), index=False)
 info, odds = {}, {}
 ids = [str(int(x)) for x in p.fixture_id]
-for dia in sorted(set(pd.to_datetime(p.fecha, utc=True).dt.strftime("%Y-%m-%d"))):  # plan Free: sin ids; un pedido por dia
-    for fx in [x for x in get("/fixtures", date=dia, timezone="UTC")["response"] if str(x["fixture"]["id"]) in ids]:
+for i in range(0, len(ids), 20):  # plan Pro: hasta 20 ids por pedido (con el Free no habia ids: /fixtures?date=)
+    for fx in get("/fixtures", ids="-".join(ids[i:i + 20]))["response"]:
         info[str(fx["fixture"]["id"])] = dict(ronda=fx["league"]["round"], estadio=fx["fixture"]["venue"]["name"],
                                               arbitro=fx["fixture"]["referee"], liga=fx["league"]["name"],
                                               pais=fx["league"]["country"], estado=fx["fixture"]["status"]["short"])
