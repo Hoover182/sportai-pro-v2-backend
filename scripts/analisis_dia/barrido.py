@@ -344,6 +344,7 @@ def main():
     b["n_filtros"] = b[fc].sum(axis=1)
     b = lista_8020(b)
     b = lista_pinnacle(b)
+    b["prioridad_130"] = b.cuota_b365 >= 1.30   # Hoover 27/12: minimo 1,25, pero lo de 1,30+ va primero en cada lista
     b.to_csv(os.path.join(DIA, "barrido.csv"), index=False)
     registrar_p10(b)
     registrar_8020(b)
@@ -351,10 +352,10 @@ def main():
     print(f"{len(b)} cuotas en {b.fixture_id.nunique()} partidos")
     for k in [c for c in b.columns if c.startswith("F")]:
         print(f"  {k:18s} pasan {int(b[k].sum()):5d}")
-    ok = b[b.pasa].sort_values(["ev_cons", "p_cons"], ascending=False)
+    ok = b[b.pasa].sort_values(["prioridad_130", "ev_cons", "p_cons"], ascending=False)
     print(f"PASAN TODOS LOS FILTROS: {len(ok)}")
     print(H.estado_prueba()[2])
-    lp = b[b.lista_pinnacle].sort_values("ventaja_pin", ascending=False)
+    lp = b[b.lista_pinnacle].sort_values(["prioridad_130", "ventaja_pin"], ascending=False)
     print(f"\nLISTA PINNACLE (EN PRUEBA desde 27/12, 0,25 u, sin publicar): {len(lp)} "
           f"(ventaja >= 2 %: {int(lp.marca_ventaja2.sum())}, corners: {int(lp.marca_corner.sum())})")
     if len(lp):
@@ -362,10 +363,10 @@ def main():
     cols = ["partido", "apuesta", "MOD", "TRK", "MCF", "MCX", "MKT", "PIN", "cuota_b365", "cuota_justa_pin", "clv_pin", "P10_pinnacle_prueba", "p_cons", "ev_cons", "BT", "trk_n", "trk_real", "HIS_lectura", "EST_lectura", "EST_detalle", "EST_perfil", "DIS_lectura", "DIS_detalle"]
     with pd.option_context("display.width", 250, "display.max_colwidth", 45, "display.float_format", "{:.3f}".format):
         print(ok[cols].head(25).to_string(index=False))
-        l8 = b[b.lista_8020].sort_values("ev_mix", ascending=False)
+        l8 = b[b.lista_8020].sort_values(["prioridad_130", "ev_mix"], ascending=False)
         print(f"\nLISTA 80-20 (sistema aparte EN PRUEBA: 80 % Pinnacle + 20 % modelo; sin picks en remates/jugadores): {len(l8)}")
         print(l8[["partido", "apuesta", "cuota_b365", "PIN", "MOD", "p_mix", "ev_mix", "pasa"]].head(25).to_string(index=False))
-        casi = b[(~b.pasa) & (b.n_filtros == len(fc) - 1)].sort_values("ev_cons", ascending=False)
+        casi = b[(~b.pasa) & (b.n_filtros == len(fc) - 1)].sort_values(["prioridad_130", "ev_cons"], ascending=False)
         print(f"\nA UN FILTRO (top 15 de {len(casi)}):")
         casi = casi.assign(falla=casi[fc].apply(lambda s: ",".join(s.index[~s.astype(bool)]), axis=1))
         print(casi[cols[:13] + ["falla", "EST_lectura", "DIS_lectura"]].head(15).to_string(index=False))
