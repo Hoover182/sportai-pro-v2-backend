@@ -223,12 +223,16 @@ def formato_historial(filas: list[dict], ultimos: int = 10) -> str:
     if liquidados:
         ganados = sum(1 for _, r in liquidados if r > 0)
         perdidos = sum(1 for _, r in liquidados if r < 0)
-        unidades = 0.0
+        unidades, con_cuota = 0.0, 0
         for f, r in liquidados:
-            cuota = _cuota(f.get("cuota_tomada") or f.get("cuota")) or 0
+            cuota = _cuota(f.get("cuota_tomada") or f.get("cuota"))
+            if not cuota:  # sin cuota (picks de video): cuenta en aciertos, no en el saldo
+                continue
+            con_cuota += 1
             unidades += r * (cuota - 1) if r > 0 else r
         lineas.append(f"{ganados} ganados · {perdidos} perdidos de {len(liquidados)} liquidados")
-        lineas.append(f"Saldo: {'+' if unidades >= 0 else ''}{_num(unidades)} unidades")
+        extra = f" (sobre {con_cuota} con cuota)" if con_cuota < len(liquidados) else ""
+        lineas.append(f"Saldo: {'+' if unidades >= 0 else ''}{_num(unidades)} unidades{extra}")
         lineas.append("")
         lineas.append(f"Últimos {min(ultimos, len(liquidados))}:")
         for f, r in liquidados[-ultimos:]:
