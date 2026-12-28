@@ -370,6 +370,35 @@ def main():
         print(f"\nA UN FILTRO (top 15 de {len(casi)}):")
         casi = casi.assign(falla=casi[fc].apply(lambda s: ",".join(s.index[~s.astype(bool)]), axis=1))
         print(casi[cols[:13] + ["falla", "EST_lectura", "DIS_lectura"]].head(15).to_string(index=False))
+    tiros_mas_y_menos()
+
+
+def tiros_mas_y_menos(p_min=0.65, p_max=0.80):
+    """Hoover 27/12: revisar SIEMPRE los MENOS (y los mas) de remates y tiros al arco, del partido y por equipo.
+    Betano no trae estos mercados en api-football: con cuota real solo Bet365 (remates_bet365.csv, pocas ligas);
+    el resto sale con la cuota minima que haria falta en Betano (tiros_equipo.csv) para compararla A MANO.
+    Muestra lineas con prob corregida (tracking, solo baja) entre p_min y p_max (cuota minima 1,25-1,54), sin copas."""
+    fe, fr = os.path.join(DIA, "tiros_equipo.csv"), os.path.join(DIA, "remates_bet365.csv")
+    if not os.path.exists(fe):
+        return
+    t = pd.read_csv(fe)
+    t = t[(~t.copa) & t.p_corregida.between(p_min, p_max)].copy()
+    t["sentido"] = np.where(t.apuesta.str.contains(": menos de"), "menos", "mas")
+    if os.path.exists(fr):
+        r = pd.read_csv(fr)
+        r = r[r.p_corr >= p_min].assign(cuota_bet365=r.cuota, valor=(r.p_corr * r.cuota - 1).round(3))
+        print(f"\nTIROS CON CUOTA REAL (Bet365; Betano no trae tiros en la API): {len(r)} con prob >= {p_min:.0%}")
+        if len(r):
+            print(r.sort_values("valor", ascending=False)[["fecha", "partido", "mercado", "backtest", "apuesta", "p_corr",
+                                                           "p_mercado", "cuota_bet365", "valor"]].head(20).to_string(index=False))
+    t.to_csv(os.path.join(DIA, "tiros_mas_y_menos.csv"), index=False)
+    print(f"\nTIROS PARA MIRAR EN BETANO (mas y menos, partido y equipo, prob {p_min:.0%}-{p_max:.0%}): {len(t)} "
+          f"(menos: {(t.sentido == 'menos').sum()}, mas: {(t.sentido == 'mas').sum()}); hay valor si Betano paga >= cuota minima")
+    if len(t):
+        # una linea por partido/equipo/mercado/sentido: la mas probable
+        u = t.sort_values("p_corregida", ascending=False).drop_duplicates(["partido", "equipo", "mercado", "sentido"])
+        print(u.sort_values(["hora", "partido", "sentido", "p_corregida"], ascending=[True, True, True, False])[
+            ["hora", "partido", "apuesta", "p_modelo", "p_corregida", "cuota_minima_betano", "trk_real"]].head(60).to_string(index=False))
 
 
 # ------------------------------------------------ chequeo de ESTILO (Hoover 19/12, caso Barca-Real Sociedad)

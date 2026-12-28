@@ -57,14 +57,15 @@ def main():
         inicio = inicio.tz_localize("UTC") if inicio.tzinfo is None else inicio
         hora = inicio.tz_convert("America/Bogota").strftime("%d/%m %H:%M")
         for clave, nombre in (("tiros_arco", "tiros al arco"), ("tiros_total", "remates")):
-            for lado, eq in (("local", f.equipo_local), ("visitante", f.equipo_visitante)):
-                ou = sim.get(f"{clave}_ou_{lado}") or {}
+            # por equipo y, desde 27/12 (Hoover: "nunca me dices menos de tiros"), tambien el total del partido
+            for lado, eq in (("local", f.equipo_local), ("visitante", f.equipo_visitante), ("partido", "Partido")):
+                ou = sim.get(f"{clave}_ou" if lado == "partido" else f"{clave}_ou_{lado}") or {}
                 for linea, d in ou.items():
                     for sentido in ("over", "under"):
                         p = d.get(sentido)
                         if p is None or not np.isfinite(p):
                             continue
-                        g = trk.get(f"{clave}_ou|equipo|{sentido}")
+                        g = trk.get(f"{clave}_ou|{'total' if lado == 'partido' else 'equipo'}|{sentido}")
                         pc = p
                         if g:
                             pc = min(p, expit(logit(p) + min(logit(g["corr"]) - logit(g["modelo"]), 0)))
