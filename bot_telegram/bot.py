@@ -121,6 +121,7 @@ def main():
     app.add_handler(CommandHandler("post", _post))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, _texto))
     log.info("Bot andando. Ctrl+C para cortar.")
+    asyncio.set_event_loop(asyncio.new_event_loop())  # Python 3.14 ya no crea el loop solo (run_polling lo pide)
     app.run_polling()
 
 
