@@ -384,7 +384,7 @@ def tiros_mas_y_menos(p_min=0.65, p_max=0.80):
     t = pd.read_csv(fe)
     t = t[(~t.copa) & t.p_corregida.between(p_min, p_max)].copy()
     t["sentido"] = np.where(t.apuesta.str.contains(": menos de"), "menos", "mas")
-    if os.path.exists(fr):
+    if os.path.exists(fr) and os.path.getsize(fr) > 10:  # 28/12: sin remates de Bet365 el archivo queda vacio
         r = pd.read_csv(fr)
         r = r[r.p_corr >= p_min].assign(cuota_bet365=r.cuota, valor=(r.p_corr * r.cuota - 1).round(3))
         print(f"\nTIROS CON CUOTA REAL (Bet365; Betano no trae tiros en la API): {len(r)} con prob >= {p_min:.0%}")

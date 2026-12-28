@@ -179,6 +179,18 @@ def generico(c, fid, mercado, sel, r, fin):
             m = (gl - gv + x) if k == "Home" else (gv - gl - x)
             cuartos = [m - 0.25, m + 0.25] if abs((x * 4) % 2) == 1 else [m]
             res = float(np.mean([1 if q > 0 else 0.5 if q == 0 else 0 for q in cuartos]))
+        elif mercado == "Match Winner":  # 28/12: faltaban 1X2, ambos, goles por equipo y corners
+            res = int({"Home": gl > gv, "Draw": gl == gv, "Away": gl < gv}[sel])
+        elif mercado == "Both Teams Score":
+            res = int((gl > 0 and gv > 0) == (sel == "Yes"))
+        elif mercado in ("Total - Home", "Total - Away") and x == x:
+            g = gl if mercado.endswith("Home") else gv
+            res = int((g > x) == (k == "Over"))
+        elif mercado in ("Corners Over Under", "Home Corners Over/Under", "Away Corners Over/Under") and x == x:
+            cl, cv = float(r.corners_local), float(r.corners_visitante)
+            if cl == cl and cv == cv:
+                n = cl + cv if mercado.startswith("Corners") else cl if mercado.startswith("Home") else cv
+                res = int((n > x) == (k == "Over"))
     return p, (f"Pinnacle {mercado}" if p == p else ""), res
 
 
