@@ -1,13 +1,13 @@
 {
  "ajuste": {
-  "filas": 1284,
-  "fechas": 9,
-  "w": 0.1196,
-  "c": -0.0899,
+  "filas": 1413,
+  "fechas": 10,
+  "w": 0.0029,
+  "c": -0.0842,
   "provisional": true,
-  "brier_mercado": 0.24913,
-  "brier_modelo": 0.25296,
-  "brier_mezcla_en_ajuste": 0.24857
+  "brier_mercado": 0.24922,
+  "brier_modelo": 0.2542,
+  "brier_mezcla_en_ajuste": 0.24878
  },
- "estado": "sin filas de evaluacion todavia (empiezan el 11/01/2027)"
+ "estado": "w <= 0,02: el modelo no agrega nada sobre el mercado (provisional)"
 }

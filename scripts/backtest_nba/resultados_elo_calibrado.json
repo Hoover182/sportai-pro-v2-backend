@@ -9,14 +9,14 @@
       "sigma": false
     }
   },
-  "partidos_evaluables": 96,
+  "partidos_evaluables": 108,
   "formal": false,
   "mercados": {
     "ganador": {
       "calibrado": {
-        "n": 96,
-        "brier": 0.23364,
-        "logloss": 0.65906,
+        "n": 108,
+        "brier": 0.22726,
+        "logloss": 0.64498,
         "calibracion": [
           {
             "tramo": "0.2-0.3",
@@ -34,59 +34,59 @@
           },
           {
             "tramo": "0.4-0.5",
-            "n": 22,
-            "pred": 0.4568,
-            "obs": 0.3182,
-            "gap": 0.1386
+            "n": 24,
+            "pred": 0.4561,
+            "obs": 0.3333,
+            "gap": 0.1228
           },
           {
             "tramo": "0.5-0.6",
-            "n": 11,
-            "pred": 0.5474,
-            "obs": 0.4545,
-            "gap": 0.0928
+            "n": 12,
+            "pred": 0.5449,
+            "obs": 0.4167,
+            "gap": 0.1282
           },
           {
             "tramo": "0.6-0.7",
-            "n": 27,
-            "pred": 0.6427,
-            "obs": 0.5185,
-            "gap": 0.1242
+            "n": 32,
+            "pred": 0.6464,
+            "obs": 0.5312,
+            "gap": 0.1151
           },
           {
             "tramo": "0.7-0.8",
-            "n": 13,
-            "pred": 0.7373,
-            "obs": 0.6154,
-            "gap": 0.1219
+            "n": 16,
+            "pred": 0.7406,
+            "obs": 0.6875,
+            "gap": 0.0531
           },
           {
             "tramo": "0.8-0.9",
-            "n": 12,
-            "pred": 0.8489,
-            "obs": 0.75,
-            "gap": 0.0989
+            "n": 13,
+            "pred": 0.8452,
+            "obs": 0.7692,
+            "gap": 0.0759
           }
         ],
         "picks": {
-          "n": 63,
-          "acierto": 0.6349,
-          "prob_media_lado": 0.7065
+          "n": 72,
+          "acierto": 0.6528,
+          "prob_media_lado": 0.707
         }
       },
-      "brier_fija": 0.25484,
+      "brier_fija": 0.25286,
       "ic90_mejora_vs_fija": [
-        -0.00398,
-        0.04546
+        0.00242,
+        0.04828
       ],
-      "acierto": 0.625,
-      "acierto_mejor_record_2026_27": 0.633
+      "acierto": 0.6296,
+      "acierto_mejor_record_2026_27": 0.636
     },
     "handicap": {
       "calibrado": {
-        "n": 96,
-        "brier": 0.25297,
-        "logloss": 0.70013,
+        "n": 108,
+        "brier": 0.24748,
+        "logloss": 0.68847,
         "calibracion": [
           {
             "tramo": "0.3-0.4",
@@ -97,43 +97,43 @@
           },
           {
             "tramo": "0.4-0.5",
-            "n": 16,
-            "pred": 0.4535,
-            "obs": 0.3125,
-            "gap": 0.141
+            "n": 18,
+            "pred": 0.4565,
+            "obs": 0.3889,
+            "gap": 0.0676
           },
           {
             "tramo": "0.5-0.6",
-            "n": 43,
-            "pred": 0.5484,
-            "obs": 0.4884,
-            "gap": 0.0601
+            "n": 46,
+            "pred": 0.5501,
+            "obs": 0.4783,
+            "gap": 0.0718
           },
           {
             "tramo": "0.6-0.7",
-            "n": 21,
-            "pred": 0.6324,
-            "obs": 0.4762,
-            "gap": 0.1562
+            "n": 27,
+            "pred": 0.6386,
+            "obs": 0.5556,
+            "gap": 0.0831
           },
           {
             "tramo": "0.7-0.8",
-            "n": 12,
-            "pred": 0.7271,
-            "obs": 0.6667,
-            "gap": 0.0604
+            "n": 13,
+            "pred": 0.7284,
+            "obs": 0.6923,
+            "gap": 0.0361
           }
         ],
         "picks": {
-          "n": 37,
-          "acierto": 0.5676,
-          "prob_media_lado": 0.6626
+          "n": 44,
+          "acierto": 0.6136,
+          "prob_media_lado": 0.6642
         }
       },
-      "brier_fija": 0.25532,
+      "brier_fija": 0.25231,
       "ic90_mejora_vs_fija": [
-        -0.01299,
-        0.01773
+        -0.01008,
+        0.01917
       ]
     }
   }

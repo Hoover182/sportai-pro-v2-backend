@@ -5,6 +5,19 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## Vuelta del 28/12 (a mano, pedido de Hoover)
+- Sync: 12 partidos nuevos (total 7.082). Líneas: 4 partidos jugador (778) + 4 equipo (168). **Quedan 62 créditos**
+  (15 gastados). Mañana, si hay 5 partidos, la foto completa dejaría <60: pasar a `--solo-equipo` salvo que Hoover diga otra cosa.
+- Parte 28/12 09:45 AM ET (22 equipos sin enviar todavía) y `min_en_vivo.py armar 2026-12-28` (62 regulares, 2 fuera):
+  conviene re-armarlo cerca de las 19:00 Bogotá. Medición del 27/12: el parte acierta quién juega 92,8 % (12 que figuraban
+  jugando no jugaron), correlación del delta 0,70.
+- Jugador vs líneas (10 fechas, 1.413 líneas principales): Brier modelo 0,2542 vs mercado 0,2492; 460 picks 48 %,
+  ROI −10,1 % (IC90 −20 % a +1 %). **Mezcla: w cae a 0,003** -> en lo provisional el modelo no le agrega nada al mercado.
+- MIN en vivo vs líneas (2 fechas, 870): peor que CAL (0,2744 vs 0,2609, IC90 entero <0); solo unders 149 picks 40 %, ROI −24 %.
+- Equipo (9 fechas, 84 partidos): el mercado gana en ganador, hándicap y total. Elo ganador 108/600 (72 picks, 65 %).
+  Puntos por equipo 164 casos, 59 picks 68 % (lo único que sigue en pie). Sueltos 1.013 casos: Platt > CAL en los 4
+  (PTS, AST, P+R cumplen C0-C4 en avance); NB no le gana a CAL. Nada es evaluación formal.
+
 ## Vuelta del 25/12 (12:47, Navidad)
 - Sync: 0 partidos nuevos (Spurs @ Knicks todavía no figura terminado). Líneas: 4 partidos jugador (883) + 4 equipo (210):
   Heat @ Celtics, 76ers @ Lakers, Thunder @ Wolves, Nuggets @ Warriors. **Quedan 95 créditos** (~5 días a 18/día; bajo 60 -> solo --solo-equipo).

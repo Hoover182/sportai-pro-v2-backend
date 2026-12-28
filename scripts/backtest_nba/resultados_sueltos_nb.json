@@ -3,120 +3,120 @@
   "regla_formal": ">= 20 fechas y >= 3000 casos por mercado, o 2027-03-15",
   "mercados": {
     "PTS": {
-      "n": 876,
-      "fechas": 9,
+      "n": 1013,
+      "fechas": 10,
       "nb": {
-        "n": 876,
-        "brier": 0.24519,
-        "logloss": 0.68338,
+        "n": 1013,
+        "brier": 0.24643,
+        "logloss": 0.68589,
         "calibracion": [
           {
             "tramo": "0.2-0.3",
-            "n": 39,
-            "pred": 0.2775,
-            "obs": 0.3077,
-            "gap": 0.0302
+            "n": 44,
+            "pred": 0.2759,
+            "obs": 0.3182,
+            "gap": 0.0422
           },
           {
             "tramo": "0.3-0.4",
-            "n": 190,
-            "pred": 0.3634,
-            "obs": 0.3789,
-            "gap": 0.0156
+            "n": 220,
+            "pred": 0.3637,
+            "obs": 0.3773,
+            "gap": 0.0136
           },
           {
             "tramo": "0.4-0.5",
-            "n": 426,
-            "pred": 0.4509,
-            "obs": 0.4977,
-            "gap": 0.0468
+            "n": 490,
+            "pred": 0.4505,
+            "obs": 0.5082,
+            "gap": 0.0577
           },
           {
             "tramo": "0.5-0.6",
-            "n": 193,
-            "pred": 0.5375,
-            "obs": 0.5337,
-            "gap": 0.0038
+            "n": 228,
+            "pred": 0.5367,
+            "obs": 0.5175,
+            "gap": 0.0191
           },
           {
             "tramo": "0.6-0.7",
-            "n": 28,
-            "pred": 0.6254,
-            "obs": 0.5,
-            "gap": 0.1254
+            "n": 31,
+            "pred": 0.6244,
+            "obs": 0.4839,
+            "gap": 0.1405
           }
         ],
         "picks": {
-          "n": 257,
-          "acierto": 0.6187,
-          "prob_media_lado": 0.6484
+          "n": 295,
+          "acierto": 0.6169,
+          "prob_media_lado": 0.6482
         }
       },
-      "brier_M2": 0.24623,
-      "brier_CAL_normal": 0.24562,
-      "brier_fija": 0.24921,
+      "brier_M2": 0.24734,
+      "brier_CAL_normal": 0.24608,
+      "brier_fija": 0.2493,
       "ic90_mejora_vs_fija": [
-        -0.00032,
-        0.00842
+        -0.00116,
+        0.007
       ],
-      "mejora_vs_fija": 0.00402,
+      "mejora_vs_fija": 0.00287,
       "C0": false,
       "C1": true,
-      "C2": true,
-      "C3": true,
-      "C4": true,
+      "C2": false,
+      "C3": false,
+      "C4": false,
       "pasa": false,
       "estado": "avance (no se decide nada)"
     },
     "REB": {
-      "n": 876,
-      "fechas": 9,
+      "n": 1013,
+      "fechas": 10,
       "nb": {
-        "n": 876,
-        "brier": 0.25086,
-        "logloss": 0.69563,
+        "n": 1013,
+        "brier": 0.24994,
+        "logloss": 0.69376,
         "calibracion": [
           {
             "tramo": "0.1-0.2",
-            "n": 1,
-            "pred": 0.1721,
+            "n": 2,
+            "pred": 0.1771,
             "obs": 0.0,
-            "gap": 0.1721
+            "gap": 0.1771
           },
           {
             "tramo": "0.2-0.3",
-            "n": 51,
-            "pred": 0.2738,
-            "obs": 0.451,
-            "gap": 0.1772
+            "n": 58,
+            "pred": 0.2733,
+            "obs": 0.4655,
+            "gap": 0.1922
           },
           {
             "tramo": "0.3-0.4",
-            "n": 262,
-            "pred": 0.3608,
-            "obs": 0.4084,
-            "gap": 0.0476
+            "n": 304,
+            "pred": 0.3597,
+            "obs": 0.3914,
+            "gap": 0.0318
           },
           {
             "tramo": "0.4-0.5",
-            "n": 361,
-            "pred": 0.4491,
+            "n": 420,
+            "pred": 0.4487,
             "obs": 0.4571,
-            "gap": 0.0079
+            "gap": 0.0085
           },
           {
             "tramo": "0.5-0.6",
-            "n": 156,
-            "pred": 0.5363,
-            "obs": 0.4167,
-            "gap": 0.1196
+            "n": 179,
+            "pred": 0.5357,
+            "obs": 0.4246,
+            "gap": 0.1111
           },
           {
             "tramo": "0.6-0.7",
-            "n": 43,
-            "pred": 0.6395,
-            "obs": 0.5581,
-            "gap": 0.0814
+            "n": 48,
+            "pred": 0.6399,
+            "obs": 0.5417,
+            "gap": 0.0983
           },
           {
             "tramo": "0.7-0.8",
@@ -127,19 +127,19 @@
           }
         ],
         "picks": {
-          "n": 359,
-          "acierto": 0.585,
-          "prob_media_lado": 0.6526
+          "n": 414,
+          "acierto": 0.5942,
+          "prob_media_lado": 0.6536
         }
       },
-      "brier_M2": 0.25921,
-      "brier_CAL_normal": 0.25,
-      "brier_fija": 0.24661,
+      "brier_M2": 0.25794,
+      "brier_CAL_normal": 0.24966,
+      "brier_fija": 0.2462,
       "ic90_mejora_vs_fija": [
-        -0.00906,
-        0.00059
+        -0.00829,
+        0.00052
       ],
-      "mejora_vs_fija": -0.00425,
+      "mejora_vs_fija": -0.00373,
       "C0": false,
       "C1": true,
       "C2": true,
@@ -149,54 +149,54 @@
       "estado": "avance (no se decide nada)"
     },
     "AST": {
-      "n": 876,
-      "fechas": 9,
+      "n": 1013,
+      "fechas": 10,
       "nb": {
-        "n": 876,
-        "brier": 0.24432,
-        "logloss": 0.68212,
+        "n": 1013,
+        "brier": 0.24499,
+        "logloss": 0.6835,
         "calibracion": [
           {
             "tramo": "0.1-0.2",
-            "n": 12,
-            "pred": 0.1738,
-            "obs": 0.4167,
-            "gap": 0.2429
+            "n": 13,
+            "pred": 0.1743,
+            "obs": 0.3846,
+            "gap": 0.2103
           },
           {
             "tramo": "0.2-0.3",
-            "n": 69,
-            "pred": 0.2657,
-            "obs": 0.2754,
-            "gap": 0.0097
+            "n": 83,
+            "pred": 0.2675,
+            "obs": 0.3253,
+            "gap": 0.0578
           },
           {
             "tramo": "0.3-0.4",
-            "n": 238,
-            "pred": 0.3569,
-            "obs": 0.395,
-            "gap": 0.0381
+            "n": 276,
+            "pred": 0.3566,
+            "obs": 0.3913,
+            "gap": 0.0347
           },
           {
             "tramo": "0.4-0.5",
-            "n": 305,
-            "pred": 0.4484,
-            "obs": 0.4984,
-            "gap": 0.0499
+            "n": 347,
+            "pred": 0.4495,
+            "obs": 0.4928,
+            "gap": 0.0433
           },
           {
             "tramo": "0.5-0.6",
-            "n": 210,
-            "pred": 0.5424,
-            "obs": 0.5476,
-            "gap": 0.0052
+            "n": 246,
+            "pred": 0.5415,
+            "obs": 0.5325,
+            "gap": 0.0089
           },
           {
             "tramo": "0.6-0.7",
-            "n": 36,
-            "pred": 0.633,
-            "obs": 0.5556,
-            "gap": 0.0774
+            "n": 42,
+            "pred": 0.6348,
+            "obs": 0.5476,
+            "gap": 0.0872
           },
           {
             "tramo": "0.7-0.8",
@@ -207,19 +207,19 @@
           }
         ],
         "picks": {
-          "n": 361,
-          "acierto": 0.6233,
-          "prob_media_lado": 0.6672
+          "n": 420,
+          "acierto": 0.6167,
+          "prob_media_lado": 0.6671
         }
       },
-      "brier_M2": 0.24437,
-      "brier_CAL_normal": 0.24352,
-      "brier_fija": 0.24934,
+      "brier_M2": 0.24577,
+      "brier_CAL_normal": 0.24427,
+      "brier_fija": 0.24892,
       "ic90_mejora_vs_fija": [
-        -0.00128,
-        0.01108
+        -0.00145,
+        0.00973
       ],
-      "mejora_vs_fija": 0.00502,
+      "mejora_vs_fija": 0.00393,
       "C0": false,
       "C1": true,
       "C2": true,
@@ -229,63 +229,63 @@
       "estado": "avance (no se decide nada)"
     },
     "P+R": {
-      "n": 876,
-      "fechas": 9,
+      "n": 1013,
+      "fechas": 10,
       "nb": {
-        "n": 876,
-        "brier": 0.24636,
-        "logloss": 0.68568,
+        "n": 1013,
+        "brier": 0.247,
+        "logloss": 0.68697,
         "calibracion": [
           {
             "tramo": "0.2-0.3",
-            "n": 22,
-            "pred": 0.28,
-            "obs": 0.1364,
-            "gap": 0.1436
+            "n": 28,
+            "pred": 0.2803,
+            "obs": 0.1786,
+            "gap": 0.1017
           },
           {
             "tramo": "0.3-0.4",
-            "n": 156,
-            "pred": 0.3629,
-            "obs": 0.4038,
-            "gap": 0.041
+            "n": 177,
+            "pred": 0.3635,
+            "obs": 0.4011,
+            "gap": 0.0376
           },
           {
             "tramo": "0.4-0.5",
-            "n": 437,
-            "pred": 0.454,
-            "obs": 0.492,
-            "gap": 0.038
+            "n": 508,
+            "pred": 0.4537,
+            "obs": 0.502,
+            "gap": 0.0483
           },
           {
             "tramo": "0.5-0.6",
-            "n": 223,
-            "pred": 0.5381,
-            "obs": 0.5112,
-            "gap": 0.0269
+            "n": 259,
+            "pred": 0.5376,
+            "obs": 0.4942,
+            "gap": 0.0434
           },
           {
             "tramo": "0.6-0.7",
-            "n": 38,
-            "pred": 0.6246,
-            "obs": 0.6053,
-            "gap": 0.0193
+            "n": 41,
+            "pred": 0.6244,
+            "obs": 0.561,
+            "gap": 0.0634
           }
         ],
         "picks": {
-          "n": 216,
-          "acierto": 0.625,
-          "prob_media_lado": 0.6434
+          "n": 246,
+          "acierto": 0.6179,
+          "prob_media_lado": 0.6439
         }
       },
-      "brier_M2": 0.25049,
-      "brier_CAL_normal": 0.24614,
-      "brier_fija": 0.24949,
+      "brier_M2": 0.25107,
+      "brier_CAL_normal": 0.24649,
+      "brier_fija": 0.24942,
       "ic90_mejora_vs_fija": [
-        -0.00153,
-        0.008
+        -0.00188,
+        0.00684
       ],
-      "mejora_vs_fija": 0.00313,
+      "mejora_vs_fija": 0.00241,
       "C0": false,
       "C1": true,
       "C2": true,
