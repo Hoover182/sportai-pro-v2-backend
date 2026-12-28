@@ -19,3 +19,10 @@ córners por equipo más 80-90 %, atajadas por equipo menos, doble oportunidad X
 - Un método entra solo si el Brier de validación es menor que M3s y el IC 90 % (bootstrap por partido, 2000) de la diferencia queda todo < 0.
 - Si entran varios, se queda el de menor Brier. Si ninguno, M3s sigue y se informa qué grupos siguen prometiendo de más.
 - Además se informa, por grupo marcado arriba, prometido vs real en validación (sin decidir con eso).
+
+## Anexo 28/12 (escrito después de la corrida A y ANTES de la B)
+- Corrida A (diciembre): F1 y F2 pierden contra M3s (IC90 de la diferencia > 0); F3 no se pudo medir.
+  Causa: desde diciembre el Top3 solo registra doble oportunidad, 1X2 y tiros (sin cuota). Los grupos que prometen de más no están en diciembre.
+- **Corrida B:** misma regla y mismos métodos, con ajuste < 01/11/2026 y validación 01/11-30/11/2026 (diciembre no se usa).
+  Se decide con el mismo criterio. Si un método gana en B pero perdió en A, entra solo para los grupos que A no cubría
+  (goles, tarjetas, córners, atajadas), y se avisa que falta confirmarlo hacia adelante.
