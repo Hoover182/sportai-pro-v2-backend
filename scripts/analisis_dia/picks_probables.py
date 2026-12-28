@@ -73,6 +73,12 @@ x["top3_n"] = [T3N.get((g, t), 0) if isinstance(g, str) else 0 for g, t in zip(x
 x.loc[x.top3_n >= 30, "hist_n"] = 0   # ya calibrado con el historial grande desde septiembre
 x.loc[x.tramo == "<60", "hist_n"] = 0  # el tramo <60 mezcla de todo: no sirve de tope
 x["p_pick"] = np.where(x.hist_n >= 10, np.minimum(x.p_modelo, x.hist_real), x.p_modelo)
+# B2 (28/12, PREREGISTRO_calibracion_barridos.md): mezcla con Pinnacle justo; validacion Brier 0,1492 vs 0,1561. El peso cae casi todo en Pinnacle.
+_B2 = json.load(open(os.path.join(AQUI, "calibracion_barridos.json")))
+_lg = lambda p: np.log(np.clip(p, .02, .98) / (1 - np.clip(p, .02, .98)))
+x["p_b2"] = np.where(x.PIN.notna(), 1 / (1 + np.exp(-(_B2["a"] * _lg(x.p_pick) + _B2["b"] * _lg(x.PIN.astype(float).fillna(.5)) + _B2["c"]))), x.p_pick)
+if os.environ.get("P_PICK_B2") == "1":   # en la rama: p_pick = B2. En la vuelta diaria solo se agrega la columna p_b2 hasta que Hoover diga
+    x["p_pick_m3s"] = x.p_pick; x["p_pick"] = x.p_b2
 # coherencia entre lineas (28/12): Nacional +2,5 no puede ser mas probable que Nacional +3; menos de 3,5 <= menos de 4,5
 def _fam(ap):
     m = re.match(r"^(Handicap: .+?) ([+-]?[\d.]+)$", ap)

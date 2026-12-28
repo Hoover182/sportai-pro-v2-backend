@@ -1,0 +1,8 @@
+{
+ "metodo": "B2 (PREREGISTRO_calibracion_barridos.md): logit(p)=a*logit(p_pick)+b*logit(PIN)+c",
+ "a": -0.13,
+ "b": 1.136,
+ "c": -0.008,
+ "ajuste": "barridos 14-21/12",
+ "validacion": "22-28/12 Brier 0.1492 vs 0.1561"
+}

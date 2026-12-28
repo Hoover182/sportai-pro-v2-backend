@@ -10,7 +10,7 @@ p = p[~p.grupo.astype(str).str.contains("corner", case=False) & ~p.apuesta.astyp
 p["cuota_betano"] = pd.to_numeric(p.cuota_betano, errors="coerce")
 p = p[(p.copa.astype(str).str.lower() != "true") & p.p_pick.notna() & p.cuota_betano.notna()]
 hoy = pd.Timestamp.now(tz="America/Bogota")
-cols = ["dia", "registrado", "carpeta", "hora", "liga", "partido", "fixture_id", "apuesta", "grupo", "p_pick", "cuota_betano", "cuota_justa_pin"]
+cols = ["dia", "registrado", "carpeta", "hora", "liga", "partido", "fixture_id", "apuesta", "grupo", "p_pick", "cuota_betano", "cuota_justa_pin"] + (["p_b2"] if "p_b2" in p.columns else [])
 LISTAS = {"A": p[p.cuota_betano.between(1.50, 1.60) & (p.p_pick >= 0.70)], "G": p[p.cuota_betano >= 1.25]}
 for nom, x in LISTAS.items():
     reg = os.path.join(AQUI, f"lista_{nom}_adelante.csv")
