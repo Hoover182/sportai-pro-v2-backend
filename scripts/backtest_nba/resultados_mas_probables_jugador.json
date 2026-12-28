@@ -1,0 +1,80 @@
+{
+ "ajuste": 2904,
+ "validacion": 2138,
+ "fechas_validacion": [
+  "2026-12-21",
+  "2026-12-23",
+  "2026-12-25",
+  "2026-12-27"
+ ],
+ "coef_MEZ": {
+  "mkt": 0.808,
+  "mod": 0.547
+ },
+ "coef_CTX": {
+  "mkt": 0.854,
+  "mod": 0.633,
+  "b2b": -0.014,
+  "descanso": 0.15,
+  "def_riv": -0.108,
+  "ritmo_riv": 0.04,
+  "tend_min": 0.061,
+  "titular": 0.057,
+  "dist": 0.109,
+  "m_P+A": 0.037,
+  "m_R+A": -0.001
+ },
+ "MKT": {
+  "brier": 0.24623
+ },
+ "MOD": {
+  "brier": 0.25595,
+  "dif_vs_MKT_ic90": [
+   0.00502,
+   0.01474
+  ],
+  "le_agrega": false
+ },
+ "MEZ": {
+  "brier": 0.24949,
+  "dif_vs_MKT_ic90": [
+   0.00033,
+   0.0065
+  ],
+  "le_agrega": false
+ },
+ "CTX": {
+  "brier": 0.24974,
+  "dif_vs_MKT_ic90": [
+   -0.00164,
+   0.0096
+  ],
+  "le_agrega": false
+ },
+ "lista_mas_probables_validacion": {
+  "MKT": {
+   "n": 4,
+   "prometido": 0.702,
+   "acierto": 0.5,
+   "fechas": 2
+  },
+  "MOD": {
+   "n": 40,
+   "prometido": 0.8,
+   "acierto": 0.575,
+   "fechas": 4
+  },
+  "MEZ": {
+   "n": 41,
+   "prometido": 0.736,
+   "acierto": 0.683,
+   "fechas": 4
+  },
+  "CTX": {
+   "n": 92,
+   "prometido": 0.731,
+   "acierto": 0.652,
+   "fechas": 4
+  }
+ }
+}

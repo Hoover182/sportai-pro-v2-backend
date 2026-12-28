@@ -21,3 +21,10 @@ idea principal = predecir lo más probable; cuotas solo como guía.
 - Lista de más probables (informativa, no decide): lado con probabilidad ≥ 0,70 y cuota mediana ≥ 1,25; prometido vs acertado por método.
 - Si ninguno gana: el mercado sigue siendo la mejor probabilidad de jugador y la lista "más probables" de NBA se arma con MKT
   (el modelo queda como dato), a confirmar hacia adelante con las vueltas diarias.
+
+## Resultado 28/12: NO le gana nadie al mercado
+- Validación 21-27/12 (2.138 líneas): Brier MKT 0,24623; MOD 0,25595 (IC90 dif [0,0050; 0,0147]); MEZ 0,24949 ([0,0003; 0,0065]);
+  CTX 0,24974 ([-0,0016; 0,0096]). El contexto (back-to-back, descanso, rival, minutos) pesa poco: solo descanso (+0,15) y defensa rival (−0,11).
+- Lista ≥ 70 % y cuota ≥ 1,25: MOD promete 80 % y acierta 57,5 % (40 líneas): **el modelo de jugador promete de más**.
+  MEZ 74 % → 68 % (41), CTX 73 % → 65 % (92), MKT casi no llega a 70 % en estas líneas (4).
+- Decisión según el pre-registro: la probabilidad de jugador sale del mercado; el modelo queda como dato. Sigue la medición hacia adelante.

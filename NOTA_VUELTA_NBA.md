@@ -5,6 +5,11 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## 28/12 tarde: jugador "lo más probable" con contexto (pedido de Hoover: lo que falta es jugadores)
+- `bt_mas_probables_jugador.py` (pre-registrado): con 5.042 líneas guardadas, nada le gana al mercado en validación 21-27/12
+  (MKT 0,2462; MOD 0,2560; mezcla 0,2495; con contexto b2b/descanso/rival/minutos 0,2497). A ≥ 70 % el modelo promete 80 % y acierta 57,5 %.
+  La probabilidad de jugador sale del mercado; el modelo queda como dato. Sin créditos gastados.
+
 ## Vuelta del 28/12 (a mano, pedido de Hoover)
 - Sync: 12 partidos nuevos (total 7.082). Líneas: 4 partidos jugador (778) + 4 equipo (168). **Quedan 62 créditos**
   (15 gastados). Mañana, si hay 5 partidos, la foto completa dejaría <60: pasar a `--solo-equipo` salvo que Hoover diga otra cosa.
