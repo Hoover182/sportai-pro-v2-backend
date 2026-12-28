@@ -3,7 +3,9 @@ Cada equipo se asigna a su liga mas jugada. Uso: python cobertura_estilo.py [sal
 import sys, os
 import pandas as pd
 A = os.environ.get("ANALISTA", "C:/Users/hoove/sportai-pro-v2/analista-finde")
-c = pd.read_csv(os.path.join(A, "futbol_partidos.csv"), low_memory=False)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import estilo as ESTILO  # noqa: E402
+c = ESTILO.con_extra(pd.read_csv(os.path.join(A, "futbol_partidos.csv"), low_memory=False))
 c = c[(c.fecha >= "2026-07-15") & c.estado.isin(["FT", "AET", "PEN"])]
 c["cp"] = c.pases_total_local.notna() & c.pases_total_visitante.notna()
 filas = []

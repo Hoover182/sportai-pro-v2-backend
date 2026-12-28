@@ -11,6 +11,7 @@ Correcciones que PASARON su prueba (ajuste jul-dic 2025, evaluacion ene-oct 2026
   NO entraron: E3 (split local/visitante en remates, signo contrario), E6 (pases propios en corners, ~0).
 x = (proporcion de pases media en los ultimos 10 partidos en la condicion de hoy - 0,5) * 10, minimo 5 partidos.
 """
+import os
 import numpy as np
 import pandas as pd
 from scipy.stats import poisson
@@ -139,3 +140,21 @@ def texto_choque(local, visitante, pl, pv):
         if ok(pl[k], pv[f"{k}_concedidos"], pv[k], pl[f"{k}_concedidos"]):
             partes.append(f"{nom} ~{(pl[k] + pv[k + '_concedidos']) / 2:.1f}-{(pv[k] + pl[k + '_concedidos']) / 2:.1f}")
     return "choque: " + " | ".join(partes) if partes else "choque: sin datos"
+
+
+EXTRA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "estadisticas_extra.csv")
+
+
+def con_extra(c, ruta=EXTRA):
+    """Suma estadisticas_extra.csv (ligas que el analista tiene a medias, Hoover 27/12) al historial de partidos:
+    en los fixtures que ya estan, solo llena lo que falta; los que no estan se agregan. No cambia ningun valor existente."""
+    if not os.path.exists(ruta):
+        return c
+    e = pd.read_csv(ruta, low_memory=False)
+    e = e[[x for x in e.columns if x in c.columns]]
+    a = c.set_index("fixture_id")
+    e = e.drop_duplicates("fixture_id").set_index("fixture_id")
+    comun = a.index.intersection(e.index)
+    a.loc[comun] = a.loc[comun].combine_first(e.loc[comun])[a.columns]
+    nuevos = e.loc[e.index.difference(a.index)]
+    return pd.concat([a, nuevos]).reset_index()

@@ -393,7 +393,8 @@ def _tasa(v, sentido, ln):
 
 
 def chequeo_estilo(b):
-    c = pd.read_csv(os.path.join(ANALISTA, "futbol_partidos.csv"), low_memory=False)
+    import estilo as ESTILO
+    c = ESTILO.con_extra(pd.read_csv(os.path.join(ANALISTA, "futbol_partidos.csv"), low_memory=False))
     c = c[(c.fecha >= TEMPORADA) & c.estado.isin(["FT", "AET", "PEN"])].sort_values("fecha")
     est, lec, det = [], [], []
     for r in b.itertuples():
@@ -507,7 +508,8 @@ def _movimientos():
 
 
 def chequeo_discrepancia(b):
-    c = pd.read_csv(os.path.join(ANALISTA, "futbol_partidos.csv"), low_memory=False)
+    import estilo as ESTILO
+    c = ESTILO.con_extra(pd.read_csv(os.path.join(ANALISTA, "futbol_partidos.csv"), low_memory=False))
     c = c[(c.fecha >= TEMPORADA) & c.estado.isin(["FT", "AET", "PEN"])].sort_values("fecha")
     elo, movs = _elo(), _movimientos()
     try:
