@@ -14,21 +14,28 @@ from datetime import datetime, timedelta, timezone
 from bot_telegram import canal as C
 from bot_telegram import codigos as K
 from bot_telegram import picks as P
+from bot_telegram import probables as Q
 
 BOGOTA = timezone(timedelta(hours=-5))
 PIDE_HOY = re.compile(r"\b(hoy|picks?|qu[eé] hay)\b", re.I)
 AYUDA = ("Hola 👋 Soy el bot de SportAI.\n\n"
-         "/hoy: los 3 mejores picks de fútbol del día + el recomendado\n"
+         "/hoy: los picks más probables de fútbol del día\n"
          "/historial: aciertos y fallos de los picks registrados\n"
          "/post: la apuesta recomendada del día y los resultados, fallos incluidos\n"
          "/activar CÓDIGO: activar tu acceso con un código\n"
          "/estado: hasta cuándo tenés acceso\n\n"
-         "También podés escribirme \"¿qué hay para hoy?\".")
+         "También podés escribirme \"¿qué hay para hoy?\" o un partido: \"¿Porto vs Nacional?\".")
 
 log = logging.getLogger("sportai-bot")
 
 
 def texto_hoy() -> str:
+    try:  # 28/12: lo mas probable de la vuelta diaria (picks_probables.csv); si no hay, el /hoy viejo
+        t = Q.texto_hoy()
+        if not t.startswith("Todavía no hay"):
+            return t
+    except Exception as e:
+        log.warning("picks_probables no disponible: %s", e)
     try:
         partidos = P.traer_partidos()
     except Exception as e:  # backend caido o sin red: se avisa, no se rompe el bot
@@ -39,7 +46,8 @@ def texto_hoy() -> str:
 
 
 def texto_historial() -> str:
-    return P.formato_historial(P.leer_historial())
+    filas = Q.historial_real()
+    return P.formato_historial(filas if filas else P.leer_historial())
 
 
 async def _start(update, context):
@@ -80,11 +88,18 @@ async def _post(update, context):
     await update.message.reply_text(await asyncio.to_thread(texto_post))
 
 
+def texto_libre(t: str) -> str:
+    if PIDE_HOY.search(t or ""):
+        return texto_hoy()
+    try:
+        r = Q.texto_partido(t or "")
+    except Exception as e:
+        log.warning("no pude buscar el partido: %s", e); r = None
+    return r or ("No encontré ese partido en el análisis de hoy.\n\n" + AYUDA)
+
+
 async def _texto(update, context):
-    if PIDE_HOY.search(update.message.text or ""):
-        await _hoy(update, context)
-    else:
-        await update.message.reply_text(AYUDA)
+    await update.message.reply_text(await asyncio.to_thread(texto_libre, update.message.text or ""))
 
 
 def main():

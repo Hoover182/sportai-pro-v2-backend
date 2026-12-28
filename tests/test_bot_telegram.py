@@ -83,7 +83,8 @@ def test_traer_partidos_usa_url_y_casa():
     assert llamadas == {"url": "http://x:1/futbol/partidos-hoy", "params": {"casa": "betano"}}
 
 
-def test_texto_hoy_backend_caido(monkeypatch):
+def test_texto_hoy_backend_caido(monkeypatch, tmp_path):
+    monkeypatch.setenv("PICKS_DIR", str(tmp_path))  # sin picks_probables: cae al /hoy viejo
     def falla(*a, **k):
         raise ConnectionError("sin backend")
     monkeypatch.setattr(P, "traer_partidos", falla)
