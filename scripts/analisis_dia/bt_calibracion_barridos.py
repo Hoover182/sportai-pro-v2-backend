@@ -69,6 +69,8 @@ def fam(g):
     return ("corners" if "corner" in g else "goles_equipo" if ("goles_equipo" in g or "equipo_marca" in g) else "goles" if "goles" in g
             else "tarjetas" if "tarjeta" in g else "ambos" if "ambos" in g else "resultado")
 b["fam"] = b.grupo.map(fam); aj, va = b[b.dia <= CORTE], b[b.dia > CORTE]
+if os.environ.get("VOLCAR"):
+    b.to_csv(os.environ["VOLCAR"], index=False); sys.exit(0)
 def logit_fit(X, y, it=50):
     X = np.column_stack([X, np.ones(len(X))]); w = np.zeros(X.shape[1])
     for _ in range(it):
