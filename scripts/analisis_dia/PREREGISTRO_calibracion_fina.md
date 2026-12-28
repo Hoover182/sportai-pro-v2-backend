@@ -1,0 +1,21 @@
+# Pre-registro: calibración fina sobre M3s (28/12/2026, escrito ANTES de correr)
+
+Pedido de Hoover (28/12): seguir el plan; idea principal = predecir lo más probable, cuotas solo como guía.
+Problema: con M3s todavía hay grupos que en el historial prometían de más (goles menos 70-80 %, tarjetas más 80-90 %,
+córners por equipo más 80-90 %, atajadas por equipo menos, doble oportunidad X2 70-80 %).
+
+## Datos y partición (igual que PREREGISTRO_calibracion_rango.md)
+- Registro Top3 (sin commits gamma, con resultado). Ajuste: partidos < 01/12/2026. Validación: 01/12-27/12/2026.
+- Aviso honesto: diciembre ya se usó para elegir M3s; no se usó para estos métodos nuevos.
+
+## Métodos (todos encima de M3s ajustado solo con el tramo de ajuste)
+- **Base M3s.**
+- **F1 línea:** segundo corrimiento en logit por (grupo, línea) con 5 casos ficticios al nivel de M3s; solo claves con ≥ 30 casos.
+- **F2 local/visitante:** igual, por (grupo, ámbito local/visitante/total).
+- **F3 mercado:** por grupo con ≥ 150 casos con cuota, regresión logística y ~ logit(M3s) + logit(1/cuota) (L2 suave, C=1);
+  el resto queda en M3s. La cuota entra como dato, no como filtro.
+
+## Criterio (fijo)
+- Un método entra solo si el Brier de validación es menor que M3s y el IC 90 % (bootstrap por partido, 2000) de la diferencia queda todo < 0.
+- Si entran varios, se queda el de menor Brier. Si ninguno, M3s sigue y se informa qué grupos siguen prometiendo de más.
+- Además se informa, por grupo marcado arriba, prometido vs real en validación (sin decidir con eso).
