@@ -26,3 +26,8 @@ córners por equipo más 80-90 %, atajadas por equipo menos, doble oportunidad X
 - **Corrida B:** misma regla y mismos métodos, con ajuste < 01/11/2026 y validación 01/11-30/11/2026 (diciembre no se usa).
   Se decide con el mismo criterio. Si un método gana en B pero perdió en A, entra solo para los grupos que A no cubría
   (goles, tarjetas, córners, atajadas), y se avisa que falta confirmarlo hacia adelante.
+
+## Resultado 28/12: NO ENTRA ninguno; sigue M3s
+- A (dic, 1.589 picks): M3s 0,17752; F1 0,17828 (IC90 dif [0,00011; 0,00147]); F2 0,17850 ([0,00011; 0,00187]); F3 sin datos.
+- B (nov, 2.024 picks): M3s 0,18429; F1 0,18469 ([-0,00026; 0,00101]); F2 0,18515 ([0,00002; 0,00164]); F3 sin datos (los grupos con ≥150 cuotas no están en noviembre).
+- Con M3s, en noviembre: tarjetas más 80-90 queda calibrado (dice 77,8 %, pasa 78,3 %); siguen prometiendo de más córners por equipo más 80-90 (dice 72 %, pasa 44 %, 16 casos) y atajadas por equipo menos 70-80 (57 % contra 20 %, 10 casos): pocos casos, quedan como alerta, no como cambio.

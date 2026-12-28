@@ -1,0 +1,83 @@
+{
+ "ajuste": 7271,
+ "validacion": 1589,
+ "real": 0.7596,
+ "M3s": {
+  "brier": 0.17752,
+  "media": 0.7303
+ },
+ "F1_linea": {
+  "brier": 0.17828,
+  "media": 0.7342,
+  "dif_vs_M3s_ic90": [
+   0.00011,
+   0.00147
+  ]
+ },
+ "F2_local_visit": {
+  "brier": 0.1785,
+  "media": 0.7321,
+  "dif_vs_M3s_ic90": [
+   0.00011,
+   0.00187
+  ]
+ },
+ "F3_mercado": {
+  "brier": 0.17752,
+  "media": 0.7303,
+  "dif_vs_M3s_ic90": [
+   0.0,
+   0.0
+  ]
+ },
+ "F3_grupos": [
+  {
+   "grupo": "corners_ou|total|over",
+   "n": 150,
+   "coef_modelo": -0.077,
+   "coef_cuota": 0.412
+  },
+  {
+   "grupo": "goles_ou|total|over",
+   "n": 391,
+   "coef_modelo": 0.523,
+   "coef_cuota": 0.102
+  },
+  {
+   "grupo": "goles_ou|total|under",
+   "n": 416,
+   "coef_modelo": 0.558,
+   "coef_cuota": 0.656
+  },
+  {
+   "grupo": "tarjetas_ou|total|over",
+   "n": 190,
+   "coef_modelo": 0.674,
+   "coef_cuota": 0.158
+  }
+ ],
+ "grupos_marcados": [
+  {
+   "grupo": "doble_oportunidad_x2|total|",
+   "tramo": "70-80",
+   "n": 112,
+   "crudo": 0.74,
+   "real": 0.723,
+   "M3s": 0.685,
+   "F1_linea": 0.683,
+   "F2_local_visit": 0.683,
+   "F3_mercado": 0.685
+  },
+  {
+   "grupo": "doble_oportunidad_x2|total|",
+   "tramo": "80-90",
+   "n": 25,
+   "crudo": 0.839,
+   "real": 0.8,
+   "M3s": 0.807,
+   "F1_linea": 0.806,
+   "F2_local_visit": 0.806,
+   "F3_mercado": 0.807
+  }
+ ]
+}
