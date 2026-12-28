@@ -113,13 +113,14 @@ def main():
     from telegram.ext import Application, CommandHandler, MessageHandler, filters
 
     app = Application.builder().token(token).build()
-    app.add_handler(CommandHandler(["start", "ayuda", "help"], _start))
-    app.add_handler(CommandHandler("hoy", _hoy))
-    app.add_handler(CommandHandler("historial", _historial))
-    app.add_handler(CommandHandler("activar", _activar))
-    app.add_handler(CommandHandler("estado", _estado))
-    app.add_handler(CommandHandler("post", _post))
-    app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, _texto))
+    priv = filters.ChatType.PRIVATE & filters.UpdateType.MESSAGE  # nunca contesta en el canal ni en grupos
+    app.add_handler(CommandHandler(["start", "ayuda", "help"], _start, filters=priv))
+    app.add_handler(CommandHandler("hoy", _hoy, filters=priv))
+    app.add_handler(CommandHandler("historial", _historial, filters=priv))
+    app.add_handler(CommandHandler("activar", _activar, filters=priv))
+    app.add_handler(CommandHandler("estado", _estado, filters=priv))
+    app.add_handler(CommandHandler("post", _post, filters=priv))
+    app.add_handler(MessageHandler(priv & filters.TEXT & ~filters.COMMAND, _texto))
     log.info("Bot andando. Ctrl+C para cortar.")
     asyncio.set_event_loop(asyncio.new_event_loop())  # Python 3.14 ya no crea el loop solo (run_polling lo pide)
     app.run_polling()
