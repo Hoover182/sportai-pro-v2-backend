@@ -1,0 +1,56 @@
+dia,hora,liga,partido,fixture_id,apuesta,grupo,MOD,p_modelo,p_pick,PIN,cuota_b365,resultado,ganancia
+2026-12-14,15:15,Primeira Liga,Benfica - SC Braga,1575564,Tarjetas de Benfica: menos de 2.5,tarjetas_menos menos,0.7776,0.7776,0.7776,,1.55,,
+2026-12-14,12:00,Super Lig Turquia,Gaziantep FK - Beşiktaş,1584498,Goles de Beşiktaş: menos de 2.5,goles_equipo_menos menos,0.8046,0.720261579227962,0.720261579227962,0.6287910714571059,1.55,0.0,-1.0
+2026-12-14,07:20,Division 1 Arabia Saudita,Al Taee - Al Najma,1604095,Goles de Al Taee: mas de 0.5,equipo_marca mas,0.6627,0.7172622034410517,0.7172622034410517,0.6169942903879658,1.5,1.0,0.5
+2026-12-14,10:00,Premier League Egipto,Smouha SC - Zamalek SC,1612299,Empate no va: Zamalek SC,1x2,0.7172,0.7172,0.7172,0.6404700281108582,1.53,0.0,-1.0
+2026-12-15,13:00,Premier League Egipto,Olympic El Qanah - Al Ittihad,1612304,Goles del partido: mas de 1.5,goles_mas mas,0.6352,0.7370641300237122,0.7370641300237122,0.6510594358114825,1.52,1.0,0.52
+2026-12-15,12:00,Pro League Arabia,Al-Ahli Jeddah - Al-Ettifaq,1603107,Goles de Al-Ettifaq: mas de 0.5,equipo_marca mas,0.6706,0.7244157091762816,0.7244157091762816,0.6309116457524845,1.55,1.0,0.55
+2026-12-15,07:20,Division 1 Arabia Saudita,Al Bukayriyah - Jeddah Club,1604094,Goles de Jeddah Club: mas de 0.5,equipo_marca mas,0.6657,0.7199819713638197,0.7199819713638197,0.6270182629564999,1.57,0.0,-1.0
+2026-12-15,09:50,Pro League Arabia,Al-Hazm - Al-Qadisiyah FC,1603110,Tarjetas de Al-Hazm: mas de 1.5,tarjetas_mas mas,0.7163,0.7163,0.7163,,1.5,,
+2026-12-16,10:00,Premier League Egipto,El Mokawloon - Future FC,1612306,Goles de El Mokawloon: mas de 0.5,equipo_marca mas,0.755,0.7993215632709941,0.7993215632709941,0.6696116173441523,1.5,1.0,0.5
+2026-12-16,11:00,Pro League Arabia,Al-Fayha - Al-Nassr,1603109,Handicap: Al-Fayha +2,handicap +2 o mas,0.7693,0.7693,0.7693,0.6245901823054936,1.55,0.5,0.0
+2026-12-16,13:00,Premier League Egipto,Enppi - El Geish,1612308,Goles de El Geish: mas de 0.5,equipo_marca mas,0.6563,0.7114466980092122,0.7114466980092122,0.5858037982173862,1.53,0.0,-1.0
+2026-12-17,15:00,Conference League,Monaco - Lincoln Red Imps FC,1636455,Goles de Monaco: menos de 4.5,goles_equipo_menos menos,0.874,0.8126407821564413,0.8126407821564413,0.5784287631967453,1.53,0.0,-1.0
+2026-12-17,15:00,Conference League,Atalanta - Mjallby AIF,1636384,Goles de Atalanta: menos de 3.5,goles_equipo_menos menos,0.8415,0.7685059965888906,0.7685059965888906,0.6245901823054936,1.5,0.0,-1.0
+2026-12-17,15:00,Conference League,Ajax - Getafe,1636380,Tarjetas de Getafe: menos de 3.5,tarjetas_menos menos,0.7644,0.7644,0.7644,,1.53,,
+2026-12-17,15:00,Conference League,Pafos - Heart Of Midlothian,1636461,Goles del partido: mas de 2.5,goles_mas mas,0.6502,0.7495272486076439,0.7495272486076439,0.6214831778945236,1.53,0.0,-1.0
+2026-12-17,15:00,Conference League,SC Braga - Egnatia Rrogozhinë,1636390,Handicap: Egnatia Rrogozhinë +2.5,handicap +2 o mas,0.7477,0.7477,0.7477,0.6388438330366908,1.52,1.0,0.52
+2026-12-17,15:00,Conference League,Inter Club d'Escaldes - Aarhus,1636427,Handicap: Inter Club d'Escaldes +2,handicap +2 o mas,0.7435,0.7435,0.7435,0.6407781248562368,1.52,1.0,0.52
+2026-12-17,15:00,Conference League,FC Midtjylland - HNK Hajduk Split,1636450,Goles de FC Midtjylland: menos de 2.5,goles_equipo_menos menos,0.7954,0.7291365347822464,0.7291365347822464,0.6253061687767855,1.5,1.0,0.5
+2026-12-18,14:00,Eredivisie,Telstar - Willem II,1552268,Goles de Willem II: mas de 0.5,equipo_marca mas,0.792,0.8311252634783228,0.8311252634783228,0.6557811563366729,1.5,0.0,-1.0
+2026-12-18,12:00,Super Lig Turquia,Kasımpaşa - Fenerbahçe,1584507,Goles de Fenerbahçe: menos de 2.5,goles_equipo_menos menos,0.7756,0.7052998431632618,0.7052998431632618,0.5635256639325696,1.57,1.0,0.5700000000000001
+2026-12-19,15:00,La Liga,Barcelona - Real Sociedad,1570495,Handicap: Real Sociedad +3,handicap +2 o mas,0.8391,0.8391,0.8391,0.6214831778945236,1.55,0.5,0.0
+2026-12-19,14:45,Pro League Belgica,Lommel United - RAAL La Louvière,1558711,Doble oportunidad: Lommel United o empate,doble_oportunidad,0.7865,0.7774320708930481,0.7774320708930481,0.6527978218958945,1.53,1.0,0.53
+2026-12-19,11:00,Super Lig Turquia,Galatasaray - Alanyaspor,1584505,Handicap: Alanyaspor +2.5,handicap +2 o mas,0.7774,0.7774,0.7774,0.6040903047744857,1.58,1.0,0.5800000000000001
+2026-12-19,05:00,2. Lig Turquia,Muş Sport Klübü - Şanlıurfaspor,1591437,Goles del partido: mas de 2.5,goles_mas mas,0.6718,0.7671899587928183,0.7671899587928183,0.6260871729110593,1.57,0.0,-1.0
+2026-12-19,14:45,Serie A,AS Roma - Juventus,1550238,Tarjetas de AS Roma: menos de 2.5,tarjetas_menos menos,0.7538,0.7538,0.7538,,1.5,,
+2026-12-19,09:00,Serie A,Sassuolo - Parma,1550244,Goles de Parma: mas de 0.5,equipo_marca mas,0.6931,0.7446395472698123,0.7446395472698123,0.6546293933102065,1.5,1.0,0.5
+2026-12-19,08:00,Super Lig Turquia,Başakşehir - Erzurumspor FK,1584503,Goles de Başakşehir: mas de 1.5,goles_equipo_mas mas,0.6821,0.7347799610193092,0.7347799610193092,0.6198684299965642,1.53,0.0,-1.0
+2026-12-19,09:30,Bundesliga,SV Elversberg - Hamburger SV,1575264,Goles del partido: mas de 2.5,goles_mas mas,0.6238,0.7274816802952218,0.7274816802952218,0.6395443914108927,1.53,0.0,-1.0
+2026-12-19,07:00,2. Lig Turquia,Beyoğlu Yeni Çarşı - Adana 01 FK,1591725,Empate no va: Beyoğlu Yeni Çarşı,1x2,0.7236,0.7236,0.7236,0.6000365424972501,1.53,0.5,0.0
+2026-12-19,12:30,Bundesliga,RB Leipzig - Borussia Dortmund,1575258,Goles del partido: menos de 4.5,goles_menos menos,0.7861,0.7149572844743305,0.7149572844743305,0.6267188527928371,1.57,1.0,0.5700000000000001
+2026-12-20,09:00,Serie A,Torino - Cagliari,1550245,Goles de Cagliari: mas de 0.5,equipo_marca mas,0.7506,0.7955019447810157,0.7955019447810157,0.6508223655362573,1.5,0.0,-1.0
+2026-12-20,05:00,2. Lig Turquia,Ankaraspor - Elazığspor,1591434,Goles del partido: mas de 2.5,goles_mas mas,0.6854,0.7781425557469795,0.7781425557469795,0.6268530682552846,1.57,1.0,0.5700000000000001
+2026-12-20,10:15,La Liga,Celta Vigo - Atletico Madrid,1570496,Tarjetas de Celta Vigo: menos de 2.5,tarjetas_menos menos,0.7767,0.7767,0.7767,,1.53,,
+2026-12-20,12:00,Serie A,Genoa - Udinese,1550242,Goles de Udinese: mas de 0.5,equipo_marca mas,0.7205,0.7691544808901583,0.7691544808901583,0.6318858628134945,1.5,1.0,0.5
+2026-12-20,12:30,La Liga,Alaves - Elche,1570493,Goles de Elche: mas de 0.5,equipo_marca mas,0.7136,0.7630606145540066,0.7630606145540066,0.6452069804580125,1.5,0.0,-1.0
+2026-12-20,10:30,Primeira Liga,Nacional - Moreirense,1575577,Goles de Moreirense: mas de 0.5,equipo_marca mas,0.6975,0.7485686815289275,0.7485686815289275,0.6595931871010011,1.5,1.0,0.5
+2026-12-20,09:00,Premier League,Brighton - Ipswich,1557520,Handicap: Ipswich +2,handicap +2 o mas,0.7429,0.7429,0.7429,0.6050526745474969,1.58,0.0,-1.0
+2026-12-20,15:00,La Liga,Deportivo La Coruna - Real Madrid,1570497,Handicap: Deportivo La Coruna +2.5,handicap +2 o mas,0.7415,0.7415,0.7415,0.6071984802763677,1.6,0.0,-1.0
+2026-12-20,10:00,Pro League Belgica,St. Truiden - Kortrijk,1558714,Goles de Kortrijk: mas de 0.5,equipo_marca mas,0.6802,0.733071601878002,0.733071601878002,0.6032946311074404,1.5,1.0,0.5
+2026-12-20,05:00,2. Lig Turquia,Ankara Demirspor - İnegölspor,1591724,Goles del partido: mas de 2.5,goles_mas mas,0.6224,0.7262982291119174,0.7262982291119174,0.6433299870786287,1.57,1.0,0.5700000000000001
+2026-12-26,10:00,Premier League,Everton - Sunderland,1557530,Goles de Sunderland: mas de 0.5,equipo_marca mas,0.7283,0.7760187793858451,0.7760187793858451,0.6054852280745129,1.57,1.0,0.5700000000000001
+2026-12-26,14:45,Pro League Belgica,RAAL La Louvière - SK Beveren,1558723,Doble oportunidad: RAAL La Louvière o empate,doble_oportunidad,0.768,0.7583877058266856,0.7583877058266856,0.6036904004268581,1.57,0.0,-1.0
+2026-12-26,14:45,Pro League Belgica,Standard Liege - Union St. Gilloise,1558724,Goles de Standard Liege: mas de 0.5,equipo_marca mas,0.6684,0.7224263615151589,0.7224263615151589,0.6052900093020408,1.57,0.0,-1.0
+2026-12-26,07:30,Premier League,Aston Villa - Leeds,1557527,Tarjetas de Aston Villa: menos de 2.5,tarjetas_menos menos,0.7166,0.7166,0.7166,,1.5,,
+2026-12-26,12:30,Premier League,Hull City - Liverpool,1557532,Goles de Liverpool: mas de 1.5,goles_equipo_mas mas,0.6553,0.7105363809782191,0.7105363809782191,0.6719765456707721,1.5,0.0,-1.0
+2026-12-27,14:00,Premier League,Crystal Palace - Arsenal,1557529,Tarjetas de Crystal Palace: menos de 2.5,tarjetas_menos menos,0.7659,0.7659,0.7659,,1.57,,
+2026-12-27,13:15,Pro League Belgica,KV Mechelen - Zulte Waregem,1558721,Tarjetas de KV Mechelen: menos de 2.5,tarjetas_menos menos,0.7576,0.7576,0.7576,,1.5,,
+2026-12-27,10:00,Premier League Egipto,Enppi - National Bank of Egypt,1612320,Goles del partido: mas de 1.5,goles_mas mas,0.6458,0.7458883567850015,0.7458883567850015,0.6368587412385397,1.57,0.0,-1.0
+2026-12-27,07:30,Pro League Belgica,Anderlecht - St. Truiden,1558716,Goles del partido: mas de 2.5,goles_mas mas,0.6456,0.7457226196610566,0.7457226196610566,0.6329919943026643,1.57,1.0,0.5700000000000001
+2026-12-27,09:00,Premier League,Coventry - Chelsea,1557528,Goles del partido: mas de 2.5,goles_mas mas,0.6402,0.7412367253828006,0.7412367253828006,0.6332221023848723,1.55,1.0,0.55
+2026-12-27,10:00,Premier League Egipto,El Gouna FC - Ghazl El Mehalla,1612319,Ambos marcan: no,ambos_marcan,0.7162,0.7162,0.7162,0.6036023996262669,1.57,1.0,0.5700000000000001
+2026-12-27,13:00,Premier League Egipto,Future FC - AL Masry,1612321,Goles del partido: mas de 1.5,goles_mas mas,0.6095,0.7153242390236555,0.7153242390236555,0.6366965157878754,1.52,,
+2026-12-27,12:30,Pro League Belgica,Gent - Antwerp,1558719,Goles de Antwerp: mas de 0.5,equipo_marca mas,0.6577,0.7127203943358965,0.7127203943358965,0.6420404838728335,1.5,0.0,-1.0
+2026-12-28,15:45,Primeira Liga,FC Porto - Nacional,1575584,Goles de FC Porto: menos de 3.5,goles_equipo_menos menos,0.881,0.8223567691061248,0.8223567691061248,0.6280484272443884,1.6,1.0,0.6000000000000001
+2026-12-28,10:00,Premier League Egipto,El Mokawloon - Abu Qair Semad,1612322,Goles del partido: mas de 1.5,goles_mas mas,0.6415,0.7423186039470008,0.7423186039470008,0.6130871563800058,1.57,0.0,-1.0

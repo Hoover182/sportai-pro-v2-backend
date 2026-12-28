@@ -1,0 +1,475 @@
+{
+ "barridos": 25,
+ "base_1_50_1_60_sin_corners_copas": {
+  "picks": 608,
+  "liquidados": 431,
+  "dias": 11,
+  "acierto": 0.6079,
+  "prometido": 0.5828,
+  "pinnacle_justo": 0.6232,
+  "cuota_media": 1.537,
+  "roi": -0.0663,
+  "acierto_menos_prometido_ic90": [
+   -0.0099,
+   0.0771
+  ],
+  "roi_ic90": [
+   -0.1203,
+   0.0119
+  ],
+  "por_grupo": {
+   "1x2": {
+    "n": 24,
+    "acierto": 0.667,
+    "prometido": 0.566,
+    "pin": 0.624
+   },
+   "ambos_marcan": {
+    "n": 40,
+    "acierto": 0.6,
+    "prometido": 0.545,
+    "pin": 0.615
+   },
+   "doble_oportunidad": {
+    "n": 40,
+    "acierto": 0.55,
+    "prometido": 0.617,
+    "pin": 0.612
+   },
+   "equipo_marca mas": {
+    "n": 36,
+    "acierto": 0.583,
+    "prometido": 0.654,
+    "pin": 0.626
+   },
+   "ganador_1x2": {
+    "n": 16,
+    "acierto": 0.625,
+    "prometido": 0.471,
+    "pin": 0.631
+   },
+   "goles_equipo_mas mas": {
+    "n": 15,
+    "acierto": 0.6,
+    "prometido": 0.561,
+    "pin": 0.636
+   },
+   "goles_equipo_menos menos": {
+    "n": 60,
+    "acierto": 0.567,
+    "prometido": 0.557,
+    "pin": 0.619
+   },
+   "goles_mas mas": {
+    "n": 39,
+    "acierto": 0.538,
+    "prometido": 0.646,
+    "pin": 0.63
+   },
+   "goles_menos menos": {
+    "n": 40,
+    "acierto": 0.775,
+    "prometido": 0.577,
+    "pin": 0.624
+   },
+   "handicap +0,5 a +1,5": {
+    "n": 58,
+    "acierto": 0.569,
+    "prometido": 0.606,
+    "pin": 0.623
+   },
+   "handicap +2 o mas": {
+    "n": 12,
+    "acierto": 0.75,
+    "prometido": 0.692,
+    "pin": 0.628
+   },
+   "handicap 0 o menos (favorito)": {
+    "n": 33,
+    "acierto": 0.576,
+    "prometido": 0.492,
+    "pin": 0.631
+   },
+   "tarjetas_mas mas": {
+    "n": 12,
+    "acierto": 0.75,
+    "prometido": 0.568,
+    "pin": 0.606
+   },
+   "tarjetas_menos menos": {
+    "n": 6,
+    "acierto": 0.667,
+    "prometido": 0.568,
+    "pin": 0.651
+   }
+  }
+ },
+ "A_principal_p070": {
+  "picks": 55,
+  "liquidados": 43,
+  "dias": 10,
+  "acierto": 0.5116,
+  "prometido": 0.7481,
+  "pinnacle_justo": 0.6273,
+  "cuota_media": 1.539,
+  "roi": -0.2126,
+  "acierto_menos_prometido_ic90": [
+   -0.3049,
+   -0.1914
+  ],
+  "roi_ic90": [
+   -0.3216,
+   -0.1414
+  ],
+  "por_grupo": {
+   "1x2": {
+    "n": 1,
+    "acierto": 0.0,
+    "prometido": 0.717,
+    "pin": 0.64
+   },
+   "ambos_marcan": {
+    "n": 1,
+    "acierto": 1.0,
+    "prometido": 0.716,
+    "pin": 0.604
+   },
+   "doble_oportunidad": {
+    "n": 2,
+    "acierto": 0.5,
+    "prometido": 0.768,
+    "pin": 0.628
+   },
+   "equipo_marca mas": {
+    "n": 15,
+    "acierto": 0.533,
+    "prometido": 0.751,
+    "pin": 0.632
+   },
+   "goles_equipo_mas mas": {
+    "n": 2,
+    "acierto": 0.0,
+    "prometido": 0.723,
+    "pin": 0.646
+   },
+   "goles_equipo_menos menos": {
+    "n": 6,
+    "acierto": 0.5,
+    "prometido": 0.76,
+    "pin": 0.608
+   },
+   "goles_mas mas": {
+    "n": 10,
+    "acierto": 0.5,
+    "prometido": 0.746,
+    "pin": 0.632
+   },
+   "goles_menos menos": {
+    "n": 1,
+    "acierto": 1.0,
+    "prometido": 0.715,
+    "pin": 0.627
+   },
+   "handicap +2 o mas": {
+    "n": 5,
+    "acierto": 0.6,
+    "prometido": 0.751,
+    "pin": 0.619
+   }
+  }
+ },
+ "var_p066": {
+  "picks": 68,
+  "liquidados": 50,
+  "dias": 11,
+  "acierto": 0.5,
+  "prometido": 0.7392,
+  "pinnacle_justo": 0.6292,
+  "cuota_media": 1.537,
+  "roi": -0.2304,
+  "acierto_menos_prometido_ic90": [
+   -0.3117,
+   -0.1738
+  ],
+  "roi_ic90": [
+   -0.3457,
+   -0.1279
+  ],
+  "por_grupo": {
+   "1x2": {
+    "n": 1,
+    "acierto": 0.0,
+    "prometido": 0.717,
+    "pin": 0.64
+   },
+   "ambos_marcan": {
+    "n": 1,
+    "acierto": 1.0,
+    "prometido": 0.716,
+    "pin": 0.604
+   },
+   "doble_oportunidad": {
+    "n": 4,
+    "acierto": 0.75,
+    "prometido": 0.731,
+    "pin": 0.621
+   },
+   "equipo_marca mas": {
+    "n": 15,
+    "acierto": 0.533,
+    "prometido": 0.751,
+    "pin": 0.632
+   },
+   "goles_equipo_mas mas": {
+    "n": 3,
+    "acierto": 0.0,
+    "prometido": 0.712,
+    "pin": 0.655
+   },
+   "goles_equipo_menos menos": {
+    "n": 6,
+    "acierto": 0.5,
+    "prometido": 0.76,
+    "pin": 0.608
+   },
+   "goles_mas mas": {
+    "n": 10,
+    "acierto": 0.5,
+    "prometido": 0.746,
+    "pin": 0.632
+   },
+   "goles_menos menos": {
+    "n": 1,
+    "acierto": 1.0,
+    "prometido": 0.715,
+    "pin": 0.627
+   },
+   "handicap +0,5 a +1,5": {
+    "n": 4,
+    "acierto": 0.25,
+    "prometido": 0.677,
+    "pin": 0.647
+   },
+   "handicap +2 o mas": {
+    "n": 5,
+    "acierto": 0.6,
+    "prometido": 0.751,
+    "pin": 0.619
+   }
+  }
+ },
+ "var_p075": {
+  "picks": 22,
+  "liquidados": 14,
+  "dias": 7,
+  "acierto": 0.5,
+  "prometido": 0.7854,
+  "pinnacle_justo": 0.6288,
+  "cuota_media": 1.537,
+  "roi": -0.225,
+  "acierto_menos_prometido_ic90": [
+   -0.4782,
+   -0.1192
+  ],
+  "roi_ic90": [
+   -0.52,
+   0.0344
+  ],
+  "por_grupo": {
+   "doble_oportunidad": {
+    "n": 2,
+    "acierto": 0.5,
+    "prometido": 0.768,
+    "pin": 0.628
+   },
+   "equipo_marca mas": {
+    "n": 6,
+    "acierto": 0.5,
+    "prometido": 0.789,
+    "pin": 0.643
+   },
+   "goles_equipo_menos menos": {
+    "n": 3,
+    "acierto": 0.333,
+    "prometido": 0.801,
+    "pin": 0.61
+   },
+   "goles_mas mas": {
+    "n": 2,
+    "acierto": 0.5,
+    "prometido": 0.773,
+    "pin": 0.626
+   },
+   "handicap +2 o mas": {
+    "n": 1,
+    "acierto": 1.0,
+    "prometido": 0.777,
+    "pin": 0.604
+   }
+  }
+ },
+ "var_sin_tope_historial_p070": {
+  "picks": 71,
+  "liquidados": 56,
+  "dias": 11,
+  "acierto": 0.5,
+  "prometido": 0.7562,
+  "pinnacle_justo": 0.629,
+  "cuota_media": 1.535,
+  "roi": -0.2329,
+  "acierto_menos_prometido_ic90": [
+   -0.3207,
+   -0.1795
+  ],
+  "roi_ic90": [
+   -0.3258,
+   -0.1202
+  ],
+  "por_grupo": {
+   "1x2": {
+    "n": 1,
+    "acierto": 0.0,
+    "prometido": 0.717,
+    "pin": 0.64
+   },
+   "doble_oportunidad": {
+    "n": 1,
+    "acierto": 1.0,
+    "prometido": 0.777,
+    "pin": 0.653
+   },
+   "equipo_marca mas": {
+    "n": 13,
+    "acierto": 0.538,
+    "prometido": 0.754,
+    "pin": 0.633
+   },
+   "goles_equipo_mas mas": {
+    "n": 2,
+    "acierto": 0.0,
+    "prometido": 0.723,
+    "pin": 0.646
+   },
+   "goles_equipo_menos menos": {
+    "n": 5,
+    "acierto": 0.4,
+    "prometido": 0.747,
+    "pin": 0.604
+   },
+   "goles_mas mas": {
+    "n": 9,
+    "acierto": 0.444,
+    "prometido": 0.748,
+    "pin": 0.631
+   },
+   "handicap +0,5 a +1,5": {
+    "n": 14,
+    "acierto": 0.429,
+    "prometido": 0.743,
+    "pin": 0.63
+   },
+   "handicap +2 o mas": {
+    "n": 11,
+    "acierto": 0.727,
+    "prometido": 0.794,
+    "pin": 0.627
+   }
+  }
+ },
+ "var_p070_y_pinnacle_062": {
+  "picks": 37,
+  "liquidados": 34,
+  "dias": 10,
+  "acierto": 0.5294,
+  "prometido": 0.7449,
+  "pinnacle_justo": 0.6404,
+  "cuota_media": 1.529,
+  "roi": -0.1871,
+  "acierto_menos_prometido_ic90": [
+   -0.3504,
+   -0.102
+  ],
+  "roi_ic90": [
+   -0.3968,
+   -0.0042
+  ],
+  "por_grupo": {
+   "1x2": {
+    "n": 2,
+    "acierto": 0.0,
+    "prometido": 0.713,
+    "pin": 0.64
+   },
+   "doble_oportunidad": {
+    "n": 3,
+    "acierto": 0.667,
+    "prometido": 0.73,
+    "pin": 0.645
+   },
+   "equipo_marca mas": {
+    "n": 10,
+    "acierto": 0.5,
+    "prometido": 0.761,
+    "pin": 0.647
+   },
+   "goles_equipo_mas mas": {
+    "n": 1,
+    "acierto": 0.0,
+    "prometido": 0.711,
+    "pin": 0.672
+   },
+   "goles_equipo_menos menos": {
+    "n": 4,
+    "acierto": 0.5,
+    "prometido": 0.76,
+    "pin": 0.627
+   },
+   "goles_mas mas": {
+    "n": 10,
+    "acierto": 0.6,
+    "prometido": 0.744,
+    "pin": 0.635
+   },
+   "goles_menos menos": {
+    "n": 1,
+    "acierto": 1.0,
+    "prometido": 0.715,
+    "pin": 0.627
+   },
+   "handicap +2 o mas": {
+    "n": 2,
+    "acierto": 1.0,
+    "prometido": 0.746,
+    "pin": 0.64
+   },
+   "tarjetas_menos menos": {
+    "n": 1,
+    "acierto": 0.0,
+    "prometido": 0.707,
+    "pin": 0.657
+   }
+  }
+ },
+ "por_tramo_base": {
+  "60-70": {
+   "n": 154,
+   "acierto": 0.604,
+   "prometido": 0.629
+  },
+  "70-80": {
+   "n": 54,
+   "acierto": 0.519,
+   "prometido": 0.734
+  },
+  "80-90": {
+   "n": 3,
+   "acierto": 0.333,
+   "prometido": 0.822
+  },
+  "<60": {
+   "n": 220,
+   "acierto": 0.636,
+   "prometido": 0.51
+  }
+ }
+}
