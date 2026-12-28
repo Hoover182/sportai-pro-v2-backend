@@ -1,0 +1,523 @@
+fixture_id,partido,apuesta,mercado,cuota,p,tipo,fuente,fam,gano,_arch,p130,simulado
+1550238,AS Roma - Juventus,AS Roma: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.3,0.7664,minima,cuota minima,AS Roma|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550238,AS Roma - Juventus,Juventus: menos de 16.5 remates,remates equipo menos,1.31,0.7644,minima,cuota minima,Juventus|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550238,AS Roma - Juventus,Juventus: mas de 8.5 remates,remates equipo mas,1.32,0.7572,minima,cuota minima,Juventus|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550238,AS Roma - Juventus,Juventus: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.33,0.7539,minima,cuota minima,Juventus|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1550238,AS Roma - Juventus,AS Roma: menos de 19.5 remates,remates equipo menos,1.37,0.7304,minima,cuota minima,AS Roma|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550238,AS Roma - Juventus,AS Roma: mas de 11.5 remates,remates equipo mas,1.37,0.7283,minima,cuota minima,AS Roma|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550238,AS Roma - Juventus,AS Roma: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.41,0.7102,minima,cuota minima,AS Roma|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550238,AS Roma - Juventus,tiros al arco del partido: mas de 8.5,tiros al arco partido mas,1.73,0.612,real,Bet365,Partido|tiros al arco|mas,1.0,2026-12-20\remates_bet365.csv,True,False
+1550238,AS Roma - Juventus,Juventus: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.29,0.7771,minima,cuota minima,Juventus|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1550239,Atalanta - Napoli,Napoli: mas de 9.5 remates,remates equipo mas,1.32,0.7553,minima,cuota minima,Napoli|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1550239,Atalanta - Napoli,Atalanta: mas de 10.5 remates,remates equipo mas,1.33,0.7519,minima,cuota minima,Atalanta|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1550239,Atalanta - Napoli,Atalanta: menos de 19.5 remates,remates equipo menos,1.34,0.7487,minima,cuota minima,Atalanta|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1550239,Atalanta - Napoli,Napoli: menos de 17.5 remates,remates equipo menos,1.35,0.7385,minima,cuota minima,Napoli|remates|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1550239,Atalanta - Napoli,Napoli: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.37,0.7312,minima,cuota minima,Napoli|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1550239,Atalanta - Napoli,Atalanta: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.44,0.694,minima,cuota minima,Atalanta|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1550239,Atalanta - Napoli,Atalanta: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.46,0.6868,minima,cuota minima,Atalanta|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1550239,Atalanta - Napoli,Napoli: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.53,0.6528,minima,cuota minima,Napoli|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1550240,Fiorentina - Bologna,Bologna: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.3,0.7691,minima,cuota minima,Bologna|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1550240,Fiorentina - Bologna,Fiorentina: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.31,0.7637,minima,cuota minima,Fiorentina|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1550240,Fiorentina - Bologna,Fiorentina: mas de 10.5 remates,remates equipo mas,1.32,0.7581,minima,cuota minima,Fiorentina|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550240,Fiorentina - Bologna,Fiorentina: menos de 19.5 remates,remates equipo menos,1.34,0.7489,minima,cuota minima,Fiorentina|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550240,Fiorentina - Bologna,Bologna: menos de 16.5 remates,remates equipo menos,1.38,0.7242,minima,cuota minima,Bologna|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550240,Fiorentina - Bologna,Bologna: mas de 9.5 remates,remates equipo mas,1.39,0.7211,minima,cuota minima,Bologna|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550240,Fiorentina - Bologna,Fiorentina: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.28,0.7787,minima,cuota minima,Fiorentina|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1550240,Fiorentina - Bologna,Bologna: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.29,0.7759,minima,cuota minima,Bologna|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1550242,Genoa - Udinese,Genoa: menos de 19.5 remates,remates equipo menos,1.3,0.7667,minima,cuota minima,Genoa|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550242,Genoa - Udinese,Genoa: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.31,0.7626,minima,cuota minima,Genoa|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550242,Genoa - Udinese,Udinese: mas de 8.5 remates,remates equipo mas,1.34,0.7456,minima,cuota minima,Udinese|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550242,Genoa - Udinese,Genoa: mas de 10.5 remates,remates equipo mas,1.35,0.7405,minima,cuota minima,Genoa|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1550242,Genoa - Udinese,Udinese: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.37,0.7319,minima,cuota minima,Udinese|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1550242,Genoa - Udinese,Udinese: menos de 15.5 remates,remates equipo menos,1.38,0.7243,minima,cuota minima,Udinese|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550242,Genoa - Udinese,Udinese: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.42,0.7039,minima,cuota minima,Udinese|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550242,Genoa - Udinese,Genoa: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.28,0.78,minima,cuota minima,Genoa|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,False,False
+1550245,Torino - Cagliari,Torino: menos de 20.5 remates,remates equipo menos,1.3,0.7671,minima,cuota minima,Torino|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550245,Torino - Cagliari,Cagliari: menos de 16.5 remates,remates equipo menos,1.36,0.7374,minima,cuota minima,Cagliari|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550245,Torino - Cagliari,Cagliari: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.38,0.7249,minima,cuota minima,Cagliari|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550245,Torino - Cagliari,Torino: mas de 11.5 remates,remates equipo mas,1.39,0.717,minima,cuota minima,Torino|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550245,Torino - Cagliari,Cagliari: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.4,0.7126,minima,cuota minima,Cagliari|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550245,Torino - Cagliari,Cagliari: mas de 9.5 remates,remates equipo mas,1.41,0.7117,minima,cuota minima,Cagliari|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550245,Torino - Cagliari,Torino: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.42,0.7063,minima,cuota minima,Torino|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550245,Torino - Cagliari,Torino: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.48,0.6758,minima,cuota minima,Torino|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550246,Venezia - Monza,Venezia: mas de 9.5 remates,remates equipo mas,1.32,0.7592,minima,cuota minima,Venezia|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1550246,Venezia - Monza,Monza: menos de 16.5 remates,remates equipo menos,1.34,0.7487,minima,cuota minima,Monza|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1550246,Venezia - Monza,Monza: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.37,0.7297,minima,cuota minima,Monza|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550246,Venezia - Monza,Venezia: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.37,0.728,minima,cuota minima,Venezia|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550246,Venezia - Monza,Venezia: menos de 17.5 remates,remates equipo menos,1.38,0.7265,minima,cuota minima,Venezia|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550246,Venezia - Monza,Monza: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.4,0.7126,minima,cuota minima,Monza|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550246,Venezia - Monza,Monza: mas de 9.5 remates,remates equipo mas,1.41,0.7113,minima,cuota minima,Monza|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1550246,Venezia - Monza,Venezia: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.52,0.6566,minima,cuota minima,Venezia|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552261,Cambuur - Groningen,Groningen: menos de 17.5 remates,remates equipo menos,1.31,0.7656,minima,cuota minima,Groningen|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552261,Cambuur - Groningen,Groningen: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.32,0.7549,minima,cuota minima,Groningen|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552261,Cambuur - Groningen,Cambuur: menos de 18.5 remates,remates equipo menos,1.34,0.7441,minima,cuota minima,Cambuur|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552261,Cambuur - Groningen,Groningen: mas de 9.5 remates,remates equipo mas,1.36,0.735,minima,cuota minima,Groningen|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552261,Cambuur - Groningen,Cambuur: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.36,0.7344,minima,cuota minima,Cambuur|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552261,Cambuur - Groningen,Cambuur: mas de 10.5 remates,remates equipo mas,1.38,0.7237,minima,cuota minima,Cambuur|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552261,Cambuur - Groningen,Groningen: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.38,0.7221,minima,cuota minima,Groningen|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552261,Cambuur - Groningen,Cambuur: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.53,0.6539,minima,cuota minima,Cambuur|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552263,Feyenoord - Twente,Feyenoord: menos de 19.5 remates,remates equipo menos,1.31,0.7645,minima,cuota minima,Feyenoord|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552263,Feyenoord - Twente,Twente: mas de 9.5 remates,remates equipo mas,1.32,0.7595,minima,cuota minima,Twente|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552263,Feyenoord - Twente,Twente: menos de 17.5 remates,remates equipo menos,1.35,0.7384,minima,cuota minima,Twente|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552263,Feyenoord - Twente,Feyenoord: mas de 10.5 remates,remates equipo mas,1.35,0.7382,minima,cuota minima,Feyenoord|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552263,Feyenoord - Twente,Feyenoord: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.43,0.6992,minima,cuota minima,Feyenoord|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552263,Feyenoord - Twente,Twente: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.44,0.6968,minima,cuota minima,Twente|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552263,Feyenoord - Twente,Twente: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.45,0.6873,minima,cuota minima,Twente|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552263,Feyenoord - Twente,Feyenoord: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.46,0.6844,minima,cuota minima,Feyenoord|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552264,GO Ahead Eagles - Ajax,Ajax: menos de 21.5 remates,remates equipo menos,1.3,0.7666,minima,cuota minima,Ajax|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552264,GO Ahead Eagles - Ajax,Ajax: mas de 11.5 remates,remates equipo mas,1.31,0.7626,minima,cuota minima,Ajax|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552264,GO Ahead Eagles - Ajax,GO Ahead Eagles: menos de 18.5 remates,remates equipo menos,1.32,0.7548,minima,cuota minima,GO Ahead Eagles|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552264,GO Ahead Eagles - Ajax,Ajax: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.33,0.7516,minima,cuota minima,Ajax|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552264,GO Ahead Eagles - Ajax,Ajax: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.39,0.7207,minima,cuota minima,Ajax|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552264,GO Ahead Eagles - Ajax,GO Ahead Eagles: mas de 10.5 remates,remates equipo mas,1.41,0.7096,minima,cuota minima,GO Ahead Eagles|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552264,GO Ahead Eagles - Ajax,GO Ahead Eagles: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.42,0.7042,minima,cuota minima,GO Ahead Eagles|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552264,GO Ahead Eagles - Ajax,GO Ahead Eagles: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.49,0.6707,minima,cuota minima,GO Ahead Eagles|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552265,NEC Nijmegen - ADO Den Haag,NEC Nijmegen: menos de 24.5 remates,remates equipo menos,1.3,0.7699,minima,cuota minima,NEC Nijmegen|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552265,NEC Nijmegen - ADO Den Haag,ADO Den Haag: mas de 6.5 remates,remates equipo mas,1.31,0.7662,minima,cuota minima,ADO Den Haag|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552265,NEC Nijmegen - ADO Den Haag,NEC Nijmegen: mas de 13.5 remates,remates equipo mas,1.33,0.7515,minima,cuota minima,NEC Nijmegen|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552265,NEC Nijmegen - ADO Den Haag,NEC Nijmegen: menos de 8.5 tiros al arco,tiros al arco equipo menos,1.35,0.7388,minima,cuota minima,NEC Nijmegen|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552265,NEC Nijmegen - ADO Den Haag,ADO Den Haag: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.35,0.7387,minima,cuota minima,ADO Den Haag|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552265,NEC Nijmegen - ADO Den Haag,ADO Den Haag: menos de 12.5 remates,remates equipo menos,1.4,0.7133,minima,cuota minima,ADO Den Haag|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552265,NEC Nijmegen - ADO Den Haag,NEC Nijmegen: mas de 4.5 tiros al arco,tiros al arco equipo mas,1.46,0.6853,minima,cuota minima,NEC Nijmegen|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552265,NEC Nijmegen - ADO Den Haag,ADO Den Haag: mas de 1.5 tiros al arco,tiros al arco equipo mas,1.28,0.7797,minima,cuota minima,ADO Den Haag|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,False,False
+1552266,PSV Eindhoven - PEC Zwolle,PEC Zwolle: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.3,0.7685,minima,cuota minima,PEC Zwolle|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1552266,PSV Eindhoven - PEC Zwolle,PSV Eindhoven: menos de 27.5 remates,remates equipo menos,1.3,0.7677,minima,cuota minima,PSV Eindhoven|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1552266,PSV Eindhoven - PEC Zwolle,PEC Zwolle: menos de 11.5 remates,remates equipo menos,1.33,0.7532,minima,cuota minima,PEC Zwolle|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1552266,PSV Eindhoven - PEC Zwolle,PSV Eindhoven: mas de 15.5 remates,remates equipo mas,1.35,0.7415,minima,cuota minima,PSV Eindhoven|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1552266,PSV Eindhoven - PEC Zwolle,PSV Eindhoven: mas de 5.5 tiros al arco,tiros al arco equipo mas,1.36,0.7328,minima,cuota minima,PSV Eindhoven|tiros al arco|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1552266,PSV Eindhoven - PEC Zwolle,PSV Eindhoven: menos de 10.5 tiros al arco,tiros al arco equipo menos,1.4,0.7145,minima,cuota minima,PSV Eindhoven|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1552266,PSV Eindhoven - PEC Zwolle,PEC Zwolle: mas de 6.5 remates,remates equipo mas,1.46,0.6845,minima,cuota minima,PEC Zwolle|remates|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1552266,PSV Eindhoven - PEC Zwolle,PEC Zwolle: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.47,0.6806,minima,cuota minima,PEC Zwolle|tiros al arco|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1552267,Fortuna Sittard - Sparta Rotterdam,Fortuna Sittard: menos de 18.5 remates,remates equipo menos,1.3,0.7702,minima,cuota minima,Fortuna Sittard|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552267,Fortuna Sittard - Sparta Rotterdam,Fortuna Sittard: mas de 9.5 remates,remates equipo mas,1.31,0.7661,minima,cuota minima,Fortuna Sittard|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552267,Fortuna Sittard - Sparta Rotterdam,Sparta Rotterdam: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.36,0.7371,minima,cuota minima,Sparta Rotterdam|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552267,Fortuna Sittard - Sparta Rotterdam,Sparta Rotterdam: mas de 10.5 remates,remates equipo mas,1.36,0.7362,minima,cuota minima,Sparta Rotterdam|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552267,Fortuna Sittard - Sparta Rotterdam,Sparta Rotterdam: menos de 18.5 remates,remates equipo menos,1.36,0.7353,minima,cuota minima,Sparta Rotterdam|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552267,Fortuna Sittard - Sparta Rotterdam,Sparta Rotterdam: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.37,0.7316,minima,cuota minima,Sparta Rotterdam|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552267,Fortuna Sittard - Sparta Rotterdam,Fortuna Sittard: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.43,0.6986,minima,cuota minima,Fortuna Sittard|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552267,Fortuna Sittard - Sparta Rotterdam,Fortuna Sittard: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.49,0.6725,minima,cuota minima,Fortuna Sittard|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552269,Utrecht - Heerenveen,Utrecht: mas de 11.5 remates,remates equipo mas,1.3,0.7718,minima,cuota minima,Utrecht|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552269,Utrecht - Heerenveen,Utrecht: menos de 21.5 remates,remates equipo menos,1.31,0.7638,minima,cuota minima,Utrecht|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552269,Utrecht - Heerenveen,Utrecht: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.32,0.7579,minima,cuota minima,Utrecht|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552269,Utrecht - Heerenveen,Heerenveen: menos de 18.5 remates,remates equipo menos,1.35,0.7381,minima,cuota minima,Heerenveen|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552269,Utrecht - Heerenveen,Utrecht: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.39,0.7191,minima,cuota minima,Utrecht|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1552269,Utrecht - Heerenveen,Heerenveen: mas de 10.5 remates,remates equipo mas,1.39,0.7191,minima,cuota minima,Heerenveen|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552269,Utrecht - Heerenveen,Heerenveen: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.43,0.7015,minima,cuota minima,Heerenveen|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1552269,Utrecht - Heerenveen,Heerenveen: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.47,0.6802,minima,cuota minima,Heerenveen|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557517,Arsenal - Manchester United,Manchester United: mas de 8.5 remates,remates equipo mas,1.3,0.7706,minima,cuota minima,Manchester United|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557517,Arsenal - Manchester United,Manchester United: menos de 16.5 remates,remates equipo menos,1.33,0.7538,minima,cuota minima,Manchester United|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557517,Arsenal - Manchester United,Arsenal: menos de 20.5 remates,remates equipo menos,1.33,0.7533,minima,cuota minima,Arsenal|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557517,Arsenal - Manchester United,Manchester United: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.33,0.7527,minima,cuota minima,Manchester United|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557517,Arsenal - Manchester United,Arsenal: mas de 11.5 remates,remates equipo mas,1.36,0.7347,minima,cuota minima,Arsenal|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557517,Arsenal - Manchester United,Manchester United: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.45,0.6892,minima,cuota minima,Manchester United|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557517,Arsenal - Manchester United,Arsenal: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.45,0.6878,minima,cuota minima,Arsenal|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557517,Arsenal - Manchester United,Arsenal: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.29,0.7782,minima,cuota minima,Arsenal|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1557520,Brighton - Ipswich,Ipswich: menos de 12.5 remates,remates equipo menos,1.32,0.7602,minima,cuota minima,Ipswich|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557520,Brighton - Ipswich,Brighton: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.33,0.7497,minima,cuota minima,Brighton|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557520,Brighton - Ipswich,Ipswich: mas de 6.5 remates,remates equipo mas,1.35,0.7432,minima,cuota minima,Ipswich|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557520,Brighton - Ipswich,Brighton: menos de 21.5 remates,remates equipo menos,1.36,0.7348,minima,cuota minima,Brighton|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557520,Brighton - Ipswich,Brighton: mas de 12.5 remates,remates equipo mas,1.37,0.7305,minima,cuota minima,Brighton|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557520,Brighton - Ipswich,Brighton: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.37,0.73,minima,cuota minima,Brighton|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557520,Brighton - Ipswich,Ipswich: mas de 1.5 tiros al arco,tiros al arco equipo mas,1.4,0.7167,minima,cuota minima,Ipswich|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557520,Brighton - Ipswich,tiros al arco del partido: menos de 9.5,tiros al arco partido menos,2.0,0.674,real,Bet365,Partido|tiros al arco|menos,0.0,2026-12-20\remates_bet365.csv,True,False
+1557520,Brighton - Ipswich,Ipswich: menos de 3.5 tiros al arco,tiros al arco equipo menos,1.5,0.6673,minima,cuota minima,Ipswich|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557523,Liverpool - Tottenham,Tottenham: menos de 15.5 remates,remates equipo menos,1.3,0.7703,minima,cuota minima,Tottenham|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557523,Liverpool - Tottenham,Liverpool: menos de 20.5 remates,remates equipo menos,1.33,0.7522,minima,cuota minima,Liverpool|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557523,Liverpool - Tottenham,Liverpool: mas de 11.5 remates,remates equipo mas,1.36,0.7331,minima,cuota minima,Liverpool|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557523,Liverpool - Tottenham,Tottenham: mas de 8.5 remates,remates equipo mas,1.4,0.7118,minima,cuota minima,Tottenham|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557523,Liverpool - Tottenham,Liverpool: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.42,0.7041,minima,cuota minima,Liverpool|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557523,Liverpool - Tottenham,Tottenham: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.42,0.7028,minima,cuota minima,Tottenham|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557523,Liverpool - Tottenham,Liverpool: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.46,0.683,minima,cuota minima,Liverpool|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557523,Liverpool - Tottenham,tiros al arco del partido: menos de 9.5,tiros al arco partido menos,1.73,0.649,real,Bet365,Partido|tiros al arco|menos,0.0,2026-12-20\remates_bet365.csv,True,False
+1557525,Nottingham Forest - Everton,Nottingham Forest: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.32,0.7579,minima,cuota minima,Nottingham Forest|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557525,Nottingham Forest - Everton,Nottingham Forest: mas de 10.5 remates,remates equipo mas,1.32,0.7578,minima,cuota minima,Nottingham Forest|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557525,Nottingham Forest - Everton,Nottingham Forest: menos de 19.5 remates,remates equipo menos,1.33,0.7496,minima,cuota minima,Nottingham Forest|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557525,Nottingham Forest - Everton,Everton: menos de 14.5 remates,remates equipo menos,1.4,0.7163,minima,cuota minima,Everton|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557525,Nottingham Forest - Everton,Everton: mas de 8.5 remates,remates equipo mas,1.42,0.705,minima,cuota minima,Everton|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557525,Nottingham Forest - Everton,Everton: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.48,0.6771,minima,cuota minima,Everton|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557525,Nottingham Forest - Everton,Nottingham Forest: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.28,0.7788,minima,cuota minima,Nottingham Forest|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1557526,Sunderland - Crystal Palace,Crystal Palace: menos de 14.5 remates,remates equipo menos,1.31,0.7632,minima,cuota minima,Crystal Palace|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557526,Sunderland - Crystal Palace,Crystal Palace: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.33,0.7526,minima,cuota minima,Crystal Palace|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557526,Sunderland - Crystal Palace,Crystal Palace: mas de 7.5 remates,remates equipo mas,1.34,0.7478,minima,cuota minima,Crystal Palace|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1557526,Sunderland - Crystal Palace,Sunderland: mas de 10.5 remates,remates equipo mas,1.35,0.7414,minima,cuota minima,Sunderland|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557526,Sunderland - Crystal Palace,Sunderland: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.36,0.7371,minima,cuota minima,Sunderland|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557526,Sunderland - Crystal Palace,Sunderland: menos de 18.5 remates,remates equipo menos,1.37,0.7295,minima,cuota minima,Sunderland|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557526,Sunderland - Crystal Palace,Crystal Palace: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.45,0.6917,minima,cuota minima,Crystal Palace|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1557526,Sunderland - Crystal Palace,Sunderland: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.25,0.7991,minima,cuota minima,Sunderland|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1557527,Aston Villa - Leeds,Aston Villa: menos de 20.5 remates,remates equipo menos,1.34,0.7448,minima,cuota minima,Aston Villa|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557527,Aston Villa - Leeds,Aston Villa: mas de 11.5 remates,remates equipo mas,1.36,0.7342,minima,cuota minima,Aston Villa|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557527,Aston Villa - Leeds,Leeds: menos de 14.5 remates,remates equipo menos,1.39,0.7187,minima,cuota minima,Leeds|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557527,Aston Villa - Leeds,Leeds: mas de 8.5 remates,remates equipo mas,1.4,0.7133,minima,cuota minima,Leeds|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557527,Aston Villa - Leeds,Aston Villa: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.45,0.692,minima,cuota minima,Aston Villa|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557527,Aston Villa - Leeds,Aston Villa: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.48,0.6753,minima,cuota minima,Aston Villa|tiros al arco|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557527,Aston Villa - Leeds,Leeds: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.51,0.661,minima,cuota minima,Leeds|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557527,Aston Villa - Leeds,Leeds: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.51,0.6608,minima,cuota minima,Leeds|tiros al arco|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557527,Aston Villa - Leeds,Remates del partido: mas de 26.5,tiros,1.83,0.6322571379751489,real,Betano,Total Shots|Over,1.0,2026-12-25\manana\barrido.csv,True,False
+1557527,Aston Villa - Leeds,Tiros al arco del partido: mas de 8.5,arco_total,1.8,0.5567718676932191,real,Betano,Total ShotOnGoal|Over,1.0,2026-12-25\manana\barrido.csv,True,False
+1557528,Coventry - Chelsea,Chelsea: menos de 19.5 remates,remates equipo menos,1.3,0.7704,minima,cuota minima,Chelsea|remates|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557528,Coventry - Chelsea,Chelsea: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.3,0.7691,minima,cuota minima,Chelsea|tiros al arco|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557528,Coventry - Chelsea,Chelsea: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.33,0.7532,minima,cuota minima,Chelsea|tiros al arco|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557528,Coventry - Chelsea,Chelsea: mas de 10.5 remates,remates equipo mas,1.36,0.7374,minima,cuota minima,Chelsea|remates|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557528,Coventry - Chelsea,Coventry: mas de 8.5 remates,remates equipo mas,1.36,0.734,minima,cuota minima,Coventry|remates|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557528,Coventry - Chelsea,Coventry: menos de 15.5 remates,remates equipo menos,1.39,0.7184,minima,cuota minima,Coventry|remates|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557528,Coventry - Chelsea,Coventry: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.4,0.7154,minima,cuota minima,Coventry|tiros al arco|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557528,Coventry - Chelsea,Goles de Chelsea: mas de 1.5,goles_eq,1.55,0.6774568084673652,real,Betano,Total - Away|Over,1.0,2026-12-26_finde\barrido.csv,True,False
+1557528,Coventry - Chelsea,Coventry: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.5,0.6656,minima,cuota minima,Coventry|tiros al arco|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557528,Coventry - Chelsea,Goles del partido: mas de 2.5,goles,1.55,0.6332221023848723,real,Betano,Goals Over/Under|Over,1.0,2026-12-26_finde\barrido.csv,True,False
+1557530,Everton - Sunderland,Everton: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.31,0.7623,minima,cuota minima,Everton|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557530,Everton - Sunderland,Sunderland: menos de 15.5 remates,remates equipo menos,1.33,0.7534,minima,cuota minima,Sunderland|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557530,Everton - Sunderland,Everton: menos de 21.5 remates,remates equipo menos,1.35,0.7398,minima,cuota minima,Everton|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557530,Everton - Sunderland,Sunderland: mas de 8.5 remates,remates equipo mas,1.38,0.7268,minima,cuota minima,Sunderland|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557530,Everton - Sunderland,Everton: mas de 12.5 remates,remates equipo mas,1.4,0.715,minima,cuota minima,Everton|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557530,Everton - Sunderland,Remates del partido: mas de 25.5,tiros,1.73,0.7133671048433757,real,Betano,Total Shots|Over,1.0,2026-12-25\manana\barrido.csv,True,False
+1557530,Everton - Sunderland,Everton: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.41,0.7088,minima,cuota minima,Everton|tiros al arco|mas,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557530,Everton - Sunderland,Sunderland: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.48,0.6774,minima,cuota minima,Sunderland|tiros al arco|menos,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557530,Everton - Sunderland,Remates de Sunderland: mas de 11.5,tiros,1.83,0.5823098973641347,real,Betano,Away Player Shots Total|Over,0.0,2026-12-25\manana\barrido.csv,True,False
+1557530,Everton - Sunderland,Goles del partido: menos de 2.5,goles,1.73,0.5645147277947552,real,Betano,Goals Over/Under|Under,1.0,2026-12-25\manana\barrido.csv,True,False
+1557531,Fulham - Brighton,Brighton: menos de 16.5 remates,remates equipo menos,1.32,0.7578,minima,cuota minima,Brighton|remates|menos,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557531,Fulham - Brighton,Fulham: menos de 17.5 remates,remates equipo menos,1.33,0.7532,minima,cuota minima,Fulham|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557531,Fulham - Brighton,Fulham: mas de 9.5 remates,remates equipo mas,1.34,0.7487,minima,cuota minima,Fulham|remates|mas,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557531,Fulham - Brighton,Fulham: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.34,0.7444,minima,cuota minima,Fulham|tiros al arco|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557531,Fulham - Brighton,Brighton: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.36,0.7365,minima,cuota minima,Brighton|tiros al arco|menos,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557531,Fulham - Brighton,Brighton: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.39,0.7185,minima,cuota minima,Brighton|tiros al arco|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557531,Fulham - Brighton,Brighton: mas de 9.5 remates,remates equipo mas,1.43,0.7014,minima,cuota minima,Brighton|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557531,Fulham - Brighton,Goles del partido: menos de 3.5,goles,1.4,0.6985814575955153,real,Betano,Goals Over/Under|Under,0.0,2026-12-25\manana\barrido.csv,True,False
+1557531,Fulham - Brighton,Fulham: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.45,0.6884,minima,cuota minima,Fulham|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557531,Fulham - Brighton,Remates de Brighton: menos de 15.5,tiros,1.73,0.6779443984843558,real,Betano,Away Player Shots Total|Under,0.0,2026-12-25\manana\barrido.csv,True,False
+1557532,Hull City - Liverpool,Liverpool: menos de 9.5 tiros al arco,tiros al arco equipo menos,1.32,0.76,minima,cuota minima,Liverpool|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557532,Hull City - Liverpool,Hull City: menos de 13.5 remates,remates equipo menos,1.32,0.7571,minima,cuota minima,Hull City|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557532,Hull City - Liverpool,Liverpool: mas de 15.5 remates,remates equipo mas,1.33,0.7492,minima,cuota minima,Liverpool|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557532,Hull City - Liverpool,Liverpool: menos de 27.5 remates,remates equipo menos,1.34,0.7457,minima,cuota minima,Liverpool|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557532,Hull City - Liverpool,Hull City: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.34,0.7444,minima,cuota minima,Hull City|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557532,Hull City - Liverpool,Liverpool: mas de 4.5 tiros al arco,tiros al arco equipo mas,1.39,0.7212,minima,cuota minima,Liverpool|tiros al arco|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557532,Hull City - Liverpool,Hull City: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.39,0.7197,minima,cuota minima,Hull City|tiros al arco|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557532,Hull City - Liverpool,Hull City: mas de 7.5 remates,remates equipo mas,1.39,0.7173,minima,cuota minima,Hull City|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557532,Hull City - Liverpool,Goles de Liverpool: mas de 1.5,goles_eq,1.5,0.7099166332749537,real,Betano,Total - Away|Over,0.0,2026-12-25\manana\barrido.csv,True,False
+1557532,Hull City - Liverpool,Remates del partido: mas de 28.5,tiros,1.8,0.6543907120120684,real,Betano,Total Shots|Over,1.0,2026-12-25\manana\barrido.csv,True,False
+1557533,Ipswich - Brentford,Ipswich: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.3,0.7669,minima,cuota minima,Ipswich|tiros al arco|mas,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557533,Ipswich - Brentford,Brentford: mas de 10.5 remates,remates equipo mas,1.32,0.7582,minima,cuota minima,Brentford|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557533,Ipswich - Brentford,Ipswich: menos de 16.5 remates,remates equipo menos,1.33,0.7506,minima,cuota minima,Ipswich|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557533,Ipswich - Brentford,Brentford: menos de 19.5 remates,remates equipo menos,1.35,0.7398,minima,cuota minima,Brentford|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557533,Ipswich - Brentford,Ipswich: mas de 9.5 remates,remates equipo mas,1.4,0.7149,minima,cuota minima,Ipswich|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557533,Ipswich - Brentford,Brentford: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.44,0.6941,minima,cuota minima,Brentford|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557533,Ipswich - Brentford,Brentford: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.48,0.6773,minima,cuota minima,Brentford|tiros al arco|mas,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557533,Ipswich - Brentford,Ipswich: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.49,0.6715,minima,cuota minima,Ipswich|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557533,Ipswich - Brentford,Remates del partido: mas de 28.5,tiros,2.0,0.5670714206559339,real,Betano,Total Shots|Over,0.0,2026-12-25\manana\barrido.csv,True,False
+1557533,Ipswich - Brentford,Tiros al arco del partido: mas de 9.5,arco_total,1.91,0.540957962344122,real,Betano,Total ShotOnGoal|Over,0.0,2026-12-25\manana\barrido.csv,True,False
+1557535,Newcastle - Manchester City,Newcastle: menos de 15.5 remates,remates equipo menos,1.32,0.7562,minima,cuota minima,Newcastle|remates|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557535,Newcastle - Manchester City,Newcastle: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.33,0.7517,minima,cuota minima,Newcastle|tiros al arco|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557535,Newcastle - Manchester City,Manchester City: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.36,0.7369,minima,cuota minima,Manchester City|tiros al arco|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557535,Newcastle - Manchester City,Manchester City: menos de 21.5 remates,remates equipo menos,1.36,0.7348,minima,cuota minima,Manchester City|remates|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557535,Newcastle - Manchester City,Manchester City: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.37,0.732,minima,cuota minima,Manchester City|tiros al arco|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557535,Newcastle - Manchester City,Newcastle: mas de 8.5 remates,remates equipo mas,1.38,0.724,minima,cuota minima,Newcastle|remates|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557535,Newcastle - Manchester City,Manchester City: mas de 12.5 remates,remates equipo mas,1.39,0.7171,minima,cuota minima,Manchester City|remates|mas,0.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557535,Newcastle - Manchester City,Newcastle: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.42,0.7019,minima,cuota minima,Newcastle|tiros al arco|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1557535,Newcastle - Manchester City,Goles del partido: mas de 2.5,goles,1.53,0.6420404838728335,real,Betano,Goals Over/Under|Over,1.0,2026-12-26_finde\barrido.csv,True,False
+1557535,Newcastle - Manchester City,Goles del partido: menos de 3.5,goles,1.67,0.5890738908740804,real,Betano,Goals Over/Under|Under,1.0,2026-12-26_finde\barrido.csv,True,False
+1557536,Tottenham - Bournemouth,Tottenham: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.3,0.7687,minima,cuota minima,Tottenham|tiros al arco|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557536,Tottenham - Bournemouth,Tottenham: mas de 10.5 remates,remates equipo mas,1.3,0.7685,minima,cuota minima,Tottenham|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557536,Tottenham - Bournemouth,Bournemouth: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.33,0.751,minima,cuota minima,Bournemouth|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557536,Tottenham - Bournemouth,Bournemouth: mas de 8.5 remates,remates equipo mas,1.33,0.7501,minima,cuota minima,Bournemouth|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557536,Tottenham - Bournemouth,Tottenham: menos de 19.5 remates,remates equipo menos,1.37,0.731,minima,cuota minima,Tottenham|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557536,Tottenham - Bournemouth,Bournemouth: menos de 15.5 remates,remates equipo menos,1.39,0.7196,minima,cuota minima,Bournemouth|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557536,Tottenham - Bournemouth,Bournemouth: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.41,0.7074,minima,cuota minima,Bournemouth|tiros al arco|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1557536,Tottenham - Bournemouth,Remates del partido: mas de 25.5,tiros,1.73,0.7020296941716879,real,Betano,Total Shots|Over,0.0,2026-12-25\manana\barrido.csv,True,False
+1557536,Tottenham - Bournemouth,Goles del partido: menos de 3.5,goles,1.44,0.6781998440391898,real,Betano,Goals Over/Under|Under,1.0,2026-12-25\manana\barrido.csv,True,False
+1557536,Tottenham - Bournemouth,Tottenham: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.51,0.6602,minima,cuota minima,Tottenham|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558710,Charleroi - Genk,Charleroi: mas de 10.5 remates,remates equipo mas,1.31,0.7616,minima,cuota minima,Charleroi|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558710,Charleroi - Genk,Genk: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.33,0.75,minima,cuota minima,Genk|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558710,Charleroi - Genk,Genk: mas de 9.5 remates,remates equipo mas,1.34,0.7487,minima,cuota minima,Genk|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558710,Charleroi - Genk,Genk: menos de 17.5 remates,remates equipo menos,1.35,0.7433,minima,cuota minima,Genk|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558710,Charleroi - Genk,Charleroi: menos de 19.5 remates,remates equipo menos,1.35,0.7421,minima,cuota minima,Charleroi|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558710,Charleroi - Genk,Charleroi: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.45,0.6892,minima,cuota minima,Charleroi|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1558710,Charleroi - Genk,Charleroi: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.45,0.689,minima,cuota minima,Charleroi|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558710,Charleroi - Genk,Genk: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.46,0.6831,minima,cuota minima,Genk|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1558711,Lommel United - RAAL La Louvière,Lommel United: menos de 16.5 remates,remates equipo menos,1.33,0.751,minima,cuota minima,Lommel United|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558711,Lommel United - RAAL La Louvière,RAAL La Louvière: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.33,0.7502,minima,cuota minima,RAAL La Louvière|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558711,Lommel United - RAAL La Louvière,RAAL La Louvière: menos de 16.5 remates,remates equipo menos,1.36,0.7338,minima,cuota minima,RAAL La Louvière|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558711,Lommel United - RAAL La Louvière,Lommel United: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.38,0.7253,minima,cuota minima,Lommel United|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1558711,Lommel United - RAAL La Louvière,RAAL La Louvière: mas de 9.5 remates,remates equipo mas,1.4,0.7168,minima,cuota minima,RAAL La Louvière|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558711,Lommel United - RAAL La Louvière,Lommel United: mas de 9.5 remates,remates equipo mas,1.42,0.7046,minima,cuota minima,Lommel United|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558711,Lommel United - RAAL La Louvière,RAAL La Louvière: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.46,0.6839,minima,cuota minima,RAAL La Louvière|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558711,Lommel United - RAAL La Louvière,Lommel United: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.51,0.6616,minima,cuota minima,Lommel United|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558712,Union St. Gilloise - Club Brugge KV,Union St. Gilloise: menos de 19.5 remates,remates equipo menos,1.36,0.7374,minima,cuota minima,Union St. Gilloise|remates|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558712,Union St. Gilloise - Club Brugge KV,Club Brugge KV: menos de 16.5 remates,remates equipo menos,1.37,0.7301,minima,cuota minima,Club Brugge KV|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558712,Union St. Gilloise - Club Brugge KV,Club Brugge KV: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.39,0.7212,minima,cuota minima,Club Brugge KV|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558712,Union St. Gilloise - Club Brugge KV,Union St. Gilloise: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.39,0.7209,minima,cuota minima,Union St. Gilloise|tiros al arco|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558712,Union St. Gilloise - Club Brugge KV,Union St. Gilloise: mas de 11.5 remates,remates equipo mas,1.39,0.7204,minima,cuota minima,Union St. Gilloise|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558712,Union St. Gilloise - Club Brugge KV,Club Brugge KV: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.39,0.7191,minima,cuota minima,Club Brugge KV|tiros al arco|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558712,Union St. Gilloise - Club Brugge KV,Club Brugge KV: mas de 9.5 remates,remates equipo mas,1.4,0.714,minima,cuota minima,Club Brugge KV|remates|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558712,Union St. Gilloise - Club Brugge KV,Union St. Gilloise: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.52,0.6585,minima,cuota minima,Union St. Gilloise|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558713,Standard Liege - Anderlecht,Standard Liege: menos de 18.5 remates,remates equipo menos,1.32,0.7565,minima,cuota minima,Standard Liege|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558713,Standard Liege - Anderlecht,Anderlecht: mas de 9.5 remates,remates equipo mas,1.32,0.7555,minima,cuota minima,Anderlecht|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1558713,Standard Liege - Anderlecht,Anderlecht: menos de 17.5 remates,remates equipo menos,1.36,0.7365,minima,cuota minima,Anderlecht|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558713,Standard Liege - Anderlecht,Standard Liege: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.37,0.7282,minima,cuota minima,Standard Liege|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558713,Standard Liege - Anderlecht,Standard Liege: mas de 10.5 remates,remates equipo mas,1.4,0.716,minima,cuota minima,Standard Liege|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558713,Standard Liege - Anderlecht,Anderlecht: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.51,0.6622,minima,cuota minima,Anderlecht|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1558713,Standard Liege - Anderlecht,Standard Liege: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.52,0.6591,minima,cuota minima,Standard Liege|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1558713,Standard Liege - Anderlecht,Anderlecht: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.29,0.7741,minima,cuota minima,Anderlecht|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1558714,St. Truiden - Kortrijk,Kortrijk: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.3,0.7672,minima,cuota minima,Kortrijk|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558714,St. Truiden - Kortrijk,Kortrijk: mas de 7.5 remates,remates equipo mas,1.31,0.7612,minima,cuota minima,Kortrijk|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1558714,St. Truiden - Kortrijk,St. Truiden: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.32,0.76,minima,cuota minima,St. Truiden|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558714,St. Truiden - Kortrijk,St. Truiden: menos de 20.5 remates,remates equipo menos,1.35,0.7433,minima,cuota minima,St. Truiden|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558714,St. Truiden - Kortrijk,Kortrijk: menos de 14.5 remates,remates equipo menos,1.35,0.7397,minima,cuota minima,Kortrijk|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558714,St. Truiden - Kortrijk,St. Truiden: mas de 11.5 remates,remates equipo mas,1.36,0.7342,minima,cuota minima,St. Truiden|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558714,St. Truiden - Kortrijk,St. Truiden: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.39,0.7194,minima,cuota minima,St. Truiden|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558714,St. Truiden - Kortrijk,Kortrijk: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.49,0.6726,minima,cuota minima,Kortrijk|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1558715,KVC Westerlo - Gent,Gent: mas de 9.5 remates,remates equipo mas,1.33,0.7533,minima,cuota minima,Gent|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558715,KVC Westerlo - Gent,KVC Westerlo: mas de 11.5 remates,remates equipo mas,1.34,0.7451,minima,cuota minima,KVC Westerlo|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558715,KVC Westerlo - Gent,Gent: menos de 17.5 remates,remates equipo menos,1.35,0.7416,minima,cuota minima,Gent|remates|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558715,KVC Westerlo - Gent,KVC Westerlo: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.35,0.7407,minima,cuota minima,KVC Westerlo|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558715,KVC Westerlo - Gent,KVC Westerlo: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.36,0.737,minima,cuota minima,KVC Westerlo|tiros al arco|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558715,KVC Westerlo - Gent,KVC Westerlo: menos de 20.5 remates,remates equipo menos,1.36,0.7332,minima,cuota minima,KVC Westerlo|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558715,KVC Westerlo - Gent,Gent: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.45,0.6912,minima,cuota minima,Gent|tiros al arco|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558715,KVC Westerlo - Gent,Gent: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.47,0.679,minima,cuota minima,Gent|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1558716,Anderlecht - St. Truiden,St. Truiden: menos de 15.5 remates,remates equipo menos,1.32,0.7564,minima,cuota minima,St. Truiden|remates|menos,0.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558716,Anderlecht - St. Truiden,Anderlecht: menos de 23.5 remates,remates equipo menos,1.35,0.7394,minima,cuota minima,Anderlecht|remates|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558716,Anderlecht - St. Truiden,Anderlecht: mas de 13.5 remates,remates equipo mas,1.36,0.7338,minima,cuota minima,Anderlecht|remates|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558716,Anderlecht - St. Truiden,Anderlecht: menos de 8.5 tiros al arco,tiros al arco equipo menos,1.37,0.7319,minima,cuota minima,Anderlecht|tiros al arco|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558716,Anderlecht - St. Truiden,St. Truiden: mas de 8.5 remates,remates equipo mas,1.37,0.728,minima,cuota minima,St. Truiden|remates|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558716,Anderlecht - St. Truiden,St. Truiden: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.38,0.7241,minima,cuota minima,St. Truiden|tiros al arco|menos,0.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558716,Anderlecht - St. Truiden,St. Truiden: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.39,0.7198,minima,cuota minima,St. Truiden|tiros al arco|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558716,Anderlecht - St. Truiden,Anderlecht: mas de 4.5 tiros al arco,tiros al arco equipo mas,1.44,0.6926,minima,cuota minima,Anderlecht|tiros al arco|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558716,Anderlecht - St. Truiden,Goles del partido: mas de 2.5,goles,1.57,0.6329919943026643,real,Betano,Goals Over/Under|Over,1.0,2026-12-26_finde\barrido.csv,True,False
+1558716,Anderlecht - St. Truiden,Goles de Anderlecht: mas de 1.5,goles_eq,1.65,0.6194540459017029,real,Betano,Total - Home|Over,1.0,2026-12-26_finde\barrido.csv,True,False
+1558717,Club Brugge KV - Charleroi,Goles de Club Brugge KV: menos de 3.5,goles_eq,1.3,0.8232259047798088,real,Betano,Total - Home|Under,1.0,2026-12-25\manana\barrido.csv,True,False
+1558717,Club Brugge KV - Charleroi,Charleroi: mas de 7.5 remates,remates equipo mas,1.3,0.7703,minima,cuota minima,Charleroi|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558717,Club Brugge KV - Charleroi,Club Brugge KV: mas de 13.5 remates,remates equipo mas,1.33,0.7544,minima,cuota minima,Club Brugge KV|remates|mas,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558717,Club Brugge KV - Charleroi,Charleroi: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.33,0.7528,minima,cuota minima,Charleroi|tiros al arco|menos,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558717,Club Brugge KV - Charleroi,Club Brugge KV: menos de 24.5 remates,remates equipo menos,1.33,0.7527,minima,cuota minima,Club Brugge KV|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558717,Club Brugge KV - Charleroi,Club Brugge KV: menos de 8.5 tiros al arco,tiros al arco equipo menos,1.34,0.7464,minima,cuota minima,Club Brugge KV|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558717,Club Brugge KV - Charleroi,Charleroi: menos de 14.5 remates,remates equipo menos,1.35,0.7386,minima,cuota minima,Charleroi|remates|menos,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558717,Club Brugge KV - Charleroi,Resultado: Club Brugge KV,1x2,1.33,0.7343527709700712,real,Betano,Match Winner|Home,0.0,2026-12-25\manana\barrido.csv,True,False
+1558717,Club Brugge KV - Charleroi,Goles del partido: mas de 2.5,goles,1.36,0.7230061360600625,real,Betano,Goals Over/Under|Over,1.0,2026-12-25\manana\barrido.csv,True,False
+1558717,Club Brugge KV - Charleroi,Club Brugge KV: mas de 4.5 tiros al arco,tiros al arco equipo mas,1.5,0.6663,minima,cuota minima,Club Brugge KV|tiros al arco|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Cercle Brugge: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.3,0.7715,minima,cuota minima,Cercle Brugge|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Cercle Brugge: menos de 16.5 remates,remates equipo menos,1.31,0.7649,minima,cuota minima,Cercle Brugge|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Cercle Brugge: mas de 8.5 remates,remates equipo mas,1.31,0.7619,minima,cuota minima,Cercle Brugge|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Kortrijk: menos de 18.5 remates,remates equipo menos,1.32,0.7561,minima,cuota minima,Kortrijk|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Kortrijk: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.38,0.7231,minima,cuota minima,Kortrijk|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Kortrijk: mas de 10.5 remates,remates equipo mas,1.41,0.7076,minima,cuota minima,Kortrijk|remates|mas,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Kortrijk: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.54,0.651,minima,cuota minima,Kortrijk|tiros al arco|mas,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Ambos marcan: si,ambos,1.62,0.6026459321489266,real,Betano,Both Teams Score|Yes,0.0,2026-12-25\manana\barrido.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Goles de Kortrijk: mas de 1.5,goles_eq,2.1,0.5623144588783363,real,Betano,Total - Home|Over,0.0,2026-12-25\manana\barrido.csv,True,False
+1558720,Kortrijk - Cercle Brugge,Goles de Cercle Brugge: mas de 1.5,goles_eq,2.1,0.48562899328111986,real,Betano,Total - Away|Over,0.0,2026-12-25\manana\barrido.csv,True,False
+1558722,OH Leuven - KVC Westerlo,KVC Westerlo: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.31,0.766,minima,cuota minima,KVC Westerlo|tiros al arco|mas,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558722,OH Leuven - KVC Westerlo,OH Leuven: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.31,0.7652,minima,cuota minima,OH Leuven|tiros al arco|mas,0.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558722,OH Leuven - KVC Westerlo,KVC Westerlo: menos de 18.5 remates,remates equipo menos,1.31,0.7649,minima,cuota minima,KVC Westerlo|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558722,OH Leuven - KVC Westerlo,OH Leuven: mas de 10.5 remates,remates equipo mas,1.31,0.7643,minima,cuota minima,OH Leuven|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558722,OH Leuven - KVC Westerlo,Goles de OH Leuven: menos de 2.5,goles_eq,1.33,0.7443329404255351,real,Betano,Total - Home|Under,1.0,2026-12-25\manana\barrido.csv,True,False
+1558722,OH Leuven - KVC Westerlo,OH Leuven: menos de 19.5 remates,remates equipo menos,1.36,0.7373,minima,cuota minima,OH Leuven|remates|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558722,OH Leuven - KVC Westerlo,KVC Westerlo: mas de 10.5 remates,remates equipo mas,1.42,0.7046,minima,cuota minima,KVC Westerlo|remates|mas,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558722,OH Leuven - KVC Westerlo,OH Leuven: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.5,0.668,minima,cuota minima,OH Leuven|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558722,OH Leuven - KVC Westerlo,KVC Westerlo: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.51,0.6605,minima,cuota minima,KVC Westerlo|tiros al arco|menos,1.0,2026-12-25\manana\tiros_equipo.csv,True,False
+1558722,OH Leuven - KVC Westerlo,Goles de KVC Westerlo: mas de 1.5,goles_eq,2.38,0.4941050367357499,real,Betano,Total - Away|Over,0.0,2026-12-25\manana\barrido.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,RAAL La Louvière: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.3,0.769,minima,cuota minima,RAAL La Louvière|tiros al arco|mas,0.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,SK Beveren: menos de 13.5 remates,remates equipo menos,1.3,0.7682,minima,cuota minima,SK Beveren|remates|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,RAAL La Louvière: menos de 21.5 remates,remates equipo menos,1.35,0.7419,minima,cuota minima,RAAL La Louvière|remates|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,RAAL La Louvière: mas de 12.5 remates,remates equipo mas,1.4,0.716,minima,cuota minima,RAAL La Louvière|remates|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,RAAL La Louvière: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.43,0.7,minima,cuota minima,RAAL La Louvière|tiros al arco|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,Goles del partido: menos de 3.5,goles,1.4,0.6978141424709385,real,Betano,Goals Over/Under|Under,1.0,2026-12-26_finde\barrido.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,SK Beveren: mas de 7.5 remates,remates equipo mas,1.44,0.6932,minima,cuota minima,SK Beveren|remates|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,SK Beveren: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.49,0.6719,minima,cuota minima,SK Beveren|tiros al arco|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,Goles de SK Beveren: menos de 1.5,goles_eq,1.65,0.606748065895557,real,Betano,Total - Away|Under,1.0,2026-12-26_finde\barrido.csv,True,False
+1558723,RAAL La Louvière - SK Beveren,Goles de RAAL La Louvière: mas de 1.5,goles_eq,2.37,0.5604430751248413,real,Betano,Total - Home|Over,0.0,2026-12-26_finde\barrido.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Union St. Gilloise: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.33,0.7544,minima,cuota minima,Union St. Gilloise|tiros al arco|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Union St. Gilloise: mas de 11.5 remates,remates equipo mas,1.34,0.7482,minima,cuota minima,Union St. Gilloise|remates|mas,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Standard Liege: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.34,0.7463,minima,cuota minima,Standard Liege|tiros al arco|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Union St. Gilloise: menos de 20.5 remates,remates equipo menos,1.36,0.7331,minima,cuota minima,Union St. Gilloise|remates|menos,0.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Standard Liege: menos de 16.5 remates,remates equipo menos,1.37,0.7311,minima,cuota minima,Standard Liege|remates|menos,1.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Standard Liege: mas de 9.5 remates,remates equipo mas,1.38,0.7237,minima,cuota minima,Standard Liege|remates|mas,0.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Union St. Gilloise: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.41,0.711,minima,cuota minima,Union St. Gilloise|tiros al arco|menos,0.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Goles de Union St. Gilloise: menos de 2.5,goles_eq,1.45,0.7036074930704662,real,Betano,Total - Away|Under,0.0,2026-12-26_finde\barrido.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Standard Liege: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.43,0.7011,minima,cuota minima,Standard Liege|tiros al arco|mas,0.0,2026-12-26_finde\tiros_equipo.csv,True,False
+1558724,Standard Liege - Union St. Gilloise,Resultado: Union St. Gilloise,1x2,1.53,0.6464856253257603,real,Betano,Match Winner|Away,1.0,2026-12-26_finde\barrido.csv,True,False
+1570493,Alaves - Elche,Alaves: menos de 20.5 remates,remates equipo menos,1.3,0.7693,minima,cuota minima,Alaves|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570493,Alaves - Elche,Elche: menos de 14.5 remates,remates equipo menos,1.33,0.7544,minima,cuota minima,Elche|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570493,Alaves - Elche,Elche: mas de 7.5 remates,remates equipo mas,1.34,0.7464,minima,cuota minima,Elche|remates|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570493,Alaves - Elche,Elche: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.37,0.7317,minima,cuota minima,Elche|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570493,Alaves - Elche,Alaves: mas de 11.5 remates,remates equipo mas,1.39,0.718,minima,cuota minima,Alaves|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570493,Alaves - Elche,Alaves: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.41,0.7076,minima,cuota minima,Alaves|tiros al arco|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570493,Alaves - Elche,Elche: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.43,0.6998,minima,cuota minima,Elche|tiros al arco|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570493,Alaves - Elche,Alaves: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.49,0.6733,minima,cuota minima,Alaves|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570495,Barcelona - Real Sociedad,Real Sociedad: mas de 6.5 remates,remates equipo mas,1.31,0.7641,minima,cuota minima,Real Sociedad|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570495,Barcelona - Real Sociedad,Real Sociedad: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.32,0.7573,minima,cuota minima,Real Sociedad|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570495,Barcelona - Real Sociedad,Barcelona: menos de 26.5 remates,remates equipo menos,1.34,0.744,minima,cuota minima,Barcelona|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570495,Barcelona - Real Sociedad,Barcelona: mas de 15.5 remates,remates equipo mas,1.36,0.7346,minima,cuota minima,Barcelona|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570495,Barcelona - Real Sociedad,Real Sociedad: menos de 12.5 remates,remates equipo menos,1.38,0.7231,minima,cuota minima,Real Sociedad|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570495,Barcelona - Real Sociedad,Barcelona: mas de 5.5 tiros al arco,tiros al arco equipo mas,1.44,0.6963,minima,cuota minima,Barcelona|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570495,Barcelona - Real Sociedad,Barcelona: menos de 9.5 tiros al arco,tiros al arco equipo menos,1.45,0.6913,minima,cuota minima,Barcelona|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570495,Barcelona - Real Sociedad,Real Sociedad: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.47,0.6816,minima,cuota minima,Real Sociedad|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570495,Barcelona - Real Sociedad,tiros al arco del partido: menos de 12.5,tiros al arco partido menos,1.83,0.623,real,Bet365,Partido|tiros al arco|menos,1.0,2026-12-20\remates_bet365.csv,True,False
+1570496,Celta Vigo - Atletico Madrid,Atletico Madrid: menos de 17.5 remates,remates equipo menos,1.31,0.7661,minima,cuota minima,Atletico Madrid|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570496,Celta Vigo - Atletico Madrid,Atletico Madrid: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.32,0.7564,minima,cuota minima,Atletico Madrid|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570496,Celta Vigo - Atletico Madrid,Celta Vigo: menos de 15.5 remates,remates equipo menos,1.35,0.7393,minima,cuota minima,Celta Vigo|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570496,Celta Vigo - Atletico Madrid,Celta Vigo: mas de 8.5 remates,remates equipo mas,1.37,0.7317,minima,cuota minima,Celta Vigo|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570496,Celta Vigo - Atletico Madrid,Celta Vigo: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.37,0.729,minima,cuota minima,Celta Vigo|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570496,Celta Vigo - Atletico Madrid,Celta Vigo: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.39,0.7215,minima,cuota minima,Celta Vigo|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570496,Celta Vigo - Atletico Madrid,Atletico Madrid: mas de 9.5 remates,remates equipo mas,1.39,0.72,minima,cuota minima,Atletico Madrid|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570496,Celta Vigo - Atletico Madrid,Atletico Madrid: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.49,0.6714,minima,cuota minima,Atletico Madrid|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1570497,Deportivo La Coruna - Real Madrid,Deportivo La Coruna: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.3,0.7715,minima,cuota minima,Deportivo La Coruna|tiros al arco|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570497,Deportivo La Coruna - Real Madrid,Deportivo La Coruna: menos de 15.5 remates,remates equipo menos,1.33,0.7545,minima,cuota minima,Deportivo La Coruna|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570497,Deportivo La Coruna - Real Madrid,Real Madrid: menos de 20.5 remates,remates equipo menos,1.34,0.7454,minima,cuota minima,Real Madrid|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570497,Deportivo La Coruna - Real Madrid,Real Madrid: mas de 11.5 remates,remates equipo mas,1.35,0.7399,minima,cuota minima,Real Madrid|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570497,Deportivo La Coruna - Real Madrid,Deportivo La Coruna: mas de 8.5 remates,remates equipo mas,1.39,0.7195,minima,cuota minima,Deportivo La Coruna|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570497,Deportivo La Coruna - Real Madrid,Real Madrid: menos de 8.5 tiros al arco,tiros al arco equipo menos,1.4,0.7144,minima,cuota minima,Real Madrid|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570497,Deportivo La Coruna - Real Madrid,Real Madrid: mas de 4.5 tiros al arco,tiros al arco equipo mas,1.43,0.6992,minima,cuota minima,Real Madrid|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570497,Deportivo La Coruna - Real Madrid,remates del partido: menos de 30.5,remates partido menos,1.83,0.64,real,Bet365,Partido|remates|menos,1.0,2026-12-20\tarde\remates_bet365.csv,True,False
+1570497,Deportivo La Coruna - Real Madrid,Deportivo La Coruna: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.29,0.7726,minima,cuota minima,Deportivo La Coruna|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,False,False
+1570498,Getafe - Levante,Levante: menos de 16.5 remates,remates equipo menos,1.3,0.7688,minima,cuota minima,Levante|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570498,Getafe - Levante,Getafe: mas de 9.5 remates,remates equipo mas,1.32,0.7571,minima,cuota minima,Getafe|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570498,Getafe - Levante,Levante: mas de 8.5 remates,remates equipo mas,1.32,0.7565,minima,cuota minima,Levante|remates|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570498,Getafe - Levante,Levante: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.34,0.7466,minima,cuota minima,Levante|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570498,Getafe - Levante,Getafe: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.36,0.7343,minima,cuota minima,Getafe|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570498,Getafe - Levante,Getafe: menos de 17.5 remates,remates equipo menos,1.37,0.7297,minima,cuota minima,Getafe|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570498,Getafe - Levante,Levante: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.47,0.6791,minima,cuota minima,Levante|tiros al arco|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1570498,Getafe - Levante,Getafe: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.26,0.7951,minima,cuota minima,Getafe|tiros al arco|mas,0.0,2026-12-20\hoy\tiros_equipo.csv,False,False
+1570499,Osasuna - Villarreal,Osasuna: menos de 18.5 remates,remates equipo menos,1.3,0.7716,minima,cuota minima,Osasuna|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570499,Osasuna - Villarreal,Osasuna: mas de 9.5 remates,remates equipo mas,1.31,0.761,minima,cuota minima,Osasuna|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570499,Osasuna - Villarreal,Villarreal: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.33,0.7545,minima,cuota minima,Villarreal|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1570499,Osasuna - Villarreal,Villarreal: mas de 8.5 remates,remates equipo mas,1.33,0.7498,minima,cuota minima,Villarreal|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570499,Osasuna - Villarreal,Osasuna: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.34,0.748,minima,cuota minima,Osasuna|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570499,Osasuna - Villarreal,Villarreal: menos de 15.5 remates,remates equipo menos,1.39,0.7213,minima,cuota minima,Villarreal|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570499,Osasuna - Villarreal,Villarreal: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.45,0.6877,minima,cuota minima,Villarreal|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570499,Osasuna - Villarreal,tiros al arco del partido: menos de 9.5,tiros al arco partido menos,1.8,0.639,real,Bet365,Partido|tiros al arco|menos,0.0,2026-12-20\remates_bet365.csv,True,False
+1570499,Osasuna - Villarreal,Osasuna: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.27,0.79,minima,cuota minima,Osasuna|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1570500,Rayo Vallecano - Malaga,Rayo Vallecano: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.32,0.7559,minima,cuota minima,Rayo Vallecano|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570500,Rayo Vallecano - Malaga,Rayo Vallecano: menos de 21.5 remates,remates equipo menos,1.33,0.7497,minima,cuota minima,Rayo Vallecano|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570500,Rayo Vallecano - Malaga,Malaga: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.35,0.741,minima,cuota minima,Malaga|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570500,Rayo Vallecano - Malaga,Malaga: mas de 7.5 remates,remates equipo mas,1.37,0.7283,minima,cuota minima,Malaga|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570500,Rayo Vallecano - Malaga,Malaga: menos de 13.5 remates,remates equipo menos,1.39,0.7207,minima,cuota minima,Malaga|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1570500,Rayo Vallecano - Malaga,Rayo Vallecano: mas de 12.5 remates,remates equipo mas,1.4,0.7168,minima,cuota minima,Rayo Vallecano|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1570500,Rayo Vallecano - Malaga,Rayo Vallecano: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.4,0.7138,minima,cuota minima,Rayo Vallecano|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1570500,Rayo Vallecano - Malaga,tiros al arco del partido: menos de 10.5,tiros al arco partido menos,1.73,0.692,real,Bet365,Partido|tiros al arco|menos,0.0,2026-12-20\remates_bet365.csv,True,False
+1570500,Rayo Vallecano - Malaga,Malaga: mas de 1.5 tiros al arco,tiros al arco equipo mas,1.29,0.7735,minima,cuota minima,Malaga|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1575258,RB Leipzig - Borussia Dortmund,Borussia Dortmund: mas de 8.5 remates,remates equipo mas,1.3,0.7717,minima,cuota minima,Borussia Dortmund|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1575258,RB Leipzig - Borussia Dortmund,Borussia Dortmund: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.3,0.7677,minima,cuota minima,Borussia Dortmund|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1575258,RB Leipzig - Borussia Dortmund,Borussia Dortmund: menos de 16.5 remates,remates equipo menos,1.33,0.7503,minima,cuota minima,Borussia Dortmund|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575258,RB Leipzig - Borussia Dortmund,RB Leipzig: menos de 20.5 remates,remates equipo menos,1.34,0.7474,minima,cuota minima,RB Leipzig|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1575258,RB Leipzig - Borussia Dortmund,RB Leipzig: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.35,0.7431,minima,cuota minima,RB Leipzig|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1575258,RB Leipzig - Borussia Dortmund,RB Leipzig: mas de 11.5 remates,remates equipo mas,1.35,0.7409,minima,cuota minima,RB Leipzig|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575258,RB Leipzig - Borussia Dortmund,RB Leipzig: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.37,0.7291,minima,cuota minima,RB Leipzig|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575258,RB Leipzig - Borussia Dortmund,tiros al arco del partido: menos de 11.5,tiros al arco partido menos,1.73,0.679,real,Bet365,Partido|tiros al arco|menos,1.0,2026-12-20\remates_bet365.csv,True,False
+1575258,RB Leipzig - Borussia Dortmund,Borussia Dortmund: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.51,0.6619,minima,cuota minima,Borussia Dortmund|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575258,RB Leipzig - Borussia Dortmund,remates del partido: menos de 31.5,remates partido menos,1.73,0.629,real,Bet365,Partido|remates|menos,0.0,2026-12-19\sab\remates_bet365.csv,True,False
+1575260,SC Freiburg - VfB Stuttgart,VfB Stuttgart: menos de 18.5 remates,remates equipo menos,1.3,0.7722,minima,cuota minima,VfB Stuttgart|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575260,SC Freiburg - VfB Stuttgart,SC Freiburg: menos de 22.5 remates,remates equipo menos,1.3,0.7702,minima,cuota minima,SC Freiburg|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575260,SC Freiburg - VfB Stuttgart,SC Freiburg: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.3,0.7667,minima,cuota minima,SC Freiburg|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575260,SC Freiburg - VfB Stuttgart,VfB Stuttgart: mas de 9.5 remates,remates equipo mas,1.31,0.7662,minima,cuota minima,VfB Stuttgart|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575260,SC Freiburg - VfB Stuttgart,SC Freiburg: mas de 12.5 remates,remates equipo mas,1.35,0.7404,minima,cuota minima,SC Freiburg|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575260,SC Freiburg - VfB Stuttgart,VfB Stuttgart: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.36,0.7343,minima,cuota minima,VfB Stuttgart|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575260,SC Freiburg - VfB Stuttgart,SC Freiburg: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.44,0.6945,minima,cuota minima,SC Freiburg|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1575260,SC Freiburg - VfB Stuttgart,VfB Stuttgart: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.25,0.7978,minima,cuota minima,VfB Stuttgart|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1575262,Union Berlin - 1899 Hoffenheim,remates del visitante: menos de 17.5,remates equipo menos,1.73,0.776,real,Bet365,1899 Hoffenheim|remates|menos,0.0,2026-12-20\dom20\remates_bet365.csv,True,False
+1575262,Union Berlin - 1899 Hoffenheim,Union Berlin: menos de 21.5 remates,remates equipo menos,1.3,0.7702,minima,cuota minima,Union Berlin|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575262,Union Berlin - 1899 Hoffenheim,Union Berlin: mas de 11.5 remates,remates equipo mas,1.32,0.7552,minima,cuota minima,Union Berlin|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575262,Union Berlin - 1899 Hoffenheim,Union Berlin: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.34,0.7459,minima,cuota minima,Union Berlin|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575262,Union Berlin - 1899 Hoffenheim,1899 Hoffenheim: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.35,0.7394,minima,cuota minima,1899 Hoffenheim|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575262,Union Berlin - 1899 Hoffenheim,Union Berlin: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.39,0.7203,minima,cuota minima,Union Berlin|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575262,Union Berlin - 1899 Hoffenheim,1899 Hoffenheim: mas de 9.5 remates,remates equipo mas,1.4,0.7163,minima,cuota minima,1899 Hoffenheim|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575262,Union Berlin - 1899 Hoffenheim,1899 Hoffenheim: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.44,0.6926,minima,cuota minima,1899 Hoffenheim|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1575263,FC Schalke 04 - Borussia Mönchengladbach,FC Schalke 04: mas de 10.5 remates,remates equipo mas,1.31,0.7651,minima,cuota minima,FC Schalke 04|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575263,FC Schalke 04 - Borussia Mönchengladbach,Borussia Mönchengladbach: menos de 20.5 remates,remates equipo menos,1.32,0.7593,minima,cuota minima,Borussia Mönchengladbach|remates|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575263,FC Schalke 04 - Borussia Mönchengladbach,FC Schalke 04: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.33,0.7497,minima,cuota minima,FC Schalke 04|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575263,FC Schalke 04 - Borussia Mönchengladbach,FC Schalke 04: menos de 19.5 remates,remates equipo menos,1.35,0.7435,minima,cuota minima,FC Schalke 04|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575263,FC Schalke 04 - Borussia Mönchengladbach,Borussia Mönchengladbach: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.35,0.742,minima,cuota minima,Borussia Mönchengladbach|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575263,FC Schalke 04 - Borussia Mönchengladbach,Borussia Mönchengladbach: mas de 11.5 remates,remates equipo mas,1.37,0.7309,minima,cuota minima,Borussia Mönchengladbach|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575263,FC Schalke 04 - Borussia Mönchengladbach,Borussia Mönchengladbach: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.38,0.7246,minima,cuota minima,Borussia Mönchengladbach|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575263,FC Schalke 04 - Borussia Mönchengladbach,FC Schalke 04: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.38,0.7236,minima,cuota minima,FC Schalke 04|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575263,FC Schalke 04 - Borussia Mönchengladbach,remates del partido: mas de 27.5,remates partido mas,1.83,0.605,real,Bet365,Partido|remates|mas,1.0,2026-12-20\tarde\remates_bet365.csv,True,False
+1575572,Alverca - GIL Vicente,GIL Vicente: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.32,0.76,minima,cuota minima,GIL Vicente|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575572,Alverca - GIL Vicente,GIL Vicente: mas de 8.5 remates,remates equipo mas,1.34,0.745,minima,cuota minima,GIL Vicente|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575572,Alverca - GIL Vicente,Alverca: mas de 8.5 remates,remates equipo mas,1.35,0.7404,minima,cuota minima,Alverca|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575572,Alverca - GIL Vicente,GIL Vicente: menos de 15.5 remates,remates equipo menos,1.35,0.74,minima,cuota minima,GIL Vicente|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575572,Alverca - GIL Vicente,Alverca: menos de 15.5 remates,remates equipo menos,1.38,0.7268,minima,cuota minima,Alverca|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575572,Alverca - GIL Vicente,GIL Vicente: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.44,0.6923,minima,cuota minima,GIL Vicente|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575572,Alverca - GIL Vicente,Alverca: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.51,0.6625,minima,cuota minima,Alverca|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575572,Alverca - GIL Vicente,Alverca: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.53,0.6549,minima,cuota minima,Alverca|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575573,Arouca - Casa Pia,Casa Pia: menos de 13.5 remates,remates equipo menos,1.3,0.7705,minima,cuota minima,Casa Pia|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575573,Arouca - Casa Pia,Casa Pia: mas de 6.5 remates,remates equipo mas,1.32,0.7604,minima,cuota minima,Casa Pia|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575573,Arouca - Casa Pia,Arouca: menos de 17.5 remates,remates equipo menos,1.33,0.7519,minima,cuota minima,Arouca|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1575573,Arouca - Casa Pia,Arouca: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.34,0.7477,minima,cuota minima,Arouca|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575573,Arouca - Casa Pia,Arouca: mas de 9.5 remates,remates equipo mas,1.34,0.7458,minima,cuota minima,Arouca|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575573,Arouca - Casa Pia,Casa Pia: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.37,0.732,minima,cuota minima,Casa Pia|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1575573,Arouca - Casa Pia,Arouca: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.48,0.6756,minima,cuota minima,Arouca|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575573,Arouca - Casa Pia,Casa Pia: mas de 1.5 tiros al arco,tiros al arco equipo mas,1.28,0.7829,minima,cuota minima,Casa Pia|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,False,False
+1575575,Estrela - Maritimo,Estrela: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.3,0.7681,minima,cuota minima,Estrela|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575575,Estrela - Maritimo,Estrela: menos de 18.5 remates,remates equipo menos,1.31,0.7621,minima,cuota minima,Estrela|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575575,Estrela - Maritimo,Maritimo: mas de 8.5 remates,remates equipo mas,1.32,0.7585,minima,cuota minima,Maritimo|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575575,Estrela - Maritimo,Maritimo: menos de 16.5 remates,remates equipo menos,1.33,0.753,minima,cuota minima,Maritimo|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575575,Estrela - Maritimo,Maritimo: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.36,0.7374,minima,cuota minima,Maritimo|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575575,Estrela - Maritimo,Estrela: mas de 10.5 remates,remates equipo mas,1.41,0.7095,minima,cuota minima,Estrela|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575575,Estrela - Maritimo,Maritimo: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.43,0.6983,minima,cuota minima,Maritimo|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575575,Estrela - Maritimo,Estrela: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.51,0.6606,minima,cuota minima,Estrela|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575577,Nacional - Moreirense,Moreirense: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.3,0.7708,minima,cuota minima,Moreirense|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575577,Nacional - Moreirense,Moreirense: mas de 6.5 remates,remates equipo mas,1.3,0.7704,minima,cuota minima,Moreirense|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575577,Nacional - Moreirense,Moreirense: menos de 13.5 remates,remates equipo menos,1.3,0.7691,minima,cuota minima,Moreirense|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575577,Nacional - Moreirense,Nacional: menos de 7.5 tiros al arco,tiros al arco equipo menos,1.31,0.7619,minima,cuota minima,Nacional|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575577,Nacional - Moreirense,Nacional: mas de 11.5 remates,remates equipo mas,1.33,0.7503,minima,cuota minima,Nacional|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575577,Nacional - Moreirense,Nacional: menos de 20.5 remates,remates equipo menos,1.35,0.7388,minima,cuota minima,Nacional|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575577,Nacional - Moreirense,Nacional: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.4,0.7153,minima,cuota minima,Nacional|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1575577,Nacional - Moreirense,Moreirense: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.48,0.6742,minima,cuota minima,Moreirense|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1575579,Santa Clara - Vitória SC,Vitória SC: mas de 8.5 remates,remates equipo mas,1.32,0.7567,minima,cuota minima,Vitória SC|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575579,Santa Clara - Vitória SC,Vitória SC: menos de 16.5 remates,remates equipo menos,1.32,0.7552,minima,cuota minima,Vitória SC|remates|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575579,Santa Clara - Vitória SC,Vitória SC: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.36,0.7353,minima,cuota minima,Vitória SC|tiros al arco|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575579,Santa Clara - Vitória SC,Santa Clara: menos de 16.5 remates,remates equipo menos,1.36,0.7332,minima,cuota minima,Santa Clara|remates|menos,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575579,Santa Clara - Vitória SC,Santa Clara: mas de 9.5 remates,remates equipo mas,1.4,0.714,minima,cuota minima,Santa Clara|remates|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575579,Santa Clara - Vitória SC,Santa Clara: menos de 4.5 tiros al arco,tiros al arco equipo menos,1.49,0.6709,minima,cuota minima,Santa Clara|tiros al arco|menos,0.0,2026-12-20\hoy\tiros_equipo.csv,True,False
+1575579,Santa Clara - Vitória SC,Vitória SC: mas de 1.5 tiros al arco,tiros al arco equipo mas,1.27,0.7845,minima,cuota minima,Vitória SC|tiros al arco|mas,1.0,2026-12-20\hoy\tiros_equipo.csv,False,False
+1584504,Beşiktaş - Rizespor,Rizespor: mas de 8.5 remates,remates equipo mas,1.3,0.7716,minima,cuota minima,Rizespor|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1584504,Beşiktaş - Rizespor,Beşiktaş: menos de 8.5 tiros al arco,tiros al arco equipo menos,1.3,0.7678,minima,cuota minima,Beşiktaş|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584504,Beşiktaş - Rizespor,Rizespor: menos de 16.5 remates,remates equipo menos,1.32,0.7558,minima,cuota minima,Rizespor|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584504,Beşiktaş - Rizespor,Beşiktaş: menos de 23.5 remates,remates equipo menos,1.32,0.7552,minima,cuota minima,Beşiktaş|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1584504,Beşiktaş - Rizespor,Rizespor: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.33,0.7539,minima,cuota minima,Rizespor|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584504,Beşiktaş - Rizespor,Beşiktaş: mas de 13.5 remates,remates equipo mas,1.38,0.7267,minima,cuota minima,Beşiktaş|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584504,Beşiktaş - Rizespor,Rizespor: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.44,0.6924,minima,cuota minima,Rizespor|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1584504,Beşiktaş - Rizespor,Beşiktaş: mas de 4.5 tiros al arco,tiros al arco equipo mas,1.53,0.6547,minima,cuota minima,Beşiktaş|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584506,Gençlerbirliği S.K. - Çorum FK,Gençlerbirliği S.K.: menos de 21.5 remates,remates equipo menos,1.31,0.7615,minima,cuota minima,Gençlerbirliği S.K.|remates|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1584506,Gençlerbirliği S.K. - Çorum FK,Gençlerbirliği S.K.: mas de 11.5 remates,remates equipo mas,1.31,0.7606,minima,cuota minima,Gençlerbirliği S.K.|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584506,Gençlerbirliği S.K. - Çorum FK,Çorum FK: menos de 16.5 remates,remates equipo menos,1.33,0.7507,minima,cuota minima,Çorum FK|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584506,Gençlerbirliği S.K. - Çorum FK,Çorum FK: mas de 8.5 remates,remates equipo mas,1.34,0.7489,minima,cuota minima,Çorum FK|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584506,Gençlerbirliği S.K. - Çorum FK,Çorum FK: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.39,0.7176,minima,cuota minima,Çorum FK|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584506,Gençlerbirliği S.K. - Çorum FK,Gençlerbirliği S.K.: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.4,0.7132,minima,cuota minima,Gençlerbirliği S.K.|tiros al arco|menos,0.0,2026-12-20\tiros_equipo.csv,True,False
+1584506,Gençlerbirliği S.K. - Çorum FK,Çorum FK: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.4,0.7122,minima,cuota minima,Çorum FK|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584506,Gençlerbirliği S.K. - Çorum FK,Gençlerbirliği S.K.: mas de 3.5 tiros al arco,tiros al arco equipo mas,1.51,0.6603,minima,cuota minima,Gençlerbirliği S.K.|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584509,Samsunspor - Gaziantep FK,Samsunspor: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.32,0.7558,minima,cuota minima,Samsunspor|tiros al arco|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584509,Samsunspor - Gaziantep FK,Samsunspor: mas de 10.5 remates,remates equipo mas,1.35,0.743,minima,cuota minima,Samsunspor|remates|mas,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584509,Samsunspor - Gaziantep FK,Gaziantep FK: menos de 18.5 remates,remates equipo menos,1.35,0.7427,minima,cuota minima,Gaziantep FK|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584509,Samsunspor - Gaziantep FK,Samsunspor: menos de 18.5 remates,remates equipo menos,1.36,0.7366,minima,cuota minima,Samsunspor|remates|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584509,Samsunspor - Gaziantep FK,Gaziantep FK: mas de 10.5 remates,remates equipo mas,1.38,0.7257,minima,cuota minima,Gaziantep FK|remates|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1584509,Samsunspor - Gaziantep FK,Gaziantep FK: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.38,0.7238,minima,cuota minima,Gaziantep FK|tiros al arco|mas,0.0,2026-12-20\tiros_equipo.csv,True,False
+1584509,Samsunspor - Gaziantep FK,Gaziantep FK: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.4,0.7149,minima,cuota minima,Gaziantep FK|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1584509,Samsunspor - Gaziantep FK,Samsunspor: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.5,0.6668,minima,cuota minima,Samsunspor|tiros al arco|menos,1.0,2026-12-20\tiros_equipo.csv,True,False
+1612316,Al Ittihad - Masr,Masr: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.31,0.762,minima,cuota minima,Masr|tiros al arco|menos,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612316,Al Ittihad - Masr,Al Ittihad: menos de 15.5 remates,remates equipo menos,1.32,0.7562,minima,cuota minima,Al Ittihad|remates|menos,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612316,Al Ittihad - Masr,Masr: mas de 7.5 remates,remates equipo mas,1.37,0.7316,minima,cuota minima,Masr|remates|mas,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612316,Al Ittihad - Masr,Al Ittihad: mas de 8.5 remates,remates equipo mas,1.38,0.723,minima,cuota minima,Al Ittihad|remates|mas,0.0,2026-12-24\tiros_equipo.csv,True,False
+1612316,Al Ittihad - Masr,Masr: menos de 13.5 remates,remates equipo menos,1.39,0.7216,minima,cuota minima,Masr|remates|menos,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612316,Al Ittihad - Masr,Masr: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.47,0.68,minima,cuota minima,Masr|tiros al arco|mas,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612316,Al Ittihad - Masr,Goles del partido: menos de 2.5,goles,1.47,0.6600578273349175,real,Betano,Goals Over/Under|Under,1.0,2026-12-24\barrido.csv,True,False
+1612316,Al Ittihad - Masr,Al Ittihad: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.52,0.6591,minima,cuota minima,Al Ittihad|tiros al arco|mas,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612316,Al Ittihad - Masr,Goles del partido: mas de 1.5,goles,1.53,0.6375262192675435,real,Betano,Goals Over/Under|Over,1.0,2026-12-24\barrido.csv,True,False
+1612316,Al Ittihad - Masr,Resultado: empate,1x2,2.77,0.3634942200369183,real,Betano,Match Winner|Draw,0.0,2026-12-24\barrido.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Ceramica Cleopatra: mas de 1.5 tiros al arco,tiros al arco equipo mas,1.31,0.7641,minima,cuota minima,Ceramica Cleopatra|tiros al arco|mas,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Al Ahly: mas de 10.5 remates,remates equipo mas,1.33,0.7534,minima,cuota minima,Al Ahly|remates|mas,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Ceramica Cleopatra: menos de 11.5 remates,remates equipo menos,1.33,0.7529,minima,cuota minima,Ceramica Cleopatra|remates|menos,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Goles del partido: menos de 3.5,goles,1.31,0.7490833137991344,real,Betano,Goals Over/Under|Under,0.0,2026-12-24\barrido.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Al Ahly: menos de 19.5 remates,remates equipo menos,1.35,0.7421,minima,cuota minima,Al Ahly|remates|menos,0.0,2026-12-24\tiros_equipo.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Al Ahly: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.36,0.733,minima,cuota minima,Al Ahly|tiros al arco|mas,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Al Ahly: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.41,0.7087,minima,cuota minima,Al Ahly|tiros al arco|menos,0.0,2026-12-24\tiros_equipo.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Ceramica Cleopatra: mas de 6.5 remates,remates equipo mas,1.49,0.673,minima,cuota minima,Ceramica Cleopatra|remates|mas,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Goles de Al Ahly: menos de 1.5,goles_eq,1.88,0.6233841033098396,real,Betano,Total - Away|Under,0.0,2026-12-24\barrido.csv,True,False
+1612317,Ceramica Cleopatra - Al Ahly,Resultado: Al Ahly,1x2,1.75,0.5561661615322795,real,Betano,Match Winner|Away,0.0,2026-12-24\barrido.csv,True,False
+1612318,Petrojet - Future FC,Future FC: menos de 5.5 tiros al arco,tiros al arco equipo menos,1.31,0.7657,minima,cuota minima,Future FC|tiros al arco|menos,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612318,Petrojet - Future FC,Petrojet: menos de 15.5 remates,remates equipo menos,1.34,0.7476,minima,cuota minima,Petrojet|remates|menos,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612318,Petrojet - Future FC,Future FC: mas de 9.5 remates,remates equipo mas,1.35,0.743,minima,cuota minima,Future FC|remates|mas,0.0,2026-12-24\tiros_equipo.csv,True,False
+1612318,Petrojet - Future FC,Future FC: menos de 17.5 remates,remates equipo menos,1.35,0.7402,minima,cuota minima,Future FC|remates|menos,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612318,Petrojet - Future FC,Petrojet: menos de 6.5 tiros al arco,tiros al arco equipo menos,1.35,0.7399,minima,cuota minima,Petrojet|tiros al arco|menos,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612318,Petrojet - Future FC,Petrojet: mas de 8.5 remates,remates equipo mas,1.37,0.7292,minima,cuota minima,Petrojet|remates|mas,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612318,Petrojet - Future FC,Goles del partido: mas de 1.5,goles,1.47,0.6831657975644484,real,Betano,Goals Over/Under|Over,0.0,2026-12-24\barrido.csv,True,False
+1612318,Petrojet - Future FC,Future FC: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.51,0.6623,minima,cuota minima,Future FC|tiros al arco|mas,1.0,2026-12-24\tiros_equipo.csv,True,False
+1612318,Petrojet - Future FC,Goles de Future FC: mas de 1.5,goles_eq,2.67,0.45801277208788244,real,Betano,Total - Away|Over,0.0,2026-12-24\barrido.csv,True,False
+1612318,Petrojet - Future FC,Petrojet: mas de 2.5 tiros al arco,tiros al arco equipo mas,1.26,0.7944,minima,cuota minima,Petrojet|tiros al arco|mas,0.0,2026-12-24\tiros_equipo.csv,False,False
+1654407,Keçiörengücü - Kocaelispor,Goles de Kocaelispor: mas de 2.5,goles_eq,3.0,0.32543385758856563,real,Betano,Total - Away|Over,1.0,2026-12-24\manana\barrido.csv,True,False
