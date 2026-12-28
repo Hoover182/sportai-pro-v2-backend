@@ -14,7 +14,7 @@ Herramientas (columnas):
   HIS  historial de ganadas y perdidas (historial_picks.csv): alerta por mercado
   BT   confiabilidad del backtest de cada mercado (analisis_completo_casa.py)
 Filtros (todos deben pasar):
-  F1 cuota 1,50-3,00 (Hoover 20/12, tras la medicion contra Pinnacle; antes 1,30) | F2 sin copa ni partido decisivo | F3 mercado no "NO USAR" (tarjetas)
+  F1 cuota 1,25-3,00 (Hoover 27/12: "lo minimo de cuotas siempre 1,25"; antes 1,50 desde 20/12) | F2 sin copa ni partido decisivo | F3 mercado no "NO USAR" (tarjetas)
   F4 >=3 herramientas con dato, todas >= 55 % y a menos de 12 pts entre si
   F5 probabilidad conservadora (minimo de MOD corregido, MCF, MCX, MKT) >= 55 %
   F6 valor conservador: p_cons x cuota >= 0,97 (Bet365 cobra margen; Betano suele pagar algo mas)
@@ -99,7 +99,7 @@ def registrar_8020(b):
 
 def lista_pinnacle(b):
     """Lista aparte EN PRUEBA (Hoover 27/12, REVISION_FILTROS_2026-12-27.md): la casa paga mas que el justo de Pinnacle.
-    Cuota 1,50-3,00, sin copa, mercado usable, sin alerta de historial, Pinnacle >= 0,45 y cuota > 1/Pinnacle.
+    Cuota 1,25-3,00 (F1), sin copa, mercado usable, sin alerta de historial, Pinnacle >= 0,45 y cuota > 1/Pinnacle.
     Ventaja >= 2 % y corners quedan como marcas para medir, no como regla."""
     ven = b.cuota_b365 * b.PIN - 1
     ok = (b.F1_cuota & b.F2_sin_copa & b.F3_mercado_usable & b.F7_historial & b.PIN.notna() & (b.PIN >= 0.45) & (ven > 0))
@@ -312,7 +312,7 @@ def main():
         p_cons = min(herr) if herr else np.nan
         lect = H.lectura_mercado(his, mh)   # incluye las alertas a mano (corners, Hoover 24/12)
         f = {
-            "F1_cuota": 1.50 <= cuota <= 3.00 if not pd.isna(cuota) else False,
+            "F1_cuota": 1.25 <= cuota <= 3.00 if not pd.isna(cuota) else False,
             "F2_sin_copa": pd.isna(r.contexto) and not re.search(r"final|play.?off|semi|quarter", str(r.ronda), re.I),
             "F3_mercado_usable": r.confiabilidad != "NO USAR",
             "F4_acuerdo": len(herr) >= 3 and min(herr) >= 0.55 and (max(herr) - min(herr)) <= 0.12,
