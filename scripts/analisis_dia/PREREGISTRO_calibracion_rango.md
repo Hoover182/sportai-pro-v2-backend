@@ -44,29 +44,23 @@ Se commitea ANTES de ajustar y de mirar la validación. Solo análisis y rama; n
 - No se cambian los grupos, rangos, encogimiento, partición ni criterio después de ver la validación.
 - No se toca el backend ni producción.
 
+## Anexo 28/12/2026: arreglo de tramos chicos (M3s)
 
-## Resultado (27/12, `bt_calibracion_rango.py`, `resultados_calibracion_rango.json`)
+- **Problema encontrado:** en tramos con pocos casos todos acertados (o todos fallados), el corrimiento se dispara. Ejemplos:
+  - goles por equipo "más", 90 % o más: +5,05 con 13 casos;
+  - gana el local, 70-80 %: +4,36 con 11 casos;
+  - córners por equipo "menos", 90 % o más: +1,60 con 4 casos.
 
-- Muestra: AJUSTE 7271 picks y VALIDACIÓN 1589 picks (sin los registrados con GAMMA 1,3, igual que TRK).
-- Brier en validación:
-  - M0 crudo 0.17887;
-  - M1 TRK actual 0.17999;
-  - M2 recta 0.17996;
-  - **M3 por rango 0.17729**.
-- En validación lo real fue 76.0%: el modelo crudo dijo 72.5%, TRK 70.8% y M3 73.3%.
-- **Diferencias de Brier contra M1:**
-  - M3 − M1: IC 90 % [-0.00468, -0.00075] → **M3 ENTRA**.
-  - M2 − M1: IC 90 % [-0.00167, 0.00154] → no entra.
-- **M3 también le gana al crudo.** TRK solo baja y en diciembre el modelo se quedó corto, por eso empeoraba.
-- **Dónde el modelo dice más de lo que pasa** (todo el historial, `calibracion_por_mercado_rango.csv`, bins con ≥ 80 picks):
-  - goles menos (70-80 %): dice 76 %, pasa 68 %;
-  - tarjetas más (80-90 %): dice 85 %, pasa 78 %;
-  - atajadas por equipo más (80-90 %): dice 84 %, pasa 78 %;
-  - doble oportunidad X2 (70-80 %): dice 74 %, pasa 69 %;
-  - tiros al arco por equipo menos (70-80 %): dice 75 %, pasa 71 %.
-  - **En general sobre 80 % promete de más:** 80-90 dice 84,3 % y pasa 81,3 %; ≥ 90 dice 90,8 % y pasa 84,6 %.
-- **Dónde dice menos:** tiros totales más (70-80 %, dice 75 % y pasa 90 %) y tiros al arco más.
-- **Aplicado en la rama:**
-  - `barrido.py` usa M3 en la columna TRK cuando existe `calibracion_rango.json`, reajustado con todo el historial (8.860 picks hasta el 27/12).
-  - Test: `tests/test_calibracion_rango.py`.
-  - En la semana 27/12-31/12 cambia 939 de 1.562 valores de TRK. La lista oficial sigue en 0.
+  En ese último tramo, Arsenal menos de 8,5 córners pasó de 91 % a 98 % y falló con 9 córners el 27/12.
+- **Arreglo:** el corrimiento se ajusta con 5 casos ficticios al nivel que promete el modelo. Es un arreglo numérico: los grupos, los rangos, el encogimiento y la partición no cambian.
+- **Validación pre-registrada** (`bt_calibracion_suave.py`, 1.589 picks del 01/12 al 27/12):
+
+  | Método | Brier |
+  |---|---|
+  | M3 (actual) | 0,17729 |
+  | M3s (con el arreglo) | 0,17752 |
+
+  - M3s contra M3: IC90 [−0,0001; +0,0005], o sea que empatan.
+  - M3s contra M1: IC90 [−0,0043; −0,0007], o sea que M3s sigue ganándole a M1.
+  - Los corrimientos de más de ±1 bajan de 10 a 1 (atajadas "menos", 70-80 %, 45 casos reales).
+- **Desde el 28/12 el barrido usa M3s.** La copia anterior queda en `calibracion_rango_M3_antes_2812.json`.

@@ -1,0 +1,87 @@
+grupo,tramo,n,partidos,prometido,real,brecha_pts,ee_pts,lectura
+ambos_marcan|total|,60-70,67.0,67.0,0.6376119402985073,0.6268656716417911,-1.1,5.9,calibrado
+ambos_marcan|total|,70-80,11.0,11.0,0.7520909090909093,0.36363636363636365,-38.8,14.5,pocos casos
+atajadas_ou|equipo|over,60-70,5.0,5.0,0.6839999999999999,0.6,-8.4,21.9,pocos casos
+atajadas_ou|equipo|over,70-80,259.0,259.0,0.7625637065637066,0.7181467181467182,-4.4,2.8,calibrado
+atajadas_ou|equipo|over,80-90,163.0,163.0,0.8380429447852761,0.7791411042944786,-5.9,3.2,calibrado
+atajadas_ou|equipo|over,>=90,3.0,3.0,0.9086666666666666,0.6666666666666666,-24.2,27.2,pocos casos
+atajadas_ou|equipo|under,60-70,2.0,2.0,0.6715,0.0,-67.2,0.0,pocos casos
+atajadas_ou|equipo|under,70-80,45.0,45.0,0.7603333333333334,0.4222222222222222,-33.8,7.4,PROMETE DE MAS
+atajadas_ou|equipo|under,80-90,24.0,24.0,0.8367916666666666,0.6666666666666666,-17.0,9.6,pocos casos
+atajadas_ou|equipo|under,>=90,3.0,3.0,0.9129999999999999,0.6666666666666666,-24.6,27.2,pocos casos
+atajadas_ou|total|over,60-70,4.0,4.0,0.68725,0.25,-43.7,21.7,pocos casos
+atajadas_ou|total|over,70-80,111.0,111.0,0.7623603603603604,0.7567567567567568,-0.6,4.1,calibrado
+atajadas_ou|total|over,80-90,62.0,62.0,0.8386129032258064,0.8870967741935484,4.8,4.0,calibrado
+atajadas_ou|total|over,>=90,4.0,4.0,0.9065,0.75,-15.6,21.7,pocos casos
+corners_ou|equipo|over,70-80,80.0,80.0,0.7604,0.7375,-2.3,4.9,calibrado
+corners_ou|equipo|over,80-90,50.0,50.0,0.8385000000000001,0.58,-25.9,7.0,PROMETE DE MAS
+corners_ou|equipo|over,>=90,12.0,12.0,0.9067500000000001,0.8333333333333334,-7.3,10.8,pocos casos
+corners_ou|equipo|under,60-70,6.0,6.0,0.6883333333333335,0.6666666666666666,-2.2,19.2,pocos casos
+corners_ou|equipo|under,70-80,98.0,98.0,0.7561224489795918,0.7653061224489796,0.9,4.3,calibrado
+corners_ou|equipo|under,80-90,45.0,45.0,0.842088888888889,0.7777777777777778,-6.4,6.2,calibrado
+corners_ou|equipo|under,>=90,4.0,4.0,0.90525,1.0,9.5,0.0,pocos casos
+corners_ou|total|over,60-70,3.0,3.0,0.6913333333333332,1.0,30.9,0.0,pocos casos
+corners_ou|total|over,70-80,136.0,136.0,0.7584191176470589,0.8235294117647058,6.5,3.3,calibrado
+corners_ou|total|over,80-90,41.0,41.0,0.8367317073170731,0.7317073170731707,-10.5,6.9,calibrado
+doble_oportunidad_1x|total|,60-70,593.0,593.0,0.6559376053962901,0.6374367622259697,-1.9,2.0,calibrado
+doble_oportunidad_1x|total|,70-80,808.0,808.0,0.7478180693069306,0.7376237623762376,-1.0,1.5,calibrado
+doble_oportunidad_1x|total|,80-90,365.0,365.0,0.8372465753424658,0.8410958904109589,0.4,1.9,calibrado
+doble_oportunidad_1x|total|,>=90,21.0,21.0,0.9071904761904761,0.9047619047619048,-0.2,6.4,pocos casos
+doble_oportunidad_x2|total|,60-70,556.0,556.0,0.6497769784172662,0.6438848920863309,-0.6,2.0,calibrado
+doble_oportunidad_x2|total|,70-80,392.0,392.0,0.7414387755102041,0.6938775510204082,-4.8,2.3,PROMETE DE MAS
+doble_oportunidad_x2|total|,80-90,76.0,76.0,0.8337894736842104,0.7894736842105263,-4.4,4.7,calibrado
+doble_oportunidad_x2|total|,>=90,1.0,1.0,0.905,1.0,9.5,0.0,pocos casos
+goles_ou|equipo|over,70-80,108.0,108.0,0.7706481481481481,0.8148148148148148,4.4,3.7,calibrado
+goles_ou|equipo|over,80-90,178.0,178.0,0.8472921348314607,0.8820224719101124,3.5,2.4,calibrado
+goles_ou|equipo|over,>=90,13.0,13.0,0.9062307692307693,1.0,9.4,0.0,pocos casos
+goles_ou|equipo|under,70-80,20.0,20.0,0.764,0.65,-11.4,10.7,pocos casos
+goles_ou|equipo|under,80-90,20.0,20.0,0.8311,0.65,-18.1,10.7,pocos casos
+goles_ou|total|over,60-70,30.0,30.0,0.6800333333333334,0.8666666666666667,18.7,6.2,promete de menos
+goles_ou|total|over,70-80,356.0,356.0,0.7605842696629215,0.8342696629213483,7.4,2.0,promete de menos
+goles_ou|total|over,80-90,287.0,287.0,0.8400487804878048,0.818815331010453,-2.1,2.3,calibrado
+goles_ou|total|over,>=90,11.0,11.0,0.9070909090909093,0.8181818181818182,-8.9,11.6,pocos casos
+goles_ou|total|under,60-70,17.0,17.0,0.6850588235294117,0.7058823529411765,2.1,11.1,pocos casos
+goles_ou|total|under,70-80,270.0,270.0,0.7619740740740741,0.6814814814814815,-8.0,2.8,PROMETE DE MAS
+goles_ou|total|under,80-90,292.0,292.0,0.8421404109589041,0.8116438356164384,-3.0,2.3,calibrado
+goles_ou|total|under,>=90,28.0,28.0,0.9096071428571427,0.8214285714285714,-8.8,7.2,pocos casos
+resultado_local|total|,60-70,43.0,43.0,0.6388372093023256,0.5581395348837209,-8.1,7.6,calibrado
+resultado_local|total|,70-80,11.0,11.0,0.7458181818181817,1.0,25.4,0.0,pocos casos
+resultado_visitante|total|,60-70,12.0,12.0,0.6376666666666666,0.3333333333333333,-30.4,13.6,pocos casos
+tarjetas_ou|equipo|over,70-80,14.0,14.0,0.7589285714285715,0.7142857142857143,-4.5,12.1,pocos casos
+tarjetas_ou|equipo|over,80-90,22.0,22.0,0.862909090909091,0.8181818181818182,-4.5,8.2,pocos casos
+tarjetas_ou|equipo|over,>=90,2.0,2.0,0.909,1.0,9.1,0.0,pocos casos
+tarjetas_ou|equipo|under,70-80,70.0,70.0,0.7645857142857141,0.8142857142857143,5.0,4.6,calibrado
+tarjetas_ou|equipo|under,80-90,35.0,35.0,0.8331142857142857,0.7428571428571429,-9.0,7.4,calibrado
+tarjetas_ou|equipo|under,>=90,2.0,2.0,0.9035,1.0,9.7,0.0,pocos casos
+tarjetas_ou|total|over,70-80,180.0,180.0,0.7712111111111111,0.7666666666666667,-0.5,3.2,calibrado
+tarjetas_ou|total|over,80-90,588.0,588.0,0.8533265306122448,0.7755102040816326,-7.8,1.7,PROMETE DE MAS
+tarjetas_ou|total|over,>=90,76.0,76.0,0.9093552631578948,0.8421052631578947,-6.7,4.2,calibrado
+tiros_arco_ou|equipo|over,60-70,154.0,154.0,0.6621623376623378,0.6493506493506493,-1.3,3.8,calibrado
+tiros_arco_ou|equipo|over,70-80,261.0,261.0,0.7473256704980844,0.842911877394636,9.6,2.3,promete de menos
+tiros_arco_ou|equipo|over,80-90,88.0,88.0,0.837715909090909,0.8409090909090909,0.3,3.9,calibrado
+tiros_arco_ou|equipo|over,>=90,4.0,4.0,0.91025,0.75,-16.0,21.7,pocos casos
+tiros_arco_ou|equipo|under,60-70,69.0,69.0,0.6634927536231885,0.6956521739130435,3.2,5.5,calibrado
+tiros_arco_ou|equipo|under,70-80,181.0,181.0,0.7514143646408842,0.7071823204419889,-4.4,3.4,calibrado
+tiros_arco_ou|equipo|under,80-90,77.0,77.0,0.8373246753246754,0.7662337662337663,-7.1,4.8,calibrado
+tiros_arco_ou|equipo|under,>=90,3.0,3.0,0.903,0.6666666666666666,-23.6,27.2,pocos casos
+tiros_arco_ou|total|over,60-70,8.0,8.0,0.687125,0.875,18.8,11.7,pocos casos
+tiros_arco_ou|total|over,70-80,267.0,267.0,0.7596554307116106,0.7940074906367042,3.4,2.5,calibrado
+tiros_arco_ou|total|over,80-90,219.0,219.0,0.8403561643835616,0.908675799086758,6.8,1.9,promete de menos
+tiros_arco_ou|total|over,>=90,9.0,9.0,0.9057777777777777,1.0,9.4,0.0,pocos casos
+tiros_arco_ou|total|under,70-80,1.0,1.0,0.772,0.0,-77.2,0.0,pocos casos
+tiros_arco_ou|total|under,>=90,1.0,1.0,0.914,1.0,8.6,0.0,pocos casos
+tiros_total_ou|equipo|over,60-70,95.0,95.0,0.6610315789473684,0.8,13.9,4.1,promete de menos
+tiros_total_ou|equipo|over,70-80,192.0,192.0,0.75509375,0.8229166666666666,6.8,2.8,promete de menos
+tiros_total_ou|equipo|over,80-90,39.0,39.0,0.8364871794871797,0.8974358974358975,6.1,4.9,calibrado
+tiros_total_ou|equipo|over,>=90,2.0,2.0,0.9015,0.5,-40.2,35.4,pocos casos
+tiros_total_ou|equipo|under,60-70,54.0,54.0,0.6555740740740743,0.5925925925925926,-6.3,6.7,calibrado
+tiros_total_ou|equipo|under,70-80,71.0,71.0,0.7487887323943663,0.7183098591549296,-3.0,5.3,calibrado
+tiros_total_ou|equipo|under,80-90,31.0,31.0,0.8575806451612904,0.8387096774193549,-1.9,6.6,calibrado
+tiros_total_ou|equipo|under,>=90,18.0,18.0,0.9095,0.7222222222222222,-18.7,10.6,pocos casos
+tiros_total_ou|total|over,60-70,81.0,81.0,0.6579999999999999,0.7530864197530864,9.5,4.8,calibrado
+tiros_total_ou|total|over,70-80,158.0,158.0,0.7493417721518988,0.8987341772151899,14.9,2.4,promete de menos
+tiros_total_ou|total|over,80-90,22.0,22.0,0.8326818181818183,0.9545454545454546,12.2,4.4,pocos casos
+tiros_total_ou|total|under,60-70,1.0,1.0,0.698,0.0,-69.8,0.0,pocos casos
+tiros_total_ou|total|under,70-80,7.0,7.0,0.7597142857142858,0.42857142857142855,-33.1,18.7,pocos casos
+tiros_total_ou|total|under,80-90,8.0,8.0,0.8565,0.625,-23.2,17.1,pocos casos
+tiros_total_ou|total|under,>=90,4.0,4.0,0.91325,1.0,8.7,0.0,pocos casos

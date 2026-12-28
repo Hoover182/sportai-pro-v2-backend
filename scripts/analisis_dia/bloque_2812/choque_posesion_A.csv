@@ -1,0 +1,10 @@
+pc,partidos,dif_goles,dif_o25,dif_gana_local,corners,tiros
+contra vs contra,101,-0.403,-0.045,-0.101,9.939,26.202
+contra vs mixto,140,-0.215,-0.042,-0.076,9.851,26.978
+contra vs pelota,59,0.04,-0.063,-0.171,10.052,27.017
+mixto vs contra,275,-0.024,-0.014,0.008,9.933,28.019
+mixto vs mixto,517,0.056,0.044,-0.015,9.986,27.851
+mixto vs pelota,186,0.12,0.017,-0.071,9.731,27.703
+pelota vs contra,176,0.137,0.051,0.205,9.805,27.148
+pelota vs mixto,321,0.024,0.004,0.075,9.821,28.032
+pelota vs pelota,138,-0.077,-0.027,-0.078,9.938,28.462

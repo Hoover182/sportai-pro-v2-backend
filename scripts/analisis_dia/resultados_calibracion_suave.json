@@ -1,0 +1,74 @@
+{
+ "ajuste": 7271,
+ "validacion": 1589,
+ "real": 0.7596,
+ "M1": {
+  "brier": 0.17999,
+  "media": 0.7083
+ },
+ "M3": {
+  "brier": 0.17729,
+  "media": 0.7329
+ },
+ "M3s": {
+  "brier": 0.17752,
+  "media": 0.7303
+ },
+ "M3s-M3_ic90": [
+  -0.00011,
+  0.00054
+ ],
+ "M3s-M1_ic90": [
+  -0.00431,
+  -0.00073
+ ],
+ "por_rango": [
+  {
+   "rango": "60-70",
+   "n": 631,
+   "real": 0.683,
+   "M1": 0.638,
+   "M3": 0.659,
+   "M3s": 0.658
+  },
+  {
+   "rango": "70-80",
+   "n": 710,
+   "real": 0.799,
+   "M1": 0.729,
+   "M3": 0.759,
+   "M3s": 0.756
+  },
+  {
+   "rango": "80-90",
+   "n": 232,
+   "real": 0.845,
+   "M1": 0.825,
+   "M3": 0.841,
+   "M3s": 0.836
+  },
+  {
+   "rango": ">=90",
+   "n": 16,
+   "real": 0.812,
+   "M1": 0.899,
+   "M3": 0.897,
+   "M3s": 0.895
+  }
+ ],
+ "corrimientos_mayores_a_1_M3": {
+  "atajadas_ou|equipo|under#60-70": -1.76,
+  "atajadas_ou|equipo|under#70-80": -1.14,
+  "corners_ou|equipo|under#>=90": 1.59,
+  "corners_ou|total|over#60-70": 1.44,
+  "goles_ou|equipo|over#>=90": 5.04,
+  "resultado_local|total|#70-80": 1.25,
+  "tiros_arco_ou|equipo|over#>=90": 1.04,
+  "tiros_arco_ou|total|over#>=90": 3.8,
+  "tiros_total_ou|total|over#80-90": 3.36,
+  "tiros_total_ou|total|under#>=90": 1.32
+ },
+ "corrimientos_mayores_a_1_M3s": {
+  "atajadas_ou|equipo|under#70-80": -1.05
+ }
+}

@@ -1,0 +1,86 @@
+familia,cruce,n,partidos,prometido,real,brecha_pts,ee_pts,lectura
+corners,cerrado vs medio,31,31,0.769,0.774,0.5,7.5,el modelo ya lo captura
+doble oportunidad,abierto vs cerrado,46,37,0.695,0.63,-6.5,7.9,el modelo ya lo captura
+doble oportunidad,abierto vs medio,47,40,0.699,0.681,-1.8,7.4,el modelo ya lo captura
+doble oportunidad,cerrado vs cerrado,97,73,0.703,0.691,-1.2,5.4,el modelo ya lo captura
+doble oportunidad,cerrado vs completo,47,43,0.759,0.745,-1.5,6.6,el modelo ya lo captura
+doble oportunidad,cerrado vs debil,44,38,0.739,0.75,1.1,7.0,el modelo ya lo captura
+doble oportunidad,cerrado vs defensivo,66,49,0.707,0.652,-5.5,6.8,el modelo ya lo captura
+doble oportunidad,cerrado vs medio,112,89,0.696,0.75,5.4,4.6,el modelo ya lo captura
+doble oportunidad,cerrado vs ofensivo,51,40,0.71,0.725,1.5,7.1,el modelo ya lo captura
+doble oportunidad,completo vs cerrado,63,61,0.805,0.857,5.2,4.5,el modelo ya lo captura
+doble oportunidad,completo vs completo,30,27,0.721,0.733,1.2,8.5,el modelo ya lo captura
+doble oportunidad,completo vs defensivo,46,42,0.784,0.717,-6.6,6.9,el modelo ya lo captura
+doble oportunidad,completo vs medio,60,59,0.797,0.85,5.3,4.6,el modelo ya lo captura
+doble oportunidad,completo vs ofensivo,40,37,0.73,0.825,9.5,6.2,el modelo ya lo captura
+doble oportunidad,debil vs cerrado,31,25,0.708,0.677,-3.0,9.3,el modelo ya lo captura
+doble oportunidad,debil vs medio,40,29,0.694,0.725,3.1,8.3,el modelo ya lo captura
+doble oportunidad,defensivo vs cerrado,75,66,0.756,0.747,-0.9,5.4,el modelo ya lo captura
+doble oportunidad,defensivo vs completo,58,48,0.711,0.741,3.1,6.3,el modelo ya lo captura
+doble oportunidad,defensivo vs debil,32,30,0.791,0.844,5.3,6.6,el modelo ya lo captura
+doble oportunidad,defensivo vs defensivo,56,49,0.737,0.732,-0.5,6.3,el modelo ya lo captura
+doble oportunidad,defensivo vs medio,87,76,0.737,0.782,4.5,4.7,el modelo ya lo captura
+doble oportunidad,defensivo vs ofensivo,61,52,0.717,0.82,10.3,5.3,el modelo ya lo captura
+doble oportunidad,medio vs cerrado,133,116,0.735,0.744,0.9,4.1,el modelo ya lo captura
+doble oportunidad,medio vs completo,52,45,0.725,0.75,2.5,6.5,el modelo ya lo captura
+doble oportunidad,medio vs debil,34,34,0.782,0.853,7.1,6.1,el modelo ya lo captura
+doble oportunidad,medio vs defensivo,76,64,0.717,0.658,-5.9,5.9,el modelo ya lo captura
+doble oportunidad,medio vs medio,125,110,0.721,0.752,3.1,4.1,el modelo ya lo captura
+doble oportunidad,medio vs ofensivo,86,74,0.706,0.651,-5.5,5.5,el modelo ya lo captura
+doble oportunidad,ofensivo vs cerrado,54,50,0.778,0.796,1.8,5.7,el modelo ya lo captura
+doble oportunidad,ofensivo vs completo,35,32,0.714,0.914,20.1,4.9,el modelo promete de menos en este cruce
+doble oportunidad,ofensivo vs defensivo,35,29,0.724,0.743,1.9,8.1,el modelo ya lo captura
+doble oportunidad,ofensivo vs medio,60,57,0.763,0.783,2.0,5.5,el modelo ya lo captura
+doble oportunidad,ofensivo vs ofensivo,35,32,0.712,0.771,5.9,7.4,el modelo ya lo captura
+goles mas,medio vs medio,42,42,0.809,0.881,7.2,5.0,el modelo ya lo captura
+goles menos,cerrado vs cerrado,36,36,0.831,0.75,-8.1,7.2,el modelo ya lo captura
+goles menos,cerrado vs medio,35,35,0.82,0.829,0.9,6.4,el modelo ya lo captura
+goles menos,defensivo vs medio,33,33,0.816,0.576,-24.0,8.6,el modelo PROMETE DE MAS en este cruce
+goles menos,medio vs cerrado,33,33,0.828,0.788,-4.0,7.1,el modelo ya lo captura
+goles menos,medio vs medio,31,31,0.794,0.742,-5.2,7.9,el modelo ya lo captura
+otros,cerrado vs medio,47,47,0.779,0.766,-1.3,6.2,el modelo ya lo captura
+otros,defensivo vs medio,36,36,0.79,0.667,-12.4,7.9,el modelo ya lo captura
+otros,medio vs cerrado,30,30,0.77,0.6,-17.0,8.9,el modelo ya lo captura
+otros,medio vs medio,48,48,0.788,0.812,2.5,5.6,el modelo ya lo captura
+otros,medio vs ofensivo,35,35,0.799,0.743,-5.6,7.4,el modelo ya lo captura
+tarjetas,abierto vs medio,31,31,0.844,0.903,5.9,5.3,el modelo ya lo captura
+tarjetas,cerrado vs cerrado,54,54,0.835,0.741,-9.4,6.0,el modelo ya lo captura
+tarjetas,cerrado vs defensivo,33,33,0.836,0.727,-10.9,7.8,el modelo ya lo captura
+tarjetas,cerrado vs medio,71,71,0.839,0.817,-2.2,4.6,el modelo ya lo captura
+tarjetas,completo vs medio,30,30,0.83,0.867,3.7,6.2,el modelo ya lo captura
+tarjetas,defensivo vs cerrado,31,31,0.84,0.677,-16.3,8.4,el modelo ya lo captura
+tarjetas,defensivo vs medio,39,39,0.849,0.769,-8.0,6.7,el modelo ya lo captura
+tarjetas,medio vs cerrado,46,46,0.841,0.87,2.9,5.0,el modelo ya lo captura
+tarjetas,medio vs defensivo,31,31,0.833,0.71,-12.3,8.2,el modelo ya lo captura
+tarjetas,medio vs medio,63,63,0.844,0.794,-5.0,5.1,el modelo ya lo captura
+tarjetas,medio vs ofensivo,34,34,0.83,0.853,2.3,6.1,el modelo ya lo captura
+tiros,abierto vs cerrado,38,29,0.732,0.789,5.8,7.6,el modelo ya lo captura
+tiros,abierto vs medio,61,44,0.754,0.836,8.2,5.6,el modelo ya lo captura
+tiros,cerrado vs abierto,35,25,0.745,0.743,-0.2,8.7,el modelo ya lo captura
+tiros,cerrado vs cerrado,81,59,0.743,0.741,-0.2,5.7,el modelo ya lo captura
+tiros,cerrado vs completo,60,36,0.766,0.783,1.7,6.9,el modelo ya lo captura
+tiros,cerrado vs debil,31,24,0.766,0.774,0.8,8.5,el modelo ya lo captura
+tiros,cerrado vs defensivo,34,26,0.749,0.588,-16.0,9.7,el modelo ya lo captura
+tiros,cerrado vs medio,84,61,0.745,0.798,5.3,5.1,el modelo ya lo captura
+tiros,cerrado vs ofensivo,39,31,0.772,0.769,-0.3,7.6,el modelo ya lo captura
+tiros,completo vs cerrado,64,41,0.786,0.844,5.8,5.7,el modelo ya lo captura
+tiros,completo vs completo,52,34,0.757,0.846,8.9,6.2,el modelo ya lo captura
+tiros,completo vs defensivo,52,35,0.761,0.885,12.3,5.4,el modelo promete de menos en este cruce
+tiros,completo vs medio,66,44,0.774,0.773,-0.1,6.3,el modelo ya lo captura
+tiros,completo vs ofensivo,49,33,0.764,0.776,1.1,7.3,el modelo ya lo captura
+tiros,defensivo vs cerrado,54,37,0.753,0.741,-1.2,7.2,el modelo ya lo captura
+tiros,defensivo vs completo,58,40,0.762,0.741,-2.0,6.9,el modelo ya lo captura
+tiros,defensivo vs defensivo,49,32,0.743,0.755,1.2,7.6,el modelo ya lo captura
+tiros,defensivo vs medio,82,59,0.753,0.866,11.3,4.4,el modelo promete de menos en este cruce
+tiros,defensivo vs ofensivo,66,46,0.741,0.742,0.1,6.4,el modelo ya lo captura
+tiros,medio vs abierto,31,20,0.746,0.71,-3.7,10.1,el modelo ya lo captura
+tiros,medio vs cerrado,109,69,0.732,0.743,1.1,5.3,el modelo ya lo captura
+tiros,medio vs completo,67,44,0.758,0.851,9.3,5.4,el modelo ya lo captura
+tiros,medio vs debil,31,23,0.776,0.839,6.3,7.7,el modelo ya lo captura
+tiros,medio vs defensivo,67,44,0.745,0.716,-2.9,6.8,el modelo ya lo captura
+tiros,medio vs medio,144,100,0.755,0.882,12.7,3.2,el modelo promete de menos en este cruce
+tiros,medio vs ofensivo,95,62,0.75,0.779,2.9,5.3,el modelo ya lo captura
+tiros,ofensivo vs cerrado,48,32,0.767,0.854,8.8,6.2,el modelo ya lo captura
+tiros,ofensivo vs completo,37,25,0.76,0.811,5.1,7.8,el modelo ya lo captura
+tiros,ofensivo vs medio,64,45,0.771,0.828,5.7,5.6,el modelo ya lo captura
+tiros,ofensivo vs ofensivo,52,37,0.776,0.788,1.3,6.7,el modelo ya lo captura
