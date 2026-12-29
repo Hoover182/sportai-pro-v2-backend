@@ -36,6 +36,11 @@ Responder en español rioplatense. Nada a main, app ni Telegram sin el sí de Ho
 - Texto con el formato del 28-29/12 (msg 11 y 13): "🔥 LOS 3 MEJORES DE HOY · <DÍA> <dd/mm>", cada pick con hora, partido, liga, pick, cuota Betano y % del modelo, "⭐ Recomendada" en el primero, hora en que se tomaron las cuotas y "Probabilidades, no garantías. Juega con responsabilidad, +18."
 - Publicar con `python publicar_foto.py <captura.png> <texto.txt>` y anotar los 3 en historial_picks.csv (origen canal, recomendada si, nota "canal privado msg N", hora_publicacion). El resultado lo publica el paso 9.
 
+## Soñadora semanal (REGLA de Hoover 29/12)
+- Dos por semana en el canal privado: una el LUNES y una el SÁBADO (fin de semana), solo fútbol, solo entretenimiento, 0,1 u, nunca se apuesta.
+- La arma la tarea de las 07:37 (lunes y sábado), después de esta vuelta: `SONADORA=1 SONADORA_DESDE=<UTC> python barrido.py $D`, sin patas de córners ni tarjetas mientras sigan en alerta, cuotas verificadas en la web de Betano, `publicar_texto.py`, anotada en historial_sonadora.csv.
+- El paso 9 también publica "cómo nos fue" de la soñadora cuando terminan todas sus patas (respuesta al post, ✅/❌ por pata, GANADA/PERDIDA) y completa historial_sonadora.csv.
+
 ## Paso 9 (REGLA de Hoover 28/12): publicar "cómo nos fue" al terminar los picks del día
 - Cuando termina el último partido de los picks publicados en el canal privado ese día:
   1. Confirmar cada marcador final: api-football (`sim_liquidar.faltantes`) y una segunda fuente si hay duda (365Scores/Flashscore). Decir cuál se usó.
