@@ -30,3 +30,11 @@ Brier; también solo en los partidos donde el pick actual tenía desacuerdo.
 - **Gana** la opción de mayor % real entre las que cumplen real ≥ prometido − 3 pts; si dos quedan a menos de 1 pt de % real,
   gana la que da más picks. Con menos de 30 partidos con desacuerdo: "sin decidir" (se informa y se re-mide con más días).
 - Lo que gane va a la vuelta diaria de la rama (picks_probables / paso 8b) solo si Hoover dice que sí. Nada a la app.
+
+## Enmienda 1 (29/12, antes de mirar ninguna diferencia entre opciones)
+La primera corrida dio 0 partidos con desacuerdo y las cuatro opciones idénticas (42 picks, 77,6 % prometido, 76,2 %
+real): `barrido.csv` casi no trae MCF/MCX (559 de 2.271 candidatas; en goles por equipo, ninguna). El Monte Carlo de los
+mercados principales está en `dossier_tabla.csv` de la misma carpeta (mcf, mcx). Cambio: cuando el barrido no trae
+MCF/MCX, se toman del dossier (1/X/2, doble oportunidad, goles totales 1,5/2,5/3,5, ambos marcan, goles por equipo 0,5 y
+1,5; el lado contrario es 1 − p). Control: Casa Pia menos 1,5 del 29/12 tiene mod 0,7486 en los dos archivos. Todo lo
+demás queda igual.
