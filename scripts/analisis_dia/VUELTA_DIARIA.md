@@ -28,6 +28,14 @@ Responder en español rioplatense. Nada a main, app ni Telegram sin el sí de Ho
 7. Copiar scripts cambiados a `wt-tiros-prereg/scripts/analisis_dia` y commitear en feat/tiros-prereg. `python ~/.claude/ping.py "[backend] ..."` con una línea y SendUserFile del informe.
 8. El 28/12: resumen semanal por lista y mercado (aciertos, ganancia a stake 1, CLV vs cierre de Pinnacle, n), estado de P10, sin concluir con pocos datos.
 
+## Paso 8b (REGLA de Hoover 29/12): publicar los 3 mejores de fútbol en el canal privado cada mañana, ANTES del primer partido
+- Solo fútbol (NBA no, por ahora). No hace falta pedir el sí: es pedido fijo de Hoover.
+- Elegir de `picks_probables.csv` (p_pick = B2): los 3 más probables, uno por partido, de partidos que todavía no empezaron, con cuota Betano 1,25 o más (si dos están parejos, primero la de 1,30 o más). Fuera: córners y tarjetas mientras sigan en alerta (aviso "no se publica"/"no usar"), copas con aviso de instancia sin revisar.
+- Verificar cada cuota en la web pública de Betano (Chrome, sin iniciar sesión). Si el mercado no está en Betano, se descarta y entra el siguiente.
+- Foto: al MEJOR pick (el ⭐ Recomendada), agregarlo al cupón, escribir 200000 en el monto, captura con zoom (save_to_disk), vaciar el cupón y cerrar la pestaña. NUNCA tocar "Apuesta ahora"; si pide sesión, parar y avisar.
+- Texto con el formato del 28-29/12 (msg 11 y 13): "🔥 LOS 3 MEJORES DE HOY · <DÍA> <dd/mm>", cada pick con hora, partido, liga, pick, cuota Betano y % del modelo, "⭐ Recomendada" en el primero, hora en que se tomaron las cuotas y "Probabilidades, no garantías. Juega con responsabilidad, +18."
+- Publicar con `python publicar_foto.py <captura.png> <texto.txt>` y anotar los 3 en historial_picks.csv (origen canal, recomendada si, nota "canal privado msg N", hora_publicacion). El resultado lo publica el paso 9.
+
 ## Paso 9 (REGLA de Hoover 28/12): publicar "cómo nos fue" al terminar los picks del día
 - Cuando termina el último partido de los picks publicados en el canal privado ese día:
   1. Confirmar cada marcador final: api-football (`sim_liquidar.faltantes`) y una segunda fuente si hay duda (365Scores/Flashscore). Decir cuál se usó.
