@@ -4,7 +4,7 @@ Una sola vuelta por la mañana (Hoover 29/12): la tarea `trig_01B8NaTUTJ7feAC5k2
 Responder en español rioplatense. Nada a main, app ni Telegram sin el sí de Hoover. No se apuesta nada.
 
 0. Datos al día: `cd analista-finde && git fetch -q && git checkout -q --detach origin/main` (sin cambios locales) y `git pull` en `C:\Users\hoove\sportai-top3-registro`.
-1. Liquidar los picks de ayer (historial_picks.csv recomendadas, prueba_8020.csv, prueba_p10.csv) con api-football, y las listas A, G y B con `python liquidar_listas.py`. NO registrar picks propios de Hoover.
+1. Liquidar los picks de ayer (historial_picks.csv recomendadas, prueba_8020.csv, prueba_p10.csv) con api-football, y las listas A, G y B con `python liquidar_listas.py`. Además `python registro_todos.py` (Hoover 29/12): junta TODOS los picks del análisis de cada día (picks_probables.csv, guardado antes de los partidos, todos los mercados con probabilidad y cuota) en registro_todos_futbol.csv, liquida los terminados y muestra % prometido vs % real por mercado. Por eso picks_probables.py tiene que correr antes del primer partido (paso 3b) y no volver a correrse después sobre ese día. NO registrar picks propios de Hoover.
 2. `python cierres_extra.py` (sin argumentos).
 3. Pipeline (partidos desde ahora hasta ~24 h), D = `analisis_probabilidades/<fecha>/manana`:
    ```
