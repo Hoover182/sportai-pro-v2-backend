@@ -8,10 +8,15 @@ Correcciones que PASARON su prueba (ajuste jul-dic 2025, evaluacion ene-oct 2026
     E2 remates por equipo     propio  gamma = +0,0207   (+0,0047, IC90 [0,0034; 0,0061], 5.337 partidos)
     E4 goles por equipo       rival   gamma = -0,1185   (+0,0044, IC90 [0,0027; 0,0060], 6.641 partidos)
     E5 corners por equipo     rival   gamma = -0,1148   (+0,0093, IC90 [0,0051; 0,0133], 6.140 partidos)
+  choque (PREREGISTRO_estilo_choque.md, 29/12): perfil de 6 medidas en la condicion de hoy -> 4 tipos (k-means de 2025h2),
+    celda local x visitante. H2 goles por equipo ENTRA (+0,0098, IC90 [0,0072; 0,0124], 4.138 partidos), sumado a E4.
+    H1 remates, H3 corners y H4 tarjetas NO entraron. Parametros en estilo_choque.json.
   NO entraron: E3 (split local/visitante en remates, signo contrario), E6 (pases propios en corners, ~0).
 x = (proporcion de pases media en los ultimos 10 partidos en la condicion de hoy - 0,5) * 10, minimo 5 partidos.
 """
+import json
 import os
+
 import numpy as np
 import pandas as pd
 from scipy.stats import poisson
@@ -21,6 +26,40 @@ G = {"tiros_total": {"rival": -0.0511, "propio": 0.0207, "fav": 0.2959}, "tiros_
 # "fav" (PREREGISTRO_favorito_reciente.md, 20/12): f = p_gana_equipo - p_gana_rival del 1X2 del modelo.
 #   remates +0,2959 (+0,0121, IC90 [0,0058; 0,0182]), arco +0,2432 (+0,0057), corners +0,1712 (+0,0079). Solo se probo
 #   junto con el estilo: si al equipo le falta el dominio del rival, tampoco se aplica. F4 (peso a lo reciente) NO entro.
+
+
+_CH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "estilo_choque.json")
+CHOQUE = json.load(open(_CH, encoding="utf-8")) if os.path.exists(_CH) else None
+TIPOS = {0: "parejo y friccionado", 1: "dominante", 2: "replegado", 3: "con pelota sin dominar"}
+
+
+def perfil6(p_all, equipo, local, antes):
+    """Perfil de 6 medidas del choque (igual que bt_estilo_choque.historias6/perfil): ultimos 10 con pases en la condicion."""
+    yo, el = ("local", "visitante") if local else ("visitante", "local")
+    c = p_all[p_all["equipo_" + yo] == equipo]
+    t = pd.to_datetime(c.fecha, utc=True, errors="coerce")
+    c = c[(t < antes)].assign(_t=t[t < antes]).sort_values("_t")
+    num = lambda k: pd.to_numeric(c[k], errors="coerce")  # noqa: E731
+    tot = num("pases_total_local") + num("pases_total_visitante")
+    c = c[tot > 0]
+    if len(c) < 5:
+        return None
+    tot = tot[tot > 0]
+    rp = num("tiros_total_" + yo)
+    M = np.column_stack([num("pases_total_" + yo) / tot, rp, num("tiros_total_" + el),
+                         np.where(rp > 0, num("tiros_dentro_" + yo) / rp.where(rp > 0), np.nan),
+                         num("corners_" + yo), num("faltas_" + yo)])[-10:]
+    n = (~np.isnan(M)).sum(0)
+    if (n < 5).any():
+        return None
+    return np.nanmean(M, 0)
+
+
+def tipo_de(p):
+    if p is None or CHOQUE is None:
+        return None
+    z = (p - np.array(CHOQUE["media"])) / np.array(CHOQUE["desvio"])
+    return int(np.argmin(((np.array(CHOQUE["centros_std"]) - z) ** 2).sum(1)))
 
 
 def _hist(p_all, equipo, local, antes, n=10):
@@ -68,7 +107,9 @@ def ajustar_sim(sim, p_all, local, visitante, inicio):
     """Aplica las correcciones que entraron. Devuelve (sim, info) con x de cada lado."""
     xl_own, xv_own = _x(dominio(p_all, local, True, inicio)), _x(dominio(p_all, visitante, False, inicio))
     # el rival del local es el visitante (jugando de visitante) y viceversa
-    info = dict(x_local=xl_own, x_visitante=xv_own)
+    tl, tv = tipo_de(perfil6(p_all, local, True, inicio)), tipo_de(perfil6(p_all, visitante, False, inicio))
+    celda = f"{tl}x{tv}" if tl is not None and tv is not None else None
+    info = dict(x_local=xl_own, x_visitante=xv_own, tipo_local=TIPOS.get(tl), tipo_visitante=TIPOS.get(tv), celda=celda)
     pl, pv = sim.get("prob_local"), sim.get("prob_visitante")
     if pl is not None and pv is not None and (pl > 1 or pv > 1):
         pl, pv = pl / 100, pv / 100
@@ -91,7 +132,10 @@ def ajustar_sim(sim, p_all, local, visitante, inicio):
             k = f"{clave}_ou_{lado}"
             sim[k] = _escalar_ou(sim.get(k), a_de(clave))
         k = f"goles_ou_{lado}"
-        sim[k] = _goles_ou(sim.get(k), sim.get(mu_key), a_de("goles"))
+        ag = a_de("goles")
+        if celda and not np.isnan(ag):   # choque H2: solo junto con E4, como en la prueba
+            ag += CHOQUE["goles"][0 if lado == "local" else 1].get(celda, 0.0)
+        sim[k] = _goles_ou(sim.get(k), sim.get(mu_key), ag)
     return sim, info
 
 

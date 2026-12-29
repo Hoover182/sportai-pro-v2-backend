@@ -48,3 +48,27 @@ En H4 la celda escala el total; theta se estima con el total del partido.
 - Además (solo descriptivo, no decide): calibración del lado más probable de cada línea en evaluación, con y sin la capa,
   para p ≥ 0,70 (lo que la vuelta diaria usaría como pick).
 - Lo que entre va a analisis_probabilidades/estilo.py en la rama. Nada a la app sin el sí de Hoover.
+
+---
+## Resultado (29/12/2026, corrida única de evaluación; agregado después, no cambia lo de arriba)
+`bt_estilo_choque.py` → `resultados_estilo_choque.json`. 1.805 perfiles de elección. Tipos (centros):
+| Tipo | Pases | Remates hechos / recibidos | Dentro del área | Córners | Faltas | Nombre |
+|---|---|---|---|---|---|---|
+| 0 | 48 % | 11,8 / 12,2 | 65 % | 4,6 | 14,4 | parejo y friccionado |
+| 1 | 58 % | 16,6 / 9,5 | 64 % | 6,6 | 11,6 | dominante |
+| 2 | 44 % | 9,8 / 15,3 | 58 % | 3,6 | 11,6 | replegado |
+| 3 | 53 % | 13,6 / 11,6 | 61 % | 5,0 | 10,8 | con pelota sin dominar |
+
+| Id | Partidos eval. | Mejora Brier | IC90 | Estado |
+|---|---|---|---|---|
+| H1 remates | 4.029 | −0,0013 | [−0,0043; 0,0015] | NO ENTRA |
+| H2 goles por equipo | 4.138 | **+0,0098** | **[0,0072; 0,0124]** | **ENTRA** |
+| H3 córners | 4.044 | −0,0117 | [−0,0148; −0,0087] | NO ENTRA |
+| H4 tarjetas | 1.844 | −0,0303 | [−0,0353; −0,0256] | NO ENTRA |
+
+Lectura de H2: local dominante contra visitante replegado → el local hace ~14 % más goles; local replegado → ~12-15 %
+menos; visitante dominante → ~11-12 % más contra casi cualquier local. Descriptivo p ≥ 0,70 (goles por equipo): promete
+80,9 % → 81,3 % y acierta 80,6 % → 80,8 %.
+Aplicado en `scripts/analisis_dia/estilo.py` (y `analisis_probabilidades/estilo.py`): theta de la celda sumado a E4, solo
+cuando E4 se aplica; parámetros en `estilo_choque.json`. Paridad con el backtest: perfiles idénticos (dif 1e-16), 40/40 tipos.
+Remates, córners y tarjetas quedan cerrados hasta nuevo pre-registro. Nada a la app sin el sí de Hoover.
