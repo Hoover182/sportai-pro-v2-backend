@@ -25,3 +25,10 @@ Responder en español rioplatense. Nada a main, app ni Telegram sin el sí de Ho
 6. Informe en `backend/reports/picks_<fecha>.md`: modelo vs casa vs Pinnacle justo, tabla por pick con cada herramienta y filtro (incluida P10), los que quedan a un filtro y por qué. Recomendadas EN PRUEBA hasta 50. Si nada pasa, decirlo tal cual.
 7. Copiar scripts cambiados a `wt-tiros-prereg/scripts/analisis_dia` y commitear en feat/tiros-prereg. `python ~/.claude/ping.py "[backend] ..."` con una línea y SendUserFile del informe.
 8. El 28/12: resumen semanal por lista y mercado (aciertos, ganancia a stake 1, CLV vs cierre de Pinnacle, n), estado de P10, sin concluir con pocos datos.
+
+## Paso 9 (REGLA de Hoover 28/12): publicar "cómo nos fue" al terminar los picks del día
+- Cuando termina el último partido de los picks publicados en el canal privado ese día:
+  1. Confirmar cada marcador final: api-football (`sim_liquidar.faltantes`) y una segunda fuente si hay duda (365Scores/Flashscore). Decir cuál se usó.
+  2. Publicar en el canal privado con `python publicar_texto.py <txt> <msg_id de los picks>`, como respuesta al post de los picks. Va cada pick con su marcador y ✅/❌, también los perdidos, el total del día y cómo salió el pick recomendado (el del cupón con 200.000).
+  3. Poner `resultado` (1/0) en historial_picks.csv y anotar "resultado publicado msg N".
+- No hace falta pedir el sí por cada post del canal privado. Nunca el canal público, nunca se apuesta y nunca se entra a Betano con cuenta.
