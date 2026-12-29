@@ -1,0 +1,32 @@
+# Pre-registro: qué hacer cuando las herramientas no coinciden (modelo vs Monte Carlo)
+
+Fecha: 29/12/2026. Pedido de Hoover (después de Casa Pia menos 1,5 del 29/12: modelo 75 %, Monte Carlo 59-61 %, terminó
+2-2): "cuando las herramientas no coinciden (ej. modelo vs Monte Carlo con más de 10 puntos de diferencia), probar contra
+lo actual: (a) usar la probabilidad más baja y exigir 65 % o más; (b) pasar a la línea más segura del mismo partido donde
+sí coinciden; (c) saltar el partido. Medir prometido vs real con cuota de 1,25 o más." Escrito ANTES de calcular nada.
+
+## Datos
+- Todos los `barrido.csv` guardados en `analisis_probabilidades/2026-12-*/<carpeta>/` (19/12 a 29/12). Un partido cuenta
+  una sola vez: el de la primera carpeta (orden por nombre). Liquidación con `sim_liquidar` (api-football), solo
+  partidos terminados.
+- Candidatas del partido: filas con MOD, cuota Betano/Bet365 ≥ 1,25, sin copa, sin córners ni tarjetas (en alerta, como
+  el paso 8b). Tiros no entran (no tienen Monte Carlo).
+- p_pick ("lo actual") = el de `picks_probables.py` reconstruido: TRK (o M3s sobre MOD si falta), tope por historial del
+  mercado (calib_historial_mercados.csv de hoy; tiene algo de mirar hacia atrás, igual para todas las opciones) y B2 con
+  Pinnacle donde hay PIN.
+- Desacuerdo de una fila: max(|MOD − MCF|, |MOD − MCX|) > 0,10. Sin Monte Carlo no se marca desacuerdo (se informa cuántas).
+
+## Opciones (un pick por partido, el de mayor puntaje)
+- **Actual:** puntaje = p_pick. Prometido = p_pick.
+- **(a) la más baja ≥ 65 %:** si la fila tiene desacuerdo, puntaje = mínimo de (p_pick, MOD, MCF, MCX, PIN disponibles) y
+  la fila solo sirve si ese mínimo ≥ 0,65. Sin desacuerdo, puntaje = p_pick. Prometido = puntaje.
+- **(b) línea donde coinciden:** si el pick actual del partido tiene desacuerdo, se toma la fila de mayor p_pick del
+  mismo partido con Monte Carlo y SIN desacuerdo; si no hay, se salta. Prometido = p_pick.
+- **(c) saltar:** si el pick actual tiene desacuerdo, no hay pick en ese partido.
+
+## Qué se mide y cómo se decide
+Por opción: picks, % prometido medio, % real, real − prometido (IC90 bootstrap por partido, 2.000, semilla 20261229) y
+Brier; también solo en los partidos donde el pick actual tenía desacuerdo.
+- **Gana** la opción de mayor % real entre las que cumplen real ≥ prometido − 3 pts; si dos quedan a menos de 1 pt de % real,
+  gana la que da más picks. Con menos de 30 partidos con desacuerdo: "sin decidir" (se informa y se re-mide con más días).
+- Lo que gane va a la vuelta diaria de la rama (picks_probables / paso 8b) solo si Hoover dice que sí. Nada a la app.
