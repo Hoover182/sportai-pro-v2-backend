@@ -130,3 +130,11 @@ Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`
 - Sync: 0 partidos nuevos; las líneas de hoy ya estaban bajadas a la mañana (no se gastó nada). **Quedan 77 créditos.**
 - Parte de lesiones 13:15 ET y MIN en vivo re-armado antes del primer partido (15:40 ET): 180 regulares, **32 fuera** (a la mañana 20).
 - Evaluaciones no se re-corrieron: sin partidos nuevos dan lo mismo que a la mañana.
+
+## 28/12 noche: MIN con lesiones en el historial (diagnóstico, PREREGISTRO_min_historial.md)
+- **Contra el mercado** (5.042 líneas, 10 fechas):
+  - MIN con quién jugó de verdad da 0,2507, CAL 0,2495 y el mercado 0,2446. **Ni con el parte perfecto le gana al mercado.**
+  - Donde más pierde es cuando vuelven compañeros (Δ < 0).
+- **Sin mercado** (línea sustituta): MIN le gana a CAL en puntos, rebotes, asistencias y combinados, en 2025-26 y en 2026-27, con IC > 0.
+- **Decisión que no cambia:** la probabilidad de jugador sale del mercado. MIN queda como dato. H1 sigue hacia adelante.
+- Sin descargas ni créditos (quedan 62).
