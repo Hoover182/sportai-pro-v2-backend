@@ -38,3 +38,18 @@ mercados principales está en `dossier_tabla.csv` de la misma carpeta (mcf, mcx)
 MCF/MCX, se toman del dossier (1/X/2, doble oportunidad, goles totales 1,5/2,5/3,5, ambos marcan, goles por equipo 0,5 y
 1,5; el lado contrario es 1 − p). Control: Casa Pia menos 1,5 del 29/12 tiene mod 0,7486 en los dos archivos. Todo lo
 demás queda igual.
+
+---
+## Resultado (29/12, con la enmienda 1; agregado después)
+`bt_desacuerdo.py` → `bloque_2912_desacuerdo/resultados_desacuerdo.json`. 13 carpetas (19-29/12), 46 partidos, 42 liquidados.
+Solo 5 partidos tenían desacuerdo en el pick actual → **SIN DECIDIR** (< 30). Descriptivo, sin valor de prueba:
+
+| Opción | Picks | Prometido | Real | En los 5 con desacuerdo |
+|---|---|---|---|---|
+| Actual | 42 | 77,6 % | 76,2 % | 5 de 5 (todos "goles de X: menos de 1,5", Pinnacle por encima del modelo) |
+| (a) la más baja ≥ 65 % | 42 | 77,2 % | 73,8 % | 4 de 5 |
+| (b) línea donde coinciden | 42 | 76,5 % | 71,4 % | 3 de 5 |
+| (c) saltar | 37 | 77,7 % | 73,0 % | (salta 5 que ganaron) |
+
+Ritmo: ~1 partido con desacuerdo cada 8 → 30 casos en ~3-4 semanas de vuelta diaria. Se re-mide con el mismo script
+(sin cambiar nada) cuando haya 30; hasta entonces sigue lo actual.

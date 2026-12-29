@@ -1,0 +1,108 @@
+{
+ "partidos": 42,
+ "partidos_con_desacuerdo": 5,
+ "carpetas": [
+  "2026-12-20\\tarde",
+  "2026-12-23\\noche",
+  "2026-12-25\\manana",
+  "2026-12-27\\manana",
+  "2026-12-28\\manana",
+  "2026-12-29\\manana"
+ ],
+ "actual": {
+  "todo": {
+   "picks": 42,
+   "prometido": 77.6,
+   "real": 76.2,
+   "real_menos_prometido": -1.4,
+   "ic90": [
+    -13.5,
+    9.2
+   ],
+   "brier": 0.1848,
+   "cuota_media": 1.29
+  },
+  "en_partidos_con_desacuerdo": {
+   "picks": 5,
+   "prometido": 76.4,
+   "real": 100.0,
+   "real_menos_prometido": 23.6,
+   "ic90": [
+    20.9,
+    26.5
+   ],
+   "brier": 0.0572,
+   "cuota_media": 1.32
+  }
+ },
+ "a_mas_baja_65": {
+  "todo": {
+   "picks": 42,
+   "prometido": 77.2,
+   "real": 73.8,
+   "real_menos_prometido": -3.4,
+   "ic90": [
+    -15.5,
+    7.0
+   ],
+   "brier": 0.1963,
+   "cuota_media": 1.3
+  },
+  "en_partidos_con_desacuerdo": {
+   "picks": 5,
+   "prometido": 73.4,
+   "real": 80.0,
+   "real_menos_prometido": 6.6,
+   "ic90": [
+    -31.2,
+    27.7
+   ],
+   "brier": 0.1536,
+   "cuota_media": 1.36
+  }
+ },
+ "b_linea_que_coincide": {
+  "todo": {
+   "picks": 42,
+   "prometido": 76.5,
+   "real": 71.4,
+   "real_menos_prometido": -5.0,
+   "ic90": [
+    -17.1,
+    6.6
+   ],
+   "brier": 0.2112,
+   "cuota_media": 1.31
+  },
+  "en_partidos_con_desacuerdo": {
+   "picks": 5,
+   "prometido": 67.2,
+   "real": 60.0,
+   "real_menos_prometido": -7.2,
+   "ic90": [
+    -49.9,
+    33.9
+   ],
+   "brier": 0.2787,
+   "cuota_media": 1.46
+  }
+ },
+ "c_saltar": {
+  "todo": {
+   "picks": 37,
+   "prometido": 77.7,
+   "real": 73.0,
+   "real_menos_prometido": -4.7,
+   "ic90": [
+    -16.4,
+    7.3
+   ],
+   "brier": 0.202,
+   "cuota_media": 1.29
+  },
+  "en_partidos_con_desacuerdo": {
+   "picks": 0
+  }
+ },
+ "ganador": "sin decidir: 5 partidos con desacuerdo (< 30)"
+}
