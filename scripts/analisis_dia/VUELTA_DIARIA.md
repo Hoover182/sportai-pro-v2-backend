@@ -39,6 +39,7 @@ Responder en español rioplatense. Nada a main, app ni Telegram sin el sí de Ho
 ## Soñadora semanal (REGLA de Hoover 29/12)
 - Dos por semana en el canal privado: una el LUNES y una el SÁBADO (fin de semana), solo fútbol, solo entretenimiento, 0,1 u, nunca se apuesta.
 - La arma la tarea de las 07:37 (lunes y sábado), después de esta vuelta: `SONADORA=1 SONADORA_DESDE=<UTC> python barrido.py $D`, sin patas de córners ni tarjetas mientras sigan en alerta, cuotas verificadas en la web de Betano, `publicar_texto.py`, anotada en historial_sonadora.csv.
+- La soñadora del 29/12 (7 patas, msg 14) era SOLO PARA HOOVER: se borró del canal; su resultado se le cuenta a él, NO se publica.
 - El paso 9 también publica "cómo nos fue" de la soñadora cuando terminan todas sus patas (respuesta al post, ✅/❌ por pata, GANADA/PERDIDA) y completa historial_sonadora.csv.
 
 ## Paso 9 (REGLA de Hoover 28/12): publicar "cómo nos fue" al terminar los picks del día
