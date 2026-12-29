@@ -1,10 +1,10 @@
-# Vuelta diaria de picks de fútbol (06:12 Bogotá, 22-28/12/2026)
+# Vuelta diaria de picks de fútbol (06:12 Bogotá)
 
-Reemplaza en la sesión de Remote Control a la tarea `trig_01B8NaTUTJ7feAC5k27Hsfp8`, que dispara en una sesión apagada.
+Una sola vuelta por la mañana (Hoover 29/12): la tarea `trig_01B8NaTUTJ7feAC5k27Hsfp8` de las 06:12. La de las 06:43 de la otra sesión se quitó.
 Responder en español rioplatense. Nada a main, app ni Telegram sin el sí de Hoover. No se apuesta nada.
 
 0. Datos al día: `cd analista-finde && git fetch -q && git checkout -q --detach origin/main` (sin cambios locales) y `git pull` en `C:\Users\hoove\sportai-top3-registro`.
-1. Liquidar los picks de ayer (historial_picks.csv recomendadas, prueba_8020.csv, prueba_p10.csv) con api-football. NO registrar picks propios de Hoover.
+1. Liquidar los picks de ayer (historial_picks.csv recomendadas, prueba_8020.csv, prueba_p10.csv) con api-football, y las listas A, G y B con `python liquidar_listas.py`. NO registrar picks propios de Hoover.
 2. `python cierres_extra.py` (sin argumentos).
 3. Pipeline (partidos desde ahora hasta ~24 h), D = `analisis_probabilidades/<fecha>/manana`:
    ```
