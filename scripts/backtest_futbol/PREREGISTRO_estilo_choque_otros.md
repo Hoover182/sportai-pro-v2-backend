@@ -27,3 +27,18 @@ Pregunta de Hoover: ¿qué más mercados, además de goles por equipo, puede mej
 - Si una ENTRA, se aplica solo en `scripts/analisis_dia/estilo.py` de la rama (y en `analisis_probabilidades` para la vuelta
   del día), nunca en main ni en la app. Si ninguna entra, se anota y no cambia nada.
 - O1/O2 que entren no se suman a goles totales ni a ambos marcan (esos quedan como están, T1/T2 NO).
+
+## Resultado (29/12, `bt_estilo_choque_otros.py`, `resultados_estilo_choque_otros.json`)
+| | partidos eval | mejora Brier | IC90 | estado |
+|---|---|---|---|---|
+| O1 1X2 | 4.084 | +0,0017 | [−0,0011; +0,0044] | NO ENTRA |
+| O1 doble oportunidad (descriptivo) | 4.084 | +0,0015 | [−0,0012; +0,0041] | — |
+| **O2 hándicap ±1,5** | 4.084 | **+0,0073** | **[+0,0058; +0,0088]** | **ENTRA** |
+| O3 arco por equipo | 4.079 | +0,0016 | [−0,0011; +0,0041] | NO ENTRA |
+| **O4 tarjetas por equipo** | 1.844 | **+0,0021** | **[+0,00003; +0,0041]** | **ENTRA (justo)** |
+
+- O2 sale de los mismos goles por equipo de E4 + H2 (nada ajustado de nuevo): la referencia es Poisson sin estilo, así
+  que mide sobre todo que esos goles movidos también ordenan mejor las goleadas. Aplicado solo en las líneas −1,5/+1,5.
+- O4 entra por el borde (4 pruebas sin corregir: anotar y re-medir en marzo con más 2026). θ por celda en `estilo_choque.json`.
+- Aplicado en `scripts/analisis_dia/estilo.py` (y copia en `analisis_probabilidades`): `_handicap_15` y tarjetas por equipo
+  con `_escalar_ou`. 1X2, doble oportunidad y arco quedan como estaban.

@@ -114,6 +114,7 @@ def ajustar_sim(sim, p_all, local, visitante, inicio):
     if pl is not None and pv is not None and (pl > 1 or pv > 1):
         pl, pv = pl / 100, pv / 100
     f_dif = (pl - pv) if pl is not None and pv is not None else np.nan
+    a_goles = {}
     for lado, x_rival, x_prop, mu_key, f_eq in (("local", xv_own, xl_own, "goles_local_proj", f_dif),
                                                 ("visitante", xl_own, xv_own, "goles_visitante_proj", -f_dif)):
         def a_de(clave):
@@ -136,7 +137,35 @@ def ajustar_sim(sim, p_all, local, visitante, inicio):
         if celda and not np.isnan(ag):   # choque H2: solo junto con E4, como en la prueba
             ag += CHOQUE["goles"][0 if lado == "local" else 1].get(celda, 0.0)
         sim[k] = _goles_ou(sim.get(k), sim.get(mu_key), ag)
+        a_goles[lado] = ag
+        # choque O4 (PREREGISTRO_estilo_choque_otros.md): tarjetas por equipo, solo el theta de la celda
+        if celda and CHOQUE and CHOQUE.get("tarjetas_equipo"):
+            k = f"tarjetas_ou_{lado}"
+            sim[k] = _escalar_ou(sim.get(k), CHOQUE["tarjetas_equipo"][0 if lado == "local" else 1].get(celda, 0.0))
+    # choque O2: handicap +-1,5 con los goles movidos (E4 + H2), mismo corrimiento Poisson que la prueba; otras lineas igual
+    sim = _handicap_15(sim, a_goles.get("local"), a_goles.get("visitante"))
     return sim, info
+
+
+def _handicap_15(sim, al, av):
+    tabla, ml, mv = sim.get("handicap_asiatico"), sim.get("goles_local_proj"), sim.get("goles_visitante_proj")
+    if not tabla or not ml or not mv or al is None or av is None or np.isnan(al) or np.isnan(av):
+        return sim
+    k = np.arange(11)
+
+    def dif2(a, b):   # P(local gana por 2+), P(visitante gana por 2+)
+        M = np.outer(poisson.pmf(k, a), poisson.pmf(k, b))
+        i, j = np.meshgrid(k, k, indexing="ij")
+        return float(M[i - j >= 2].sum()), float(M[j - i >= 2].sum())
+    l0, v0 = dif2(ml, mv)
+    l1, v1 = dif2(ml * np.exp(al), mv * np.exp(av))
+    for linea, delta in ((-1.5, l1 - l0), (1.5, -(v1 - v0))):   # local -1,5 cubre si gana por 2+; local +1,5 si no pierde por 2+
+        clave = linea if linea in tabla else f"{linea:.1f}" if f"{linea:.1f}" in tabla else None
+        if clave is None:
+            continue
+        c = float(np.clip(tabla[clave]["cubre"] + delta, 0.001, 0.999))
+        tabla[clave] = dict(tabla[clave], cubre=round(c, 4), no_cubre=round(1 - c, 4))
+    return sim
 
 
 def perfil(p_all, equipo, local, antes, n=10):
