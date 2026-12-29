@@ -77,7 +77,7 @@ x["p_pick"] = np.where(x.hist_n >= 10, np.minimum(x.p_modelo, x.hist_real), x.p_
 _B2 = json.load(open(os.path.join(AQUI, "calibracion_barridos.json")))
 _lg = lambda p: np.log(np.clip(p, .02, .98) / (1 - np.clip(p, .02, .98)))
 x["p_b2"] = np.where(x.PIN.notna(), 1 / (1 + np.exp(-(_B2["a"] * _lg(x.p_pick) + _B2["b"] * _lg(x.PIN.astype(float).fillna(.5)) + _B2["c"]))), x.p_pick)
-if os.environ.get("P_PICK_B2") == "1":   # en la rama: p_pick = B2. En la vuelta diaria solo se agrega la columna p_b2 hasta que Hoover diga
+if os.environ.get("P_PICK_B2", "1") != "0":   # 29/12 Hoover: "Si a B2" -> p_pick = B2 por defecto en la vuelta diaria; P_PICK_B2=0 vuelve a M3s
     x["p_pick_m3s"] = x.p_pick; x["p_pick"] = x.p_b2
 # coherencia entre lineas (28/12): Nacional +2,5 no puede ser mas probable que Nacional +3; menos de 3,5 <= menos de 4,5
 def _fam(ap):

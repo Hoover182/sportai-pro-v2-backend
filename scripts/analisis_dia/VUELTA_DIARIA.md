@@ -18,6 +18,7 @@ Responder en español rioplatense. Nada a main, app ni Telegram sin el sí de Ho
    ```
    F1-F10: cuota mínima 1,50; F10 casa > Pinnacle justo en 1X2/doble/goles/ambos (el modelo NO vota ahí); F8 estilo, F9 discrepancia, historial por mercado; mirar instancia del partido (league.round).
 3b. Desde el 29/12 (PREREGISTRO_lista_A_150_160.md y PREREGISTRO_lista_A_adelante.md): `python picks_probables.py <D Betano>` y `python registrar_lista_A.py <D Betano>` ANTES del primer partido del día (registra lista A = cuota 1,50-1,60 con p_pick >= 0,70, y lista G = top 10 general); liquidar ambas con el resto en el paso 1. Sin stake, no se publica.
+   Desde el 30/12 (Hoover 29/12, "Si a B2"): picks_probables usa p_pick = B2 (modelo + Pinnacle justo, calibracion_barridos.json) por defecto; `P_PICK_B2=0` vuelve a M3s. El informe ordena por B2. Las listas A y G se siguen eligiendo con M3s (columna p_pick_m3s) como se pre-registraron; registrar_lista_A.py agrega la lista B (top 10 por B2, cuota >= 1,25). Liquidar A, G y B en el paso 1 con `python liquidar_listas.py` (completa solo filas sin resultado e imprime real vs prometido y ROI por lista).
 4. P10 en prueba: columna P10_pinnacle_prueba sin filtrar; `python eval_p10.py` solo conteos.
 5. Lista 80-20 en prueba: informe con DOS listas lado a lado ("nuestra lista" F1-F10 y "lista 80-20"). En remates/tiros/jugadores la 80-20 no saca picks: decirlo.
 5b. `python registro_unico.py` (registro único del plan: une historial + pruebas, cierre justo de Pinnacle, CLV, resultado).
