@@ -1,0 +1,1 @@
+{"a": -0.222, "b": 0.954, "c": -0.155, "ajuste": "barridos 14-23/12 con cuota casa >= 1,25 (n 1012)", "formula": "logit(p) = a*logit(MOD) + b*logit(1/cuota_casa) + c", "congelado": "2026-12-29"}

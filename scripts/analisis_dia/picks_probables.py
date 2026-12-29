@@ -79,6 +79,11 @@ _lg = lambda p: np.log(np.clip(p, .02, .98) / (1 - np.clip(p, .02, .98)))
 x["p_b2"] = np.where(x.PIN.notna(), 1 / (1 + np.exp(-(_B2["a"] * _lg(x.p_pick) + _B2["b"] * _lg(x.PIN.astype(float).fillna(.5)) + _B2["c"]))), x.p_pick)
 if os.environ.get("P_PICK_B2", "1") != "0":   # 29/12 Hoover: "Si a B2" -> p_pick = B2 por defecto en la vuelta diaria; P_PICK_B2=0 vuelve a M3s
     x["p_pick_m3s"] = x.p_pick; x["p_pick"] = x.p_b2
+# C2 corners (PREREGISTRO_corners_mix.md, 29/12): solo columna para la prueba hacia adelante; no cambia p_pick
+_C2 = json.load(open(os.path.join(AQUI, "calibracion_corners.json")))
+_cb = pd.to_numeric(x.cuota_betano, errors="coerce")
+_esc = x.grupo.astype(str).str.contains("corner", case=False) & (_cb >= 1.25) & x.MOD.notna()
+x["p_corner_c2"] = np.where(_esc, 1 / (1 + np.exp(-(_C2["a"] * _lg(x.MOD.astype(float).fillna(.5)) + _C2["b"] * _lg((1 / _cb).fillna(.5)) + _C2["c"]))), np.nan)
 # coherencia entre lineas (28/12): Nacional +2,5 no puede ser mas probable que Nacional +3; menos de 3,5 <= menos de 4,5
 def _fam(ap):
     m = re.match(r"^(Handicap: .+?) ([+-]?[\d.]+)$", ap)
