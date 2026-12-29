@@ -1,0 +1,82 @@
+{
+ "T1_goles_totales": {
+  "partidos": 4084,
+  "mejora": -0.00384,
+  "ic90": [
+   -0.00591,
+   -0.0019
+  ],
+  "estado": "NO ENTRA"
+ },
+ "T2_ambos_marcan": {
+  "partidos": 4084,
+  "mejora": -0.00162,
+  "ic90": [
+   -0.00246,
+   -0.00086
+  ],
+  "estado": "NO ENTRA"
+ },
+ "descriptivo": {
+  "solo_E4_totales": {
+   "partidos": 4084,
+   "mejora": -0.00483,
+   "ic90": [
+    -0.00667,
+    -0.00301
+   ],
+   "estado": "NO ENTRA"
+  },
+  "solo_E4_ambos": {
+   "partidos": 4084,
+   "mejora": -0.00081,
+   "ic90": [
+    -0.00152,
+    -0.00012
+   ],
+   "estado": "NO ENTRA"
+  },
+  "choque_sobre_E4_totales": {
+   "partidos": 4084,
+   "mejora": 0.00099,
+   "ic90": [
+    -0.00081,
+    0.00281
+   ],
+   "estado": "NO ENTRA"
+  },
+  "choque_sobre_E4_ambos": {
+   "partidos": 4084,
+   "mejora": -0.00082,
+   "ic90": [
+    -0.0015,
+    -0.00017
+   ],
+   "estado": "NO ENTRA"
+  },
+  "p70_totales": {
+   "sin": {
+    "n": 5346,
+    "promete": 0.7794,
+    "acierta": 0.7677
+   },
+   "con": {
+    "n": 5280,
+    "promete": 0.7817,
+    "acierta": 0.765
+   }
+  },
+  "p70_ambos": {
+   "sin": {
+    "n": 70,
+    "promete": 0.7217,
+    "acierta": 0.6286
+   },
+   "con": {
+    "n": 90,
+    "promete": 0.7268,
+    "acierta": 0.5556
+   }
+  }
+ }
+}

@@ -27,3 +27,18 @@ Probabilidad ajustada = la del modelo + (Poisson independiente con mu'_l, mu'_v 
   y la calibración del lado más probable con p ≥ 0,70, con y sin la capa.
 - Si entra: `estilo.py` de la rama corre también goles totales y ambos marcan del análisis del día. Si no entra: queda
   anotado y cerrado hasta nuevo pre-registro. Nada a la app sin el sí de Hoover.
+
+---
+## Resultado (29/12/2026, corrida única; agregado después, no cambia lo de arriba)
+`bt_estilo_choque_totales.py` → `resultados_estilo_choque_totales.json`, 4.084 partidos de 2026.
+
+| Id | Mejora Brier | IC90 | Estado |
+|---|---|---|---|
+| T1 goles totales (E4 + choque) | −0,0038 | [−0,0059; −0,0019] | NO ENTRA |
+| T2 ambos marcan (E4 + choque) | −0,0016 | [−0,0025; −0,0009] | NO ENTRA |
+
+Descriptivo: solo E4 empeora también (totales −0,0048, ambos −0,0008). El choque sobre E4 da totales +0,0010
+(IC90 [−0,0008; 0,0028], no significativo) y ambos −0,0008. Lado más probable p ≥ 0,70 en totales: promete 77,9 %
+→ 78,2 % y acierta 76,8 % → 76,5 %.
+Lectura: el estilo mejora goles POR EQUIPO pero, pasado a totales y ambos marcan, empeora; esos mercados quedan como están.
+`estilo.py` ya solo toca goles por equipo, así que no hay nada que sacar. Cerrado hasta nuevo pre-registro.
