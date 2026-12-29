@@ -39,6 +39,7 @@ Responder en español rioplatense. Nada a main, app ni Telegram sin el sí de Ho
 ## Soñadora semanal (REGLA de Hoover 29/12)
 - Dos por semana en el canal privado: una el LUNES y una el SÁBADO (fin de semana), solo fútbol, solo entretenimiento, 0,1 u, nunca se apuesta.
 - La arma la tarea de las 07:37 (lunes y sábado), después de esta vuelta: `SONADORA=1 SONADORA_DESDE=<UTC> python barrido.py $D`, sin patas de córners ni tarjetas mientras sigan en alerta, cuotas verificadas en la web de Betano, `publicar_texto.py`, anotada en historial_sonadora.csv.
+- **REGLA FIJA de Hoover 29/12:** en las soñadoras solo entran patas que el barrido APRUEBA (`pasa` = True) y sin la alerta de herramientas en desacuerdo (`F4_acuerdo` = True: 3+ herramientas, la más baja ≥ 55 %, rango ≤ 12 pts). Nunca una pata elegida solo por p_pick/B2. Está en el código (`filtros_sonadora` de barrido.py). Si no se arma ni la MINI con patas aprobadas, se avisa y NO se publica. (Origen: Casa Pia menos 1,5 del 29/12: no pasaba, F4 en falso con modelo 75 % vs Monte Carlo 59-61 %, estilo "contradice"; terminó 2-2 con gol al 90'.)
 - La soñadora del 29/12 (7 patas, msg 14) era SOLO PARA HOOVER: se borró del canal; su resultado se le cuenta a él, NO se publica.
 - El paso 9 también publica "cómo nos fue" de la soñadora cuando terminan todas sus patas (respuesta al post, ✅/❌ por pata, GANADA/PERDIDA) y completa historial_sonadora.csv.
 

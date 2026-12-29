@@ -652,6 +652,9 @@ def filtros_sonadora(b):
         b["pasa_sonadora"] &= b.F9_discrepancia.fillna(True).astype(bool)
     if "F10_pinnacle" in b:
         b["pasa_sonadora"] &= b.F10_pinnacle.fillna(True).astype(bool)
+    # REGLA de Hoover 29/12 (Casa Pia menos 1,5 de la sonadora del 29/12): solo patas que el barrido APRUEBA y sin la alerta
+    # de herramientas en desacuerdo (F4). Nunca una pata elegida solo por p_pick/B2.
+    b["pasa_sonadora"] &= b["pasa"].fillna(False).astype(bool) & b["F4_acuerdo"].fillna(False).astype(bool)
     return b
 
 
