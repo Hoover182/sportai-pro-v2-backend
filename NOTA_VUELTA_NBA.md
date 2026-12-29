@@ -5,6 +5,16 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## Vuelta del 29/12 (12:50)
+- Sync: 4 partidos nuevos. Líneas: 5 partidos jugador (1.131) + 9 equipo (486). **Quedan 44 créditos: desde mañana solo `--solo-equipo`** (3/día) hasta que se renueve The Odds API.
+- picks_nba: 1.128 picks del 29/12 registrados antes de los partidos; liquidados 11.346 de 12.934 (11 fechas). Jugador sigue bien calibrado
+  (R+A 60-70: 63,9 prometido / 63,8 real, n 503; PRA 60-70: 61,7 / 60,2). Equipo: ganador 70-80 promete 73,6 y da 60 (n 15); el más probable
+  de ganador 63,8 → 57,6 (n 66). Top del día: Pacers, 76ers y Blazers ganan (1,25-1,28, ~75-77 %), R+A menos de Naji Marshall (70,6 %, 1,36).
+- Jugador vs líneas (11 fechas, 1.532): Brier modelo 0,2547 vs mercado 0,2493; 494 picks 47,6 %, ROI −11 % [−20, −1]. Mezcla w 0,00, c −0,07 (el modelo no agrega).
+- Elo ganador 112/600, 76 picks 65,8 %; puntos por equipo forward 172 casos, 62 picks 66 %. MIN forward (348): mejora a CAL solo en PTS, AST y P+R, por poco.
+- MIN en vivo medido 28/12: acierta quién juega 87 % (8 que daba jugando no jugaron), corr del delta −0,31: raro; puede que falten partidos del 28 en el sync. Mirar mañana. Armado 29/12 (139 regulares, 20 fuera).
+- Tests: 70 pasan. Sueltos y reciente no se corrieron (tiempo).
+
 ## REGLA de Hoover 29/12: NBA con las reglas del fútbol (lo más probable para acertar; cuotas solo guía) — PASO FIJO DE CADA VUELTA
 - Después de `odds_nba.py` y ANTES de los partidos: `python scripts/backtest_nba/picks_nba.py registrar` (guarda TODAS las líneas del
   día por los dos lados, con p_mod, p_mkt, p_pick y cuota, en `registro_picks_nba.csv`; nunca reescribe un día).

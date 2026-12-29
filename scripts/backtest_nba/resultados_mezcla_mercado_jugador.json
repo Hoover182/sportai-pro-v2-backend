@@ -1,13 +1,13 @@
 {
  "ajuste": {
-  "filas": 1413,
-  "fechas": 10,
-  "w": 0.0029,
-  "c": -0.0842,
+  "filas": 1532,
+  "fechas": 11,
+  "w": 0.0,
+  "c": -0.071,
   "provisional": true,
-  "brier_mercado": 0.24922,
-  "brier_modelo": 0.2542,
-  "brier_mezcla_en_ajuste": 0.24878
+  "brier_mercado": 0.24925,
+  "brier_modelo": 0.25469,
+  "brier_mezcla_en_ajuste": 0.24893
  },
  "estado": "w <= 0,02: el modelo no agrega nada sobre el mercado (provisional)"
 }
