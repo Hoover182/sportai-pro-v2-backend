@@ -1,0 +1,187 @@
+{
+  "por_mercado_tramo": [
+    {
+      "mercado": "P+A",
+      "tramo": "<50",
+      "n": 1373,
+      "prometido": 45.8,
+      "real": 45.3,
+      "cuota": 2.025
+    },
+    {
+      "mercado": "P+A",
+      "tramo": "50-60",
+      "n": 1323,
+      "prometido": 53.9,
+      "real": 54.3,
+      "cuota": 1.76
+    },
+    {
+      "mercado": "P+A",
+      "tramo": "60-70",
+      "n": 50,
+      "prometido": 61.8,
+      "real": 66.0,
+      "cuota": 1.48
+    },
+    {
+      "mercado": "PRA",
+      "tramo": "<50",
+      "n": 2330,
+      "prometido": 44.2,
+      "real": 43.3,
+      "cuota": 2.1
+    },
+    {
+      "mercado": "PRA",
+      "tramo": "50-60",
+      "n": 1985,
+      "prometido": 54.8,
+      "real": 55.9,
+      "cuota": 1.74
+    },
+    {
+      "mercado": "PRA",
+      "tramo": "60-70",
+      "n": 345,
+      "prometido": 61.7,
+      "real": 60.9,
+      "cuota": 1.5
+    },
+    {
+      "mercado": "R+A",
+      "tramo": "<50",
+      "n": 1339,
+      "prometido": 41.8,
+      "real": 41.6,
+      "cuota": 2.2
+    },
+    {
+      "mercado": "R+A",
+      "tramo": "50-60",
+      "n": 863,
+      "prometido": 55.0,
+      "real": 55.2,
+      "cuota": 1.7
+    },
+    {
+      "mercado": "R+A",
+      "tramo": "60-70",
+      "n": 472,
+      "prometido": 64.0,
+      "real": 64.0,
+      "cuota": 1.45
+    },
+    {
+      "mercado": "R+A",
+      "tramo": "70-80",
+      "n": 4,
+      "prometido": 71.0,
+      "real": 100.0,
+      "cuota": 1.35
+    },
+    {
+      "mercado": "ganador",
+      "tramo": "<50",
+      "n": 84,
+      "prometido": 33.0,
+      "real": 35.7,
+      "cuota": 2.8049999999999997
+    },
+    {
+      "mercado": "ganador",
+      "tramo": "50-60",
+      "n": 24,
+      "prometido": 55.2,
+      "real": 45.8,
+      "cuota": 1.74
+    },
+    {
+      "mercado": "ganador",
+      "tramo": "60-70",
+      "n": 28,
+      "prometido": 64.6,
+      "real": 67.9,
+      "cuota": 1.505
+    },
+    {
+      "mercado": "ganador",
+      "tramo": "70-80",
+      "n": 13,
+      "prometido": 73.1,
+      "real": 53.8,
+      "cuota": 1.32
+    },
+    {
+      "mercado": "handicap",
+      "tramo": "<50",
+      "n": 124,
+      "prometido": 49.8,
+      "real": 50.8,
+      "cuota": 1.91
+    },
+    {
+      "mercado": "handicap",
+      "tramo": "50-60",
+      "n": 38,
+      "prometido": 50.6,
+      "real": 47.4,
+      "cuota": 1.895
+    },
+    {
+      "mercado": "total",
+      "tramo": "<50",
+      "n": 123,
+      "prometido": 49.9,
+      "real": 49.6,
+      "cuota": 1.91
+    },
+    {
+      "mercado": "total",
+      "tramo": "50-60",
+      "n": 25,
+      "prometido": 50.4,
+      "real": 52.0,
+      "cuota": 1.91
+    }
+  ],
+  "mas_probable": [
+    {
+      "mercado": "P+A",
+      "n": 9,
+      "prometido": 0.5918670990388274,
+      "real": 0.4444444444444444
+    },
+    {
+      "mercado": "PRA",
+      "n": 89,
+      "prometido": 0.594761227063871,
+      "real": 0.6179775280898876
+    },
+    {
+      "mercado": "R+A",
+      "n": 398,
+      "prometido": 0.642475904454212,
+      "real": 0.6507537688442211
+    },
+    {
+      "mercado": "ganador",
+      "n": 62,
+      "prometido": 0.63451510917815,
+      "real": 0.5645161290322581
+    },
+    {
+      "mercado": "handicap",
+      "n": 15,
+      "prometido": 0.50430489004513,
+      "real": 0.4
+    },
+    {
+      "mercado": "total",
+      "n": 7,
+      "prometido": 0.5037319247070556,
+      "real": 0.7142857142857143
+    }
+  ],
+  "fechas": 10
+}

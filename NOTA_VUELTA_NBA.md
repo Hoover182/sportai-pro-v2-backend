@@ -5,6 +5,18 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## REGLA de Hoover 29/12: NBA con las reglas del fútbol (lo más probable para acertar; cuotas solo guía) — PASO FIJO DE CADA VUELTA
+- Después de `odds_nba.py` y ANTES de los partidos: `python scripts/backtest_nba/picks_nba.py registrar` (guarda TODAS las líneas del
+  día por los dos lados, con p_mod, p_mkt, p_pick y cuota, en `registro_picks_nba.csv`; nunca reescribe un día).
+- Después de `sync_nba.py`: `python scripts/backtest_nba/picks_nba.py liquidar` y `... calibracion` (% prometido vs % real por mercado y
+  tramo, y el más probable de cada jugador/partido; cuota mínima 1,25). En el resumen: los 10 más probables del día y la calibración.
+- p_pick jugador = mezcla provisional (hoy ≈ mercado, w 0,003); equipo = mercado. Nada se publica en el canal: NBA al canal solo cuando
+  el modelo esté completo y Hoover lo diga. Sin créditos extra: usa las líneas que ya baja la vuelta.
+- Arranque 29/12: 12 fechas reconstruidas desde los snapshots (tomados antes de los partidos), 10.562 líneas liquidadas.
+  Jugador bien calibrado: P+A 50-60 promete 53,9 % y acierta 54,3 %; PRA 60-70 61,7 → 60,9; R+A 60-70 64,0 → 64,0.
+  Equipo con pocos casos (ganador 70-80: 73 % prometido, 54 % real, n 13). Casi no hay picks de jugador por encima de 70 %:
+  con las líneas principales la cuota más baja ronda 1,35-1,45.
+
 ## Vuelta del 28/12 (13:05, relevo del cron)
 - Sync: 0 partidos nuevos; líneas del día ya estaban (no se gastó nada): **quedan 62 créditos**. Mañana, con <60 tras la foto completa,
   pasar a `--solo-equipo` si hace falta. Evaluaciones sin correr: no hay datos nuevos desde la mañana (darían lo mismo).
