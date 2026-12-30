@@ -1,0 +1,68 @@
+{
+ "carpetas": [
+  "2026-12-20\\tarde",
+  "2026-12-23\\noche",
+  "2026-12-25\\manana",
+  "2026-12-26_finde",
+  "2026-12-27\\manana",
+  "2026-12-27_pin",
+  "2026-12-27_semana",
+  "2026-12-28\\manana"
+ ],
+ "carpetas_saltadas": [
+  "2026-12-20",
+  "2026-12-20\\dom20",
+  "2026-12-20\\hoy"
+ ],
+ "partidos_liquidados": 53,
+ "apuestas_de_goles_con_racha": 1551,
+ "Q1_obvias_no_marcadas": {
+  "picks": 23,
+  "partidos": 17,
+  "prometido": 68.5,
+  "real": 56.5,
+  "real_menos_prometido": -12.0,
+  "ic90": [
+   -28.1,
+   4.4
+  ],
+  "cuota_media": 1.42
+ },
+ "Q2_elegidos_mismos_partidos": {
+  "picks": 17,
+  "partidos": 17,
+  "prometido": 78.6,
+  "real": 82.4,
+  "real_menos_prometido": 3.8,
+  "ic90": [
+   -14.3,
+   16.5
+  ],
+  "cuota_media": 1.28
+ },
+ "Q2_elegidos_todos": {
+  "picks": 53,
+  "partidos": 53,
+  "prometido": 77.5,
+  "real": 84.9,
+  "real_menos_prometido": 7.4,
+  "ic90": [
+   -1.5,
+   15.1
+  ],
+  "cuota_media": 1.3
+ },
+ "Q2_obvias_que_si_eran_el_elegido": {
+  "picks": 1,
+  "partidos": 1,
+  "prometido": 76.0,
+  "real": 100.0,
+  "real_menos_prometido": 24.0,
+  "ic90": [
+   24.0,
+   24.0
+  ],
+  "cuota_media": 1.3
+ },
+ "decision": "sin decidir: 17 partidos (< 30)"
+}

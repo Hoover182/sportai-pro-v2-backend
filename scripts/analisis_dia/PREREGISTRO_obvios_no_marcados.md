@@ -24,3 +24,14 @@ Para cada apuesta, la **racha** = con los partidos terminados antes del inicio, 
   - Si no: se anota "la racha no le gana al sistema"; si hay < 30 partidos, "sin decidir".
 - Q2 (descriptivo): las obvias contra los picks elegidos del mismo partido (prometido y real), y la lista de las obvias
   no marcadas con su resultado, para mostrarle a Hoover.
+
+## Resultado (29/12, `bt_obvios.py`, `bloque_2912_obvios/`)
+- Barridos usados: 20/12 tarde a 29/12 (las carpetas raíz del 20/12 no tienen las columnas de herramientas: saltadas).
+  64 partidos candidatos, 53 liquidados.
+- **Q1 obvias no marcadas:** 23 apuestas en 17 partidos, prometido 68,5 %, **real 56,5 %** (13/23), real − prometido −12,0
+  pts, IC90 [−28,1; +4,4]. **SIN DECIDIR** (17 partidos < 30), pero la dirección es contraria: la racha no suma.
+- Q2: los picks elegidos en esos mismos 17 partidos: prometido 78,6 %, real 82,4 % (14/17). Todos los elegidos: 53, real
+  84,9 % contra 77,5 % prometido. Solo 1 obvia era además la elegida (ganó).
+- Las obvias que fallaron fueron casi todas "menos de X" de un equipo o del partido con cuota 1,25-1,53 y una racha 7/8 u
+  8/8 que se cortó (Fulham-Brighton, Trabzonspor, Everton empate no va, Hull o empate).
+- No se agrega ninguna alerta. Re-medir con 30+ partidos (unas 2 semanas de vuelta diaria).
