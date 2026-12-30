@@ -3,13 +3,13 @@
   "desde": "2026-12-17",
   "regla_formal": ">= 20 fechas y >= 600 casos, o 2027-03-15",
   "hacia_adelante": {
-    "casos": 172,
-    "partidos": 86,
-    "fechas": 11,
+    "casos": 190,
+    "partidos": 95,
+    "fechas": 12,
     "modelo": {
-      "n": 172,
-      "brier": 0.2395,
-      "logloss": 0.67174,
+      "n": 190,
+      "brier": 0.23757,
+      "logloss": 0.66785,
       "calibracion": [
         {
           "tramo": "0.1-0.2",
@@ -27,31 +27,31 @@
         },
         {
           "tramo": "0.3-0.4",
-          "n": 23,
-          "pred": 0.3637,
-          "obs": 0.4348,
-          "gap": 0.0711
+          "n": 26,
+          "pred": 0.3643,
+          "obs": 0.4231,
+          "gap": 0.0588
         },
         {
           "tramo": "0.4-0.5",
-          "n": 54,
-          "pred": 0.4517,
-          "obs": 0.3889,
-          "gap": 0.0628
+          "n": 59,
+          "pred": 0.4523,
+          "obs": 0.3729,
+          "gap": 0.0794
         },
         {
           "tramo": "0.5-0.6",
-          "n": 56,
-          "pred": 0.5514,
-          "obs": 0.3929,
-          "gap": 0.1585
+          "n": 59,
+          "pred": 0.5505,
+          "obs": 0.4068,
+          "gap": 0.1437
         },
         {
           "tramo": "0.6-0.7",
-          "n": 21,
-          "pred": 0.6402,
-          "obs": 0.6667,
-          "gap": 0.0265
+          "n": 28,
+          "pred": 0.638,
+          "obs": 0.6786,
+          "gap": 0.0406
         },
         {
           "tramo": "0.7-0.8",
@@ -69,18 +69,18 @@
         }
       ],
       "picks": {
-        "n": 62,
-        "acierto": 0.6613,
-        "prob_media_lado": 0.675
+        "n": 72,
+        "acierto": 0.6667,
+        "prob_media_lado": 0.669
       }
     },
-    "brier_k1": 0.2403,
-    "brier_fija": 0.24976,
+    "brier_k1": 0.23804,
+    "brier_fija": 0.24979,
     "ic90_mejora_vs_fija": [
-      -0.00473,
-      0.02499
+      -0.00079,
+      0.02539
     ],
-    "mejora_vs_fija": 0.01027,
+    "mejora_vs_fija": 0.01222,
     "C0": false,
     "C1": true,
     "C2": false,

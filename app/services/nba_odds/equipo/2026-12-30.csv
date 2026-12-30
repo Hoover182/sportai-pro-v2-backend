@@ -1,0 +1,325 @@
+fecha_snapshot,event_id,commence_time,local,visitante,casa,mercado,lado,linea,cuota,last_update
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,fanduel,ganador,Detroit Pistons,,1.22,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,fanduel,ganador,New Orleans Pelicans,,4.6,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,fanduel,handicap,Detroit Pistons,-10.5,1.95,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,fanduel,handicap,New Orleans Pelicans,10.5,1.87,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,fanduel,total,Over,218.5,1.95,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,fanduel,total,Under,218.5,1.87,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,draftkings,ganador,Detroit Pistons,,1.25,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,draftkings,ganador,New Orleans Pelicans,,4.13,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,draftkings,handicap,Detroit Pistons,-9.5,1.88,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,draftkings,handicap,New Orleans Pelicans,9.5,1.93,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,draftkings,total,Over,217.5,1.88,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,draftkings,total,Under,217.5,1.93,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betrivers,ganador,Detroit Pistons,,1.23,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betrivers,ganador,New Orleans Pelicans,,4.3,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betrivers,handicap,Detroit Pistons,-9.5,1.85,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betrivers,handicap,New Orleans Pelicans,9.5,1.93,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betrivers,total,Over,218.5,1.93,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betrivers,total,Under,218.5,1.88,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betmgm,ganador,Detroit Pistons,,1.24,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betmgm,ganador,New Orleans Pelicans,,4.2,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betmgm,handicap,Detroit Pistons,-9.5,1.89,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betmgm,handicap,New Orleans Pelicans,9.5,1.95,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betmgm,total,Over,217.5,1.89,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betmgm,total,Under,217.5,1.95,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betonlineag,ganador,Detroit Pistons,,1.25,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betonlineag,ganador,New Orleans Pelicans,,4.16,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betonlineag,handicap,Detroit Pistons,-9.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betonlineag,handicap,New Orleans Pelicans,9.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betonlineag,total,Over,218.0,1.95,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betonlineag,total,Under,218.0,1.87,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,lowvig,ganador,Detroit Pistons,,1.25,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,lowvig,ganador,New Orleans Pelicans,,4.21,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,lowvig,handicap,Detroit Pistons,-9.5,1.94,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,lowvig,handicap,New Orleans Pelicans,9.5,1.94,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,lowvig,total,Over,218.0,1.98,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,lowvig,total,Under,218.0,1.88,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,bovada,ganador,Detroit Pistons,,1.25,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,bovada,ganador,New Orleans Pelicans,,4.0,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,bovada,handicap,Detroit Pistons,-9.5,1.87,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,bovada,handicap,New Orleans Pelicans,9.5,1.95,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,bovada,total,Over,218.0,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,bovada,total,Under,218.0,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betus,ganador,Detroit Pistons,,1.25,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betus,ganador,New Orleans Pelicans,,4.2,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betus,handicap,Detroit Pistons,-9.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betus,handicap,New Orleans Pelicans,9.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betus,total,Over,218.0,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,betus,total,Under,218.0,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,mybookieag,ganador,Detroit Pistons,,1.26,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,mybookieag,ganador,New Orleans Pelicans,,3.85,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,mybookieag,handicap,Detroit Pistons,-9.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,mybookieag,handicap,New Orleans Pelicans,9.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,mybookieag,total,Over,218.0,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9a72878e17a23550f37b45ef493181a6,2026-12-31T00:10:00Z,Detroit Pistons,New Orleans Pelicans,mybookieag,total,Under,218.0,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,fanduel,ganador,Toronto Raptors,,1.31,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,fanduel,ganador,Washington Wizards,,3.6,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,fanduel,handicap,Toronto Raptors,-8.5,1.91,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,fanduel,handicap,Washington Wizards,8.5,1.91,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,fanduel,total,Over,217.5,1.91,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,fanduel,total,Under,217.5,1.91,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betonlineag,ganador,Toronto Raptors,,1.32,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betonlineag,ganador,Washington Wizards,,3.56,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betonlineag,handicap,Toronto Raptors,-8.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betonlineag,handicap,Washington Wizards,8.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betonlineag,total,Over,218.0,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betonlineag,total,Under,218.0,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,lowvig,ganador,Toronto Raptors,,1.32,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,lowvig,ganador,Washington Wizards,,3.6,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,lowvig,handicap,Toronto Raptors,-8.5,1.94,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,lowvig,handicap,Washington Wizards,8.5,1.94,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,lowvig,total,Over,218.0,1.93,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,lowvig,total,Under,218.0,1.93,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betus,ganador,Toronto Raptors,,1.32,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betus,ganador,Washington Wizards,,3.58,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betus,handicap,Toronto Raptors,-8.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betus,handicap,Washington Wizards,8.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betus,total,Over,218.0,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betus,total,Under,218.0,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,draftkings,ganador,Toronto Raptors,,1.31,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,draftkings,ganador,Washington Wizards,,3.63,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,draftkings,handicap,Toronto Raptors,-8.5,1.91,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,draftkings,handicap,Washington Wizards,8.5,1.91,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,draftkings,total,Over,217.5,1.87,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,draftkings,total,Under,217.5,1.95,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betmgm,ganador,Toronto Raptors,,1.33,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betmgm,ganador,Washington Wizards,,3.5,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betmgm,handicap,Toronto Raptors,-8.5,1.91,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betmgm,handicap,Washington Wizards,8.5,1.93,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betmgm,total,Over,217.5,1.91,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betmgm,total,Under,217.5,1.93,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betrivers,ganador,Toronto Raptors,,1.3,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betrivers,ganador,Washington Wizards,,3.55,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betrivers,handicap,Toronto Raptors,-7.5,1.88,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betrivers,handicap,Washington Wizards,7.5,1.92,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betrivers,total,Over,217.5,1.89,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,betrivers,total,Under,217.5,1.89,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,mybookieag,ganador,Toronto Raptors,,1.32,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,mybookieag,ganador,Washington Wizards,,3.4,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,mybookieag,handicap,Toronto Raptors,-8.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,mybookieag,handicap,Washington Wizards,8.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,mybookieag,total,Over,218.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,mybookieag,total,Under,218.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,bovada,ganador,Toronto Raptors,,1.32,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,bovada,ganador,Washington Wizards,,3.55,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,bovada,handicap,Toronto Raptors,-8.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,bovada,handicap,Washington Wizards,8.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,bovada,total,Over,218.0,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,4e10de9a396f152d6bb6b718c7a30d2f,2026-12-31T00:40:00Z,Toronto Raptors,Washington Wizards,bovada,total,Under,218.0,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,fanduel,ganador,Boston Celtics,,1.17,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,fanduel,ganador,Chicago Bulls,,5.6,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,fanduel,handicap,Boston Celtics,-11.5,1.87,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,fanduel,handicap,Chicago Bulls,11.5,1.95,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,fanduel,total,Over,226.5,1.91,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,fanduel,total,Under,226.5,1.91,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,mybookieag,ganador,Boston Celtics,,1.16,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,mybookieag,ganador,Chicago Bulls,,5.3,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,mybookieag,handicap,Boston Celtics,-12.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,mybookieag,handicap,Chicago Bulls,12.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,mybookieag,total,Over,226.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,mybookieag,total,Under,226.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,draftkings,ganador,Boston Celtics,,1.17,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,draftkings,ganador,Chicago Bulls,,5.45,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,draftkings,handicap,Boston Celtics,-12.5,1.94,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,draftkings,handicap,Chicago Bulls,12.5,1.88,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,draftkings,total,Over,225.5,1.91,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,draftkings,total,Under,225.5,1.91,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betrivers,ganador,Boston Celtics,,1.16,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betrivers,ganador,Chicago Bulls,,5.3,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betrivers,handicap,Boston Celtics,-12.5,1.92,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betrivers,handicap,Chicago Bulls,12.5,1.88,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betrivers,total,Over,226.5,1.89,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betrivers,total,Under,226.5,1.89,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betmgm,ganador,Boston Celtics,,1.17,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betmgm,ganador,Chicago Bulls,,5.5,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betmgm,handicap,Boston Celtics,-11.5,1.87,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betmgm,handicap,Chicago Bulls,11.5,1.95,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betmgm,total,Over,226.5,1.93,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betmgm,total,Under,226.5,1.91,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,lowvig,ganador,Boston Celtics,,1.17,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,lowvig,ganador,Chicago Bulls,,5.56,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,lowvig,handicap,Boston Celtics,-12.5,1.99,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,lowvig,handicap,Chicago Bulls,12.5,1.9,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,lowvig,total,Over,226.5,1.93,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,lowvig,total,Under,226.5,1.93,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betonlineag,ganador,Boston Celtics,,1.17,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betonlineag,ganador,Chicago Bulls,,5.46,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betonlineag,handicap,Boston Celtics,-12.5,1.95,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betonlineag,handicap,Chicago Bulls,12.5,1.87,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betonlineag,total,Over,226.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betonlineag,total,Under,226.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,bovada,ganador,Boston Celtics,,1.17,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,bovada,ganador,Chicago Bulls,,5.25,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,bovada,handicap,Boston Celtics,-12.5,1.95,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,bovada,handicap,Chicago Bulls,12.5,1.87,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,bovada,total,Over,226.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,bovada,total,Under,226.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betus,ganador,Boston Celtics,,1.17,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betus,ganador,Chicago Bulls,,5.45,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betus,handicap,Boston Celtics,-12.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betus,handicap,Chicago Bulls,12.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betus,total,Over,226.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,79a6bc9f88e9fe5c3bd2da5b741ff0b6,2026-12-31T01:10:00Z,Chicago Bulls,Boston Celtics,betus,total,Under,226.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,ganador,New York Knicks,,1.49,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,ganador,Utah Jazz,,2.72,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,handicap,New York Knicks,-4.5,1.87,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,handicap,Utah Jazz,4.5,1.95,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,total,Over,225.5,1.91,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,total,Under,225.5,1.91,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,ganador,New York Knicks,,1.49,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,ganador,Utah Jazz,,2.77,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,handicap,New York Knicks,-4.5,1.87,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,handicap,Utah Jazz,4.5,1.95,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,total,Over,225.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,total,Under,225.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,ganador,New York Knicks,,1.49,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,ganador,Utah Jazz,,2.79,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,handicap,New York Knicks,-4.5,1.9,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,handicap,Utah Jazz,4.5,1.99,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,total,Over,225.5,1.93,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,total,Under,225.5,1.93,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betrivers,ganador,New York Knicks,,1.48,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betrivers,ganador,Utah Jazz,,2.7,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betrivers,handicap,New York Knicks,-4.5,1.88,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betrivers,handicap,Utah Jazz,4.5,1.93,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betrivers,total,Over,225.5,1.93,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betrivers,total,Under,225.5,1.88,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,ganador,New York Knicks,,1.48,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,ganador,Utah Jazz,,2.7,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,handicap,New York Knicks,-4.5,1.85,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,handicap,Utah Jazz,4.5,1.98,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,total,Over,225.5,1.91,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,total,Under,225.5,1.91,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betus,ganador,New York Knicks,,1.49,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betus,ganador,Utah Jazz,,2.75,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betus,handicap,New York Knicks,-4.5,1.87,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betus,handicap,Utah Jazz,4.5,1.95,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betus,total,Over,225.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betus,total,Under,225.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,ganador,New York Knicks,,1.49,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,ganador,Utah Jazz,,2.69,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,handicap,New York Knicks,-4.5,1.85,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,handicap,Utah Jazz,4.5,1.97,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,total,Over,225.5,1.89,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,total,Under,225.5,1.93,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,bovada,ganador,New York Knicks,,1.48,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,bovada,ganador,Utah Jazz,,2.75,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,bovada,handicap,New York Knicks,-5.0,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,bovada,handicap,Utah Jazz,5.0,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,bovada,total,Over,225.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,bovada,total,Under,225.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,mybookieag,ganador,New York Knicks,,1.5,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,mybookieag,ganador,Utah Jazz,,2.62,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,mybookieag,handicap,New York Knicks,-5.0,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,mybookieag,handicap,Utah Jazz,5.0,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,mybookieag,total,Over,225.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,mybookieag,total,Under,225.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,ganador,Philadelphia 76ers,,2.26,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,ganador,Phoenix Suns,,1.68,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,handicap,Philadelphia 76ers,3.5,1.94,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,handicap,Phoenix Suns,-3.5,1.88,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,total,Over,221.5,1.87,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,total,Under,221.5,1.95,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betrivers,ganador,Philadelphia 76ers,,2.28,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betrivers,ganador,Phoenix Suns,,1.65,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betrivers,handicap,Philadelphia 76ers,3.5,1.87,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betrivers,handicap,Phoenix Suns,-3.5,1.93,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betrivers,total,Over,220.5,1.85,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betrivers,total,Under,220.5,1.94,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,ganador,Philadelphia 76ers,,2.25,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,ganador,Phoenix Suns,,1.68,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,handicap,Philadelphia 76ers,3.5,1.86,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,handicap,Phoenix Suns,-3.5,1.95,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,total,Over,222.5,1.93,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,total,Under,222.5,1.89,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,ganador,Philadelphia 76ers,,2.25,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,ganador,Phoenix Suns,,1.65,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,handicap,Philadelphia 76ers,3.5,1.91,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,handicap,Phoenix Suns,-3.5,1.93,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,total,Over,222.5,1.93,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,total,Under,222.5,1.91,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,bovada,ganador,Philadelphia 76ers,,2.3,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,bovada,ganador,Phoenix Suns,,1.67,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,bovada,handicap,Philadelphia 76ers,3.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,bovada,handicap,Phoenix Suns,-3.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,bovada,total,Over,222.0,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,bovada,total,Under,222.0,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,ganador,Philadelphia 76ers,,2.27,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,ganador,Phoenix Suns,,1.69,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,handicap,Philadelphia 76ers,3.5,1.9,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,handicap,Phoenix Suns,-3.5,1.99,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,total,Over,221.5,1.88,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,total,Under,221.5,1.98,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,ganador,Philadelphia 76ers,,2.25,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,ganador,Phoenix Suns,,1.69,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,handicap,Philadelphia 76ers,3.5,1.87,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,handicap,Phoenix Suns,-3.5,1.95,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,total,Over,221.5,1.87,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,total,Under,221.5,1.95,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,mybookieag,ganador,Philadelphia 76ers,,2.21,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,mybookieag,ganador,Phoenix Suns,,1.67,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,mybookieag,handicap,Philadelphia 76ers,3.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,mybookieag,handicap,Phoenix Suns,-3.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,mybookieag,total,Over,222.0,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,mybookieag,total,Under,222.0,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betus,ganador,Philadelphia 76ers,,2.25,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betus,ganador,Phoenix Suns,,1.69,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betus,handicap,Philadelphia 76ers,3.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betus,handicap,Phoenix Suns,-3.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betus,total,Over,222.0,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betus,total,Under,222.0,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,ganador,Golden State Warriors,,3.7,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,ganador,Houston Rockets,,1.3,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,handicap,Golden State Warriors,8.5,1.88,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,handicap,Houston Rockets,-8.5,1.94,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,total,Over,221.5,1.87,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,total,Under,221.5,1.95,2026-12-30T18:48:05Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betrivers,ganador,Golden State Warriors,,3.8,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betrivers,ganador,Houston Rockets,,1.28,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betrivers,handicap,Golden State Warriors,8.5,1.88,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betrivers,handicap,Houston Rockets,-8.5,1.92,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betrivers,total,Over,221.5,1.92,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betrivers,total,Under,221.5,1.88,2026-12-30T18:47:28Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,ganador,Golden State Warriors,,3.61,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,ganador,Houston Rockets,,1.31,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,handicap,Golden State Warriors,8.5,1.87,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,handicap,Houston Rockets,-8.5,1.94,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,total,Over,223.5,1.94,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,total,Under,223.5,1.87,2026-12-30T18:47:07Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,ganador,Golden State Warriors,,3.6,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,ganador,Houston Rockets,,1.31,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,handicap,Golden State Warriors,8.5,1.89,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,handicap,Houston Rockets,-8.5,1.95,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,total,Over,222.5,1.91,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,total,Under,222.5,1.93,2026-12-30T18:47:45Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,bovada,ganador,Golden State Warriors,,3.55,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,bovada,ganador,Houston Rockets,,1.32,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,bovada,handicap,Golden State Warriors,8.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,bovada,handicap,Houston Rockets,-8.5,1.91,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,bovada,total,Over,222.0,1.87,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,bovada,total,Under,222.0,1.95,2026-12-30T18:47:32Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,ganador,Golden State Warriors,,3.67,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,ganador,Houston Rockets,,1.31,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,handicap,Golden State Warriors,8.5,1.94,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,handicap,Houston Rockets,-8.5,1.94,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,total,Over,222.0,1.88,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,total,Under,222.0,1.98,2026-12-30T18:48:13Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,ganador,Golden State Warriors,,3.63,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,ganador,Houston Rockets,,1.31,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,handicap,Golden State Warriors,8.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,handicap,Houston Rockets,-8.5,1.91,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,total,Over,222.0,1.87,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,total,Under,222.0,1.95,2026-12-30T18:47:46Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,mybookieag,ganador,Golden State Warriors,,3.48,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,mybookieag,ganador,Houston Rockets,,1.31,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,mybookieag,handicap,Golden State Warriors,8.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,mybookieag,handicap,Houston Rockets,-8.5,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,mybookieag,total,Over,222.0,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,mybookieag,total,Under,222.0,1.91,2026-12-30T18:46:31Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betus,ganador,Golden State Warriors,,3.6,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betus,ganador,Houston Rockets,,1.31,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betus,handicap,Golden State Warriors,8.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betus,handicap,Houston Rockets,-8.5,1.91,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betus,total,Over,222.0,1.87,2026-12-30T18:48:27Z
+2026-12-30T18:48:31+00:00,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betus,total,Under,222.0,1.95,2026-12-30T18:48:27Z

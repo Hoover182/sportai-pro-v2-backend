@@ -5,6 +5,20 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## Vuelta del 30/12 (relevo a mano; el cron quedó pendiente en la sesión apagada)
+- Sync: 9 partidos nuevos. Líneas: solo `--solo-equipo` (6 partidos, 324 líneas). **Quedan 41 créditos** (jugador frenado hasta que se renueve).
+- picks_nba: 36 líneas de equipo del 30/12 registradas antes de los partidos; liquidados 12.474 de 12.970 (12 fechas). Jugador sigue
+  calibrado (R+A 60-70: 64,0 → 63,7, n 556; PRA 60-70: 61,7 → 61,6, n 404). Equipo: ganador 70-80 promete 74,0 y da 66,7 (n 18);
+  el más probable de ganador 63,9 → 59,5 (n 74); hándicap más probable 50,5 → 33,3 (n 15). Top del día: Pistons (1,25, 77 %),
+  Rockets (1,31, 73 %), Raptors (1,32, 73 %) ganan.
+- Jugador vs líneas (12 fechas, todas las líneas 5.959): modelo 0,2505 vs mercado 0,2446; ROI −8,8 %. Mezcla w 0,00, c −0,09.
+- Equipo forward: total pierde con el mercado (−0,0133, IC90 [−0,021; −0,003]). Elo ganador 121/600, 83 picks 68,7 %;
+  puntos por equipo 190 casos, 72 picks 66,7 %. Sueltos: Platt pasa C0-C4 como avance en PTS, AST y P+R (REB falla C0).
+- MIN en vivo: medido 29/12 corr del delta 0,80 (bien). **El raro del 28/12 no es fallo de datos**: los box están
+  completos; faltaron Curry, Green, Melton (GSW) y Kuminga, Hyland, Shannon (MIN) que el parte de las 13:15 ET daba jugando
+  (bajas de último momento). Lección: re-armar MIN en vivo lo más cerca posible del primer partido. Armado 30/12 (13:45 ET): 90 regulares, 14 fuera.
+- Tests: 70 pasan.
+
 ## Vuelta del 29/12 (12:50)
 - Sync: 4 partidos nuevos. Líneas: 5 partidos jugador (1.131) + 9 equipo (486). **Quedan 44 créditos: desde mañana solo `--solo-equipo`** (3/día) hasta que se renueve The Odds API.
 - picks_nba: 1.128 picks del 29/12 registrados antes de los partidos; liquidados 11.346 de 12.934 (11 fechas). Jugador sigue bien calibrado
