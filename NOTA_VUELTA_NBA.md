@@ -5,6 +5,23 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## Vuelta del 31/12 (relevo a mano; el cron quedó pendiente en la sesión apagada)
+- Sync: 6 partidos nuevos. Líneas: solo `--solo-equipo` (8 partidos, 432 líneas). **Quedan 38 créditos** (jugador frenado).
+- picks_nba: 48 líneas de equipo del 31/12 registradas antes de los partidos; 32 de 36 del 30/12 liquidadas. Top 30/12:
+  Pistons ✅, Rockets ❌, Raptors ✅. Hoy ningún ganador ≥ 0,70 (el más probable: Nets ganan en Sacramento, 1,51, 64 %).
+  `picks_nba.py calibracion` hay que correrlo aparte (liquidar no reescribe resultados_picks_nba.json).
+- Calibración equipo: ganador 70-80 promete 74,1 y da 66,7 (n 21); el más probable de ganador 64,3 → 60,8 (n 79).
+- **Paso 5: `PREREGISTRO_ganador_favoritos.md`** (fbee3ed, antes de evaluar) + `bt_ganador_favoritos.py`. ¿El mercado
+  sobreestima a los favoritos ≥ 0,70? Solo snapshots desde 31/12, formal con 120 picks (a ~1-2 por día, fines de febrero).
+  Hoy 0 en la muestra. Lo anterior (22 partidos, 73,9 → 68,2) ya se miró y no entra.
+- Jugador vs líneas (12 fechas, principales 1.684): modelo 0,2551 vs mercado 0,2491; ROI −12,2 %. Mezcla w 0,00, c −0,09.
+- Equipo forward (103 partidos): total pierde con el mercado (−0,0141, IC90 [−0,022; −0,005]); ganador y hándicap empatan.
+  Elo ganador 127/600, 87 picks 70,1 %; puntos por equipo 202 casos, 75 picks 68 %.
+- Sueltos: Platt pasa C0-C4 como avance en PTS y AST (REB falla C0, P+R falla C3). NB no.
+- MIN en vivo medido 30/12: parte acierta 91 %, 8 que jugaban según el parte no jugaron, corr Δ 0,55 (peor que 29/12, 0,80).
+  Armado 31/12 (13:45 ET): 138 regulares, 22 fuera.
+- Tests: 70 pasan.
+
 ## Vuelta del 30/12 (relevo a mano; el cron quedó pendiente en la sesión apagada)
 - Sync: 9 partidos nuevos. Líneas: solo `--solo-equipo` (6 partidos, 324 líneas). **Quedan 41 créditos** (jugador frenado hasta que se renueve).
 - picks_nba: 36 líneas de equipo del 30/12 registradas antes de los partidos; liquidados 12.474 de 12.970 (12 fechas). Jugador sigue
