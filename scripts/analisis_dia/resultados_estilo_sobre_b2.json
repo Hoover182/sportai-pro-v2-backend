@@ -1,0 +1,46 @@
+{
+ "lineas_ajuste_gamma": 2134,
+ "gamma_E2": 0.238,
+ "lineas_eval": 1088,
+ "partidos_eval": 53,
+ "delta_medio_abs_eval": 0.0312,
+ "brier": {
+  "E0": 0.11992,
+  "E1": 0.12042,
+  "E2": 0.11966
+ },
+ "dif_vs_E0_ic90": {
+  "E1": [
+   -0.00431,
+   0.0055
+  ],
+  "E2": [
+   -0.00141,
+   0.00091
+  ]
+ },
+ "decision": "NO ENTRA",
+ "por_mercado": {
+  "goles equipo mas": {
+   "n": 513,
+   "partidos": 53,
+   "E0": 0.1114,
+   "E1": 0.11229,
+   "E2": 0.11125
+  },
+  "goles equipo menos": {
+   "n": 513,
+   "partidos": 53,
+   "E0": 0.11131,
+   "E1": 0.11222,
+   "E2": 0.11116
+  },
+  "handicap 1,5": {
+   "n": 62,
+   "partidos": 31,
+   "E0": 0.26176,
+   "E1": 0.25551,
+   "E2": 0.25958
+  }
+ }
+}

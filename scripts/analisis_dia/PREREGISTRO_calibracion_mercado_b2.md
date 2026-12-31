@@ -30,3 +30,15 @@ tarjetas, córners. Sentido: más / menos / sin sentido.
 ## Si entra
 Se agrega a `picks_probables.py` de la rama como columna aparte (p_b2m); con `P_PICK_B2M=1` p_pick pasa a usarla. La vuelta
 diaria y la app no se tocan sin el sí de Hoover.
+
+## Resultado (31/12, una corrida, `resultados_calibracion_mercado_b2.json`)
+- Ajuste 3.411 líneas (38 partidos, 22-28/12); validación 2.178 líneas en **21 partidos** (29-31/12).
+- Brier validación: **M0 0,14642 · M1 0,14899 · M2 0,14864 · M3 0,14588.** Diferencia contra M0, IC 90 %: M1 [−0,0008; +0,0060],
+  M2 [−0,0014; +0,0058], M3 [−0,0018; +0,0008].
+- **SIN DECIDIR** (21 partidos, el mínimo es 25), y aun con muestra suficiente **ninguno entraría** (todos los IC cruzan 0).
+- Por qué no sirve: los offsets de 22-28/12 empujaban a "menos" en goles, goles por equipo y tarjetas (+0,3 a +0,4 en logit),
+  y en 29-31/12 salieron más goles de lo previsto (goles más: promete 38 %, pasa 44 %). Es el clima de goles de cada semana, no un
+  sesgo fijo por mercado. M1 y M2 empeoran justo ahí.
+- Lo único que apunta a algo: córners menos (M0 promete 52 %, pasa 57 %; M1/M2 mejoran 0,003) y tarjetas (M3 mejora 0,002),
+  que son las líneas sin Pinnacle. Muestra chica: se re-mide con más días (misma corrida, validación desde 29/12, ≥ 25 partidos).
+- B2 por tramo en validación va bien o se queda corto (60-70: promete 65 %, pasa 72 %). Sin cambios: p_pick sigue = B2.

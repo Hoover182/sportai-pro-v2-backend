@@ -34,3 +34,14 @@ Pinnacle (allí B2 = modelo y el estilo ya llega): no se prueba acá.
 `picks_probables.py` de la rama aplica el delta sobre p_b2 en esos mercados (columna p_b2e, `P_PICK_B2E=1`). La vuelta
 diaria y la app no se tocan sin el sí de Hoover. Si no entra: el estilo sigue en el modelo (y así en las líneas sin Pinnacle),
 pero no se lo suma a B2.
+
+## Resultado (31/12, una corrida, `resultados_estilo_sobre_b2.json`)
+- Evaluación 22-31/12: 1.088 líneas en 53 partidos (goles por equipo 1.026, hándicap ±1,5 62). Corrimiento medio 3,1 pts.
+- Brier: **E0 0,11992 · E1 0,12042 · E2 0,11966** (γ = 0,24 ajustado en 14-21/12). Diferencia contra E0, IC 90 %:
+  E1 [−0,0043; +0,0055], E2 [−0,0014; +0,0009]. **NO ENTRA.**
+- Por mercado: en goles por equipo E1 empeora (0,1114 → 0,1123) y E2 queda igual; en hándicap ±1,5 E1 mejora
+  (0,2618 → 0,2555), pero son 62 líneas en 31 partidos.
+- Lectura: el estilo mejora al modelo solo, pero Pinnacle ya tiene esa información; sumarlo entero encima de B2 empeora,
+  y el γ que ajusta los datos es chico (0,24). Queda como está: el estilo sigue en el modelo (y llega a p_pick donde no
+  hay Pinnacle: tarjetas por equipo, córners, remates); no se suma a B2. Hándicap ±1,5 solo: idea para un pre-registro aparte
+  cuando haya ≥ 150 líneas.

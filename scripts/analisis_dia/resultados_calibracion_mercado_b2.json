@@ -1,0 +1,214 @@
+{
+ "lineas_ajuste": 3411,
+ "partidos_ajuste": 38,
+ "lineas_validacion": 2178,
+ "partidos_validacion": 21,
+ "dias_validacion": [
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31"
+ ],
+ "offsets_M1": {
+  "ambos|sin": -0.002,
+  "corners|mas": -0.057,
+  "corners|menos": 0.22,
+  "goles_equipo|mas": -0.326,
+  "goles_equipo|menos": 0.324,
+  "goles|mas": -0.392,
+  "goles|menos": 0.397,
+  "resultado|mas": -0.633,
+  "resultado|menos": 0.442,
+  "resultado|sin": 0.074,
+  "tarjetas|mas": -0.215,
+  "tarjetas|menos": 0.218
+ },
+ "brier": {
+  "M0": 0.14642,
+  "M1": 0.14899,
+  "M2": 0.14864,
+  "M3": 0.14588
+ },
+ "dif_vs_M0_ic90": {
+  "M1": [
+   -0.00082,
+   0.006
+  ],
+  "M2": [
+   -0.00136,
+   0.00581
+  ],
+  "M3": [
+   -0.00176,
+   0.0008
+  ]
+ },
+ "decision": "SIN DECIDIR (menos de 25 partidos o 2.000 lineas en validacion)",
+ "por_familia": {
+  "ambos|sin": {
+   "n": 42,
+   "con_pin": 42,
+   "M0": 0.2318,
+   "M1": 0.2318,
+   "M2": 0.2318,
+   "M3": 0.2318,
+   "prometido_M0": 0.501,
+   "real": 0.5
+  },
+  "corners|mas": {
+   "n": 505,
+   "con_pin": 82,
+   "M0": 0.1571,
+   "M1": 0.1568,
+   "M2": 0.155,
+   "M3": 0.1572,
+   "prometido_M0": 0.425,
+   "real": 0.424
+  },
+  "corners|menos": {
+   "n": 425,
+   "con_pin": 74,
+   "M0": 0.1514,
+   "M1": 0.1485,
+   "M2": 0.1483,
+   "M3": 0.15,
+   "prometido_M0": 0.524,
+   "real": 0.569
+  },
+  "goles_equipo|mas": {
+   "n": 187,
+   "con_pin": 187,
+   "M0": 0.1213,
+   "M1": 0.1295,
+   "M2": 0.1325,
+   "M3": 0.1213,
+   "prometido_M0": 0.284,
+   "real": 0.332
+  },
+  "goles_equipo|menos": {
+   "n": 187,
+   "con_pin": 187,
+   "M0": 0.1212,
+   "M1": 0.1293,
+   "M2": 0.1293,
+   "M3": 0.1212,
+   "prometido_M0": 0.715,
+   "real": 0.668
+  },
+  "goles|mas": {
+   "n": 149,
+   "con_pin": 141,
+   "M0": 0.1162,
+   "M1": 0.1308,
+   "M2": 0.1308,
+   "M3": 0.1162,
+   "prometido_M0": 0.379,
+   "real": 0.443
+  },
+  "goles|menos": {
+   "n": 149,
+   "con_pin": 141,
+   "M0": 0.1159,
+   "M1": 0.1305,
+   "M2": 0.1305,
+   "M3": 0.1159,
+   "prometido_M0": 0.62,
+   "real": 0.557
+  },
+  "resultado|sin": {
+   "n": 304,
+   "con_pin": 266,
+   "M0": 0.178,
+   "M1": 0.1779,
+   "M2": 0.177,
+   "M3": 0.1777,
+   "prometido_M0": 0.491,
+   "real": 0.5
+  },
+  "tarjetas|mas": {
+   "n": 115,
+   "con_pin": 28,
+   "M0": 0.1368,
+   "M1": 0.1348,
+   "M2": 0.1348,
+   "M3": 0.1345,
+   "prometido_M0": 0.425,
+   "real": 0.4
+  },
+  "tarjetas|menos": {
+   "n": 115,
+   "con_pin": 28,
+   "M0": 0.1368,
+   "M1": 0.1347,
+   "M2": 0.1347,
+   "M3": 0.1345,
+   "prometido_M0": 0.574,
+   "real": 0.6
+  }
+ },
+ "tramos_validacion": {
+  "M0": {
+   "50-60": {
+    "n": 180,
+    "prometido": 0.547,
+    "real": 0.589
+   },
+   "60-70": {
+    "n": 194,
+    "prometido": 0.652,
+    "real": 0.722
+   },
+   "70-80": {
+    "n": 250,
+    "prometido": 0.752,
+    "real": 0.772
+   },
+   "80-90": {
+    "n": 195,
+    "prometido": 0.838,
+    "real": 0.872
+   },
+   "<50": {
+    "n": 1106,
+    "prometido": 0.218,
+    "real": 0.206
+   },
+   ">=90": {
+    "n": 253,
+    "prometido": 0.951,
+    "real": 0.96
+   }
+  },
+  "M1": {
+   "50-60": {
+    "n": 168,
+    "prometido": 0.548,
+    "real": 0.542
+   },
+   "60-70": {
+    "n": 198,
+    "prometido": 0.652,
+    "real": 0.707
+   },
+   "70-80": {
+    "n": 213,
+    "prometido": 0.752,
+    "real": 0.77
+   },
+   "80-90": {
+    "n": 236,
+    "prometido": 0.837,
+    "real": 0.856
+   },
+   "<50": {
+    "n": 1092,
+    "prometido": 0.216,
+    "real": 0.208
+   },
+   ">=90": {
+    "n": 271,
+    "prometido": 0.954,
+    "real": 0.945
+   }
+  }
+ }
+}
