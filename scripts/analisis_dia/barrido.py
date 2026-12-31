@@ -652,9 +652,17 @@ def filtros_sonadora(b):
         b["pasa_sonadora"] &= b.F9_discrepancia.fillna(True).astype(bool)
     if "F10_pinnacle" in b:
         b["pasa_sonadora"] &= b.F10_pinnacle.fillna(True).astype(bool)
-    # REGLA de Hoover 29/12 (Casa Pia menos 1,5 de la sonadora del 29/12): solo patas que el barrido APRUEBA y sin la alerta
-    # de herramientas en desacuerdo (F4). Nunca una pata elegida solo por p_pick/B2.
-    b["pasa_sonadora"] &= b["pasa"].fillna(False).astype(bool) & b["F4_acuerdo"].fillna(False).astype(bool)
+    # REGLA de Hoover 31/12 (version suave, reemplaza la estricta del 29/12): cuenta como aprobada la pata que pasa los
+    # filtros propios de la sonadora (S1-S6, F8-F10) y no tiene NINGUNA herramienta en contra. "En contra" = una herramienta
+    # con dato (TRK, MCF, MCX, MKT) cuya probabilidad por la cuota da menos que el umbral de valor S6 (0,93): esa herramienta
+    # dice que la pata no conviene. Nunca una pata elegida solo por p_pick/B2.
+    # SONADORA_REGLA=estricta vuelve a la del 29/12 (pasa = True y F4_acuerdo = True).
+    if os.environ.get("SONADORA_REGLA", "suave") == "estricta":
+        b["pasa_sonadora"] &= b["pasa"].fillna(False).astype(bool) & b["F4_acuerdo"].fillna(False).astype(bool)
+    else:
+        en_contra = (herr.mul(b.cuota_b365, axis=0) < s["valor"]).any(axis=1)   # NaN no cuenta como en contra
+        b["S8_sin_herr_en_contra"] = ~en_contra
+        b["pasa_sonadora"] &= b["S8_sin_herr_en_contra"]
     return b
 
 
