@@ -36,3 +36,15 @@ El Elo actual no sabe si un equipo jugó la noche anterior. ¿Agregar el descans
 
 Se propone a Hoover usar E1 como p_mod del ganador en `picks_nba.py` (el p_pick de equipo sigue siendo el mercado hasta que
 él lo decida) y en el "más probable" de ganador. Nada a main, ni a la app, ni al canal.
+
+## Resultado (01/01/2027, `bt_elo_descanso.py`, `resultados_elo_descanso.json`): NO ENTRA ninguna
+
+- Casos: ajuste 3.959 (2022-25), evaluación 1.819 (2025-26 + 2026-27 hasta 30/12). Back-to-back en evaluación: local 289, visitante 315.
+- E0 (s 0,74): Brier 0,21453, acierto 66,4 %. E1 (R 85): Brier 0,21496, mejora −0,00043, IC90 [−0,0017; +0,0009], acierto 66,1 %.
+  E2 (Q 37,5): Brier 0,21511, mejora −0,00059, IC90 [−0,0016; +0,0005], acierto 66,9 %. C1 y C3 fallan en las dos.
+- Por situación (evaluación): local en b2b 194 partidos, real 50,5 % (E0 59,1, E1 51,2); visitante en b2b 220, real 57,7 %
+  (E0 59,6, E1 67,2). E1 corrige al local cansado pero exagera al visitante cansado: en la suma no mejora.
+- Hándicap (informativo, líneas sustitutas): E0 0,24044, E1 0,24001, IC90 [−0,0007; +0,0016]. No decide.
+- **Hallazgo (visto en los datos de evaluación, por eso no decide acá):** el Elo promete ~59,7 % al local en TODAS las
+  temporadas y el local gana 54-55 % (2022-23: 58 %; 2026-27: 51 %). C3 falla también en E0 (gap máx. 0,13). Va a
+  `PREREGISTRO_elo_localia.md`, con prueba hacia adelante.
