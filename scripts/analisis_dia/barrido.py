@@ -666,7 +666,7 @@ def filtros_sonadora(b):
     return b
 
 
-MINI = dict(cuota=(1.50, 2.50), patas=(4, 5, 6), total=(10, 50), max_por_clase=2, top=28)
+MINI = dict(cuota=(1.50, 2.50), patas=(4, 5, 6), total=(10, 50), max_por_clase=99, top=28)   # Hoover 01/01: sin tope por tipo de mercado, se pueden repetir; manda lo mas probable
 
 
 def armar_mini(b):
