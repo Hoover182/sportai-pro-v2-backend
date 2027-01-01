@@ -214,3 +214,5 @@ Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`
 - **Sin mercado** (línea sustituta): MIN le gana a CAL en puntos, rebotes, asistencias y combinados, en 2025-26 y en 2026-27, con IC > 0.
 - **Decisión que no cambia:** la probabilidad de jugador sale del mercado. MIN queda como dato. H1 sigue hacia adelante.
 - Sin descargas ni créditos (quedan 62).
+- Complemento 01/01 (13:40, sin créditos): sueltos y reciente forward (1.356 casos, 14 fechas). Platt le gana a CAL en PTS/REB/AST/P+R
+  (C0-C4 casi todos verdes, REB falla C0, P+R falla C3); NB solo le gana a CAL en PTS. Reciente (DEC) no mejora a CAL salvo R+A. Avance, no se decide nada.
