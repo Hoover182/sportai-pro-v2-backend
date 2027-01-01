@@ -5,6 +5,18 @@ Carpeta propia del NBA desde el 20/12/2026: `C:\Users\hoove\sportai-pro-v2\wt-nb
 Mismo Python y dependencias que el backend; ODDS_API_KEY es variable de usuario de Windows (nunca imprimirla ni commitearla).
 Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`.
 
+## 01/01/2027: Elo con descanso y localía (pedido de Hoover: avanzar con el historial, sin créditos)
+- **Descanso (back-to-back) NO entra** (`PREREGISTRO_elo_descanso.md` 3b6f390 antes de correr, resultado 9095075).
+  Ajuste 2022-25 (3.959), evaluación 2025-26 + 2026-27 (1.819): E0 0,21453 / 66,4 %; E1 (b2b, R 85) 0,21496, IC90 de la mejora
+  [−0,0017; +0,0009]; E2 (días de descanso) 0,21511. Corrige al local cansado (real 50,5 %) pero exagera al visitante cansado.
+- **Hallazgo: la localía del Elo está inflada.** Promete ~59,7 % al local en todas las temporadas; el local gana 54-55 %
+  (2026-27: 51 %). Como se vio en la evaluación, va con prueba hacia adelante: `PREREGISTRO_elo_localia.md` +
+  `bt_elo_localia.py`. Congelado h 45, s 0,90 (HCA vigente 100, s 0,74). Retro contaminado (solo informativo): Brier
+  0,21453 → 0,21066 (IC90 [+0,0020; +0,0058]), acierto 66,4 → 67,6 %, gap máx. de calibración 0,13 → 0,06, el más probable
+  ≥ 0,60: 72,1 → 72,7 % (1.238 picks). **Formal con 300 partidos desde el 01/01** (~mediados de febrero).
+- **Paso nuevo de cada vuelta:** `python scripts/backtest_nba/bt_elo_localia.py` después del sync (reporta avance; no
+  reajusta: lee h y s del json).
+
 ## Vuelta del 31/12 (relevo a mano; el cron quedó pendiente en la sesión apagada)
 - Sync: 6 partidos nuevos. Líneas: solo `--solo-equipo` (8 partidos, 432 líneas). **Quedan 38 créditos** (jugador frenado).
 - picks_nba: 48 líneas de equipo del 31/12 registradas antes de los partidos; 32 de 36 del 30/12 liquidadas. Top 30/12:
