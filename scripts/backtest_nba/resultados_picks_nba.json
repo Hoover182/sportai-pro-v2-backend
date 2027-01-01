@@ -83,26 +83,26 @@
     {
       "mercado": "ganador",
       "tramo": "<50",
-      "n": 103,
-      "prometido": 32.7,
-      "real": 33.0,
-      "cuota": 2.83
+      "n": 111,
+      "prometido": 32.8,
+      "real": 32.4,
+      "cuota": 2.81
     },
     {
       "mercado": "ganador",
       "tramo": "50-60",
-      "n": 29,
-      "prometido": 55.3,
-      "real": 48.3,
+      "n": 33,
+      "prometido": 55.2,
+      "real": 48.5,
       "cuota": 1.74
     },
     {
       "mercado": "ganador",
       "tramo": "60-70",
-      "n": 32,
+      "n": 33,
       "prometido": 64.6,
-      "real": 68.8,
-      "cuota": 1.495
+      "real": 69.7,
+      "cuota": 1.5
     },
     {
       "mercado": "ganador",
@@ -115,33 +115,33 @@
     {
       "mercado": "handicap",
       "tramo": "<50",
-      "n": 148,
+      "n": 160,
       "prometido": 49.8,
-      "real": 51.4,
+      "real": 50.0,
       "cuota": 1.91
     },
     {
       "mercado": "handicap",
       "tramo": "50-60",
-      "n": 52,
+      "n": 56,
       "prometido": 50.6,
-      "real": 46.2,
-      "cuota": 1.8975
+      "real": 50.0,
+      "cuota": 1.9
     },
     {
       "mercado": "total",
       "tramo": "<50",
-      "n": 151,
+      "n": 165,
       "prometido": 49.9,
-      "real": 49.7,
+      "real": 49.1,
       "cuota": 1.91
     },
     {
       "mercado": "total",
       "tramo": "50-60",
-      "n": 31,
+      "n": 33,
       "prometido": 50.4,
-      "real": 51.6,
+      "real": 54.5,
       "cuota": 1.9
     }
   ],
@@ -166,22 +166,22 @@
     },
     {
       "mercado": "ganador",
-      "n": 79,
-      "prometido": 0.6425319361559398,
-      "real": 0.6075949367088608
+      "n": 84,
+      "prometido": 0.6376280589021379,
+      "real": 0.6071428571428571
     },
     {
       "mercado": "handicap",
-      "n": 20,
-      "prometido": 0.5038831177956277,
-      "real": 0.45
+      "n": 18,
+      "prometido": 0.504603927180327,
+      "real": 0.4444444444444444
     },
     {
       "mercado": "total",
-      "n": 4,
-      "prometido": 0.5065308682373473,
-      "real": 0.75
+      "n": 9,
+      "prometido": 0.5030472840314135,
+      "real": 0.8888888888888888
     }
   ],
-  "fechas": 13
+  "fechas": 14
 }

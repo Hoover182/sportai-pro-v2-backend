@@ -58,6 +58,17 @@ Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`
 - MIN en vivo medido 28/12: acierta quién juega 87 % (8 que daba jugando no jugaron), corr del delta −0,31: raro; puede que falten partidos del 28 en el sync. Mirar mañana. Armado 29/12 (139 regulares, 20 fuera).
 - Tests: 70 pasan. Sueltos y reciente no se corrieron (tiempo).
 
+## Vuelta del 01/01 (12:50)
+- **The Odds API renovado: quedan 482 créditos** (el 01/01 el saldo pasó de 38 a 500). Se vuelve a la foto completa (18/día).
+- Sync: 9 partidos nuevos. Líneas: equipo 6 partidos (se tomó primero `--solo-equipo` antes de ver la renovación) + jugador 5 partidos (910).
+- picks_nba: 36 de equipo registrados con `registrar`; los 848 de jugador se AGREGARON a mano el mismo día antes de los partidos
+  (registrar se niega si el día ya existe; no se tocó ninguna fila previa). Liquidados 12.554 de 13.054 (14 fechas).
+  Más probable por jugador/partido: R+A 64,2 → 64,5 (473), PRA 59,4 → 61,2 (103); ganador 63,8 → 60,7 (84).
+- Jugador vs líneas (12 fechas, 1.684): Brier modelo 0,2551 vs mercado 0,2491; 547 picks 47 %, ROI −12 % [−21, −3]. Mezcla w 0, c −0,09.
+- Elo ganador 136/600: 93 picks 71 %, mejora vs fija IC90 [+0,019; +0,058]; hándicap 54 picks 67 %. Puntos por equipo 220 casos, 84 picks 69 %.
+- MIN forward (640): solo mejora a CAL en PTS y P+R. Localía Elo forward: 0 de 300. Parte 01/01 12:45 PM y MIN en vivo armado (102, 19 fuera).
+- Tests: 70 pasan. Sueltos y reciente no se corrieron.
+
 ## REGLA de Hoover 29/12: NBA con las reglas del fútbol (lo más probable para acertar; cuotas solo guía) — PASO FIJO DE CADA VUELTA
 - Después de `odds_nba.py` y ANTES de los partidos: `python scripts/backtest_nba/picks_nba.py registrar` (guarda TODAS las líneas del
   día por los dos lados, con p_mod, p_mkt, p_pick y cuota, en `registro_picks_nba.csv`; nunca reescribe un día).

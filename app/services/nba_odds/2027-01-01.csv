@@ -1,0 +1,911 @@
+fecha_snapshot,event_id,commence_time,local,visitante,casa,mercado,jugador,linea,over,under,last_update
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,P+A,Devin Vassell,16.5,1.8,1.94,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,P+A,Dylan Harper,27.5,1.82,1.93,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,P+A,Carlton Carrington,8.5,1.76,2.0,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,P+A,Trae Young,26.5,1.96,1.78,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,P+A,Victor Wembanyama,33.5,1.94,1.8,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,P+A,Alex Sarr,15.5,1.93,1.82,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,P+A,AJ Dybantsa,21.5,1.93,1.82,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,PRA,Victor Wembanyama,45.5,1.93,1.82,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,PRA,AJ Dybantsa,28.5,1.93,1.82,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,PRA,Devin Vassell,20.5,1.77,1.98,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,PRA,Trae Young,28.5,1.78,1.96,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,PRA,Carlton Carrington,11.5,1.91,1.85,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,PRA,Dylan Harper,32.5,1.78,1.96,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,PRA,Alex Sarr,22.5,1.85,1.89,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,R+A,Dylan Harper,11.5,1.8,1.94,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,R+A,Devin Vassell,7.5,1.98,1.77,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,R+A,Carlton Carrington,4.5,1.78,1.96,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,R+A,AJ Dybantsa,9.5,1.74,2.02,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,R+A,Victor Wembanyama,15.5,2.04,1.72,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,R+A,Trae Young,10.5,1.89,1.85,2027-01-01T17:52:26Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,P+A,Victor Wembanyama,33.5,1.88,1.85,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,P+A,Dylan Harper,27.5,1.83,1.91,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,P+A,Trae Young,25.5,1.82,1.93,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,P+A,AJ Dybantsa,21.5,1.94,1.81,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,P+A,Devin Vassell,16.5,1.77,1.99,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,P+A,Carlton Carrington,9.5,1.99,1.77,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,PRA,Victor Wembanyama,45.5,1.87,1.88,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,PRA,Dylan Harper,32.5,1.81,1.94,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,PRA,Trae Young,28.5,1.84,1.9,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,PRA,AJ Dybantsa,27.5,1.8,1.94,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,PRA,Devin Vassell,20.5,1.79,1.96,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,PRA,Carlton Carrington,11.5,1.88,1.86,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,R+A,Victor Wembanyama,14.5,1.79,1.97,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,R+A,Dylan Harper,12.5,2.0,1.76,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,R+A,Trae Young,10.5,1.9,1.85,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,R+A,AJ Dybantsa,9.5,1.75,2.02,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,R+A,Devin Vassell,7.5,2.03,1.74,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,R+A,Carlton Carrington,4.5,1.79,1.96,2027-01-01T17:51:43Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betonlineag,PRA,Alex Sarr,22.5,1.88,1.88,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betonlineag,PRA,Trae Young,28.5,1.82,1.94,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betonlineag,PRA,AJ Dybantsa,28.5,1.97,1.8,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betonlineag,PRA,Carlton Carrington,11.5,1.91,1.85,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betonlineag,PRA,Devin Vassell,20.5,1.8,1.97,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betonlineag,PRA,Dylan Harper,32.5,1.86,1.9,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betonlineag,PRA,Victor Wembanyama,45.5,1.9,1.86,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,P+A,AJ Dybantsa,21.5,1.91,1.83,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,P+A,Trae Young,26.5,1.95,1.8,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,P+A,Devin Vassell,15.5,1.74,2.0,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,P+A,Dylan Harper,27.5,1.95,1.8,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,P+A,Victor Wembanyama,33.5,1.83,1.91,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,PRA,Trae Young,28.5,1.83,1.91,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,PRA,AJ Dybantsa,27.5,1.8,1.95,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,PRA,Victor Wembanyama,45.5,1.83,1.91,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,PRA,Devin Vassell,19.5,1.77,1.95,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,PRA,Dylan Harper,32.5,1.91,1.83,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,R+A,Trae Young,10.5,1.91,1.83,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,R+A,AJ Dybantsa,9.5,1.83,1.91,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,R+A,Dylan Harper,11.5,1.74,2.0,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,R+A,Victor Wembanyama,15.5,2.05,1.71,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betmgm,R+A,Devin Vassell,7.5,2.05,1.71,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,P+A,AJ Dybantsa,19.5,1.61,2.25,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,P+A,AJ Dybantsa,20.5,1.77,2.0,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,P+A,AJ Dybantsa,21.5,1.95,1.8,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,P+A,Carlton Carrington,7.5,1.48,2.55,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,P+A,Carlton Carrington,8.5,1.69,2.1,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,P+A,Carlton Carrington,9.5,2.0,1.77,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,P+A,Trae Young,24.5,1.69,2.1,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,P+A,Trae Young,25.5,1.83,1.91,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,P+A,Trae Young,26.5,2.0,1.77,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,AJ Dybantsa,25.5,1.54,2.4,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,AJ Dybantsa,26.5,1.67,2.15,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,AJ Dybantsa,27.5,1.8,1.95,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,AJ Dybantsa,28.5,1.95,1.8,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,AJ Dybantsa,29.5,2.15,1.67,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Carlton Carrington,9.5,1.47,2.6,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Carlton Carrington,10.5,1.62,2.2,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Carlton Carrington,11.5,1.87,1.87,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Carlton Carrington,12.5,2.15,1.67,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Carlton Carrington,13.5,2.5,1.5,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Trae Young,26.5,1.59,2.3,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Trae Young,27.5,1.69,2.1,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Trae Young,28.5,1.83,1.91,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Trae Young,29.5,2.0,1.77,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,PRA,Trae Young,30.5,2.2,1.62,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,R+A,AJ Dybantsa,8.5,1.45,2.65,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,R+A,AJ Dybantsa,9.5,1.74,2.05,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,R+A,AJ Dybantsa,10.5,2.15,1.67,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,R+A,Carlton Carrington,3.5,1.4,2.85,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,R+A,Carlton Carrington,4.5,1.8,1.95,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,R+A,Carlton Carrington,5.5,2.45,1.53,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,R+A,Trae Young,8.5,1.36,3.0,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,R+A,Trae Young,9.5,1.59,2.3,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,bovada,R+A,Trae Young,10.5,1.91,1.83,2027-01-01T17:51:02Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,P+A,AJ Dybantsa,21.5,1.88,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,P+A,Trae Young,26.5,1.85,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,P+A,Dylan Harper,27.5,1.92,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,P+A,Devin Vassell,15.5,1.73,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,P+A,Victor Wembanyama,32.5,1.78,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,P+A,Carlton Carrington,9.5,2.05,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,PRA,Devin Vassell,20.5,1.88,1.83,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,PRA,Carlton Carrington,11.5,1.87,1.85,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,PRA,Dylan Harper,32.5,1.87,1.85,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,PRA,AJ Dybantsa,28.5,1.93,1.8,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,PRA,Trae Young,29.5,1.88,1.85,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,PRA,Victor Wembanyama,45.5,1.88,1.85,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,R+A,Trae Young,10.5,1.83,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,R+A,Victor Wembanyama,14.5,1.79,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,R+A,Carlton Carrington,5.5,2.18,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,R+A,Dylan Harper,11.5,1.78,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,R+A,AJ Dybantsa,9.5,1.78,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,betrivers,R+A,Devin Vassell,7.5,1.97,,2027-01-01T17:52:57Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Kevin Huerter,12.5,1.98,1.77,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Ausar Thompson,16.5,1.98,1.77,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Desmond Bane,21.5,1.8,1.94,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Anthony Black,16.5,1.77,1.98,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Jalen Suggs,18.5,1.88,1.88,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Nikola Vucevic,12.5,1.89,1.85,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Kevin Porter Jr.,14.5,1.88,1.88,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Daniss Jenkins,18.5,1.88,1.88,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Isaiah Joe,18.5,1.96,1.78,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,P+A,Jalen Duren,13.5,1.93,1.82,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Ausar Thompson,23.5,1.82,1.93,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Kevin Huerter,15.5,1.93,1.82,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Wendell Carter Jr,19.5,1.88,1.88,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Anthony Black,21.5,1.91,1.83,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Nikola Vucevic,19.5,1.78,1.96,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Duncan Robinson,17.5,1.89,1.85,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Jalen Duren,20.5,1.88,1.88,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Jalen Suggs,23.5,1.94,1.8,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Kevin Porter Jr.,17.5,1.85,1.89,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Isaiah Joe,21.5,1.98,1.77,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Daniss Jenkins,21.5,1.8,1.94,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,PRA,Desmond Bane,25.5,1.94,1.8,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,R+A,Ausar Thompson,12.5,1.77,1.98,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,R+A,Anthony Black,8.5,1.93,1.82,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,R+A,Kevin Huerter,6.5,2.14,1.66,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,R+A,Nikola Vucevic,9.5,1.76,2.0,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,R+A,Jalen Suggs,9.5,1.85,1.89,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,R+A,Isaiah Joe,5.5,1.74,2.02,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,R+A,Kevin Porter Jr.,5.5,1.69,2.08,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,R+A,Daniss Jenkins,7.5,1.74,2.02,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,R+A,Desmond Bane,6.5,1.94,1.8,2027-01-01T17:52:29Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Desmond Bane,21.5,1.81,1.94,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Daniss Jenkins,18.5,1.85,1.89,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Jalen Suggs,18.5,1.91,1.83,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Isaiah Joe,18.5,1.96,1.79,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Anthony Black,16.5,1.79,1.95,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Ausar Thompson,16.5,1.96,1.79,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Duncan Robinson,15.5,1.83,1.93,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Kevin Porter Jr.,14.5,1.81,1.93,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Jalen Duren,13.5,1.93,1.82,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Kevin Huerter,12.5,1.89,1.85,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Nikola Vucevic,12.5,1.94,1.81,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,P+A,Wendell Carter Jr,12.5,2.01,1.76,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Desmond Bane,25.5,1.92,1.83,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Ausar Thompson,23.5,1.85,1.9,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Jalen Suggs,22.5,1.81,1.93,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Daniss Jenkins,21.5,1.78,1.97,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Isaiah Joe,21.5,1.96,1.79,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Anthony Black,20.5,1.79,1.97,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Jalen Duren,20.5,1.85,1.89,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Nikola Vucevic,19.5,1.87,1.87,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Wendell Carter Jr,19.5,1.88,1.85,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Duncan Robinson,18.5,1.93,1.82,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Kevin Porter Jr.,17.5,1.84,1.91,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,PRA,Kevin Huerter,15.5,1.88,1.86,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Ausar Thompson,12.5,1.82,1.93,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Jalen Suggs,9.5,1.9,1.84,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Nikola Vucevic,9.5,1.93,1.82,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Wendell Carter Jr,8.5,1.74,2.03,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Anthony Black,8.5,1.98,1.78,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Daniss Jenkins,7.5,1.74,2.04,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Desmond Bane,6.5,1.92,1.83,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Kevin Huerter,5.5,1.66,2.15,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Kevin Porter Jr.,5.5,1.7,2.09,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Isaiah Joe,5.5,1.78,1.98,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,R+A,Duncan Robinson,4.5,1.86,1.88,2027-01-01T17:52:59Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Daniss Jenkins,18.5,2.0,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Ausar Thompson,16.5,1.92,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Kevin Porter Jr.,14.5,1.83,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Anthony Black,16.5,1.82,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Kevin Huerter,12.5,1.93,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Wendell Carter Jr,11.5,1.82,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Jalen Suggs,18.5,1.94,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Nikola Vucevic,11.5,1.87,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Desmond Bane,21.5,1.85,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Duncan Robinson,15.5,1.88,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Jalen Duren,13.5,1.89,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,P+A,Isaiah Joe,18.5,1.88,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Duncan Robinson,18.5,1.97,1.76,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Kevin Porter Jr.,18.5,1.97,1.76,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Ausar Thompson,24.5,1.97,1.75,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Jalen Suggs,23.5,2.0,1.74,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Wendell Carter Jr,19.5,1.96,1.77,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Anthony Black,21.5,1.94,1.78,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Jalen Duren,20.5,1.85,1.88,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Desmond Bane,25.5,1.93,1.79,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Kevin Huerter,15.5,1.89,1.83,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Nikola Vucevic,19.5,2.02,1.73,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Isaiah Joe,22.5,2.0,1.74,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,PRA,Daniss Jenkins,21.5,1.93,1.79,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Isaiah Joe,6.5,2.18,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Kevin Huerter,6.5,2.1,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Wendell Carter Jr,8.5,1.83,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Jalen Suggs,9.5,1.85,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Daniss Jenkins,7.5,1.81,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Desmond Bane,6.5,1.93,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Anthony Black,8.5,1.89,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Kevin Porter Jr.,6.5,2.1,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Ausar Thompson,12.5,1.82,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Nikola Vucevic,9.5,1.85,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Jalen Duren,8.5,1.79,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betrivers,R+A,Duncan Robinson,4.5,1.92,,2027-01-01T17:52:37Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Isaiah Joe,18.5,1.95,1.8,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Daniss Jenkins,18.5,1.91,1.83,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Desmond Bane,21.5,1.83,1.91,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Nikola Vucevic,11.5,1.85,1.9,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Duncan Robinson,15.5,1.83,1.91,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Wendell Carter Jr,11.5,1.77,1.95,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Jalen Suggs,18.5,1.95,1.8,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Ausar Thompson,15.5,1.83,1.91,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Kevin Huerter,12.5,1.83,1.91,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Kevin Porter Jr.,14.5,1.95,1.8,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,P+A,Anthony Black,16.5,1.8,1.95,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Ausar Thompson,23.5,1.95,1.8,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Wendell Carter Jr,19.5,1.95,1.8,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Nikola Vucevic,18.5,1.8,1.95,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Isaiah Joe,20.5,1.8,1.95,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Daniss Jenkins,21.5,1.87,1.87,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Desmond Bane,25.5,1.95,1.8,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Duncan Robinson,18.5,1.95,1.77,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Jalen Suggs,22.5,1.83,1.9,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Kevin Huerter,15.5,1.83,1.9,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Kevin Porter Jr.,17.5,1.91,1.83,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,PRA,Anthony Black,21.5,1.95,1.8,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,R+A,Isaiah Joe,5.5,1.8,1.95,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,R+A,Ausar Thompson,12.5,1.8,1.95,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,R+A,Nikola Vucevic,9.5,2.0,1.74,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,R+A,Desmond Bane,6.5,1.91,1.83,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,R+A,Jalen Suggs,9.5,2.0,1.74,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,R+A,Duncan Robinson,4.5,1.95,1.8,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,R+A,Wendell Carter Jr,8.5,1.74,2.0,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betmgm,R+A,Daniss Jenkins,8.5,2.1,1.67,2027-01-01T17:53:05Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Isaiah Joe,21.5,1.98,1.79,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Wendell Carter Jr,19.5,1.91,1.85,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Ausar Thompson,23.5,1.88,1.88,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Daniss Jenkins,21.5,1.84,1.92,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Anthony Black,21.5,1.95,1.81,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Kevin Huerter,15.5,1.9,1.86,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Desmond Bane,25.5,1.94,1.82,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Jalen Duren,20.5,1.88,1.88,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Kevin Porter Jr.,17.5,1.86,1.9,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Nikola Vucevic,19.5,1.84,1.92,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Jalen Suggs,22.5,1.88,1.88,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,betonlineag,PRA,Duncan Robinson,18.5,1.95,1.81,2027-01-01T17:52:39Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Anthony Black,15.5,1.62,2.2,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Anthony Black,16.5,1.8,1.95,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Anthony Black,17.5,2.05,1.74,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Ausar Thompson,14.5,1.56,2.35,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Ausar Thompson,15.5,1.74,2.05,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Ausar Thompson,16.5,1.95,1.8,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Daniss Jenkins,17.5,1.67,2.15,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Daniss Jenkins,18.5,1.83,1.91,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Daniss Jenkins,19.5,2.05,1.74,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Desmond Bane,20.5,1.62,2.2,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Desmond Bane,21.5,1.8,1.95,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Desmond Bane,22.5,1.95,1.8,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Duncan Robinson,14.5,1.62,2.2,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Duncan Robinson,15.5,1.83,1.91,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Duncan Robinson,16.5,2.1,1.69,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Isaiah Joe,16.5,1.59,2.3,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Isaiah Joe,17.5,1.77,2.0,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Isaiah Joe,18.5,1.95,1.8,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Jalen Duren,11.5,1.54,2.4,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Jalen Duren,12.5,1.74,2.05,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Jalen Duren,13.5,1.95,1.8,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Jalen Suggs,16.5,1.56,2.35,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Jalen Suggs,17.5,1.74,2.05,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Jalen Suggs,18.5,1.91,1.83,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Kevin Huerter,10.5,1.5,2.5,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Kevin Huerter,11.5,1.69,2.1,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Kevin Huerter,12.5,1.91,1.83,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Kevin Porter Jr.,13.5,1.61,2.25,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Kevin Porter Jr.,14.5,1.8,1.95,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Kevin Porter Jr.,15.5,2.05,1.74,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Nikola Vucevic,10.5,1.53,2.45,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Nikola Vucevic,11.5,1.69,2.1,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Nikola Vucevic,12.5,1.95,1.8,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Wendell Carter Jr,10.5,1.54,2.4,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Wendell Carter Jr,11.5,1.74,2.05,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,P+A,Wendell Carter Jr,12.5,2.0,1.77,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Anthony Black,18.5,1.5,2.5,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Anthony Black,19.5,1.62,2.2,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Anthony Black,20.5,1.8,1.95,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Anthony Black,21.5,2.0,1.77,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Anthony Black,22.5,2.2,1.62,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Ausar Thompson,21.5,1.56,2.35,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Ausar Thompson,22.5,1.69,2.1,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Ausar Thompson,23.5,1.83,1.91,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Ausar Thompson,24.5,2.0,1.77,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Ausar Thompson,25.5,2.25,1.61,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Daniss Jenkins,19.5,1.53,2.45,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Daniss Jenkins,20.5,1.62,2.2,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Daniss Jenkins,21.5,1.8,1.95,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Daniss Jenkins,22.5,2.0,1.77,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Daniss Jenkins,23.5,2.2,1.62,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Desmond Bane,22.5,1.5,2.5,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Desmond Bane,23.5,1.61,2.25,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Desmond Bane,24.5,1.77,2.0,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Desmond Bane,25.5,1.91,1.83,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Desmond Bane,26.5,2.1,1.69,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Duncan Robinson,15.5,1.43,2.7,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Duncan Robinson,16.5,1.56,2.35,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Duncan Robinson,17.5,1.74,2.05,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Duncan Robinson,18.5,1.91,1.83,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Duncan Robinson,19.5,2.15,1.67,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Isaiah Joe,18.5,1.48,2.55,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Isaiah Joe,19.5,1.61,2.25,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Isaiah Joe,20.5,1.77,2.0,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Isaiah Joe,21.5,1.95,1.8,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Isaiah Joe,22.5,2.15,1.67,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Duren,18.5,1.53,2.45,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Duren,19.5,1.67,2.15,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Duren,20.5,1.83,1.91,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Duren,21.5,2.05,1.74,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Duren,22.5,2.25,1.61,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Suggs,20.5,1.53,2.45,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Suggs,21.5,1.62,2.2,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Suggs,22.5,1.8,1.95,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Suggs,23.5,2.0,1.77,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Jalen Suggs,24.5,2.2,1.62,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Huerter,13.5,1.5,2.5,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Huerter,14.5,1.67,2.15,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Huerter,15.5,1.87,1.87,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Huerter,16.5,2.1,1.69,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Huerter,17.5,2.4,1.54,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Porter Jr.,15.5,1.5,2.5,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Porter Jr.,16.5,1.67,2.15,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Porter Jr.,17.5,1.83,1.91,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Porter Jr.,18.5,2.05,1.74,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Kevin Porter Jr.,19.5,2.3,1.59,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Nikola Vucevic,17.5,1.54,2.4,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Nikola Vucevic,18.5,1.69,2.1,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Nikola Vucevic,19.5,1.87,1.87,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Nikola Vucevic,20.5,2.05,1.74,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Nikola Vucevic,21.5,2.3,1.59,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Wendell Carter Jr,17.5,1.54,2.4,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Wendell Carter Jr,18.5,1.69,2.1,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Wendell Carter Jr,19.5,1.87,1.87,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Wendell Carter Jr,20.5,2.05,1.74,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,PRA,Wendell Carter Jr,21.5,2.3,1.59,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Anthony Black,6.5,1.36,3.05,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Anthony Black,7.5,1.61,2.25,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Anthony Black,8.5,2.0,1.77,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Ausar Thompson,11.5,1.54,2.4,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Ausar Thompson,12.5,1.8,1.95,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Ausar Thompson,13.5,2.15,1.67,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Daniss Jenkins,6.5,1.42,2.75,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Daniss Jenkins,7.5,1.74,2.05,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Daniss Jenkins,8.5,2.2,1.62,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Desmond Bane,5.5,1.53,2.45,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Desmond Bane,6.5,1.91,1.83,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Desmond Bane,7.5,2.5,1.5,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Duncan Robinson,3.5,1.43,2.7,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Duncan Robinson,4.5,1.87,1.87,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Duncan Robinson,5.5,2.6,1.47,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Isaiah Joe,4.5,1.41,2.8,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Isaiah Joe,5.5,1.77,2.0,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Isaiah Joe,6.5,2.35,1.56,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Jalen Suggs,7.5,1.34,3.15,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Jalen Suggs,8.5,1.59,2.3,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Jalen Suggs,9.5,1.91,1.83,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Kevin Huerter,4.5,1.34,3.1,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Kevin Huerter,5.5,1.67,2.15,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Kevin Huerter,6.5,2.15,1.67,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Kevin Porter Jr.,4.5,1.36,3.0,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Kevin Porter Jr.,5.5,1.69,2.1,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Kevin Porter Jr.,6.5,2.2,1.62,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Nikola Vucevic,7.5,1.34,3.15,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Nikola Vucevic,8.5,1.59,2.3,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Nikola Vucevic,9.5,1.91,1.83,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Wendell Carter Jr,7.5,1.43,2.7,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Wendell Carter Jr,8.5,1.74,2.05,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,bovada,R+A,Wendell Carter Jr,9.5,2.15,1.67,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,P+A,R.J. Barrett,28.5,1.94,1.8,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,P+A,Collin Murray-Boyles,18.5,1.88,1.88,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,P+A,Jakob Poeltl,14.5,1.94,1.8,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,P+A,Brandon Ingram,19.5,1.91,1.83,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,P+A,Aaron Gordon,16.5,1.91,1.83,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,P+A,Ja'Kobe Walter,14.5,1.88,1.88,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,P+A,Immanuel Quickley,25.5,1.88,1.88,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,P+A,Darius Garland,22.5,1.94,1.8,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,PRA,Jakob Poeltl,22.5,1.85,1.89,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,PRA,Collin Murray-Boyles,25.5,1.8,1.94,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,PRA,Aaron Gordon,22.5,1.94,1.8,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,PRA,Brandon Ingram,23.5,1.85,1.89,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,PRA,R.J. Barrett,34.5,1.94,1.8,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,PRA,Ja'Kobe Walter,18.5,1.88,1.88,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,PRA,Immanuel Quickley,29.5,1.93,1.82,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,PRA,Darius Garland,24.5,1.88,1.88,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,R+A,Darius Garland,7.5,1.66,2.14,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,R+A,R.J. Barrett,10.5,1.88,1.88,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,R+A,Collin Murray-Boyles,10.5,1.89,1.85,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,R+A,Brandon Ingram,7.5,1.96,1.78,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,R+A,Aaron Gordon,8.5,2.0,1.76,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,R+A,Immanuel Quickley,10.5,1.76,2.0,2027-01-01T17:52:31Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,P+A,R.J. Barrett,28.5,1.91,1.84,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,P+A,Immanuel Quickley,25.5,1.89,1.85,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,P+A,Darius Garland,22.5,1.9,1.85,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,P+A,Brandon Ingram,19.5,1.81,1.93,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,P+A,Collin Murray-Boyles,18.5,1.81,1.93,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,P+A,Aaron Gordon,16.5,1.9,1.84,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,P+A,Ja'Kobe Walter,14.5,1.81,1.93,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,P+A,Jakob Poeltl,14.5,1.84,1.91,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,P+A,Brook Lopez,11.5,1.82,1.93,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,PRA,R.J. Barrett,34.5,1.9,1.84,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,PRA,Immanuel Quickley,29.5,1.94,1.81,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,PRA,Collin Murray-Boyles,26.5,1.93,1.82,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,PRA,Darius Garland,24.5,1.83,1.91,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,PRA,Brandon Ingram,24.5,1.92,1.83,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,PRA,Jakob Poeltl,22.5,1.79,1.95,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,PRA,Aaron Gordon,21.5,1.78,1.97,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,PRA,Ja'Kobe Walter,18.5,1.8,1.95,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,PRA,Brook Lopez,16.5,1.92,1.83,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,R+A,Immanuel Quickley,10.5,1.74,2.03,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,R+A,R.J. Barrett,10.5,1.85,1.9,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,R+A,Collin Murray-Boyles,10.5,1.88,1.86,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,R+A,Jakob Poeltl,10.5,1.91,1.83,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,R+A,Darius Garland,8.5,1.89,1.85,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,R+A,Aaron Gordon,8.5,1.95,1.79,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,R+A,Brandon Ingram,7.5,1.85,1.9,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,R+A,Brook Lopez,5.5,1.71,2.07,2027-01-01T17:52:42Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,P+A,Immanuel Quickley,25.5,1.87,1.87,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,P+A,Darius Garland,22.5,1.83,1.91,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,P+A,Brandon Ingram,19.5,1.83,1.91,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,P+A,Collin Murray-Boyles,19.5,2.0,1.74,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,P+A,R.J. Barrett,28.5,1.95,1.8,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,PRA,Collin Murray-Boyles,26.5,1.9,1.83,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,PRA,Darius Garland,24.5,1.8,1.95,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,PRA,Brandon Ingram,24.5,1.95,1.8,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,PRA,Immanuel Quickley,29.5,1.91,1.83,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,PRA,R.J. Barrett,34.5,1.9,1.83,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,R+A,R.J. Barrett,10.5,1.83,1.91,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,R+A,Collin Murray-Boyles,10.5,1.87,1.87,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,R+A,Brandon Ingram,7.5,1.95,1.8,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,R+A,Immanuel Quickley,11.5,2.05,1.71,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betmgm,R+A,Darius Garland,7.5,1.67,2.1,2027-01-01T17:52:15Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betonlineag,PRA,Ja'Kobe Walter,18.5,1.84,1.92,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betonlineag,PRA,Darius Garland,24.5,1.87,1.89,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betonlineag,PRA,Collin Murray-Boyles,26.5,1.94,1.82,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betonlineag,PRA,R.J. Barrett,34.5,1.93,1.83,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betonlineag,PRA,Jakob Poeltl,22.5,1.84,1.92,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betonlineag,PRA,Immanuel Quickley,29.5,1.95,1.81,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betonlineag,PRA,Brandon Ingram,24.5,1.94,1.82,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betonlineag,PRA,Brook Lopez,16.5,1.93,1.83,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betonlineag,PRA,Aaron Gordon,21.5,1.81,1.96,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Aaron Gordon,14.5,1.54,2.4,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Aaron Gordon,15.5,1.69,2.1,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Aaron Gordon,16.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Brandon Ingram,18.5,1.62,2.2,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Brandon Ingram,19.5,1.8,1.95,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Brandon Ingram,20.5,2.0,1.77,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Brook Lopez,10.5,1.61,2.25,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Brook Lopez,11.5,1.83,1.91,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Brook Lopez,12.5,2.1,1.69,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Collin Murray-Boyles,17.5,1.62,2.2,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Collin Murray-Boyles,18.5,1.8,1.95,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Collin Murray-Boyles,19.5,2.0,1.77,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Darius Garland,20.5,1.59,2.3,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Darius Garland,21.5,1.74,2.05,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Darius Garland,22.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Immanuel Quickley,23.5,1.61,2.25,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Immanuel Quickley,24.5,1.74,2.05,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Immanuel Quickley,25.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Ja'Kobe Walter,13.5,1.61,2.25,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Ja'Kobe Walter,14.5,1.8,1.95,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Ja'Kobe Walter,15.5,2.05,1.74,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Jakob Poeltl,13.5,1.62,2.2,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Jakob Poeltl,14.5,1.83,1.91,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,Jakob Poeltl,15.5,2.1,1.69,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,R.J. Barrett,26.5,1.61,2.25,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,R.J. Barrett,27.5,1.74,2.05,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,P+A,R.J. Barrett,28.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Aaron Gordon,19.5,1.53,2.45,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Aaron Gordon,20.5,1.62,2.2,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Aaron Gordon,21.5,1.8,1.95,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Aaron Gordon,22.5,2.0,1.77,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Aaron Gordon,23.5,2.2,1.62,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brandon Ingram,21.5,1.48,2.55,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brandon Ingram,22.5,1.59,2.3,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brandon Ingram,23.5,1.74,2.05,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brandon Ingram,24.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brandon Ingram,25.5,2.1,1.69,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brook Lopez,13.5,1.42,2.75,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brook Lopez,14.5,1.56,2.35,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brook Lopez,15.5,1.74,2.05,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brook Lopez,16.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Brook Lopez,17.5,2.15,1.67,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Collin Murray-Boyles,23.5,1.5,2.5,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Collin Murray-Boyles,24.5,1.62,2.2,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Collin Murray-Boyles,25.5,1.77,2.0,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Collin Murray-Boyles,26.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Collin Murray-Boyles,27.5,2.1,1.69,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Darius Garland,22.5,1.56,2.35,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Darius Garland,23.5,1.69,2.1,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Darius Garland,24.5,1.83,1.91,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Darius Garland,25.5,2.0,1.77,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Darius Garland,26.5,2.2,1.62,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Immanuel Quickley,26.5,1.54,2.4,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Immanuel Quickley,27.5,1.67,2.15,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Immanuel Quickley,28.5,1.8,1.95,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Immanuel Quickley,29.5,1.95,1.8,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Immanuel Quickley,30.5,2.15,1.67,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Ja'Kobe Walter,16.5,1.5,2.5,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Ja'Kobe Walter,17.5,1.62,2.2,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Ja'Kobe Walter,18.5,1.8,1.95,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Ja'Kobe Walter,19.5,2.0,1.77,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Ja'Kobe Walter,20.5,2.25,1.61,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Jakob Poeltl,20.5,1.53,2.45,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Jakob Poeltl,21.5,1.62,2.2,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Jakob Poeltl,22.5,1.8,1.95,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Jakob Poeltl,23.5,2.0,1.77,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,Jakob Poeltl,24.5,2.2,1.62,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,R.J. Barrett,31.5,1.54,2.4,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,R.J. Barrett,32.5,1.67,2.15,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,R.J. Barrett,33.5,1.77,2.0,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,R.J. Barrett,34.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,PRA,R.J. Barrett,35.5,2.1,1.69,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Aaron Gordon,7.5,1.59,2.3,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Aaron Gordon,8.5,1.95,1.8,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Aaron Gordon,9.5,2.5,1.5,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Brandon Ingram,6.5,1.48,2.55,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Brandon Ingram,7.5,1.83,1.91,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Brandon Ingram,8.5,2.3,1.59,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Brook Lopez,4.5,1.36,3.0,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Brook Lopez,5.5,1.69,2.1,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Brook Lopez,6.5,2.2,1.62,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Collin Murray-Boyles,9.5,1.56,2.35,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Collin Murray-Boyles,10.5,1.87,1.87,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Collin Murray-Boyles,11.5,2.3,1.59,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Darius Garland,7.5,1.56,2.35,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Darius Garland,8.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Darius Garland,9.5,2.45,1.53,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Immanuel Quickley,9.5,1.47,2.6,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Immanuel Quickley,10.5,1.74,2.05,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Immanuel Quickley,11.5,2.1,1.69,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Jakob Poeltl,8.5,1.36,3.0,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Jakob Poeltl,9.5,1.59,2.3,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,Jakob Poeltl,10.5,1.91,1.83,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,R.J. Barrett,9.5,1.54,2.4,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,R.J. Barrett,10.5,1.83,1.91,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,bovada,R+A,R.J. Barrett,11.5,2.25,1.61,2027-01-01T17:49:00Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,P+A,Ja'Kobe Walter,14.5,1.87,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,P+A,Jakob Poeltl,14.5,1.97,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,P+A,Immanuel Quickley,25.5,1.91,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,P+A,Collin Murray-Boyles,19.5,1.87,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,P+A,Darius Garland,23.5,1.95,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,P+A,Kobe Sanders,10.5,1.94,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,P+A,R.J. Barrett,28.5,1.71,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,P+A,Aaron Gordon,16.5,2.0,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,P+A,Brandon Ingram,19.5,1.89,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,PRA,Collin Murray-Boyles,27.5,1.88,1.83,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,PRA,Darius Garland,25.5,1.88,1.85,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,PRA,Aaron Gordon,21.5,1.87,1.85,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,PRA,Jakob Poeltl,22.5,1.83,1.88,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,PRA,Immanuel Quickley,29.5,1.95,1.78,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,PRA,Brandon Ingram,23.5,1.85,1.87,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,PRA,R.J. Barrett,34.5,1.74,2.0,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,PRA,Ja'Kobe Walter,18.5,1.88,1.83,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,PRA,Kobe Sanders,13.5,1.93,1.79,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,R+A,Brandon Ingram,7.5,2.06,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,R+A,Jakob Poeltl,9.5,1.63,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,R+A,Immanuel Quickley,10.5,1.8,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,R+A,Kobe Sanders,4.5,1.74,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,R+A,R.J. Barrett,11.5,2.18,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,R+A,Ja'Kobe Walter,5.5,1.79,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,R+A,Aaron Gordon,8.5,1.93,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,R+A,Darius Garland,8.5,1.89,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,betrivers,R+A,Collin Murray-Boyles,10.5,1.83,,2027-01-01T17:52:55Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,P+A,Tyrese Maxey,28.5,1.89,1.85,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,P+A,Tyler Herro,24.5,1.78,1.96,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,P+A,LeBron James,22.5,1.85,1.89,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,P+A,Jaylen Brown,24.5,1.93,1.82,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,P+A,Joel Embiid,25.5,1.94,1.8,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,P+A,VJ Edgecombe,16.5,1.93,1.82,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,PRA,Tyrese Maxey,31.5,1.83,1.91,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,PRA,Tyler Herro,29.5,1.94,1.8,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,PRA,LeBron James,29.5,1.94,1.8,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,PRA,Jaylen Brown,30.5,1.98,1.77,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,PRA,VJ Edgecombe,21.5,1.88,1.88,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,PRA,Joel Embiid,34.5,1.94,1.8,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,R+A,Tyrese Maxey,7.5,1.66,2.14,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,R+A,Tyler Herro,8.5,1.85,1.89,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,R+A,LeBron James,12.5,1.76,2.0,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,R+A,Jaylen Brown,9.5,2.02,1.74,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,R+A,Joel Embiid,12.5,1.94,1.8,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,R+A,VJ Edgecombe,8.5,1.69,2.08,2027-01-01T17:52:44Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,P+A,Tyrese Maxey,28.5,1.86,1.88,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,P+A,Joel Embiid,24.5,1.81,1.93,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,P+A,Tyler Herro,24.5,1.85,1.89,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,P+A,Jaylen Brown,24.5,1.9,1.84,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,P+A,LeBron James,22.5,1.79,1.96,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,P+A,VJ Edgecombe,16.5,1.95,1.79,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,PRA,Joel Embiid,33.5,1.88,1.86,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,PRA,Tyrese Maxey,31.5,1.83,1.91,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,PRA,Jaylen Brown,30.5,1.9,1.84,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,PRA,LeBron James,29.5,1.9,1.85,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,PRA,Tyler Herro,28.5,1.87,1.88,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,PRA,VJ Edgecombe,21.5,1.86,1.88,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,R+A,LeBron James,12.5,1.79,1.96,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,R+A,Joel Embiid,11.5,1.78,1.97,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,R+A,Jaylen Brown,9.5,1.99,1.77,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,R+A,VJ Edgecombe,8.5,1.71,2.06,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,R+A,Tyler Herro,8.5,1.83,1.92,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,R+A,Tyrese Maxey,8.5,2.12,1.68,2027-01-01T17:53:02Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betonlineag,PRA,Joel Embiid,33.5,1.9,1.86,2027-01-01T17:52:32Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betonlineag,PRA,Jaylen Brown,30.5,1.95,1.81,2027-01-01T17:52:32Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betonlineag,PRA,Tyrese Maxey,31.5,1.87,1.89,2027-01-01T17:52:32Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betonlineag,PRA,VJ Edgecombe,21.5,1.86,1.9,2027-01-01T17:52:32Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betonlineag,PRA,LeBron James,29.5,1.95,1.81,2027-01-01T17:52:32Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betonlineag,PRA,Tyler Herro,28.5,1.86,1.9,2027-01-01T17:52:32Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,P+A,Tyler Herro,24.5,1.83,1.91,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,P+A,Jaylen Brown,24.5,1.9,1.85,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,P+A,VJ Edgecombe,16.5,1.95,1.8,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,P+A,Tyrese Maxey,28.5,1.8,1.95,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,P+A,LeBron James,23.5,1.91,1.83,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,P+A,Joel Embiid,24.5,1.87,1.87,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,PRA,Tyler Herro,28.5,1.8,1.95,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,PRA,Jaylen Brown,30.5,1.87,1.87,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,PRA,Joel Embiid,33.5,1.95,1.8,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,PRA,VJ Edgecombe,21.5,1.87,1.87,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,PRA,Tyrese Maxey,32.5,1.91,1.83,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,PRA,LeBron James,30.5,1.95,1.8,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,R+A,Tyler Herro,8.5,1.87,1.87,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,R+A,Jaylen Brown,9.5,1.87,1.87,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,R+A,VJ Edgecombe,8.5,1.74,2.0,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,R+A,Joel Embiid,11.5,1.74,2.0,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,R+A,Tyrese Maxey,8.5,1.95,1.8,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,R+A,LeBron James,13.5,1.95,1.77,2027-01-01T17:51:56Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Jaylen Brown,22.5,1.61,2.25,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Jaylen Brown,23.5,1.74,2.05,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Jaylen Brown,24.5,1.91,1.83,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Joel Embiid,23.5,1.62,2.2,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Joel Embiid,24.5,1.8,1.95,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Joel Embiid,25.5,1.95,1.8,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,LeBron James,21.5,1.62,2.2,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,LeBron James,22.5,1.8,1.95,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,LeBron James,23.5,1.95,1.8,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Tyler Herro,23.5,1.67,2.15,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Tyler Herro,24.5,1.83,1.91,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Tyler Herro,25.5,2.05,1.74,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Tyrese Maxey,27.5,1.74,2.05,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Tyrese Maxey,28.5,1.87,1.87,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,Tyrese Maxey,29.5,2.05,1.74,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,VJ Edgecombe,14.5,1.56,2.35,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,VJ Edgecombe,15.5,1.74,2.05,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,P+A,VJ Edgecombe,16.5,1.95,1.8,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Jaylen Brown,27.5,1.53,2.45,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Jaylen Brown,28.5,1.62,2.2,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Jaylen Brown,29.5,1.77,2.0,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Jaylen Brown,30.5,1.91,1.83,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Jaylen Brown,31.5,2.1,1.69,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Joel Embiid,31.5,1.61,2.25,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Joel Embiid,32.5,1.74,2.05,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Joel Embiid,33.5,1.87,1.87,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Joel Embiid,34.5,2.05,1.74,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Joel Embiid,35.5,2.2,1.62,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,LeBron James,26.5,1.53,2.45,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,LeBron James,27.5,1.62,2.2,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,LeBron James,28.5,1.77,2.0,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,LeBron James,29.5,1.91,1.83,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,LeBron James,30.5,2.1,1.69,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyler Herro,26.5,1.59,2.3,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyler Herro,27.5,1.74,2.05,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyler Herro,28.5,1.87,1.87,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyler Herro,29.5,2.05,1.74,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyler Herro,30.5,2.25,1.61,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyrese Maxey,29.5,1.59,2.3,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyrese Maxey,30.5,1.69,2.1,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyrese Maxey,31.5,1.83,1.91,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyrese Maxey,32.5,2.0,1.77,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,Tyrese Maxey,33.5,2.15,1.67,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,VJ Edgecombe,19.5,1.56,2.35,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,VJ Edgecombe,20.5,1.69,2.1,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,VJ Edgecombe,21.5,1.87,1.87,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,VJ Edgecombe,22.5,2.05,1.74,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,PRA,VJ Edgecombe,23.5,2.3,1.59,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Jaylen Brown,7.5,1.38,2.9,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Jaylen Brown,8.5,1.62,2.2,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Jaylen Brown,9.5,2.0,1.77,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Joel Embiid,10.5,1.53,2.45,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Joel Embiid,11.5,1.8,1.95,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Joel Embiid,12.5,2.2,1.62,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,LeBron James,11.5,1.54,2.4,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,LeBron James,12.5,1.8,1.95,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,LeBron James,13.5,2.15,1.67,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Tyler Herro,7.5,1.5,2.5,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Tyler Herro,8.5,1.83,1.91,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Tyler Herro,9.5,2.3,1.59,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Tyrese Maxey,6.5,1.42,2.75,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Tyrese Maxey,7.5,1.69,2.1,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,Tyrese Maxey,8.5,2.15,1.67,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,VJ Edgecombe,7.5,1.43,2.7,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,VJ Edgecombe,8.5,1.74,2.05,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,bovada,R+A,VJ Edgecombe,9.5,2.15,1.67,2027-01-01T17:51:40Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,P+A,Joel Embiid,25.5,1.93,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,P+A,Tyrese Maxey,28.5,1.87,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,P+A,LeBron James,23.5,1.83,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,P+A,Tyler Herro,25.5,1.88,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,P+A,Jaylen Brown,24.5,1.88,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,P+A,VJ Edgecombe,16.5,1.95,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,PRA,Tyrese Maxey,32.5,1.96,1.77,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,PRA,Tyler Herro,29.5,1.85,1.85,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,PRA,VJ Edgecombe,21.5,1.85,1.87,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,PRA,Jaylen Brown,30.5,1.91,1.82,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,PRA,Joel Embiid,33.5,1.85,1.87,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,PRA,LeBron James,30.5,1.89,1.83,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,R+A,LeBron James,13.5,1.93,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,R+A,Joel Embiid,11.5,1.78,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,R+A,VJ Edgecombe,9.5,2.05,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,R+A,Jaylen Brown,9.5,1.93,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,R+A,Tyler Herro,8.5,1.76,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betrivers,R+A,Tyrese Maxey,8.5,1.97,,2027-01-01T17:52:35Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,P+A,Naji Marshall,19.5,1.82,1.93,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,P+A,Morez Johnson Jr.,14.5,1.8,1.94,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,P+A,Kevin Durant,23.5,1.77,1.98,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,P+A,Amen Thompson,19.5,1.85,1.89,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,P+A,Santi Aldama,17.5,1.77,1.98,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,P+A,Fred VanVleet,15.5,1.89,1.85,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,P+A,Alperen Sengun,29.5,1.98,1.77,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Zaccharie Risacher,19.5,1.85,1.89,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Jabari Smith Jr,21.5,1.85,1.89,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Morez Johnson Jr.,22.5,1.8,1.94,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Amen Thompson,26.5,1.88,1.88,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Santi Aldama,24.5,1.85,1.88,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Tari Eason,16.5,1.91,1.83,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Max Christie,15.5,1.82,1.93,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Fred VanVleet,17.5,1.78,1.96,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Alperen Sengun,37.5,1.8,1.94,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Kevin Durant,28.5,1.89,1.85,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,PRA,Naji Marshall,23.5,1.88,1.88,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,R+A,Morez Johnson Jr.,10.5,1.98,1.77,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,R+A,Amen Thompson,10.5,1.88,1.88,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,R+A,Kevin Durant,7.5,1.76,2.0,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,R+A,Fred VanVleet,7.5,2.04,1.72,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,R+A,Santi Aldama,9.5,2.06,1.71,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,R+A,Alperen Sengun,15.5,1.88,1.88,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,R+A,Naji Marshall,7.5,1.83,1.91,2027-01-01T17:52:25Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,P+A,Alperen Sengun,28.5,1.84,1.9,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,P+A,Kevin Durant,24.5,1.96,1.79,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,P+A,Naji Marshall,20.5,1.93,1.82,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,P+A,Amen Thompson,18.5,1.78,1.98,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,P+A,Santi Aldama,17.5,1.8,1.95,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,P+A,Morez Johnson Jr.,15.5,1.95,1.79,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,P+A,Fred VanVleet,15.5,1.98,1.78,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,PRA,Alperen Sengun,37.5,1.81,1.93,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,PRA,Kevin Durant,28.5,1.83,1.91,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,PRA,Amen Thompson,26.5,1.92,1.83,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,PRA,Santi Aldama,24.5,1.89,1.85,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,PRA,Naji Marshall,24.5,1.95,1.79,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,PRA,Morez Johnson Jr.,23.5,1.94,1.81,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,PRA,Fred VanVleet,17.5,1.81,1.93,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,R+A,Alperen Sengun,15.5,1.83,1.92,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,R+A,Amen Thompson,10.5,1.74,2.02,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,R+A,Morez Johnson Jr.,10.5,1.99,1.77,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,R+A,Santi Aldama,9.5,1.93,1.82,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,R+A,Kevin Durant,7.5,1.68,2.11,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,R+A,Naji Marshall,7.5,1.78,1.97,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,R+A,Fred VanVleet,7.5,1.97,1.78,2027-01-01T17:52:30Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Tari Eason,10.5,1.93,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Morez Johnson Jr.,15.5,1.88,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Amen Thompson,19.5,2.0,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Kevin Durant,24.5,1.93,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Jabari Smith Jr,15.5,1.93,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Fred VanVleet,16.5,2.05,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Max Christie,13.5,1.85,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Santi Aldama,18.5,1.91,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Alperen Sengun,29.5,1.85,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Naji Marshall,20.5,1.96,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,P+A,Zaccharie Risacher,15.5,1.93,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Jabari Smith Jr,21.5,1.91,1.82,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Morez Johnson Jr.,23.5,1.92,1.81,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Alperen Sengun,38.5,1.87,1.85,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Naji Marshall,23.5,1.87,1.85,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Fred VanVleet,18.5,1.91,1.82,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Amen Thompson,26.5,1.88,1.83,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Santi Aldama,24.5,1.83,1.88,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Tari Eason,15.5,1.85,1.87,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Max Christie,17.5,2.0,1.74,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Zaccharie Risacher,20.5,1.89,1.82,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,PRA,Kevin Durant,29.5,2.0,1.74,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Jabari Smith Jr,7.5,1.93,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Zaccharie Risacher,6.5,1.85,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Max Christie,5.5,2.18,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Santi Aldama,9.5,1.93,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Kevin Durant,8.5,2.12,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Tari Eason,6.5,1.87,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Morez Johnson Jr.,10.5,1.97,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Naji Marshall,7.5,1.83,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Alperen Sengun,15.5,1.87,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Amen Thompson,11.5,2.07,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,R+A,Fred VanVleet,7.5,2.07,,2027-01-01T17:50:11Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,P+A,Kevin Durant,24.5,1.95,1.8,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,P+A,Fred VanVleet,15.5,1.87,1.87,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,P+A,Alperen Sengun,29.5,1.95,1.8,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,P+A,Amen Thompson,19.5,1.91,1.83,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,P+A,Santi Aldama,18.5,1.95,1.8,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,P+A,Morez Johnson Jr.,15.5,1.95,1.8,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,P+A,Naji Marshall,19.5,1.77,1.95,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,PRA,Kevin Durant,28.5,1.87,1.87,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,PRA,Fred VanVleet,18.5,1.95,1.8,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,PRA,Morez Johnson Jr.,22.5,1.83,1.91,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,PRA,Naji Marshall,23.5,1.83,1.9,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,PRA,Amen Thompson,26.5,1.91,1.83,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,PRA,Santi Aldama,24.5,1.87,1.87,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,PRA,Alperen Sengun,37.5,1.8,1.95,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,R+A,Fred VanVleet,7.5,2.15,1.65,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,R+A,Kevin Durant,7.5,1.74,2.0,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,R+A,Santi Aldama,9.5,1.95,1.8,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,R+A,Naji Marshall,7.5,1.77,1.95,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,R+A,Amen Thompson,10.5,1.83,1.91,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,R+A,Alperen Sengun,15.5,1.83,1.91,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,R+A,Morez Johnson Jr.,9.5,1.74,2.0,2027-01-01T17:53:01Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Morez Johnson Jr.,23.5,1.95,1.81,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Naji Marshall,24.5,1.98,1.79,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Jabari Smith Jr,21.5,1.88,1.88,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Santi Aldama,24.5,1.89,1.87,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Amen Thompson,26.5,1.91,1.85,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Fred VanVleet,17.5,1.81,1.95,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Kevin Durant,28.5,1.87,1.89,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Alperen Sengun,37.5,1.82,1.94,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Max Christie,15.5,1.83,1.93,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,PRA,Tari Eason,16.5,1.97,1.8,2027-01-01T17:52:54Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Alperen Sengun,27.5,1.69,2.1,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Alperen Sengun,28.5,1.83,1.91,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Alperen Sengun,29.5,2.0,1.77,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Amen Thompson,17.5,1.61,2.25,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Amen Thompson,18.5,1.77,2.0,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Amen Thompson,19.5,1.95,1.8,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Fred VanVleet,13.5,1.59,2.3,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Fred VanVleet,14.5,1.77,2.0,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Fred VanVleet,15.5,2.0,1.77,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Kevin Durant,22.5,1.62,2.2,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Kevin Durant,23.5,1.77,2.0,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Kevin Durant,24.5,1.95,1.8,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Morez Johnson Jr.,13.5,1.56,2.35,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Morez Johnson Jr.,14.5,1.74,2.05,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Morez Johnson Jr.,15.5,1.95,1.8,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Naji Marshall,18.5,1.56,2.35,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Naji Marshall,19.5,1.74,2.05,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Naji Marshall,20.5,1.91,1.83,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Santi Aldama,16.5,1.61,2.25,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Santi Aldama,17.5,1.8,1.95,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,P+A,Santi Aldama,18.5,2.0,1.77,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Alperen Sengun,35.5,1.59,2.3,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Alperen Sengun,36.5,1.69,2.1,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Alperen Sengun,37.5,1.8,1.95,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Alperen Sengun,38.5,1.95,1.8,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Alperen Sengun,39.5,2.1,1.69,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Amen Thompson,23.5,1.5,2.5,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Amen Thompson,24.5,1.62,2.2,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Amen Thompson,25.5,1.77,2.0,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Amen Thompson,26.5,1.91,1.83,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Amen Thompson,27.5,2.1,1.69,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Fred VanVleet,15.5,1.48,2.55,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Fred VanVleet,16.5,1.62,2.2,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Fred VanVleet,17.5,1.8,1.95,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Fred VanVleet,18.5,2.0,1.77,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Fred VanVleet,19.5,2.25,1.61,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Kevin Durant,26.5,1.59,2.3,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Kevin Durant,27.5,1.69,2.1,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Kevin Durant,28.5,1.83,1.91,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Kevin Durant,29.5,2.0,1.77,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Kevin Durant,30.5,2.2,1.62,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,20.5,1.48,2.55,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,21.5,1.61,2.25,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,22.5,1.77,2.0,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,23.5,1.95,1.8,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Morez Johnson Jr.,24.5,2.15,1.67,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Naji Marshall,21.5,1.53,2.45,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Naji Marshall,22.5,1.62,2.2,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Naji Marshall,23.5,1.77,2.0,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Naji Marshall,24.5,1.95,1.8,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Naji Marshall,25.5,2.15,1.67,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Santi Aldama,21.5,1.48,2.55,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Santi Aldama,22.5,1.59,2.3,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Santi Aldama,23.5,1.74,2.05,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Santi Aldama,24.5,1.91,1.83,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,PRA,Santi Aldama,25.5,2.1,1.69,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Alperen Sengun,14.5,1.59,2.3,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Alperen Sengun,15.5,1.83,1.91,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Alperen Sengun,16.5,2.2,1.62,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Amen Thompson,9.5,1.47,2.6,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Amen Thompson,10.5,1.74,2.05,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Amen Thompson,11.5,2.1,1.69,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Fred VanVleet,6.5,1.56,2.35,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Fred VanVleet,7.5,1.95,1.8,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Fred VanVleet,8.5,2.55,1.48,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Kevin Durant,6.5,1.4,2.85,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Kevin Durant,7.5,1.69,2.1,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Kevin Durant,8.5,2.1,1.69,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Morez Johnson Jr.,8.5,1.4,2.85,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Morez Johnson Jr.,9.5,1.62,2.2,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Morez Johnson Jr.,10.5,2.0,1.77,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Naji Marshall,6.5,1.47,2.6,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Naji Marshall,7.5,1.8,1.95,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Naji Marshall,8.5,2.3,1.59,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Santi Aldama,7.5,1.34,3.15,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Santi Aldama,8.5,1.59,2.3,2027-01-01T17:52:20Z
+2027-01-01T17:53:07+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,bovada,R+A,Santi Aldama,9.5,1.91,1.83,2027-01-01T17:52:20Z

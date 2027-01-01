@@ -9,14 +9,14 @@
       "sigma": false
     }
   },
-  "partidos_evaluables": 127,
+  "partidos_evaluables": 136,
   "formal": false,
   "mercados": {
     "ganador": {
       "calibrado": {
-        "n": 127,
-        "brier": 0.21364,
-        "logloss": 0.61555,
+        "n": 136,
+        "brier": 0.21115,
+        "logloss": 0.60997,
         "calibracion": [
           {
             "tramo": "0.2-0.3",
@@ -27,66 +27,66 @@
           },
           {
             "tramo": "0.3-0.4",
-            "n": 12,
-            "pred": 0.3565,
-            "obs": 0.0833,
-            "gap": 0.2732
+            "n": 14,
+            "pred": 0.3545,
+            "obs": 0.0714,
+            "gap": 0.283
           },
           {
             "tramo": "0.4-0.5",
-            "n": 25,
-            "pred": 0.455,
-            "obs": 0.36,
-            "gap": 0.095
+            "n": 26,
+            "pred": 0.4558,
+            "obs": 0.3462,
+            "gap": 0.1096
           },
           {
             "tramo": "0.5-0.6",
-            "n": 15,
-            "pred": 0.5487,
-            "obs": 0.5333,
-            "gap": 0.0153
+            "n": 17,
+            "pred": 0.5493,
+            "obs": 0.5294,
+            "gap": 0.0199
           },
           {
             "tramo": "0.6-0.7",
-            "n": 36,
-            "pred": 0.6462,
-            "obs": 0.5556,
-            "gap": 0.0907
+            "n": 37,
+            "pred": 0.6456,
+            "obs": 0.5405,
+            "gap": 0.105
           },
           {
             "tramo": "0.7-0.8",
-            "n": 21,
-            "pred": 0.7401,
-            "obs": 0.7619,
-            "gap": 0.0218
+            "n": 23,
+            "pred": 0.7396,
+            "obs": 0.7826,
+            "gap": 0.043
           },
           {
             "tramo": "0.8-0.9",
-            "n": 15,
-            "pred": 0.8457,
-            "obs": 0.8,
-            "gap": 0.0457
+            "n": 16,
+            "pred": 0.8446,
+            "obs": 0.8125,
+            "gap": 0.0321
           }
         ],
         "picks": {
-          "n": 87,
-          "acierto": 0.7011,
+          "n": 93,
+          "acierto": 0.7097,
           "prob_media_lado": 0.7057
         }
       },
-      "brier_fija": 0.24955,
+      "brier_fija": 0.25004,
       "ic90_mejora_vs_fija": [
-        0.01462,
-        0.05558
+        0.01903,
+        0.05803
       ],
-      "acierto": 0.6693,
-      "acierto_mejor_record_2026_27": 0.6419
+      "acierto": 0.6765,
+      "acierto_mejor_record_2026_27": 0.6443
     },
     "handicap": {
       "calibrado": {
-        "n": 127,
-        "brier": 0.23652,
-        "logloss": 0.66567,
+        "n": 136,
+        "brier": 0.23718,
+        "logloss": 0.667,
         "calibracion": [
           {
             "tramo": "0.3-0.4",
@@ -97,24 +97,24 @@
           },
           {
             "tramo": "0.4-0.5",
-            "n": 22,
-            "pred": 0.455,
-            "obs": 0.3182,
-            "gap": 0.1368
+            "n": 24,
+            "pred": 0.4526,
+            "obs": 0.2917,
+            "gap": 0.1609
           },
           {
             "tramo": "0.5-0.6",
-            "n": 54,
+            "n": 58,
             "pred": 0.5479,
-            "obs": 0.5185,
-            "gap": 0.0294
+            "obs": 0.5,
+            "gap": 0.0479
           },
           {
             "tramo": "0.6-0.7",
-            "n": 32,
-            "pred": 0.6422,
-            "obs": 0.625,
-            "gap": 0.0172
+            "n": 35,
+            "pred": 0.6429,
+            "obs": 0.6286,
+            "gap": 0.0143
           },
           {
             "tramo": "0.7-0.8",
@@ -125,15 +125,15 @@
           }
         ],
         "picks": {
-          "n": 51,
+          "n": 54,
           "acierto": 0.6667,
-          "prob_media_lado": 0.6666
+          "prob_media_lado": 0.6657
         }
       },
-      "brier_fija": 0.24966,
+      "brier_fija": 0.2509,
       "ic90_mejora_vs_fija": [
-        -0.00086,
-        0.02604
+        0.00144,
+        0.02616
       ]
     }
   }
