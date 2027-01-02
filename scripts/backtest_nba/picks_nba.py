@@ -193,6 +193,14 @@ def liquidar() -> None:
                 x = d[(d.fecha == r.fecha) & (d.mercado == r.mercado) & np.isclose(d.linea, r.linea)]
                 # varios partidos el mismo dia: emparejar por p_mkt (mismo snapshot, mismo valor)
                 x = x[np.isclose(x.p_mkt, r.p_mkt if r.lado == "si" else 1 - r.p_mkt)]
+                if len(x) > 1 and isinstance(r.get("local"), str) and isinstance(r.get("visitante"), str):
+                    # 02/01: dos partidos el mismo dia con la misma linea y p_mkt (p. ej. 0,5) quedaban sin liquidar;
+                    # se desempata por los equipos del registro
+                    g = partidos[(partidos.fecha.astype(str) == r.fecha)
+                                 & (partidos.equipo_local.map(FE.apodo) == FE.apodo(r.local))
+                                 & (partidos.equipo_visitante.map(FE.apodo) == FE.apodo(r.visitante))]
+                    if len(g) == 1:
+                        x = x[x.game_id == g.game_id.iloc[0]]
                 if len(x) != 1:
                     continue
                 si = int(x.si.iloc[0])

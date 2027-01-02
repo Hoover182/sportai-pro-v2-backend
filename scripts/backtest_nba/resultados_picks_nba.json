@@ -115,7 +115,7 @@
     {
       "mercado": "handicap",
       "tramo": "<50",
-      "n": 168,
+      "n": 172,
       "prometido": 49.8,
       "real": 49.4,
       "cuota": 1.91
@@ -131,9 +131,9 @@
     {
       "mercado": "total",
       "tramo": "<50",
-      "n": 173,
+      "n": 201,
       "prometido": 49.9,
-      "real": 49.1,
+      "real": 49.3,
       "cuota": 1.91
     },
     {
@@ -172,15 +172,15 @@
     },
     {
       "mercado": "handicap",
-      "n": 18,
-      "prometido": 0.5054734976670441,
-      "real": 0.5555555555555556
+      "n": 24,
+      "prometido": 0.504105123250283,
+      "real": 0.5416666666666666
     },
     {
       "mercado": "total",
-      "n": 12,
-      "prometido": 0.5022854630235601,
-      "real": 0.75
+      "n": 6,
+      "prometido": 0.5045709260471204,
+      "real": 0.8333333333333334
     }
   ],
   "fechas": 15

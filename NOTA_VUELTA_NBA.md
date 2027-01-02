@@ -225,3 +225,10 @@ Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`
 - Sin descargas ni créditos (quedan 62).
 - Complemento 01/01 (13:40, sin créditos): sueltos y reciente forward (1.356 casos, 14 fechas). Platt le gana a CAL en PTS/REB/AST/P+R
   (C0-C4 casi todos verdes, REB falla C0, P+R falla C3); NB solo le gana a CAL en PTS. Reciente (DEC) no mejora a CAL salvo R+A. Avance, no se decide nada.
+- Complemento 02/01 (13:30, sin créditos):
+  - **Fallo de datos arreglado en `picks_nba.py liquidar`:** los picks de equipo quedaban sin liquidar cuando dos partidos del mismo día
+    tenían la misma línea y el mismo p_mkt (0,5 en total/hándicap), porque se emparejaba solo por p_mkt. Ahora desempata por los equipos del registro.
+    32 filas nuevas liquidadas (28 total, 4 hándicap; 16 pares sí/no consistentes), verificadas contra nba_partidos.csv; 0 filas previas cambiadas.
+    Quedan 2 sin liquidar (empates exactos con la línea: push, correcto).
+  - Jugador: los 434 pendientes de 13-27/12 NO son fallo: 23 jugadores que no jugaron ese partido (el partido sí tiene stats). Anulados, como en las casas.
+  - Sueltos/reciente forward (1.425 casos, 15 fechas): Platt sigue adelante de CAL en PTS, REB, AST y P+R; NB solo en REB; reciente no mejora. Avance.
