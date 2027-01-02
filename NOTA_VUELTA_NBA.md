@@ -69,6 +69,15 @@ Se copiaron los ignorados `analista_futbol.db` y `app/services/cache_jugadores/`
 - MIN forward (640): solo mejora a CAL en PTS y P+R. Localía Elo forward: 0 de 300. Parte 01/01 12:45 PM y MIN en vivo armado (102, 19 fuera).
 - Tests: 70 pasan. Sueltos y reciente no se corrieron.
 
+## Vuelta del 02/01 (12:50)
+- Sync: 6 partidos nuevos. Líneas: jugador 5 partidos (1.139) + equipo 10 (534). **Quedan 464 créditos.**
+- picks_nba: 1.140 registrados antes de los partidos; liquidados 12.586 de 14.194 (15 fechas; faltan stats de jugador del 01/01).
+  Top del día: Lakers ganan (1,34, 72 %), Warriors ganan (1,35, 71 %), Pelle Larsson R+A menos de 6,5 (1,34, 72 %).
+- MIN en vivo medido 01/01: acierta quién juega 86 %, corr del delta 0,74 (bien). Armado 02/01 (149 regulares, 20 fuera).
+- Jugador vs líneas (13 fechas, 1.800): Brier 0,2547 vs mercado 0,2491; 595 picks 47 %, ROI −12 % [−20, −4]. Mezcla: el modelo no agrega.
+- Elo ganador 142/600: 99 picks 71,7 %, mejora vs fija IC90 [+0,023; +0,061]; hándicap 57 picks 67 %. Puntos por equipo 232 casos, 91 picks 68 %.
+  Localía Elo forward 6 de 300. Tests: 70 pasan. Sueltos y reciente no se corrieron.
+
 ## REGLA de Hoover 29/12: NBA con las reglas del fútbol (lo más probable para acertar; cuotas solo guía) — PASO FIJO DE CADA VUELTA
 - Después de `odds_nba.py` y ANTES de los partidos: `python scripts/backtest_nba/picks_nba.py registrar` (guarda TODAS las líneas del
   día por los dos lados, con p_mod, p_mkt, p_pick y cuota, en `registro_picks_nba.csv`; nunca reescribe un día).

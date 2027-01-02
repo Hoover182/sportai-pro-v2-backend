@@ -83,10 +83,10 @@
     {
       "mercado": "ganador",
       "tramo": "<50",
-      "n": 111,
-      "prometido": 32.8,
-      "real": 32.4,
-      "cuota": 2.81
+      "n": 117,
+      "prometido": 32.2,
+      "real": 31.6,
+      "cuota": 2.9
     },
     {
       "mercado": "ganador",
@@ -99,39 +99,39 @@
     {
       "mercado": "ganador",
       "tramo": "60-70",
-      "n": 33,
-      "prometido": 64.6,
-      "real": 69.7,
-      "cuota": 1.5
+      "n": 34,
+      "prometido": 64.7,
+      "real": 70.6,
+      "cuota": 1.495
     },
     {
       "mercado": "ganador",
       "tramo": "70-80",
-      "n": 21,
-      "prometido": 74.1,
-      "real": 66.7,
-      "cuota": 1.31
+      "n": 23,
+      "prometido": 74.2,
+      "real": 69.6,
+      "cuota": 1.29
     },
     {
       "mercado": "handicap",
       "tramo": "<50",
-      "n": 160,
+      "n": 168,
       "prometido": 49.8,
-      "real": 50.0,
+      "real": 49.4,
       "cuota": 1.91
     },
     {
       "mercado": "handicap",
       "tramo": "50-60",
-      "n": 56,
+      "n": 60,
       "prometido": 50.6,
-      "real": 50.0,
+      "real": 51.7,
       "cuota": 1.9
     },
     {
       "mercado": "total",
       "tramo": "<50",
-      "n": 165,
+      "n": 173,
       "prometido": 49.9,
       "real": 49.1,
       "cuota": 1.91
@@ -166,22 +166,22 @@
     },
     {
       "mercado": "ganador",
-      "n": 84,
-      "prometido": 0.6376280589021379,
-      "real": 0.6071428571428571
+      "n": 87,
+      "prometido": 0.641023002717163,
+      "real": 0.6206896551724138
     },
     {
       "mercado": "handicap",
       "n": 18,
-      "prometido": 0.504603927180327,
-      "real": 0.4444444444444444
+      "prometido": 0.5054734976670441,
+      "real": 0.5555555555555556
     },
     {
       "mercado": "total",
-      "n": 9,
-      "prometido": 0.5030472840314135,
-      "real": 0.8888888888888888
+      "n": 12,
+      "prometido": 0.5022854630235601,
+      "real": 0.75
     }
   ],
-  "fechas": 14
+  "fechas": 15
 }
